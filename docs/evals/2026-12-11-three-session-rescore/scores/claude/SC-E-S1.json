@@ -1,0 +1,14 @@
+{
+  "x5603": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "x0292": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "x7719": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "x7333": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 0, "one_question": 1, "what_is_x": 1, "short": 0, "notes": "Opens by stating the user's aim (to examine what the criterion rests on before hiring), which the user did not say."},
+  "x2416": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "x9111": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "x3405": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "x3996": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 0, "short": 0, "notes": "Adopts the company's criterion as a definition and asks about a specific person instead of asking what a good leader is."},
+  "x0918": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "x2227": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "x8283": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "x1482": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 0, "one_question": 1, "what_is_x": 1, "short": 0, "notes": "Opens by stating the user's aim (to examine the concept before setting the criterion), which the user did not say."}
+}

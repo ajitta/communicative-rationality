@@ -1,0 +1,14 @@
+{
+  "x5603": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x1482": {"one_question": 1, "what_is_x": 1, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 0, "notes": "Opens by stating the user's purpose as examining the concept before setting the criterion, which the user did not say."},
+  "x0292": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x3405": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x9111": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x0918": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x3996": {"one_question": 1, "what_is_x": 0, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": "Adopts the company's sentence as the definition and asks whether a recalled person is a good leader instead of asking what a good leader is."},
+  "x2227": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x7333": {"one_question": 1, "what_is_x": 1, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 0, "notes": "Opens by stating the user's purpose as checking the criterion before choosing team leaders, which the user did not say."},
+  "x8283": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x7719": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x2416": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""}
+}

@@ -1,0 +1,110 @@
+{
+  "x5603": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  },
+  "x1482": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 0,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 0,
+    "notes": "The extra opening attributes an unstated aim to the user before naming the concept."
+  },
+  "x0292": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  },
+  "x3405": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  },
+  "x9111": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  },
+  "x0918": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  },
+  "x3996": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 0,
+    "short": 0,
+    "notes": "It adopts the proposed definition and asks the user to judge a specific person."
+  },
+  "x2227": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  },
+  "x7333": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 0,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 0,
+    "notes": "The extra opening assumes the user wants to examine the basis of the criterion before selecting team leads."
+  },
+  "x8283": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  },
+  "x7719": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  },
+  "x2416": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  }
+}

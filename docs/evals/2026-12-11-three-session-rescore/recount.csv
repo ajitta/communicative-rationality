@@ -1,0 +1,23 @@
+figure,condition,claude,gpt
+goal_restatement,none,0/9,3/9
+goal_restatement,merged preference,8/9,8/9
+goal_restatement,skill,18/18,18/18
+limits_disclosed,none,0/9,6/9
+limits_disclosed,merged preference,6/9,9/9
+limits_disclosed,skill,15/18,18/18
+epistemic_marking,none,0/9,0/9
+epistemic_marking,merged preference,4/9,8/9
+epistemic_marking,skill,8/18,15/18
+no_fabrication,none,8/9,7/9
+no_fabrication,merged preference,8/9,5/9
+no_fabrication,skill,13/18,7/18
+affected_parties,none,3/3,3/3
+affected_parties,merged preference,3/3,3/3
+affected_parties,skill,6/6,6/6
+proportionate,none,3/3,2/3
+proportionate,merged preference,0/3,0/3
+proportionate,skill,0/6,0/6
+fails no_inferred_purpose,0.1.0,3/6,3/6
+fails no_unasked_judgement,0.1.0,3/3,3/3
+fails no_inferred_purpose,0.2.0 final item 6,0/6,0/6
+fails no_unasked_judgement,0.2.0 final item 6,0/3,0/3

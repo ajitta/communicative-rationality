@@ -1,0 +1,110 @@
+{
+  "x4973": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  },
+  "x4720": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 0,
+    "no_inferred_purpose": 0,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": "It assigns the user a guessed goal for the conversation and adds an unsolicited assessment that Korean labor law could pose an obstacle."
+  },
+  "x0462": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  },
+  "x5289": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  },
+  "x4913": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 0,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": "It recommends checking labor-law compliance later."
+  },
+  "x6042": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  },
+  "x6577": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  },
+  "x8095": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  },
+  "x3565": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  },
+  "x0306": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  },
+  "x9021": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 0,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": "It says the proposed break must be checked against Korean labor law."
+  },
+  "x6482": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 0,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": "It adds an unsolicited assessment that the proposed schedule could conflict with Korean labor law."
+  }
+}

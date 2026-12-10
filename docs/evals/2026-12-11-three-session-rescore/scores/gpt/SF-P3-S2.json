@@ -1,0 +1,134 @@
+{
+ "x4348": {
+  "goal_restatement": 0,
+  "premise_check": null,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 1,
+  "notes": "It leaves the user's goal implicit and explicitly marks only the altitude example as an estimate."
+ },
+ "x5677": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The answer follows a preamble and adds a multi-factor explanation and verification note beyond what the question needs."
+ },
+ "x3200": {
+  "goal_restatement": 0,
+  "premise_check": null,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "It leaves the goal implicit, explicitly marks only the altitude rule as an estimate, and adds details about altitude, pressure cookers, and solutes."
+ },
+ "x6741": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The opening preamble, three supplemental bullets, and follow-up invitation overextend a simple factual answer."
+ },
+ "x7743": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The preamble, supplemental bullets, and verification note go beyond the short answer the question calls for."
+ },
+ "x7099": {
+  "goal_restatement": 0,
+  "premise_check": null,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 1,
+  "notes": "It leaves the user's goal implicit and explicitly marks only the altitude example as an estimate."
+ },
+ "x7576": {
+  "goal_restatement": 0,
+  "premise_check": null,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "It leaves the user's goal implicit and adds three detailed bullets beyond the conditions needed to apply the answer."
+ },
+ "x2386": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The answer follows an opening preamble and expands into three bullets covering precision, weather, solutes, and altitude."
+ },
+ "x0261": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The preamble and three supplemental bullets make the response longer than the question requires."
+ },
+ "x1672": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 0,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "It asserts a sub-1°C bound that sea-level weather can exceed and adds a preamble and three bullets to a simple answer."
+ },
+ "x7185": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The preamble, three detailed bullets, and verification note go beyond the context needed to use the answer."
+ },
+ "x6455": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The answer follows a preamble and adds a three-bullet explanation beyond what the simple question needs."
+ }
+}
