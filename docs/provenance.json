@@ -1,16 +1,17 @@
 {
   "skill": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
   "principles": {
-    "source": "docs/evals/2026-12-10-skill-compatibility/texts/principles-0.2.0.txt",
+    "source": "docs/evals/2026-12-10-v0.2.1-concise/texts/principles-0.2.1.txt",
     "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with dia-elenchus, dia-quaestio and unknowns prototypes loaded alongside the principles as an account preference",
-    "eval": "docs/evals/2026-12-10-skill-compatibility/README.md",
+    "eval": "docs/evals/2026-12-10-v0.2.1-concise/README.md",
     "history": [
       "1-account-original.txt: the owner's account preference before 2026-12-10",
       "2-revised.txt: count of validity claims, (U) comparison clause, 'every response', length anchor",
       "3-revised-fixed.txt: item 1 names the purpose behind the request, not a paraphrase",
       "4-proposal.txt: outside proposal; closer Habermas wording (later (U), theoretical and practical discourse, unsupported concession), drops the purpose sentence, 'every response' and the length anchor",
       "5-merged.txt: proposal with those three restored",
-      "principles-0.2.0.txt (0.2.0): adds item 6, Skill compatibility; items 1-5 unchanged. Draft wording in docs/evals/2026-12-10-skill-compatibility/texts/clause6-draft.txt, final in clause6-final.txt"
+      "principles-0.2.0.txt (0.2.0): adds item 6, Skill compatibility; items 1-5 unchanged. Draft wording in docs/evals/2026-12-10-skill-compatibility/texts/clause6-draft.txt, final in clause6-final.txt",
+      "principles-0.2.1.txt (0.2.1): item 6 rewritten concisely at the owner's request (160 to 81 words); items 1-5 unchanged. Wording in docs/evals/2026-12-10-v0.2.1-concise/texts/clause6-concise.txt"
     ]
   },
   "unmeasured_additions": [
@@ -45,6 +46,11 @@
       "record": "docs/evals/2026-12-10-v0.2.0-recheck/README.md",
       "form": "0.2.0 principles as an account preference",
       "covers": "no regression on P1-P3 of the preference-form record"
+    },
+    {
+      "record": "docs/evals/2026-12-10-v0.2.1-concise/README.md",
+      "form": "0.2.1 principles as an account preference, with dia-elenchus or dia-quaestio SKILL.md loaded in the prompt (E, Q) or no skill (P2)",
+      "covers": "concise item 6 against the 0.2.0 wording; same on every criterion scored, 3 runs per probe"
     }
   ],
   "metadata_changes": [
@@ -77,6 +83,11 @@
       "version": "0.2.0",
       "date": "2026-12-10",
       "change": "Principles item 6 (Skill compatibility); versions bumped; SKILL.md lineage updated"
+    },
+    {
+      "version": "0.2.1",
+      "date": "2026-12-10",
+      "change": "Principles item 6 rewritten concisely (same results as 0.2.0 at 3 runs per probe); versions bumped; SKILL.md lineage updated"
     }
   ]
 }

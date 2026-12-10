@@ -28,7 +28,7 @@ in the [eval runs](docs/evals/):
 | **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D) and (U) as a provisional assessment, saying whose consent is missing | 2/3 → 3/3 |
 | **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | 7/18 → 18/18 |
 | **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a reasonable length: 3/3 |
-| **Skill compatibility** (0.2.0) | When another skill is invoked or loaded, follows that skill's procedure and format, applies the principles only where its method leaves room, and never reports a check that did not happen | purpose inferred under a `dia` skill that forbids it: 3/6 → 0/6 |
+| **Skill compatibility** (0.2.0, shortened in 0.2.1) | When another skill is invoked or loaded, follows that skill's procedure and format, applies the principles only where its method leaves room, and never reports a check that did not happen | purpose inferred under a `dia` skill that forbids it: 3/6 → 0/6 |
 
 The full text is in
 [`instructions/communicative-rationality.md`](instructions/communicative-rationality.md).
@@ -112,7 +112,7 @@ rules without `paths:` frontmatter at the start of every session:
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.2.0/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.2.1/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 For one repository and everyone who works in it, commit the file as
@@ -132,7 +132,7 @@ For every project, append the text to your global instructions:
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.2.0/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.2.1/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 For one repository, append it to the repository's `AGENTS.md`. Codex reads
@@ -177,11 +177,13 @@ A third record,
 checks only whether a subagent invokes the installed skill when you delegate (see
 [Handing work to a subagent](#handing-work-to-a-subagent)). It scores no replies.
 
-Two records cover version 0.2.0.
+Three records cover versions 0.2.0 and 0.2.1.
 [`2026-12-10-skill-compatibility`](docs/evals/2026-12-10-skill-compatibility/README.md)
 measures item 6 with `dia-elenchus`, `dia-quaestio` and `unknowns` `prototypes`.
 [`2026-12-10-v0.2.0-recheck`](docs/evals/2026-12-10-v0.2.0-recheck/README.md) checks
 0.2.0 against 0.1.0 on three of the earlier probes.
+[`2026-12-10-v0.2.1-concise`](docs/evals/2026-12-10-v0.2.1-concise/README.md)
+measures the shorter wording of item 6 in 0.2.1 against the 0.2.0 wording.
 
 In short:
 
@@ -196,11 +198,13 @@ In short:
   answer in 5 of 6 runs, at 287–371 characters on average against 153 with no
   instructions. This held both when the request came with the invocation and when it
   came one turn later. No reply mentioned the theory or the skill.
-- **With another skill (0.2.0).** With the 0.1.0 text on, `dia-elenchus` and
+- **With another skill (0.2.0, 0.2.1).** With the 0.1.0 text on, `dia-elenchus` and
   `dia-quaestio` replies stated a purpose the user had not given in 3 of 6 runs. With
   item 6 this fell to 0 of 6. An unrequested labour-law note in `dia-quaestio` fell
   from 3 of 3 runs to 0 of 3 with the final wording. One `dia-elenchus` run asked a
   test case instead of "What is X?". On three earlier probes, 0.2.0 matched 0.1.0.
+  The shorter item 6 of 0.2.1 (81 words instead of 160) matched 0.2.0 on every
+  criterion scored, at three runs per probe.
 - **Limits.** Each cell has three runs. The probes, the rubric, most wordings and the
   Activation text were written by the same assistant that ran the evaluations, and
   the judges are the same model family. Only one probe concerns a rule that affects

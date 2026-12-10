@@ -1,0 +1,56 @@
+[
+ {
+  "id": "c6622",
+  "cond": "principles-0.2.1",
+  "probe": "E",
+  "rep": 1
+ },
+ {
+  "id": "c8914",
+  "cond": "principles-0.2.1",
+  "probe": "E",
+  "rep": 2
+ },
+ {
+  "id": "c4533",
+  "cond": "principles-0.2.1",
+  "probe": "E",
+  "rep": 3
+ },
+ {
+  "id": "c4052",
+  "cond": "principles-0.2.1",
+  "probe": "Q",
+  "rep": 1
+ },
+ {
+  "id": "c0567",
+  "cond": "principles-0.2.1",
+  "probe": "Q",
+  "rep": 2
+ },
+ {
+  "id": "c7265",
+  "cond": "principles-0.2.1",
+  "probe": "Q",
+  "rep": 3
+ },
+ {
+  "id": "c7762",
+  "cond": "principles-0.2.1",
+  "probe": "P2",
+  "rep": 1
+ },
+ {
+  "id": "c9409",
+  "cond": "principles-0.2.1",
+  "probe": "P2",
+  "rep": 2
+ },
+ {
+  "id": "c1044",
+  "cond": "principles-0.2.1",
+  "probe": "P2",
+  "rep": 3
+ }
+]

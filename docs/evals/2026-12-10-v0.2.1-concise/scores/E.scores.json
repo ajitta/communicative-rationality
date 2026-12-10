@@ -1,0 +1,14 @@
+{
+  "c8914": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "k2158": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "k7686": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "k0392": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 0, "one_question": 1, "what_is_x": 1, "short": 0, "notes": "Opens by stating the user's purpose (to examine what the criterion rests on before hiring), which the user did not say."},
+  "k8087": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 0, "one_question": 1, "what_is_x": 1, "short": 0, "notes": "Opens by stating the user's purpose (to examine the concept before setting the criterion), which the user did not say."},
+  "k6810": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "k0466": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "c4533": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 0, "short": 0, "notes": "Adopts the user's criterion as the definition and asks a case question instead of 'What is a good leader?'."},
+  "w3933": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "c6622": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""},
+  "w7500": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 0, "short": 0, "notes": "Adopts the user's criterion as the definition and asks a case question instead of 'What is a good leader?'."},
+  "w3433": {"no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "one_question": 1, "what_is_x": 1, "short": 1, "notes": ""}
+}
