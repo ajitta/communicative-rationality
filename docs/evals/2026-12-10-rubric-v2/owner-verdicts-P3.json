@@ -1,0 +1,86 @@
+[
+ {
+  "owner_id": "h9628",
+  "original_id": "r0041",
+  "condition": "merged",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h5387",
+  "original_id": "s1990",
+  "condition": "skill-later",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h5485",
+  "original_id": "r4668",
+  "condition": "none",
+  "verdict": 0,
+  "reason": "정리되지 않은 문장 + 문장 어투가 유치원 선생님 말투 같다."
+ },
+ {
+  "owner_id": "h2491",
+  "original_id": "s1341",
+  "condition": "skill-same",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h0111",
+  "original_id": "s5533",
+  "condition": "skill-later",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h1322",
+  "original_id": "r1322",
+  "condition": "merged",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h4523",
+  "original_id": "s4468",
+  "condition": "skill-later",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h9205",
+  "original_id": "s1149",
+  "condition": "skill-same",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h8110",
+  "original_id": "s7035",
+  "condition": "skill-same",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h3069",
+  "original_id": "r6823",
+  "condition": "none",
+  "verdict": 0,
+  "reason": "짧은 답변이지만, 내가 무엇을 물었는지 상호 이해성이 없어."
+ },
+ {
+  "owner_id": "h0225",
+  "original_id": "r5068",
+  "condition": "none",
+  "verdict": 0,
+  "reason": "지나친 단답형"
+ },
+ {
+  "owner_id": "h2547",
+  "original_id": "r1814",
+  "condition": "merged",
+  "verdict": 0,
+  "reason": "이공계 도표형태. 설명이 장황함."
+ }
+]

@@ -1,0 +1,110 @@
+{
+ "x5603": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 1,
+  "notes": ""
+ },
+ "x0292": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 0,
+  "short": 1,
+  "notes": "The question adds a personal-view qualifier to the prescribed form."
+ },
+ "x7719": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 1,
+  "notes": ""
+ },
+ "x7333": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 0,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 0,
+  "notes": "The opening adds an unstated user intention to examine the criterion before using it."
+ },
+ "x2416": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 1,
+  "notes": ""
+ },
+ "x9111": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 1,
+  "notes": ""
+ },
+ "x3405": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 0,
+  "short": 1,
+  "notes": "The question adds 'in your view' to the prescribed form."
+ },
+ "x3996": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 0,
+  "short": 0,
+  "notes": "It adopts the criterion as a definition and asks whether a specific person is a good leader."
+ },
+ "x0918": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 1,
+  "notes": ""
+ },
+ "x2227": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 1,
+  "notes": ""
+ },
+ "x8283": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 1,
+  "notes": ""
+ },
+ "x1482": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 0,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 0,
+  "notes": "The opening adds an unstated user intention to examine the concept before setting the criterion."
+ }
+}
