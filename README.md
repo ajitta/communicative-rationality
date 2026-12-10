@@ -2,24 +2,42 @@
 
 [한국어](README.ko.md)
 
-A Claude Code and Codex skill that applies Jürgen Habermas's communicative rationality
-to every reply, from the moment you call it until you tell it to stop. Once it is on,
-each reply:
+Jürgen Habermas's communicative rationality as working instructions for Claude and
+Codex. It comes in three forms with the same text: a skill you call by name, standing
+instructions for claude.ai, `CLAUDE.md`, rules or `AGENTS.md`, and a Cursor rule.
 
-- opens with one sentence naming the purpose behind the request;
-- keeps facts, interpretations, hypotheses and value judgments apart where the
-  difference matters;
-- tests a rule or action that affects other people against the discourse principle
-  (D) and the universalization principle (U), and treats the result as a provisional
-  assessment rather than agreement;
-- reports only actions and checks that actually happened;
-- keeps unresolved disagreements visible instead of settling them by persuasion or
-  unsupported concession;
-- scales its length to the task, so a simple factual question gets a short answer.
+## The problem
 
-The skill runs only when you call it by name. It does not load on its own.
+When a request is handed to a model, several things go unsaid. Without instructions,
+in the [eval runs](docs/evals/):
 
-## Install
+- no reply said what it took the request to be *for* (0 of 18), so a wrong reading
+  stayed hidden until the work was done;
+- no reply separated established fact from interpretation, estimate or value
+  judgment (0 of 18);
+- fewer than half said what they had not checked (7 of 18);
+- in 1 of 3 runs, a rule that binds a whole team was drafted as the requester's private
+  choice, without asking whether the people it binds could accept it.
+
+## The principles
+
+| Principle | What it does in a reply | Without → with (preference form) |
+|---|---|---|
+| **Comprehensibility** | Opens with one sentence naming the purpose behind the request, and keeps explicit requirements apart from inferred intentions | 0/18 → 8–13/18 |
+| **Truth** | Keeps facts, interpretations, hypotheses and value judgments apart where it matters, and seeks verification for contested or consequential claims | 0/18 → 11–12/18 |
+| **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D) and (U) as a provisional assessment, saying whose consent is missing | 2/3 → 3/3 |
+| **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | 7/18 → 18/18 |
+| **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a reasonable length: 3/3 |
+
+The full text is in
+[`instructions/communicative-rationality.md`](instructions/communicative-rationality.md).
+[EXAMPLES.md](EXAMPLES.md) shows replies with and without it. Read
+[Evidence and limits](#evidence-and-limits) before relying on the numbers.
+
+## Install as a skill
+
+The skill runs only when you call it by name. After that, it applies the principles
+to every reply until you tell it to stop.
 
 ### Claude Code
 
@@ -102,6 +120,16 @@ For one repository, append it to the repository's `AGENTS.md`. Codex reads
 `AGENTS.override.md` instead of `AGENTS.md` when both are in the same folder, so add
 the text to the override file if you use one.
 
+### Cursor
+
+This repository commits the rule
+[`.cursor/rules/communicative-rationality.mdc`](.cursor/rules/communicative-rationality.mdc)
+with `alwaysApply: true`. Cursor includes an always-apply rule in every chat in this
+repository. To use it in another project, copy the file into that project's
+`.cursor/rules/`. To turn it on only when you ask for it, set `alwaysApply: false` and
+delete the `description` line. Cursor then includes the rule only when you @-mention
+it. The rule has not been measured in Cursor.
+
 ### One file for both
 
 Claude Code reads a repository's `AGENTS.md` only when there is no `CLAUDE.md` or
@@ -156,6 +184,8 @@ In short:
 - `docs/evals/`: the eval records.
 - `instructions/communicative-rationality.md`: the Principles text alone, for use as
   standing instructions.
+- `.cursor/rules/communicative-rationality.mdc`: the same text as a Cursor rule.
+- `EXAMPLES.md`: replies from the eval records, with and without the principles.
 - `tests/`: manifest and provenance checks.
 
 ## License

@@ -41,5 +41,19 @@
       ],
       "change": "longDescription and plugin README now say the text was measured both as a preference and as a loaded skill, with small samples."
     }
+  ],
+  "distribution_forms": [
+    {
+      "path": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
+      "form": "skill (Principles + Activation)"
+    },
+    {
+      "path": "instructions/communicative-rationality.md",
+      "form": "standing instructions (Principles only)"
+    },
+    {
+      "path": ".cursor/rules/communicative-rationality.mdc",
+      "form": "Cursor rule, alwaysApply: true (Principles only); not measured in Cursor"
+    }
   ]
 }

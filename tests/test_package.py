@@ -62,6 +62,12 @@ class PackageTests(unittest.TestCase):
         standalone = (ROOT / 'instructions/communicative-rationality.md').read_text(encoding='utf-8').strip()
         self.assertEqual(standalone, measured)
 
+    def test_cursor_rule_body_equals_the_measured_text(self):
+        source = load('docs/provenance.json')['principles']['source']
+        measured = (ROOT / source).read_text(encoding='utf-8').strip()
+        _, body = frontmatter((ROOT / '.cursor/rules/communicative-rationality.mdc').read_text(encoding='utf-8'))
+        self.assertEqual(body.strip(), measured)
+
 
 if __name__ == '__main__':
     unittest.main()

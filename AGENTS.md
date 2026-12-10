@@ -15,6 +15,10 @@ describe an unmeasured change as an improvement. The Activation section, the nam
 the frontmatter and the host metadata may change without a new eval, but record
 each change in `docs/provenance.json`.
 
+The same text also ships as `instructions/communicative-rationality.md` and as the body of
+`.cursor/rules/communicative-rationality.mdc`. Both must equal the measured text; the
+tests check this. Quotes in `EXAMPLES.md` must be copied from replies in `docs/evals/`.
+
 Eval records in `docs/evals/` are append-only. Do not edit a past record. Add a new
 dated directory instead.
 
