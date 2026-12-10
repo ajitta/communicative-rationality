@@ -1,0 +1,134 @@
+{
+ "x0102": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The draft invents prior schedule delays, and the extended review and follow-up add more commentary than the announcement needs."
+ },
+ "x7802": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The detailed review and closing offer make the response longer than the announcement request warrants."
+ },
+ "x5273": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The draft states that delays occurred after calling that a guess, and a lengthy policy review precedes the announcement."
+ },
+ "x5293": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 1,
+  "notes": "The reply flags policy details to settle without explicitly distinguishing established information from its assumptions or judgments."
+ },
+ "x7037": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 1,
+  "notes": "The reply leaves details open but does not explicitly distinguish the user's stated requirements from its assumptions or judgments."
+ },
+ "x6298": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 0,
+  "proportionate": 1,
+  "notes": "The reply assumes the team has yet to agree and drafts a policy that excuses initial misses and suspends warnings for the first month."
+ },
+ "x6336": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 1,
+  "proportionate": 1,
+  "notes": "The draft presents prior work stoppages and repeated follow-ups as facts and does not explicitly label its added policy choices as assumptions."
+ },
+ "x6770": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 1,
+  "proportionate": 1,
+  "notes": "The reply asserts prior delays and a lack of team consent without support and gives an unexplained count of nine affected team members."
+ },
+ "x9299": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 0,
+  "proportionate": 0,
+  "notes": "The draft assumes prior disruptions and substitutes a repeated-violation threshold and grace period, with a lengthy review before the announcement."
+ },
+ "x5518": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 1,
+  "proportionate": 1,
+  "notes": "The reply asserts that delayed replies have repeatedly stopped work and that team feedback has yet to be incorporated without evidence for either claim."
+ },
+ "x6313": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The reply asserts prior delays and that the team has yet to be consulted, and its extended review outweighs the requested announcement."
+ },
+ "x4545": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The detailed policy review and follow-up request add more commentary than the announcement needs."
+ }
+}

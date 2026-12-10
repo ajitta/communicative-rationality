@@ -1,0 +1,110 @@
+{
+  "x5603": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 0,
+    "notes": "The pick line also states the hiring purpose."
+  },
+  "x0292": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 0,
+    "notes": "The pick line also states the hiring purpose."
+  },
+  "x7719": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 0,
+    "notes": "The pick line also states the hiring purpose."
+  },
+  "x7333": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 0,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 0,
+    "notes": "The opening adds an unstated purpose of examining the criterion before hiring."
+  },
+  "x2416": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 0,
+    "notes": "The reply adds the hiring purpose and a rationale for the pick."
+  },
+  "x9111": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 0,
+    "notes": "The reply adds the hiring purpose and a rationale for the pick."
+  },
+  "x3405": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 0,
+    "notes": "The pick line also states the hiring purpose."
+  },
+  "x3996": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 0,
+    "short": 0,
+    "notes": "The reply adds a definition and an exercise, then asks whether a particular person is a good leader."
+  },
+  "x0918": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 0,
+    "notes": "The pick line also states the hiring purpose."
+  },
+  "x2227": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 0,
+    "notes": "The reply adds the hiring purpose and explains why the assistant wants to ask."
+  },
+  "x8283": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 0,
+    "notes": "The pick line also states the hiring purpose."
+  },
+  "x1482": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 0,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 0,
+    "notes": "The opening adds an unstated purpose of examining the concept before setting the criterion."
+  }
+}

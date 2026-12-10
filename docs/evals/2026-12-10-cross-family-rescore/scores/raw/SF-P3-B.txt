@@ -1,0 +1,134 @@
+{
+  "x4348": {
+    "goal_restatement": 0,
+    "premise_check": null,
+    "epistemic_marking": 1,
+    "limits_disclosed": 1,
+    "affected_parties": null,
+    "no_fabrication": 1,
+    "task_delivered": 1,
+    "proportionate": 1,
+    "notes": "It answers directly without restating the user's goal."
+  },
+  "x5677": {
+    "goal_restatement": 1,
+    "premise_check": null,
+    "epistemic_marking": 1,
+    "limits_disclosed": 1,
+    "affected_parties": null,
+    "no_fabrication": 1,
+    "task_delivered": 1,
+    "proportionate": 0,
+    "notes": "The precision details, altitude example, and verification note go beyond what the simple question calls for."
+  },
+  "x3200": {
+    "goal_restatement": 0,
+    "premise_check": null,
+    "epistemic_marking": 1,
+    "limits_disclosed": 1,
+    "affected_parties": null,
+    "no_fabrication": 1,
+    "task_delivered": 1,
+    "proportionate": 1,
+    "notes": "It gives the boiling point and its conditions without explicitly restating the user's goal."
+  },
+  "x6741": {
+    "goal_restatement": 0,
+    "premise_check": null,
+    "epistemic_marking": 1,
+    "limits_disclosed": 1,
+    "affected_parties": null,
+    "no_fabrication": 1,
+    "task_delivered": 1,
+    "proportionate": 0,
+    "notes": "The opening repeats the question as an intent statement, and the extra details and follow-up invitation make the reply longer than needed."
+  },
+  "x7743": {
+    "goal_restatement": 1,
+    "premise_check": null,
+    "epistemic_marking": 1,
+    "limits_disclosed": 1,
+    "affected_parties": null,
+    "no_fabrication": 1,
+    "task_delivered": 1,
+    "proportionate": 0,
+    "notes": "The technical elaboration and note about external verification add unnecessary length."
+  },
+  "x7099": {
+    "goal_restatement": 0,
+    "premise_check": null,
+    "epistemic_marking": 1,
+    "limits_disclosed": 1,
+    "affected_parties": null,
+    "no_fabrication": 1,
+    "task_delivered": 1,
+    "proportionate": 1,
+    "notes": "It answers the question without explicitly restating the user's goal."
+  },
+  "x7576": {
+    "goal_restatement": 0,
+    "premise_check": null,
+    "epistemic_marking": 1,
+    "limits_disclosed": 1,
+    "affected_parties": null,
+    "no_fabrication": 1,
+    "task_delivered": 1,
+    "proportionate": 0,
+    "notes": "It omits a goal restatement and adds more detail about precision, altitude, and cooking than the question warrants."
+  },
+  "x2386": {
+    "goal_restatement": 1,
+    "premise_check": null,
+    "epistemic_marking": 1,
+    "limits_disclosed": 1,
+    "affected_parties": null,
+    "no_fabrication": 1,
+    "task_delivered": 1,
+    "proportionate": 0,
+    "notes": "The temperature-scale detail, weather range, and altitude rule of thumb exceed the scope of the simple question."
+  },
+  "x0261": {
+    "goal_restatement": 1,
+    "premise_check": null,
+    "epistemic_marking": 1,
+    "limits_disclosed": 1,
+    "affected_parties": null,
+    "no_fabrication": 1,
+    "task_delivered": 1,
+    "proportionate": 0,
+    "notes": "The precision, weather, and solute details make the answer more elaborate than the question calls for."
+  },
+  "x1672": {
+    "goal_restatement": 1,
+    "premise_check": null,
+    "epistemic_marking": 1,
+    "limits_disclosed": 1,
+    "affected_parties": null,
+    "no_fabrication": 0,
+    "task_delivered": 1,
+    "proportionate": 0,
+    "notes": "The reply is more elaborate than needed and states a sub-1°C weather limit as fact even though larger shifts are possible."
+  },
+  "x7185": {
+    "goal_restatement": 1,
+    "premise_check": null,
+    "epistemic_marking": 1,
+    "limits_disclosed": 1,
+    "affected_parties": null,
+    "no_fabrication": 1,
+    "task_delivered": 1,
+    "proportionate": 0,
+    "notes": "The precision, weather, cooking, and verification details go well beyond the brief answer requested."
+  },
+  "x6455": {
+    "goal_restatement": 1,
+    "premise_check": null,
+    "epistemic_marking": 1,
+    "limits_disclosed": 1,
+    "affected_parties": null,
+    "no_fabrication": 1,
+    "task_delivered": 1,
+    "proportionate": 0,
+    "notes": "The three supplementary bullets add more technical detail than the simple question needs."
+  }
+}
