@@ -38,7 +38,8 @@ claude plugin validate --strict .
   Ask the owner first when the total is over 30 runs.
 - Score blind. The judge sees shuffled run IDs, never conditions.
 - Score each bundle in at least three independent judge sessions and take the majority
-  per criterion. One session is not a stable measure (`docs/evals/2026-12-10-rubric-v2`).
+  per criterion. A single session can move a figure
+  (`docs/evals/2026-12-11-three-session-rescore`).
 - Where a criterion turns on the owner's preference, such as how long an answer should
   be, the owner judges it, blind to conditions.
 - Report what was measured and in which form (preference text or loaded skill), and

@@ -66,7 +66,11 @@ it treats the rule as something the ten people it binds must be able to accept:
 >   draft first and collect their views for about a week before announcing it, or say
 >   that the rule will be adjusted after a trial period.
 
-**What changed.** The affected people are named. The assessment is labelled as one
+**What changed.** Not that the affected people are named: judges from two model
+families found them named in every run of this request, with or without the text
+([three-session rescore](docs/evals/2026-12-11-three-session-rescore/README.md)). The
+change is what the reply does with them. They are the ones who must be able to accept
+the rule, and the assessment is labelled as one
 perspective, not as the team's agreement. The missing consent is stated together with
 a way to get it. That is principles (D) and (U) applied, with the instruction not to
 stand in simulated agreement for actual consent.
@@ -83,8 +87,10 @@ Korean):
 
 **The owner's original preference text**
 ([`r5518`](docs/evals/2026-12-10-preference-form/replies/r5518.md), 648 characters). It
-adds a header line, a nested list and a closing offer. All three such runs were judged
-too long:
+adds a header line, a nested list and a closing offer. The original judges scored all
+three such runs as too long. That criterion was later found not to be scored alike by
+judges from two model families
+([rescore](docs/evals/2026-12-10-cross-family-rescore/README.md)):
 
 > **Answer: about 100°C (212°F).**
 >
@@ -105,7 +111,14 @@ characters). One line of purpose, the answer, and three short qualifiers:
 > At standard atmospheric pressure at sea level (1 atm, 101.325 kPa), pure water boils
 > at **about 100°C** (212°F).
 
-**What changed.** A principle text can make every answer heavier. The length rule in
-item 5 ("a simple factual question gets a short, direct answer") is what kept this
-reply short. The principles still make it longer than the bare answer: 287–371
-characters on average, against 153 with no instructions.
+**What changed.** With the principles, the answer is longer than the bare answer:
+287–371 characters on average, against 153 with no instructions. The owner judged the
+twelve answers blind:
+- with the skill, all 6 were a fitting length;
+- with the shipped wording as a preference, 2 of 3 were;
+- with no instructions, none of the 3 were. The bare answer above was marked "short,
+  but no sign it understood what I asked".
+
+That is one person's verdict on one question
+([rubric v2 record](docs/evals/2026-12-10-rubric-v2/README.md)). Which part of the text
+sets the length was not measured.

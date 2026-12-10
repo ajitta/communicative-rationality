@@ -12,21 +12,20 @@ When a request is handed to a model, several things go unsaid. Without instructi
 in the [eval runs](docs/evals/):
 
 - no reply said what it took the request to be *for* (0 of 18), so a wrong reading
-  stayed hidden until the work was done;
-- no reply separated established fact from interpretation, estimate or value
-  judgment (0 of 18);
-- fewer than half said what they had not checked (7 of 18);
-- in 1 of 3 runs, a rule that binds a whole team was drafted as the requester's private
-  choice, without asking whether the people it binds could accept it.
+  stayed hidden until the work was done. Judges from a second model family, rescoring
+  9 such replies from a later eval, found the purpose named in 3;
+- replies also seemed to leave facts mixed with judgments and to leave out what they
+  had not checked, but judges from two model families did not score these alike, so
+  they are not counted here.
 
 ## The principles
 
 | Principle | What it does in a reply | Without → with (as a preference / as a skill) |
 |---|---|---|
-| **Comprehensibility** | Opens with one sentence naming the purpose behind the request, and keeps explicit requirements apart from inferred intentions | 0/9 → 8/9 / 18/18; GPT judge: 3/9 → 8/9 / 18/18 |
-| **Truth** | Keeps facts, interpretations, hypotheses and value judgments apart where it matters, and seeks verification for contested or consequential claims | not reliably measured: judges from two model families agreed on 56% of replies, and on 78% with a reworded rubric ([rubric v2](docs/evals/2026-12-10-rubric-v2/README.md)) |
-| **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D) and (U) as a provisional assessment, saying whose consent is missing | named the affected parties: 2/3 without, 3/3 / 6/6 with; not distinguishable at this size |
-| **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | 1/9 → 9/9 / 18/18; GPT judge: 6/9 → 9/9 / 18/18 |
+| **Comprehensibility** | Opens with one sentence naming the purpose behind the request, and keeps explicit requirements apart from inferred intentions | Claude judges: 0/9 → 8/9 / 18/18; GPT judges: 3/9 → 8/9 / 18/18 |
+| **Truth** | Keeps facts, interpretations, hypotheses and value judgments apart where it matters, and seeks verification for contested or consequential claims | not reliably measured: judges from two model families agreed on 56–78% of replies across three rescores (kappa at most 0.57) |
+| **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D) and (U) as a provisional assessment, saying whose consent is missing | named the affected parties in every run, with or without the text: 3/3 → 3/3 / 6/6 |
+| **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | not reliably measured: judges from two model families agreed on 67% of replies on disclosed limits (kappa 0.23) ([three-session rescore](docs/evals/2026-12-11-three-session-rescore/README.md)) |
 | **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a fitting length, by the owner's verdict: 0/3 without, 2/3 / 6/6 with; model judges disagree with the owner and with each other |
 | **Skill compatibility** (0.2.0, revised in 0.3.0) | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, puts what the principles call for where that method has a place for it, and never reports a check that did not happen | purpose inferred under skills that forbid it: 3/6 → 0/6 |
 
@@ -34,12 +33,13 @@ The full text is in
 [`instructions/communicative-rationality.md`](instructions/communicative-rationality.md).
 [EXAMPLES.md](EXAMPLES.md) shows replies with and without it. Read
 [Evidence and limits](#evidence-and-limits) before relying on the numbers. The first five rows
-are the shipped wording of items 1–5 (unchanged since 0.1.0) on three probes at three runs each, scored by the same judges
-([skill-form record](docs/evals/2026-12-10-skill-form/README.md)). A judge from
-another model family rescored the same replies
-([rescore record](docs/evals/2026-12-10-cross-family-rescore/README.md)). Where its
-counts differ beyond the margin set before the rescore, the row shows both. Rows whose
-criterion the two families could not score alike, even with a
+are the shipped wording of items 1–5 (unchanged since 0.1.0) on three probes at three
+runs each ([skill-form record](docs/evals/2026-12-10-skill-form/README.md)). The counts
+are the majority of three blind judge sessions from each of two model families, Claude
+and GPT
+([three-session rescore](docs/evals/2026-12-11-three-session-rescore/README.md)).
+Where the two families' majorities differ, the row shows both. Rows whose criterion
+the two families could not score alike, even with a
 [reworded rubric](docs/evals/2026-12-10-rubric-v2/README.md), say so instead of giving
 counts. The
 [reanalysis](docs/evals/2026-12-10-interval-reanalysis/README.md) gives a 95% interval
@@ -204,20 +204,24 @@ measures the item 6 of 0.3.0, a revision of an outside proposal, against 0.2.0 o
 same probes, in a second turn and with the subagent example above.
 [`2026-12-10-interval-reanalysis`](docs/evals/2026-12-10-interval-reanalysis/README.md)
 adds no runs. It puts 95% intervals and a check across probes on the counts quoted
-here.
+here. Three records rescore the replies behind the table without new runs:
+[`2026-12-10-cross-family-rescore`](docs/evals/2026-12-10-cross-family-rescore/README.md),
+[`2026-12-10-rubric-v2`](docs/evals/2026-12-10-rubric-v2/README.md) and
+[`2026-12-11-three-session-rescore`](docs/evals/2026-12-11-three-session-rescore/README.md).
 
 In short:
 
 - **As a preference.** On three probes, with the same judges, the shipped wording
-  of items 1–5 made replies name the purpose of the request (0/9 → 8/9) and disclose
-  their limits (1 → 9 of 9). Two earlier wordings, scored on six probes, gave 8–13 and
-  18 of 18 against 0 and 7 with no preference. Separating facts from judgments was not
-  reliably measured (see Judges). Every run still delivered what was asked.
+  of items 1–5 made replies name the purpose of the request (0/9 → 8/9 with Claude
+  judges, 3/9 → 8/9 with GPT judges). Two earlier wordings, scored on six probes, named
+  it in 8–13 of 18 runs against 0 with no preference. Separating facts from judgments
+  and disclosing limits were not reliably measured (see Judges). Every run still
+  delivered what was asked.
   Without the purpose sentence and the length rule, the proposal wording named the
   purpose in 0 of 9 runs and answered the simple question at a reasonable length in 0
   of 3.
-- **As a loaded skill.** The purpose was named in 18 of 18 runs and limits disclosed
-  in 18 of 18. The rule that affects others was handled in 6 of 6. The owner judged all
+- **As a loaded skill.** The purpose was named in 18 of 18 runs. The affected parties
+  of the rule were named in 6 of 6, as in all 3 runs without the text. The owner judged all
   6 skill answers to the simple question a fitting length, at 287–371 characters on
   average, and none of the 3 answers with no instructions (153 characters), which the
   owner found too terse or badly written. This held both when the request came with the invocation and when it
@@ -234,31 +238,37 @@ In short:
   turns, where the user's working hours invited one. With the revised
   text in Claude Code, the subagent example still led the subagent to invoke the skill
   in 3 of 3. This shows no loss against 0.2.0 at this size, not an improvement.
-- **Uncertainty.** On the probes used, the differences in naming the purpose and
-  disclosing limits hold at 95% with the original judges. It is not established how far they carry to other
+- **Uncertainty.** On the probes used, the difference in naming the purpose holds at
+  95% with the original judges. It is not established how far they carry to other
   requests. The rate depends more on the probe than on the run. With three probes, a
   sign test across probes cannot reach p < 0.05. Only one comparison passes one, and
   it uses an earlier wording and a criterion the judges could not score alike: facts
   versus judgments, higher on 6 of 6 probes.
-  - **Normative rightness.** The 2/3 → 3/3 does not tell the conditions apart.
+  - **Normative rightness.** Every run named the affected parties, with or without
+    the text, so this probe does not tell the conditions apart.
   - **0.3.0.** Its 0/6 against 0/6 still allows a rise of up to 39 points.
 - **Judges.** A GPT-family judge rescored the 60 replies behind the table and the
-  item 6 figure. Then both families scored them again with four criteria reworded.
-  - **Where the families agree:** affected parties and the item 6 figures.
-  - **Where they do not, even after rewording:** separating facts from judgments
-    (kappa 0.57), length (0.17) and fabrication (0.30). These are not quoted as
-    figures.
+  item 6 figure. Then both families scored them again with four criteria reworded, and
+  then in three sessions each, with the majority per family taken
+  ([three-session rescore](docs/evals/2026-12-11-three-session-rescore/README.md)).
+  - **Where the families agree:** naming the purpose (kappa 0.77), affected parties
+    and the item 6 figures.
+  - **Where they do not:** separating facts from judgments (kappa 0.44), disclosing
+    limits (0.23), length (0.20) and fabrication (0.42). These are not quoted as
+    figures. On limits, the Claude judges did not count conditions listed after an
+    answer, such as altitude for a boiling point, as a disclosed limit, and the GPT
+    judges did.
   - **Simple-question length:** the owner judged it directly. The owner preferred the
     answers with the text, and found the answers with no text too terse or badly
     written. No model
     judge matched the owner on more than 7 of 12 answers. A length anchor written from
     the owner's verdicts did not carry them over.
-  - **Purpose and limits:** the second pair of judge sessions agreed less on these
-    too (kappa 0.77 → 0.59, 0.48 → 0.23). Those figures also depend on which judge
-    session scored them.
+  - **Sessions:** within a family, all three sessions gave the same score on 78–100%
+    of replies for each criterion. The differences lie mostly between the families
+    and between rubric versions, not between sessions of one family.
 - **Limits.** Each cell has three runs. The probes, the rubric, most wordings and the
   Activation text were written by the same assistant that ran the evaluations, and
-  the judges are the same model family, apart from one GPT-family rescore of the table's replies. Only one probe concerns a rule that affects
+  the judges are the same model family, apart from the GPT-family rescores of the table's replies. Only one probe concerns a rule that affects
   others. In every scored record, the skill was loaded by placing `SKILL.md` in the
   prompt, not through an installed host. Under other skills, first replies and one second turn were tested. Persistence was tested for one later turn only.
 
