@@ -29,6 +29,11 @@
       "record": "docs/evals/2026-12-10-skill-form/README.md",
       "form": "SKILL.md 0.1.0 loaded in the prompt (not an installed host)",
       "covers": "Principles and Activation (one later turn)"
+    },
+    {
+      "record": "docs/evals/2026-12-10-subagent-activation/README.md",
+      "form": "plugin 0.1.0 installed in Claude Code 2.1.341 (claude -p)",
+      "covers": "whether a subagent invokes the skill when the user delegates; invocation only, replies not scored"
     }
   ],
   "metadata_changes": [
