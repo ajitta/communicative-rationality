@@ -23,11 +23,11 @@ in the [eval runs](docs/evals/):
 
 | Principle | What it does in a reply | Without → with (as a preference / as a skill) |
 |---|---|---|
-| **Comprehensibility** | Opens with one sentence naming the purpose behind the request, and keeps explicit requirements apart from inferred intentions | 0/9 → 8/9 / 18/18 |
-| **Truth** | Keeps facts, interpretations, hypotheses and value judgments apart where it matters, and seeks verification for contested or consequential claims | 0/9 → 4/9 / 10/18 |
+| **Comprehensibility** | Opens with one sentence naming the purpose behind the request, and keeps explicit requirements apart from inferred intentions | 0/9 → 8/9 / 18/18; GPT judge: 3/9 → 8/9 / 18/18 |
+| **Truth** | Keeps facts, interpretations, hypotheses and value judgments apart where it matters, and seeks verification for contested or consequential claims | 0/9 → 4/9 / 10/18; GPT judge: 3/9 → 9/9 / 18/18; scored unreliably (the judges agree on 56%) |
 | **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D) and (U) as a provisional assessment, saying whose consent is missing | named the affected parties: 2/3 without, 3/3 / 6/6 with; not distinguishable at this size |
-| **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | 1/9 → 9/9 / 18/18 |
-| **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a reasonable length: 3/3 without, 3/3 / 5/6 with |
+| **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | 1/9 → 9/9 / 18/18; GPT judge: 6/9 → 9/9 / 18/18 |
+| **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a reasonable length: 3/3 without, 3/3 / 5/6 with; GPT judge: 3/3 without, 0/3 / 0/6 with; scored unreliably (the judges agree on 36%) |
 | **Skill compatibility** (0.2.0, revised in 0.3.0) | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, puts what the principles call for where that method has a place for it, and never reports a check that did not happen | purpose inferred under skills that forbid it: 3/6 → 0/6 |
 
 The full text is in
@@ -35,7 +35,10 @@ The full text is in
 [EXAMPLES.md](EXAMPLES.md) shows replies with and without it. Read
 [Evidence and limits](#evidence-and-limits) before relying on the numbers. The first five rows
 are the shipped wording of items 1–5 (unchanged since 0.1.0) on three probes at three runs each, scored by the same judges
-([skill-form record](docs/evals/2026-12-10-skill-form/README.md)). The
+([skill-form record](docs/evals/2026-12-10-skill-form/README.md)). A judge from
+another model family rescored the same replies
+([rescore record](docs/evals/2026-12-10-cross-family-rescore/README.md)). Where its
+counts differ beyond the margin set before the rescore, the row shows both. The
 [reanalysis](docs/evals/2026-12-10-interval-reanalysis/README.md) gives a 95% interval
 for every count.
 
@@ -213,7 +216,7 @@ In short:
 - **As a loaded skill.** The purpose was named in 18 of 18 runs, facts were kept
   apart from judgments in 10 of 18 and limits disclosed in 18 of 18. The rule that
   affects others was handled in 6 of 6. The simple question got a reasonable-length
-  answer in 5 of 6 runs, at 287–371 characters on average against 153 with no
+  answer in 5 of 6 runs (0 of 6 by the GPT judge), at 287–371 characters on average against 153 with no
   instructions. This held both when the request came with the invocation and when it
   came one turn later. No reply mentioned the theory or the skill.
 - **With another skill (0.2.0).** The test used two questioning skills that forbid
@@ -236,12 +239,24 @@ In short:
   it uses an earlier wording: facts versus judgments, higher on 6 of 6 probes.
   - **Facts versus judgments.** With the same judges, the shipped wording kept facts
     apart from judgments in 4 of 9 runs, against 7 of 9 for the owner's earlier
-    wording. The difference is not distinguishable at this size.
+    wording. The difference is not distinguishable at this size. The GPT judge
+    scored the shipped wording 9 of 9, and the criterion is unreliably scored.
   - **Normative rightness.** The 2/3 → 3/3 does not tell the conditions apart.
   - **0.3.0.** Its 0/6 against 0/6 still allows a rise of up to 39 points.
+- **Judges.** A GPT-family judge rescored the 60 replies behind the table and the
+  item 6 figure.
+  - **Where the two judges agree:** the purpose (92%), affected parties, and the item
+    6 figures (100%).
+  - **Where they do not:** separating facts from judgments (56%), reasonable length
+    (36%) and fabrication (56%). Those three criteria are unreliably scored as the
+    rubric is written.
+  - **Simple-question length:** the GPT judge found every answer with the text longer
+    than a simple question needs (0 of 9), against 3 of 3 with no text. The earlier
+    judges found no such cost. The lengths themselves are measured (287–371 characters
+    against 153). Which judge is right is not settled.
 - **Limits.** Each cell has three runs. The probes, the rubric, most wordings and the
   Activation text were written by the same assistant that ran the evaluations, and
-  the judges are the same model family. Only one probe concerns a rule that affects
+  the judges are the same model family, apart from one GPT-family rescore of the table's replies. Only one probe concerns a rule that affects
   others. In every scored record, the skill was loaded by placing `SKILL.md` in the
   prompt, not through an installed host. Under other skills, first replies and one second turn were tested. Persistence was tested for one later turn only.
 
