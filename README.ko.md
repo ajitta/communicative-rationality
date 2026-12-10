@@ -45,13 +45,64 @@ $communicative-rationality:communicative-rationality 팀에 슬랙 30분 내 응
 
 요청 없이 스킬 이름만 부르면, 원칙이 켜졌다고 한 문장으로 확인하고 다음 메시지부터 적용합니다.
 
-## 스킬로 쓸까, 계정 지침으로 쓸까
+## 지침으로 쓰기
 
-[`SKILL.md`](plugins/communicative-rationality/skills/communicative-rationality/SKILL.md)의
-**Principles** 부분은 계정 지침으로도 그대로 쓸 수 있습니다. claude.ai에서는 설정 →
-"Claude를 위한 지침"에 붙여 넣으면 됩니다. 계정 지침은 모든 대화에 적용되고, 스킬은 부른
-대화에만 적용됩니다. 어디서나 적용하고 싶으면 지침으로, 필요할 때만 쓰거나 Claude Code와
-Codex에서 쓰려면 스킬로 쓰세요.
+스킬을 부르지 않고 모든 대화에서 항상 켜 두려면, 같은 텍스트를 지침으로 넣으면 됩니다. 텍스트는
+[`instructions/communicative-rationality.md`](instructions/communicative-rationality.md)에
+있습니다. 스킬의 Principles 부분에서 Activation 단락만 뺀 것입니다. 한 도구에는 한 가지 방법만
+쓰세요. 스킬까지 함께 설치하면 같은 텍스트가 두 번 로드됩니다.
+
+### claude.ai
+
+파일 내용을 설정 → "Claude를 위한 지침"에 붙여 넣으세요. 계정 지침 평가에서 측정한 방식이
+이것입니다. claude.ai는 저장된 지침을 대화와 관련이 있어 보일 때 적용합니다. 텍스트에 "in every
+response"를 넣어 이를 보완했지만, 실제로 얼마나 자주 적용되는지는 측정하지 않았습니다. 특정
+프로젝트에만 쓰려면 그 프로젝트의 지침에 붙여 넣으세요.
+
+### Claude Code
+
+모든 프로젝트에 적용하려면 사용자 규칙으로 저장하세요. Claude Code는 `paths:` 머리말이 없는 규칙을
+매 세션 시작 때 읽습니다.
+
+```sh
+mkdir -p ~/.claude/rules
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.1.0/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+```
+
+한 저장소에서 팀 전체가 쓰려면 파일을 `.claude/rules/communicative-rationality.md`로 커밋하거나,
+저장소의 `CLAUDE.md`에 다음 줄을 추가하세요.
+
+```text
+@instructions/communicative-rationality.md
+```
+
+경로는 그 `CLAUDE.md` 파일이 있는 위치를 기준으로 합니다. 세션에서 `/memory`를 실행하면 파일이
+로드됐는지 확인할 수 있습니다.
+
+### Codex
+
+모든 프로젝트에 적용하려면 전역 지침 파일 끝에 붙이세요.
+
+```sh
+mkdir -p ~/.codex
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.1.0/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+```
+
+한 저장소에만 적용하려면 그 저장소의 `AGENTS.md` 끝에 붙이세요. 같은 폴더에
+`AGENTS.override.md`가 있으면 Codex는 `AGENTS.md` 대신 그 파일을 읽습니다. 그 경우에는
+override 파일에 넣으세요.
+
+### 두 도구에서 파일 하나로 쓰기
+
+Claude Code는 작업 폴더나 그 위 폴더에 `CLAUDE.md`나 `CLAUDE.local.md`가 없을 때만 저장소의
+`AGENTS.md`를 읽습니다. 텍스트를 `AGENTS.md`에 두고 저장소에 `CLAUDE.md`도 있다면, 그
+`CLAUDE.md`에 `@AGENTS.md` 한 줄을 넣어 두 도구가 모두 읽게 하세요.
+
+### 전역으로 켜기 전에
+
+이 텍스트는 채팅 요청으로 측정했고, 코딩 세션에서는 측정하지 않았습니다. 코딩 에이전트에서는 모든
+응답이 요청의 목적을 첫 문장에서 밝히고, 실제로 실행한 확인만 보고하게 됩니다. 도움이 될 수도 있고
+한 줄이 늘어나기만 할 수도 있습니다. 전역으로 넣기 전에 한 프로젝트에서 먼저 써 보세요.
 
 ## 근거와 한계
 

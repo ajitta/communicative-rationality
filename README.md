@@ -52,14 +52,69 @@ $communicative-rationality:communicative-rationality Draft a notice introducing 
 If you call the skill without a request, it confirms in one sentence that the
 principles are on, and applies them from your next message.
 
-## Skill or account preference?
+## Use as standing instructions
 
-The text under **Principles** in
-[`SKILL.md`](plugins/communicative-rationality/skills/communicative-rationality/SKILL.md)
-also works as a saved preference. In claude.ai, that is Settings → Instructions for
-Claude. A preference applies to every conversation. The skill applies only to a
-conversation where you call it. Choose the preference if you want the behaviour
-everywhere, and the skill if you want it on request or in Claude Code and Codex.
+To keep the behaviour on in every conversation, without calling the skill, use the
+same text as standing instructions. It is in
+[`instructions/communicative-rationality.md`](instructions/communicative-rationality.md),
+the Principles section of the skill without the Activation paragraph. Use one route
+per host. Installing the skill as well loads the same text twice.
+
+### claude.ai
+
+Paste the file's contents into Settings → Instructions for Claude. This is the form
+measured in the preference-form eval. claude.ai applies saved instructions when they
+look relevant to the conversation. The text says "in every response" to cover that,
+but how often it applies there has not been measured. To limit it to one project,
+paste it into that project's instructions instead.
+
+### Claude Code
+
+For every project on your machine, save the file as a user rule. Claude Code loads
+rules without `paths:` frontmatter at the start of every session:
+
+```sh
+mkdir -p ~/.claude/rules
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.1.0/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+```
+
+For one repository and everyone who works in it, commit the file as
+`.claude/rules/communicative-rationality.md`, or add an import line to the
+repository's `CLAUDE.md`:
+
+```text
+@instructions/communicative-rationality.md
+```
+
+The import path is relative to the `CLAUDE.md` that contains it. Run `/memory` in a
+session to check that the file was loaded.
+
+### Codex
+
+For every project, append the text to your global instructions:
+
+```sh
+mkdir -p ~/.codex
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.1.0/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+```
+
+For one repository, append it to the repository's `AGENTS.md`. Codex reads
+`AGENTS.override.md` instead of `AGENTS.md` when both are in the same folder, so add
+the text to the override file if you use one.
+
+### One file for both
+
+Claude Code reads a repository's `AGENTS.md` only when there is no `CLAUDE.md` or
+`CLAUDE.local.md` in the working directory or above it. If the text lives in
+`AGENTS.md` and the repository also has a `CLAUDE.md`, add `@AGENTS.md` to that
+`CLAUDE.md` so both tools read it.
+
+### Before you turn it on everywhere
+
+The text was measured on chat requests, not on coding sessions. In a coding agent it
+asks every reply to open with the purpose of the request and to report only checks
+that actually ran. That may help or may just add a line. Try it in one project
+before you add it globally.
 
 ## Evidence and limits
 
@@ -99,6 +154,8 @@ In short:
   marketplaces for each host.
 - `docs/provenance.json`: where each part of the skill text comes from.
 - `docs/evals/`: the eval records.
+- `instructions/communicative-rationality.md`: the Principles text alone, for use as
+  standing instructions.
 - `tests/`: manifest and provenance checks.
 
 ## License

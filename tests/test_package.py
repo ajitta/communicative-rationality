@@ -56,6 +56,12 @@ class PackageTests(unittest.TestCase):
     def test_one_skill_only(self):
         self.assertEqual(len(list(PLUGIN.rglob('SKILL.md'))), 1)
 
+    def test_instructions_file_equals_the_measured_text(self):
+        source = load('docs/provenance.json')['principles']['source']
+        measured = (ROOT / source).read_text(encoding='utf-8').strip()
+        standalone = (ROOT / 'instructions/communicative-rationality.md').read_text(encoding='utf-8').strip()
+        self.assertEqual(standalone, measured)
+
 
 if __name__ == '__main__':
     unittest.main()
