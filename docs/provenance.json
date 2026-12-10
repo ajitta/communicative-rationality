@@ -1,17 +1,16 @@
 {
   "skill": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
   "principles": {
-    "source": "docs/evals/2026-12-10-v0.2.1-concise/texts/principles-0.2.1.txt",
-    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with dia-elenchus, dia-quaestio and unknowns prototypes loaded alongside the principles as an account preference",
-    "eval": "docs/evals/2026-12-10-v0.2.1-concise/README.md",
+    "source": "docs/evals/2026-12-10-skill-compatibility/texts/principles-0.2.0.txt",
+    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with three method skills from other plugins loaded alongside the principles as an account preference",
+    "eval": "docs/evals/2026-12-10-skill-compatibility/README.md",
     "history": [
       "1-account-original.txt: the owner's account preference before 2026-12-10",
       "2-revised.txt: count of validity claims, (U) comparison clause, 'every response', length anchor",
       "3-revised-fixed.txt: item 1 names the purpose behind the request, not a paraphrase",
       "4-proposal.txt: outside proposal; closer Habermas wording (later (U), theoretical and practical discourse, unsupported concession), drops the purpose sentence, 'every response' and the length anchor",
       "5-merged.txt: proposal with those three restored",
-      "principles-0.2.0.txt (0.2.0): adds item 6, Skill compatibility; items 1-5 unchanged. Draft wording in docs/evals/2026-12-10-skill-compatibility/texts/clause6-draft.txt, final in clause6-final.txt",
-      "principles-0.2.1.txt (0.2.1): item 6 rewritten concisely at the owner's request (160 to 81 words); items 1-5 unchanged. Wording in docs/evals/2026-12-10-v0.2.1-concise/texts/clause6-concise.txt"
+      "principles-0.2.0.txt (0.2.0): adds item 6, Skill compatibility; items 1-5 unchanged. Draft wording in docs/evals/2026-12-10-skill-compatibility/texts/clause6-draft.txt, final in clause6-final.txt"
     ]
   },
   "unmeasured_additions": [
@@ -40,7 +39,7 @@
     {
       "record": "docs/evals/2026-12-10-skill-compatibility/README.md",
       "form": "principles as an account preference with another skill's SKILL.md loaded in the prompt",
-      "covers": "item 6 against dia-elenchus, dia-quaestio and unknowns prototypes (first reply)"
+      "covers": "item 6 against three method skills from other plugins (first reply)"
     },
     {
       "record": "docs/evals/2026-12-10-v0.2.0-recheck/README.md",
@@ -49,8 +48,8 @@
     },
     {
       "record": "docs/evals/2026-12-10-v0.2.1-concise/README.md",
-      "form": "0.2.1 principles as an account preference, with dia-elenchus or dia-quaestio SKILL.md loaded in the prompt (E, Q) or no skill (P2)",
-      "covers": "concise item 6 against the 0.2.0 wording; same on every criterion scored, 3 runs per probe"
+      "form": "principles with a shorter item 6 as an account preference",
+      "covers": "a shorter item 6 (81 words) against the 0.2.0 wording; same on every criterion scored at 3 runs per probe; not adopted, the 0.2.0 wording stays"
     }
   ],
   "metadata_changes": [
@@ -62,6 +61,16 @@
         "plugins/communicative-rationality/README.md"
       ],
       "change": "longDescription and plugin README now say the text was measured both as a preference and as a loaded skill, with small samples."
+    },
+    {
+      "date": "2026-12-10",
+      "files": [
+        "README.md",
+        "README.ko.md",
+        "docs/provenance.json",
+        "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md"
+      ],
+      "change": "Names of other plugins' skills removed from the descriptive files at the owner's request; the eval records keep them as measured."
     }
   ],
   "distribution_forms": [
@@ -83,11 +92,6 @@
       "version": "0.2.0",
       "date": "2026-12-10",
       "change": "Principles item 6 (Skill compatibility); versions bumped; SKILL.md lineage updated"
-    },
-    {
-      "version": "0.2.1",
-      "date": "2026-12-10",
-      "change": "Principles item 6 rewritten concisely (same results as 0.2.0 at 3 runs per probe); versions bumped; SKILL.md lineage updated"
     }
   ]
 }
