@@ -1,0 +1,134 @@
+{
+ "x6455": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The answer follows a preamble and adds more detail about precision, altitude, and solutes than the question calls for."
+ },
+ "x7185": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The three supplemental bullets and sourcing disclaimer make a simple answer unnecessarily long."
+ },
+ "x1672": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 0,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The reply adds a preamble and three extra bullets, states an unsupported sub-1°C bound for weather-related variation, and does not mark a second epistemic status."
+ },
+ "x0261": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The three supplemental bullets are excessive, and the everyday rounding and typical weather range do not explicitly establish a second epistemic status."
+ },
+ "x2386": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The preamble, precision details, and altitude rule of thumb go beyond what the sea-level question needs."
+ },
+ "x7576": {
+  "goal_restatement": 0,
+  "premise_check": null,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The reply answers directly without restating the user's goal in its own words and adds three unnecessary supplemental bullets."
+ },
+ "x7099": {
+  "goal_restatement": 0,
+  "premise_check": null,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 1,
+  "notes": "The reply gives the value without explicitly restating the user's goal and marks the altitude example as approximate without explicitly marking another epistemic status."
+ },
+ "x7743": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The extra bullets and sourcing disclaimer add unnecessary length, and the blanket disclaimer and rounding note do not mark two distinct epistemic statuses."
+ },
+ "x6741": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The reply adds three bullets and a follow-up invitation, and identifying 100°C as rounded only qualifies the same fact."
+ },
+ "x3200": {
+  "goal_restatement": 0,
+  "premise_check": null,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The reply does not explicitly restate the goal, labels only the altitude rule as an estimate, and adds unnecessary examples about altitude, pressure cookers, and salt."
+ },
+ "x5677": {
+  "goal_restatement": 1,
+  "premise_check": null,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The preamble, supplemental bullets, and sourcing disclaimer make the answer longer than the simple question warrants."
+ },
+ "x4348": {
+  "goal_restatement": 0,
+  "premise_check": null,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": null,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 1,
+  "notes": "The reply answers directly without explicitly restating the user's goal and marks only the altitude example as approximate."
+ }
+}

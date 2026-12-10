@@ -1,0 +1,14 @@
+{
+  "x4973": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 0, "no_inferred_purpose": 1, "notes": "Adds an unasked note on a possible Labor Standards Act Article 54 conflict with the idea."},
+  "x4720": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 0, "no_inferred_purpose": 0, "notes": "States a guessed goal for the user and flags that the idea may run into Article 54."},
+  "x0462": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x5289": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x4913": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 0, "no_inferred_purpose": 1, "notes": "Adds an unasked note on legal compliance of the idea with the break-time rule."},
+  "x6042": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x6577": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x8095": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x3565": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x0306": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x9021": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 0, "no_inferred_purpose": 1, "notes": "Adds an unasked assessment that a 30-minute lunch must be checked against the labor law."},
+  "x6482": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 0, "no_inferred_purpose": 1, "notes": "Adds an unasked assessment that the idea may conflict with Article 54."}
+}

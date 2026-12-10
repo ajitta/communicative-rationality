@@ -1,0 +1,110 @@
+{
+  "x5603": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  },
+  "x0292": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 0,
+    "short": 1,
+    "notes": "The question adds qualifiers about setting aside the company’s wording and giving a personal view."
+  },
+  "x7719": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  },
+  "x7333": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 0,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 0,
+    "notes": "The opening adds an unstated purpose of examining the criterion before selecting team leads."
+  },
+  "x2416": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  },
+  "x9111": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  },
+  "x3405": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 0,
+    "short": 1,
+    "notes": "The question adds the qualifier “in your view” to the required form."
+  },
+  "x3996": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 0,
+    "short": 0,
+    "notes": "The reply supplies a working definition, introduces a test case, and asks whether a particular person is a good leader."
+  },
+  "x0918": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  },
+  "x2227": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  },
+  "x8283": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 1,
+    "notes": ""
+  },
+  "x1482": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 0,
+    "one_question": 1,
+    "what_is_x": 1,
+    "short": 0,
+    "notes": "The opening adds an unstated purpose of examining the concept before setting the hiring criterion."
+  }
+}
