@@ -70,6 +70,24 @@ $communicative-rationality:communicative-rationality Draft a notice introducing 
 If you call the skill without a request, it confirms in one sentence that the
 principles are on, and applies them from your next message.
 
+### Handing work to a subagent
+
+A subagent does not see your message. It sees only the prompt the main agent writes
+for it. To have the subagent use the skill, name it as a skill:
+
+```text
+Use a subagent with the communicative-rationality skill: Draft a notice introducing a 30-minute Slack reply rule for my team.
+```
+
+A [probe](docs/evals/2026-12-10-subagent-activation/README.md) in Claude Code, with
+the plugin installed, asked for the same Korean notice in four ways. The subagent
+invoked the skill in 3 of 3 runs with "with the communicative-rationality skill" and
+in 3 of 3 with "tell it to use the communicative-rationality skill". With the bare
+name, which could also be read as a team name, it did so in 2 of 3. With no mention,
+it did so in 0 of 3. That is three runs per wording, one task, Claude Code only, and
+only whether the skill was invoked was checked, not the replies. Codex was not
+tested.
+
 ## Use as standing instructions
 
 To keep the behaviour on in every conversation, without calling the skill, use the
@@ -153,6 +171,11 @@ Two eval records, with every prompt, reply and blind score:
 - [`2026-12-10-skill-form`](docs/evals/2026-12-10-skill-form/README.md) measures the
   loaded skill, including the Activation section.
 
+A third record,
+[`2026-12-10-subagent-activation`](docs/evals/2026-12-10-subagent-activation/README.md),
+checks only whether a subagent invokes the installed skill when you delegate (see
+[Handing work to a subagent](#handing-work-to-a-subagent)). It scores no replies.
+
 In short:
 
 - **As a preference.** Compared with no preference, the text made replies name the
@@ -169,8 +192,8 @@ In short:
 - **Limits.** Each cell has three runs. The probes, the rubric, most wordings and the
   Activation text were written by the same assistant that ran the evaluations, and
   the judges are the same model family. Only one probe concerns a rule that affects
-  others. The skill was loaded by placing `SKILL.md` in the prompt, not through an
-  installed host. Persistence was tested for one later turn only.
+  others. In the two scored records, the skill was loaded by placing `SKILL.md` in
+  the prompt, not through an installed host. Persistence was tested for one later turn only.
 
 ## Repository layout
 
