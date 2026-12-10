@@ -113,6 +113,14 @@
         "README.ko.md"
       ],
       "change": "Principles table rows for comprehensibility, truth, sincerity and proportion show the GPT judge's counts beside the earlier ones, as the rescore's decision rules require; truth and proportion marked as unreliably scored; Evidence and limits adds a Judges summary."
+    },
+    {
+      "date": "2026-12-10",
+      "files": [
+        "README.md",
+        "README.ko.md"
+      ],
+      "change": "Following the rubric-v2 decision rules, the truth row says facts versus judgments was not reliably measured, the proportion row quotes the owner's verdicts on simple-question length, and the Evidence and limits summary drops the facts-versus-judgments counts and reports the v2 judges."
     }
   ],
   "distribution_forms": [
