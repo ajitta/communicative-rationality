@@ -61,6 +61,11 @@
       "record": "docs/evals/2026-12-10-clause6-revised/README.md",
       "form": "principles with a revised item 6 as an account preference; one cell in Claude Code with the text appended to the system prompt",
       "covers": "a revision of an outside proposal for item 6 against the 0.2.0 wording, a second turn and the README subagent example; all eight criteria fixed before the runs were met at 3 runs per cell; adopted in 0.3.0"
+    },
+    {
+      "record": "docs/evals/2026-12-10-interval-reanalysis/README.md",
+      "form": "reanalysis of the earlier records' runs.csv; no new runs or scores",
+      "covers": "95% intervals (runs and probes as unit) and probe-level sign tests for the counts README.md quotes; notes that the README table's ranges come from the original and revised wordings"
     }
   ],
   "metadata_changes": [
