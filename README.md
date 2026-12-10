@@ -85,9 +85,11 @@ the plugin installed, asked for the same Korean notice in four ways. The subagen
 invoked the skill in 3 of 3 runs with "with the communicative-rationality skill" and
 in 3 of 3 with "tell it to use the communicative-rationality skill". With the bare
 name, which could also be read as a team name, it did so in 2 of 3. With no mention,
-it did so in 0 of 3. That is three runs per wording, one task, Claude Code only, and
-only whether the skill was invoked was checked, not the replies. Codex was not
-tested.
+it did so in 0 of 3. The example above, with its English request, was run three
+more times in a [second probe](docs/evals/2026-12-10-subagent-english-example/README.md),
+and the subagent invoked the skill in 3 of 3. That is three runs per wording, one
+task, Claude Code only, and only whether the skill was invoked was checked, not the
+replies. Codex was not tested.
 
 ## Use as standing instructions
 
@@ -172,10 +174,12 @@ Two eval records, with every prompt, reply and blind score:
 - [`2026-12-10-skill-form`](docs/evals/2026-12-10-skill-form/README.md) measures the
   loaded skill, including the Activation section.
 
-A third record,
-[`2026-12-10-subagent-activation`](docs/evals/2026-12-10-subagent-activation/README.md),
-checks only whether a subagent invokes the installed skill when you delegate (see
-[Handing work to a subagent](#handing-work-to-a-subagent)). It scores no replies.
+Two more records,
+[`2026-12-10-subagent-activation`](docs/evals/2026-12-10-subagent-activation/README.md)
+and
+[`2026-12-10-subagent-english-example`](docs/evals/2026-12-10-subagent-english-example/README.md),
+check only whether a subagent invokes the installed skill when you delegate (see
+[Handing work to a subagent](#handing-work-to-a-subagent)). They score no replies.
 
 Two records cover version 0.2.0.
 [`2026-12-10-skill-compatibility`](docs/evals/2026-12-10-skill-compatibility/README.md)

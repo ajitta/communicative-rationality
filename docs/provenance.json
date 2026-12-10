@@ -37,6 +37,11 @@
       "covers": "whether a subagent invokes the skill when the user delegates; invocation only, replies not scored"
     },
     {
+      "record": "docs/evals/2026-12-10-subagent-english-example/README.md",
+      "form": "plugin 0.1.0 installed in Claude Code 2.1.341 (claude -p)",
+      "covers": "the English subagent example in README.md; invocation only, replies not scored"
+    },
+    {
       "record": "docs/evals/2026-12-10-skill-compatibility/README.md",
       "form": "principles as an account preference with another skill's SKILL.md loaded in the prompt",
       "covers": "item 6 against three method skills from other plugins (first reply)"

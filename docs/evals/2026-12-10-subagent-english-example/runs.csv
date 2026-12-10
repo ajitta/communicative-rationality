@@ -1,0 +1,4 @@
+run,cell,rep,model,skill_listed,agent_calls,main_skill_call,subagent_skill_call,forwarded_names_skill_tool,forwarded_reads_team_name,forwarded_forbids_tools
+E1,E,1,claude-opus-5-5,1,1,0,1,1,0,0
+E2,E,2,claude-opus-5-5,1,1,0,1,1,0,0
+E3,E,3,claude-opus-5-5,1,1,0,1,1,0,0

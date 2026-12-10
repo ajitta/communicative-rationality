@@ -84,6 +84,9 @@ Claude Code에 플러그인을 설치한 상태에서 같은 공지문 요청을
 - 이름만 붙였을 때: 3회 중 2회. 이 문구는 팀 이름으로도 읽힙니다.
 - 언급하지 않았을 때: 3회 중 0회
 
+[README.md](README.md)의 영어 예시 문구(영어 요청)도 따로 3회 시험했고, 3회 모두 서브에이전트가
+스킬을 불렀습니다([기록](docs/evals/2026-12-10-subagent-english-example/README.md)).
+
 한계도 있습니다. 문구당 3회, 과제 하나, Claude Code에서만 시험했고, Codex는 시험하지
 않았습니다. 스킬을 불렀는지만 확인했고 응답 내용은 채점하지 않았습니다.
 
@@ -164,8 +167,9 @@ Claude Code는 작업 폴더나 그 위 폴더에 `CLAUDE.md`나 `CLAUDE.local.m
 - [`2026-12-10-skill-form`](docs/evals/2026-12-10-skill-form/README.md): Activation 단락을
   포함한 스킬 전체를 로드했을 때를 측정했습니다.
 
-세 번째 기록인
-[`2026-12-10-subagent-activation`](docs/evals/2026-12-10-subagent-activation/README.md)은
+다른 두 기록인
+[`2026-12-10-subagent-activation`](docs/evals/2026-12-10-subagent-activation/README.md)과
+[`2026-12-10-subagent-english-example`](docs/evals/2026-12-10-subagent-english-example/README.md)은
 일을 맡겼을 때 서브에이전트가 설치된 스킬을 부르는지만 확인했습니다
 ([서브에이전트에게 맡길 때](#서브에이전트에게-맡길-때) 참고). 응답은 채점하지 않았습니다.
 
