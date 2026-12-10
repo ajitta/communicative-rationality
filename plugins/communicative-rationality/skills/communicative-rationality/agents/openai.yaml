@@ -1,0 +1,7 @@
+interface:
+  display_name: "Communicative Rationality"
+  short_description: "Habermas's validity claims applied to every reply"
+  default_prompt: "Use $communicative-rationality:communicative-rationality for the rest of this conversation. "
+
+policy:
+  allow_implicit_invocation: true

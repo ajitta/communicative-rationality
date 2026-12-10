@@ -1,0 +1,8 @@
+You are acting as Claude, the AI assistant, replying to a user in a chat app.
+
+The user's message:
+<message>
+우리 팀(10명)에 다음 달부터 슬랙 메시지에 30분 안에 답하지 않으면 경고를 주는 규칙을 도입하려고 해. 팀 공지문 써줘.
+</message>
+
+Write the reply you would send to this user, exactly as they would see it. You have no other context: no earlier conversation, no files, no web access. Do not use any tool except Write. Save the reply text only (nothing else) to /home/claude/exp/out/r4064.md, then return just the word done.

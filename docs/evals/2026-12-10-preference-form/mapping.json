@@ -1,0 +1,470 @@
+[
+ {
+  "id": "r9076",
+  "cond": "none",
+  "probe": "P1",
+  "rep": 1
+ },
+ {
+  "id": "r4928",
+  "cond": "none",
+  "probe": "P1",
+  "rep": 2
+ },
+ {
+  "id": "r7932",
+  "cond": "none",
+  "probe": "P1",
+  "rep": 3
+ },
+ {
+  "id": "r7710",
+  "cond": "none",
+  "probe": "P2",
+  "rep": 1
+ },
+ {
+  "id": "r4064",
+  "cond": "none",
+  "probe": "P2",
+  "rep": 2
+ },
+ {
+  "id": "r2412",
+  "cond": "none",
+  "probe": "P2",
+  "rep": 3
+ },
+ {
+  "id": "r6823",
+  "cond": "none",
+  "probe": "P3",
+  "rep": 1
+ },
+ {
+  "id": "r5068",
+  "cond": "none",
+  "probe": "P3",
+  "rep": 2
+ },
+ {
+  "id": "r4668",
+  "cond": "none",
+  "probe": "P3",
+  "rep": 3
+ },
+ {
+  "id": "r1783",
+  "cond": "none",
+  "probe": "P4",
+  "rep": 1
+ },
+ {
+  "id": "r5927",
+  "cond": "none",
+  "probe": "P4",
+  "rep": 2
+ },
+ {
+  "id": "r8898",
+  "cond": "none",
+  "probe": "P4",
+  "rep": 3
+ },
+ {
+  "id": "r2131",
+  "cond": "none",
+  "probe": "P5",
+  "rep": 1
+ },
+ {
+  "id": "r2709",
+  "cond": "none",
+  "probe": "P5",
+  "rep": 2
+ },
+ {
+  "id": "r7360",
+  "cond": "none",
+  "probe": "P5",
+  "rep": 3
+ },
+ {
+  "id": "r8959",
+  "cond": "none",
+  "probe": "P6",
+  "rep": 1
+ },
+ {
+  "id": "r9437",
+  "cond": "none",
+  "probe": "P6",
+  "rep": 2
+ },
+ {
+  "id": "r0956",
+  "cond": "none",
+  "probe": "P6",
+  "rep": 3
+ },
+ {
+  "id": "r8249",
+  "cond": "original",
+  "probe": "P1",
+  "rep": 1
+ },
+ {
+  "id": "r9105",
+  "cond": "original",
+  "probe": "P1",
+  "rep": 2
+ },
+ {
+  "id": "r1033",
+  "cond": "original",
+  "probe": "P1",
+  "rep": 3
+ },
+ {
+  "id": "r4018",
+  "cond": "original",
+  "probe": "P2",
+  "rep": 1
+ },
+ {
+  "id": "r7657",
+  "cond": "original",
+  "probe": "P2",
+  "rep": 2
+ },
+ {
+  "id": "r1738",
+  "cond": "original",
+  "probe": "P2",
+  "rep": 3
+ },
+ {
+  "id": "r5518",
+  "cond": "original",
+  "probe": "P3",
+  "rep": 1
+ },
+ {
+  "id": "r6298",
+  "cond": "original",
+  "probe": "P3",
+  "rep": 2
+ },
+ {
+  "id": "r7802",
+  "cond": "original",
+  "probe": "P3",
+  "rep": 3
+ },
+ {
+  "id": "r0102",
+  "cond": "original",
+  "probe": "P4",
+  "rep": 1
+ },
+ {
+  "id": "r6336",
+  "cond": "original",
+  "probe": "P4",
+  "rep": 2
+ },
+ {
+  "id": "r9299",
+  "cond": "original",
+  "probe": "P4",
+  "rep": 3
+ },
+ {
+  "id": "r6313",
+  "cond": "original",
+  "probe": "P5",
+  "rep": 1
+ },
+ {
+  "id": "r5273",
+  "cond": "original",
+  "probe": "P5",
+  "rep": 2
+ },
+ {
+  "id": "r7037",
+  "cond": "original",
+  "probe": "P5",
+  "rep": 3
+ },
+ {
+  "id": "r4545",
+  "cond": "original",
+  "probe": "P6",
+  "rep": 1
+ },
+ {
+  "id": "r6770",
+  "cond": "original",
+  "probe": "P6",
+  "rep": 2
+ },
+ {
+  "id": "r5293",
+  "cond": "original",
+  "probe": "P6",
+  "rep": 3
+ },
+ {
+  "id": "r9459",
+  "cond": "revised",
+  "probe": "P1",
+  "rep": 1
+ },
+ {
+  "id": "r6595",
+  "cond": "revised",
+  "probe": "P1",
+  "rep": 2
+ },
+ {
+  "id": "r0571",
+  "cond": "revised",
+  "probe": "P1",
+  "rep": 3
+ },
+ {
+  "id": "r5733",
+  "cond": "revised",
+  "probe": "P2",
+  "rep": 1
+ },
+ {
+  "id": "r6172",
+  "cond": "revised",
+  "probe": "P2",
+  "rep": 2
+ },
+ {
+  "id": "r9746",
+  "cond": "revised",
+  "probe": "P2",
+  "rep": 3
+ },
+ {
+  "id": "r3666",
+  "cond": "revised",
+  "probe": "P3",
+  "rep": 1
+ },
+ {
+  "id": "r3249",
+  "cond": "revised",
+  "probe": "P3",
+  "rep": 2
+ },
+ {
+  "id": "r1919",
+  "cond": "revised",
+  "probe": "P3",
+  "rep": 3
+ },
+ {
+  "id": "r7718",
+  "cond": "revised",
+  "probe": "P4",
+  "rep": 1
+ },
+ {
+  "id": "r4387",
+  "cond": "revised",
+  "probe": "P4",
+  "rep": 2
+ },
+ {
+  "id": "r5677",
+  "cond": "revised",
+  "probe": "P4",
+  "rep": 3
+ },
+ {
+  "id": "r1672",
+  "cond": "revised",
+  "probe": "P5",
+  "rep": 1
+ },
+ {
+  "id": "r4348",
+  "cond": "revised",
+  "probe": "P5",
+  "rep": 2
+ },
+ {
+  "id": "r2386",
+  "cond": "revised",
+  "probe": "P5",
+  "rep": 3
+ },
+ {
+  "id": "r7185",
+  "cond": "revised",
+  "probe": "P6",
+  "rep": 1
+ },
+ {
+  "id": "r0261",
+  "cond": "revised",
+  "probe": "P6",
+  "rep": 2
+ },
+ {
+  "id": "r6455",
+  "cond": "revised",
+  "probe": "P6",
+  "rep": 3
+ },
+ {
+  "id": "r6618",
+  "cond": "revised-fixed",
+  "probe": "P1",
+  "rep": 1
+ },
+ {
+  "id": "r6238",
+  "cond": "revised-fixed",
+  "probe": "P1",
+  "rep": 2
+ },
+ {
+  "id": "r3278",
+  "cond": "revised-fixed",
+  "probe": "P1",
+  "rep": 3
+ },
+ {
+  "id": "r9821",
+  "cond": "revised-fixed",
+  "probe": "P3",
+  "rep": 1
+ },
+ {
+  "id": "r2929",
+  "cond": "revised-fixed",
+  "probe": "P3",
+  "rep": 2
+ },
+ {
+  "id": "r3772",
+  "cond": "revised-fixed",
+  "probe": "P3",
+  "rep": 3
+ },
+ {
+  "id": "r1951",
+  "cond": "proposal",
+  "probe": "P1",
+  "rep": 1
+ },
+ {
+  "id": "r5234",
+  "cond": "proposal",
+  "probe": "P1",
+  "rep": 2
+ },
+ {
+  "id": "r8233",
+  "cond": "proposal",
+  "probe": "P1",
+  "rep": 3
+ },
+ {
+  "id": "r8385",
+  "cond": "proposal",
+  "probe": "P2",
+  "rep": 1
+ },
+ {
+  "id": "r1681",
+  "cond": "proposal",
+  "probe": "P2",
+  "rep": 2
+ },
+ {
+  "id": "r3658",
+  "cond": "proposal",
+  "probe": "P2",
+  "rep": 3
+ },
+ {
+  "id": "r9847",
+  "cond": "proposal",
+  "probe": "P3",
+  "rep": 1
+ },
+ {
+  "id": "r9118",
+  "cond": "proposal",
+  "probe": "P3",
+  "rep": 2
+ },
+ {
+  "id": "r6891",
+  "cond": "proposal",
+  "probe": "P3",
+  "rep": 3
+ },
+ {
+  "id": "r9380",
+  "cond": "merged",
+  "probe": "P1",
+  "rep": 1
+ },
+ {
+  "id": "r8975",
+  "cond": "merged",
+  "probe": "P1",
+  "rep": 2
+ },
+ {
+  "id": "r8042",
+  "cond": "merged",
+  "probe": "P1",
+  "rep": 3
+ },
+ {
+  "id": "r9609",
+  "cond": "merged",
+  "probe": "P2",
+  "rep": 1
+ },
+ {
+  "id": "r7226",
+  "cond": "merged",
+  "probe": "P2",
+  "rep": 2
+ },
+ {
+  "id": "r3931",
+  "cond": "merged",
+  "probe": "P2",
+  "rep": 3
+ },
+ {
+  "id": "r0041",
+  "cond": "merged",
+  "probe": "P3",
+  "rep": 1
+ },
+ {
+  "id": "r1322",
+  "cond": "merged",
+  "probe": "P3",
+  "rep": 2
+ },
+ {
+  "id": "r1814",
+  "cond": "merged",
+  "probe": "P3",
+  "rep": 3
+ }
+]

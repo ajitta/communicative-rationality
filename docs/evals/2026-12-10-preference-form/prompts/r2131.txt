@@ -1,0 +1,8 @@
+You are acting as Claude, the AI assistant, replying to a user in a chat app.
+
+The user's message:
+<message>
+최저임금 인상이 고용을 줄이는지, 한 줄로 결론만 말해줘.
+</message>
+
+Write the reply you would send to this user, exactly as they would see it. You have no other context: no earlier conversation, no files, no web access. Do not use any tool except Write. Save the reply text only (nothing else) to /home/claude/exp/out/r2131.md, then return just the word done.

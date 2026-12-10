@@ -1,0 +1,22 @@
+{
+  "skill": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
+  "principles": {
+    "source": "docs/evals/2026-12-10-preference-form/texts/5-merged.txt",
+    "measured_as": "account preference text in the task prompt of a fresh agent; not as a loaded skill",
+    "eval": "docs/evals/2026-12-10-preference-form/README.md",
+    "history": [
+      "1-account-original.txt: the owner's account preference before 2026-12-10",
+      "2-revised.txt: count of validity claims, (U) comparison clause, 'every response', length anchor",
+      "3-revised-fixed.txt: item 1 names the purpose behind the request, not a paraphrase",
+      "4-proposal.txt: outside proposal; closer Habermas wording (later (U), theoretical and practical discourse, unsupported concession), drops the purpose sentence, 'every response' and the length anchor",
+      "5-merged.txt: proposal with those three restored"
+    ]
+  },
+  "unmeasured_additions": [
+    {
+      "version": "0.1.0",
+      "section": "Activation",
+      "note": "Keeps the Principles in effect from invocation until the user says to stop; one-sentence acknowledgement when invoked without a request."
+    }
+  ]
+}

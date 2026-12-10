@@ -1,0 +1,15 @@
+{
+  "name": "communicative-rationality",
+  "description": "Habermas's communicative rationality as a Claude Code and Codex skill.",
+  "owner": {
+    "name": "ajitta"
+  },
+  "plugins": [
+    {
+      "name": "communicative-rationality",
+      "source": "./plugins/communicative-rationality",
+      "description": "Habermas's communicative rationality as a skill you call by name: from then on, every reply states the purpose behind the request, separates fact from judgment, tests rules that affect others against principles (D) and (U), and reports only checks that happened.",
+      "version": "0.1.0"
+    }
+  ]
+}

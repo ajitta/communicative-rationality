@@ -1,0 +1,35 @@
+# Repository guidance
+
+Reply to the owner in Korean. Keep the shared skill and package metadata in English.
+
+The canonical skill is
+`plugins/communicative-rationality/skills/communicative-rationality/SKILL.md`.
+Claude and Codex load this same file. Keep the portable, Claude and Codex plugin
+manifests and the skill's `metadata.version` aligned on identity and version, and
+keep both marketplace paths pointed at the plugin directory.
+
+The skill's Principles section must equal the text recorded in `docs/provenance.json`
+(`principles.source`), byte for byte. Changing it needs an explicit request from the
+owner, a new eval record in `docs/evals/` and an updated provenance entry. Do not
+describe an unmeasured change as an improvement. The Activation section, the name,
+the frontmatter and the host metadata may change without a new eval, but record
+each change in `docs/provenance.json`.
+
+Eval records in `docs/evals/` are append-only. Do not edit a past record. Add a new
+dated directory instead.
+
+Checks:
+
+```sh
+python -m unittest discover -s tests -v
+claude plugin validate --strict plugins/communicative-rationality
+claude plugin validate --strict .
+```
+
+## Probes and evals
+
+- Before a batch, write the plan: cells × runs = total, and the decision it informs.
+  Ask the owner first when the total is over 30 runs.
+- Score blind. The judge sees shuffled run IDs, never conditions.
+- Report what was measured and in which form (preference text or loaded skill), and
+  keep limits next to the figures.

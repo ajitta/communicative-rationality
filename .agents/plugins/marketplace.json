@@ -1,0 +1,20 @@
+{
+  "name": "communicative-rationality",
+  "interface": {
+    "displayName": "Communicative Rationality"
+  },
+  "plugins": [
+    {
+      "name": "communicative-rationality",
+      "source": {
+        "source": "local",
+        "path": "./plugins/communicative-rationality"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
