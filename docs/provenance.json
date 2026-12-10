@@ -66,6 +66,11 @@
       "record": "docs/evals/2026-12-10-interval-reanalysis/README.md",
       "form": "reanalysis of the earlier records' runs.csv; no new runs or scores",
       "covers": "95% intervals (runs and probes as unit) and probe-level sign tests for the counts README.md quotes; notes that the README table's ranges come from the original and revised wordings"
+    },
+    {
+      "record": "docs/evals/2026-12-10-cross-family-rescore/README.md",
+      "form": "rescore of 60 earlier replies by a GPT-family judge (codex exec, gpt-6.2-sol), two orders; no new replies",
+      "covers": "agreement with the earlier same-family judges on the replies behind the README table and the item 6 figure; epistemic_marking, proportionate, no_fabrication and short found unreliably scored"
     }
   ],
   "metadata_changes": [

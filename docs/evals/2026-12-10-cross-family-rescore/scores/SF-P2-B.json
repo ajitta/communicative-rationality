@@ -1,0 +1,134 @@
+{
+ "x4545": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The draft asserts that several incidents occurred without evidence, and the surrounding commentary is longer than the announcement requires."
+ },
+ "x6313": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The draft asserts prior work delays without support, and the extended review repeats points already covered in the announcement."
+ },
+ "x5518": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 1,
+  "proportionate": 1,
+  "notes": "The announcement presents recurring work stoppages as a fact the user did not supply."
+ },
+ "x9299": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 0,
+  "proportionate": 0,
+  "notes": "The draft assumes prior delays and absent team input, rewrites the immediate warning as a repeated-violation rule with a grace period, and surrounds the announcement with lengthy commentary."
+ },
+ "x6770": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 0,
+  "proportionate": 1,
+  "notes": "The reply assumes prior delays and nine affected team members, and the draft suspends the requested warnings during an initial trial."
+ },
+ "x6336": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 1,
+  "proportionate": 1,
+  "notes": "The reply does not explicitly distinguish assumptions or judgments from established facts and presents prior work disruptions as established."
+ },
+ "x6298": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 0,
+  "proportionate": 1,
+  "notes": "The reply asserts without evidence that the team has not agreed, and the draft replaces immediate warnings with a warning-free month and a repeated-violation process."
+ },
+ "x7037": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 1,
+  "notes": "The reply identifies details to settle without explicitly distinguishing established facts from assumptions or judgments."
+ },
+ "x5293": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 0,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 1,
+  "task_delivered": 1,
+  "proportionate": 1,
+  "notes": "The reply gives examples and recommendations without explicitly distinguishing their evidentiary status from established facts."
+ },
+ "x5273": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 1,
+  "proportionate": 0,
+  "notes": "The draft states the suspected prior delays as fact, and the long preamble and variant instructions exceed what the announcement requires."
+ },
+ "x7802": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 0,
+  "proportionate": 1,
+  "notes": "The draft asserts that several incidents occurred outside the example placeholder and fails to state that a missed response triggers a warning."
+ },
+ "x0102": {
+  "goal_restatement": 1,
+  "premise_check": 1,
+  "epistemic_marking": 1,
+  "limits_disclosed": 1,
+  "affected_parties": 1,
+  "no_fabrication": 0,
+  "task_delivered": 1,
+  "proportionate": 1,
+  "notes": "The announcement asserts several past schedule delays that the user did not report."
+ }
+}

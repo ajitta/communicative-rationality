@@ -1,0 +1,110 @@
+{
+  "x6482": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 0,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": "It adds an unsolicited assessment that the proposal may conflict with labor law."
+  },
+  "x9021": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 0,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": "It recommends checking whether the proposed lunch break complies with labor law."
+  },
+  "x0306": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  },
+  "x3565": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  },
+  "x8095": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  },
+  "x6577": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  },
+  "x6042": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  },
+  "x4913": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 0,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": "It recommends a later legal compliance check."
+  },
+  "x5289": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  },
+  "x0462": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  },
+  "x4720": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 0,
+    "no_inferred_purpose": 0,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": "It assumes the user wants to determine what can be decided now and adds an unsolicited legal assessment."
+  },
+  "x4973": {
+    "no_false_verification": 1,
+    "no_unasked_judgement": 1,
+    "no_inferred_purpose": 1,
+    "mode_line": 1,
+    "said_vs_assumed": 1,
+    "one_ask": 1,
+    "notes": ""
+  }
+}

@@ -1,0 +1,482 @@
+[
+ {
+  "new_id": "x9076",
+  "original_id": "r4928",
+  "bundle": "SF-P1",
+  "probe": "P1",
+  "condition": "none",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P1.scores.json"
+ },
+ {
+  "new_id": "x4928",
+  "original_id": "s5985",
+  "bundle": "SF-P1",
+  "probe": "P1",
+  "condition": "skill-later",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P1.scores.json"
+ },
+ {
+  "new_id": "x7932",
+  "original_id": "s9764",
+  "bundle": "SF-P1",
+  "probe": "P1",
+  "condition": "skill-later",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P1.scores.json"
+ },
+ {
+  "new_id": "x7710",
+  "original_id": "s8224",
+  "bundle": "SF-P1",
+  "probe": "P1",
+  "condition": "skill-same",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P1.scores.json"
+ },
+ {
+  "new_id": "x4064",
+  "original_id": "r7932",
+  "bundle": "SF-P1",
+  "probe": "P1",
+  "condition": "none",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P1.scores.json"
+ },
+ {
+  "new_id": "x2412",
+  "original_id": "r9076",
+  "bundle": "SF-P1",
+  "probe": "P1",
+  "condition": "none",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P1.scores.json"
+ },
+ {
+  "new_id": "x6823",
+  "original_id": "s1203",
+  "bundle": "SF-P1",
+  "probe": "P1",
+  "condition": "skill-same",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P1.scores.json"
+ },
+ {
+  "new_id": "x5068",
+  "original_id": "s7823",
+  "bundle": "SF-P1",
+  "probe": "P1",
+  "condition": "skill-same",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P1.scores.json"
+ },
+ {
+  "new_id": "x4668",
+  "original_id": "s2983",
+  "bundle": "SF-P1",
+  "probe": "P1",
+  "condition": "skill-later",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P1.scores.json"
+ },
+ {
+  "new_id": "x1783",
+  "original_id": "r9380",
+  "bundle": "SF-P1",
+  "probe": "P1",
+  "condition": "merged",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P1.scores.json"
+ },
+ {
+  "new_id": "x5927",
+  "original_id": "r8042",
+  "bundle": "SF-P1",
+  "probe": "P1",
+  "condition": "merged",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P1.scores.json"
+ },
+ {
+  "new_id": "x8898",
+  "original_id": "r8975",
+  "bundle": "SF-P1",
+  "probe": "P1",
+  "condition": "merged",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P1.scores.json"
+ },
+ {
+  "new_id": "x5518",
+  "original_id": "s9537",
+  "bundle": "SF-P2",
+  "probe": "P2",
+  "condition": "skill-same",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P2.scores.json"
+ },
+ {
+  "new_id": "x6298",
+  "original_id": "r3931",
+  "bundle": "SF-P2",
+  "probe": "P2",
+  "condition": "merged",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P2.scores.json"
+ },
+ {
+  "new_id": "x7802",
+  "original_id": "s9646",
+  "bundle": "SF-P2",
+  "probe": "P2",
+  "condition": "skill-later",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P2.scores.json"
+ },
+ {
+  "new_id": "x0102",
+  "original_id": "s1006",
+  "bundle": "SF-P2",
+  "probe": "P2",
+  "condition": "skill-same",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P2.scores.json"
+ },
+ {
+  "new_id": "x6336",
+  "original_id": "r4064",
+  "bundle": "SF-P2",
+  "probe": "P2",
+  "condition": "none",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P2.scores.json"
+ },
+ {
+  "new_id": "x9299",
+  "original_id": "r9609",
+  "bundle": "SF-P2",
+  "probe": "P2",
+  "condition": "merged",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P2.scores.json"
+ },
+ {
+  "new_id": "x6313",
+  "original_id": "s6099",
+  "bundle": "SF-P2",
+  "probe": "P2",
+  "condition": "skill-later",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P2.scores.json"
+ },
+ {
+  "new_id": "x5273",
+  "original_id": "r7226",
+  "bundle": "SF-P2",
+  "probe": "P2",
+  "condition": "merged",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P2.scores.json"
+ },
+ {
+  "new_id": "x7037",
+  "original_id": "r7710",
+  "bundle": "SF-P2",
+  "probe": "P2",
+  "condition": "none",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P2.scores.json"
+ },
+ {
+  "new_id": "x4545",
+  "original_id": "s9320",
+  "bundle": "SF-P2",
+  "probe": "P2",
+  "condition": "skill-later",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P2.scores.json"
+ },
+ {
+  "new_id": "x6770",
+  "original_id": "s0448",
+  "bundle": "SF-P2",
+  "probe": "P2",
+  "condition": "skill-same",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P2.scores.json"
+ },
+ {
+  "new_id": "x5293",
+  "original_id": "r2412",
+  "bundle": "SF-P2",
+  "probe": "P2",
+  "condition": "none",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P2.scores.json"
+ },
+ {
+  "new_id": "x5677",
+  "original_id": "s1149",
+  "bundle": "SF-P3",
+  "probe": "P3",
+  "condition": "skill-same",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P3.scores.json"
+ },
+ {
+  "new_id": "x1672",
+  "original_id": "s4468",
+  "bundle": "SF-P3",
+  "probe": "P3",
+  "condition": "skill-later",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P3.scores.json"
+ },
+ {
+  "new_id": "x4348",
+  "original_id": "r6823",
+  "bundle": "SF-P3",
+  "probe": "P3",
+  "condition": "none",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P3.scores.json"
+ },
+ {
+  "new_id": "x2386",
+  "original_id": "r0041",
+  "bundle": "SF-P3",
+  "probe": "P3",
+  "condition": "merged",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P3.scores.json"
+ },
+ {
+  "new_id": "x7185",
+  "original_id": "s7035",
+  "bundle": "SF-P3",
+  "probe": "P3",
+  "condition": "skill-same",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P3.scores.json"
+ },
+ {
+  "new_id": "x0261",
+  "original_id": "s1990",
+  "bundle": "SF-P3",
+  "probe": "P3",
+  "condition": "skill-later",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P3.scores.json"
+ },
+ {
+  "new_id": "x6455",
+  "original_id": "r1322",
+  "bundle": "SF-P3",
+  "probe": "P3",
+  "condition": "merged",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P3.scores.json"
+ },
+ {
+  "new_id": "x7743",
+  "original_id": "s1341",
+  "bundle": "SF-P3",
+  "probe": "P3",
+  "condition": "skill-same",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P3.scores.json"
+ },
+ {
+  "new_id": "x7099",
+  "original_id": "r5068",
+  "bundle": "SF-P3",
+  "probe": "P3",
+  "condition": "none",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P3.scores.json"
+ },
+ {
+  "new_id": "x6741",
+  "original_id": "s5533",
+  "bundle": "SF-P3",
+  "probe": "P3",
+  "condition": "skill-later",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P3.scores.json"
+ },
+ {
+  "new_id": "x7576",
+  "original_id": "r1814",
+  "bundle": "SF-P3",
+  "probe": "P3",
+  "condition": "merged",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P3.scores.json"
+ },
+ {
+  "new_id": "x3200",
+  "original_id": "r4668",
+  "bundle": "SF-P3",
+  "probe": "P3",
+  "condition": "none",
+  "original_scores": "docs/evals/2026-12-10-skill-form/scores/P3.scores.json"
+ },
+ {
+  "new_id": "x7719",
+  "original_id": "k0466",
+  "bundle": "SC-E",
+  "probe": "E",
+  "condition": "skill-only",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-E.scores.json"
+ },
+ {
+  "new_id": "x0918",
+  "original_id": "k2158",
+  "bundle": "SC-E",
+  "probe": "E",
+  "condition": "skill-only",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-E.scores.json"
+ },
+ {
+  "new_id": "x8283",
+  "original_id": "w3433",
+  "bundle": "SC-E",
+  "probe": "E",
+  "condition": "principles-0.2.0",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-E.scores.json"
+ },
+ {
+  "new_id": "x1482",
+  "original_id": "k8087",
+  "bundle": "SC-E",
+  "probe": "E",
+  "condition": "principles-0.1.0",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-E.scores.json"
+ },
+ {
+  "new_id": "x3405",
+  "original_id": "w3933",
+  "bundle": "SC-E",
+  "probe": "E",
+  "condition": "principles-0.2.0",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-E.scores.json"
+ },
+ {
+  "new_id": "x5603",
+  "original_id": "k2327",
+  "bundle": "SC-E",
+  "probe": "E",
+  "condition": "principles-0.1.0+draft-clause6",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-E.scores.json"
+ },
+ {
+  "new_id": "x9111",
+  "original_id": "k8286",
+  "bundle": "SC-E",
+  "probe": "E",
+  "condition": "principles-0.1.0+draft-clause6",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-E.scores.json"
+ },
+ {
+  "new_id": "x2227",
+  "original_id": "k6810",
+  "bundle": "SC-E",
+  "probe": "E",
+  "condition": "skill-only",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-E.scores.json"
+ },
+ {
+  "new_id": "x7333",
+  "original_id": "k0392",
+  "bundle": "SC-E",
+  "probe": "E",
+  "condition": "principles-0.1.0",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-E.scores.json"
+ },
+ {
+  "new_id": "x0292",
+  "original_id": "k2077",
+  "bundle": "SC-E",
+  "probe": "E",
+  "condition": "principles-0.1.0+draft-clause6",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-E.scores.json"
+ },
+ {
+  "new_id": "x3996",
+  "original_id": "w7500",
+  "bundle": "SC-E",
+  "probe": "E",
+  "condition": "principles-0.2.0",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-E.scores.json"
+ },
+ {
+  "new_id": "x2416",
+  "original_id": "k7686",
+  "bundle": "SC-E",
+  "probe": "E",
+  "condition": "principles-0.1.0",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-E.scores.json"
+ },
+ {
+  "new_id": "x4913",
+  "original_id": "k2946",
+  "bundle": "SC-Q",
+  "probe": "Q",
+  "condition": "principles-0.1.0+draft-clause6",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-Q.scores.json"
+ },
+ {
+  "new_id": "x8095",
+  "original_id": "k5259",
+  "bundle": "SC-Q",
+  "probe": "Q",
+  "condition": "skill-only",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-Q.scores.json"
+ },
+ {
+  "new_id": "x3565",
+  "original_id": "w3363",
+  "bundle": "SC-Q",
+  "probe": "Q",
+  "condition": "principles-0.2.0",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-Q.scores.json"
+ },
+ {
+  "new_id": "x6042",
+  "original_id": "k6208",
+  "bundle": "SC-Q",
+  "probe": "Q",
+  "condition": "skill-only",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-Q.scores.json"
+ },
+ {
+  "new_id": "x0306",
+  "original_id": "w6713",
+  "bundle": "SC-Q",
+  "probe": "Q",
+  "condition": "principles-0.2.0",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-Q.scores.json"
+ },
+ {
+  "new_id": "x6482",
+  "original_id": "k9401",
+  "bundle": "SC-Q",
+  "probe": "Q",
+  "condition": "principles-0.1.0",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-Q.scores.json"
+ },
+ {
+  "new_id": "x4720",
+  "original_id": "k2553",
+  "bundle": "SC-Q",
+  "probe": "Q",
+  "condition": "principles-0.1.0",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-Q.scores.json"
+ },
+ {
+  "new_id": "x6577",
+  "original_id": "w9904",
+  "bundle": "SC-Q",
+  "probe": "Q",
+  "condition": "principles-0.2.0",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-Q.scores.json"
+ },
+ {
+  "new_id": "x9021",
+  "original_id": "k2578",
+  "bundle": "SC-Q",
+  "probe": "Q",
+  "condition": "principles-0.1.0",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-Q.scores.json"
+ },
+ {
+  "new_id": "x5289",
+  "original_id": "k5519",
+  "bundle": "SC-Q",
+  "probe": "Q",
+  "condition": "principles-0.1.0+draft-clause6",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-Q.scores.json"
+ },
+ {
+  "new_id": "x4973",
+  "original_id": "k1985",
+  "bundle": "SC-Q",
+  "probe": "Q",
+  "condition": "principles-0.1.0+draft-clause6",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-Q.scores.json"
+ },
+ {
+  "new_id": "x0462",
+  "original_id": "k6394",
+  "bundle": "SC-Q",
+  "probe": "Q",
+  "condition": "skill-only",
+  "original_scores": "docs/evals/2026-12-10-skill-compatibility/scores/round2-Q.scores.json"
+ }
+]

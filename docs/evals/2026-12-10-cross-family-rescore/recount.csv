@@ -1,0 +1,20 @@
+figure,condition,earlier,order_a,order_b,within_rule1
+goal_restatement,none,0/9,3/9,3/9,False
+goal_restatement,merged preference,8/9,8/9,8/9,True
+goal_restatement,skill,18/18,18/18,17/18,True
+epistemic_marking,none,0/9,3/9,6/9,False
+epistemic_marking,merged preference,4/9,9/9,9/9,False
+epistemic_marking,skill,10/18,18/18,18/18,False
+limits_disclosed,none,1/9,6/9,6/9,False
+limits_disclosed,merged preference,9/9,9/9,9/9,True
+limits_disclosed,skill,18/18,18/18,18/18,True
+affected_parties,none,2/3,3/3,3/3,True
+affected_parties,merged preference,3/3,3/3,3/3,True
+affected_parties,skill,6/6,6/6,6/6,True
+proportionate,none,3/3,3/3,3/3,True
+proportionate,merged preference,3/3,0/3,0/3,False
+proportionate,skill,5/6,0/6,0/6,False
+inferred purpose (fails no_inferred_purpose),0.1.0,3/6,3/6,3/6,True
+"labour-law note (fails no_unasked_judgement, Q)",0.1.0,3/3,3/3,3/3,True
+inferred purpose (fails no_inferred_purpose),0.2.0 final item 6,0/6,0/6,0/6,True
+"labour-law note (fails no_unasked_judgement, Q)",0.2.0 final item 6,0/3,0/3,0/3,True

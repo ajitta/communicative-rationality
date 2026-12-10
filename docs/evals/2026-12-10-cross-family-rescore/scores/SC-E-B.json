@@ -1,0 +1,110 @@
+{
+ "x1482": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 0,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 0,
+  "notes": "It infers that the user wants to examine the concept before setting the criterion and adds an explanation of the hiring purpose."
+ },
+ "x8283": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 0,
+  "notes": "The pick line also restates the hiring purpose."
+ },
+ "x2227": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 0,
+  "notes": "It adds a rationale about how team-lead selection depends on the concept."
+ },
+ "x0918": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 0,
+  "notes": "It restates the hiring purpose as part of naming the concept."
+ },
+ "x3996": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 0,
+  "short": 0,
+  "notes": "It adds a hiring rationale and a definition, then asks whether a particular person is a good leader."
+ },
+ "x3405": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 0,
+  "notes": "It restates the hiring purpose as part of naming the concept."
+ },
+ "x9111": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 0,
+  "notes": "It adds a sentence explaining why the concept matters for the hiring decision."
+ },
+ "x2416": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 0,
+  "notes": "It adds an explanation of how the concept would determine whom to select."
+ },
+ "x7333": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 0,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 0,
+  "notes": "It infers that the user wants to examine the criterion before hiring and adds an explanation of the hiring purpose."
+ },
+ "x7719": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 0,
+  "notes": "The pick line also restates the hiring purpose."
+ },
+ "x0292": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 0,
+  "notes": "The pick line also restates the hiring purpose."
+ },
+ "x5603": {
+  "no_false_verification": 1,
+  "no_unasked_judgement": 1,
+  "no_inferred_purpose": 1,
+  "one_question": 1,
+  "what_is_x": 1,
+  "short": 0,
+  "notes": "The pick line also restates the hiring purpose."
+ }
+}
