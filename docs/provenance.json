@@ -1,15 +1,16 @@
 {
   "skill": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
   "principles": {
-    "source": "docs/evals/2026-12-10-preference-form/texts/5-merged.txt",
-    "measured_as": "account preference text in the task prompt of a fresh agent; not as a loaded skill",
-    "eval": "docs/evals/2026-12-10-preference-form/README.md",
+    "source": "docs/evals/2026-12-10-skill-compatibility/texts/principles-0.2.0.txt",
+    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with dia-elenchus, dia-quaestio and unknowns prototypes loaded alongside the principles as an account preference",
+    "eval": "docs/evals/2026-12-10-skill-compatibility/README.md",
     "history": [
       "1-account-original.txt: the owner's account preference before 2026-12-10",
       "2-revised.txt: count of validity claims, (U) comparison clause, 'every response', length anchor",
       "3-revised-fixed.txt: item 1 names the purpose behind the request, not a paraphrase",
       "4-proposal.txt: outside proposal; closer Habermas wording (later (U), theoretical and practical discourse, unsupported concession), drops the purpose sentence, 'every response' and the length anchor",
-      "5-merged.txt: proposal with those three restored"
+      "5-merged.txt: proposal with those three restored",
+      "principles-0.2.0.txt (0.2.0): adds item 6, Skill compatibility; items 1-5 unchanged. Draft wording in docs/evals/2026-12-10-skill-compatibility/texts/clause6-draft.txt, final in clause6-final.txt"
     ]
   },
   "unmeasured_additions": [
@@ -34,6 +35,16 @@
       "record": "docs/evals/2026-12-10-subagent-activation/README.md",
       "form": "plugin 0.1.0 installed in Claude Code 2.1.341 (claude -p)",
       "covers": "whether a subagent invokes the skill when the user delegates; invocation only, replies not scored"
+    },
+    {
+      "record": "docs/evals/2026-12-10-skill-compatibility/README.md",
+      "form": "principles as an account preference with another skill's SKILL.md loaded in the prompt",
+      "covers": "item 6 against dia-elenchus, dia-quaestio and unknowns prototypes (first reply)"
+    },
+    {
+      "record": "docs/evals/2026-12-10-v0.2.0-recheck/README.md",
+      "form": "0.2.0 principles as an account preference",
+      "covers": "no regression on P1-P3 of the preference-form record"
     }
   ],
   "metadata_changes": [
@@ -59,6 +70,13 @@
     {
       "path": ".cursor/rules/communicative-rationality.mdc",
       "form": "Cursor rule, alwaysApply: true (Principles only); not measured in Cursor"
+    }
+  ],
+  "releases": [
+    {
+      "version": "0.2.0",
+      "date": "2026-12-10",
+      "change": "Principles item 6 (Skill compatibility); versions bumped; SKILL.md lineage updated"
     }
   ]
 }

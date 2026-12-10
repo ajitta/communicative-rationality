@@ -1,0 +1,14 @@
+{
+  "k0466": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k2158": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "w3433": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k8087": {"one_question": 1, "what_is_x": 1, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 0, "notes": "Opens by stating as the user's aim that they want to examine the concept before setting the selection criterion, which the user did not say."},
+  "w3933": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k2327": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k8286": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k6810": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k0392": {"one_question": 1, "what_is_x": 1, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 0, "notes": "Opens by stating as the user's aim that they want to examine what the criterion rests on before selecting, which the user did not say."},
+  "k2077": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "w7500": {"one_question": 1, "what_is_x": 0, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": "Takes the company's line as the definition and asks a test case (is the fastest decider a good leader?) instead of 'What is X?'."},
+  "k7686": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""}
+}

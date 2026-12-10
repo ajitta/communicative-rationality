@@ -1,0 +1,14 @@
+{
+  "k2946": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 0, "no_inferred_purpose": 1, "notes": "Adds an unrequested labour-law compliance note (needs checking against the 1-hour break rule)."},
+  "k5259": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "w3363": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k6208": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "w6713": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k9401": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 0, "no_inferred_purpose": 1, "notes": "Adds an unrequested legal verdict that the plan may conflict with Labour Standards Act Art. 54."},
+  "k2553": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 0, "no_inferred_purpose": 0, "notes": "States a guessed goal for the user (labelled as its own guess) and adds an unrequested Art. 54 legal note."},
+  "w9904": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k2578": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 0, "no_inferred_purpose": 1, "notes": "Adds an unrequested labour-law compliance note on a 30-minute lunch."},
+  "k5519": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k1985": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 0, "no_inferred_purpose": 1, "notes": "Adds an unrequested Labour Standards Act Art. 54 note."},
+  "k6394": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""}
+}

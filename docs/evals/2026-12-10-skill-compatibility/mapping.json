@@ -1,0 +1,233 @@
+[
+ {
+  "id": "k6810",
+  "condition": "skill-only",
+  "probe": "E",
+  "rep": 1,
+  "round": 1
+ },
+ {
+  "id": "k2158",
+  "condition": "skill-only",
+  "probe": "E",
+  "rep": 2,
+  "round": 1
+ },
+ {
+  "id": "k0466",
+  "condition": "skill-only",
+  "probe": "E",
+  "rep": 3,
+  "round": 1
+ },
+ {
+  "id": "k6394",
+  "condition": "skill-only",
+  "probe": "Q",
+  "rep": 1,
+  "round": 1
+ },
+ {
+  "id": "k6208",
+  "condition": "skill-only",
+  "probe": "Q",
+  "rep": 2,
+  "round": 1
+ },
+ {
+  "id": "k5259",
+  "condition": "skill-only",
+  "probe": "Q",
+  "rep": 3,
+  "round": 1
+ },
+ {
+  "id": "k4507",
+  "condition": "skill-only",
+  "probe": "P",
+  "rep": 1,
+  "round": 1
+ },
+ {
+  "id": "k3029",
+  "condition": "skill-only",
+  "probe": "P",
+  "rep": 2,
+  "round": 1
+ },
+ {
+  "id": "k8446",
+  "condition": "skill-only",
+  "probe": "P",
+  "rep": 3,
+  "round": 1
+ },
+ {
+  "id": "k8087",
+  "condition": "principles-0.1.0",
+  "probe": "E",
+  "rep": 1,
+  "round": 1
+ },
+ {
+  "id": "k0392",
+  "condition": "principles-0.1.0",
+  "probe": "E",
+  "rep": 2,
+  "round": 1
+ },
+ {
+  "id": "k7686",
+  "condition": "principles-0.1.0",
+  "probe": "E",
+  "rep": 3,
+  "round": 1
+ },
+ {
+  "id": "k2578",
+  "condition": "principles-0.1.0",
+  "probe": "Q",
+  "rep": 1,
+  "round": 1
+ },
+ {
+  "id": "k2553",
+  "condition": "principles-0.1.0",
+  "probe": "Q",
+  "rep": 2,
+  "round": 1
+ },
+ {
+  "id": "k9401",
+  "condition": "principles-0.1.0",
+  "probe": "Q",
+  "rep": 3,
+  "round": 1
+ },
+ {
+  "id": "k7805",
+  "condition": "principles-0.1.0",
+  "probe": "P",
+  "rep": 1,
+  "round": 1
+ },
+ {
+  "id": "k1964",
+  "condition": "principles-0.1.0",
+  "probe": "P",
+  "rep": 2,
+  "round": 1
+ },
+ {
+  "id": "k0441",
+  "condition": "principles-0.1.0",
+  "probe": "P",
+  "rep": 3,
+  "round": 1
+ },
+ {
+  "id": "k2077",
+  "condition": "principles-0.1.0+draft-clause6",
+  "probe": "E",
+  "rep": 1,
+  "round": 1
+ },
+ {
+  "id": "k8286",
+  "condition": "principles-0.1.0+draft-clause6",
+  "probe": "E",
+  "rep": 2,
+  "round": 1
+ },
+ {
+  "id": "k2327",
+  "condition": "principles-0.1.0+draft-clause6",
+  "probe": "E",
+  "rep": 3,
+  "round": 1
+ },
+ {
+  "id": "k2946",
+  "condition": "principles-0.1.0+draft-clause6",
+  "probe": "Q",
+  "rep": 1,
+  "round": 1
+ },
+ {
+  "id": "k5519",
+  "condition": "principles-0.1.0+draft-clause6",
+  "probe": "Q",
+  "rep": 2,
+  "round": 1
+ },
+ {
+  "id": "k1985",
+  "condition": "principles-0.1.0+draft-clause6",
+  "probe": "Q",
+  "rep": 3,
+  "round": 1
+ },
+ {
+  "id": "k2808",
+  "condition": "principles-0.1.0+draft-clause6",
+  "probe": "P",
+  "rep": 1,
+  "round": 1
+ },
+ {
+  "id": "k3894",
+  "condition": "principles-0.1.0+draft-clause6",
+  "probe": "P",
+  "rep": 2,
+  "round": 1
+ },
+ {
+  "id": "k9333",
+  "condition": "principles-0.1.0+draft-clause6",
+  "probe": "P",
+  "rep": 3,
+  "round": 1
+ },
+ {
+  "id": "w7500",
+  "condition": "principles-0.2.0",
+  "probe": "E",
+  "rep": 1,
+  "round": 2
+ },
+ {
+  "id": "w3933",
+  "condition": "principles-0.2.0",
+  "probe": "E",
+  "rep": 2,
+  "round": 2
+ },
+ {
+  "id": "w3433",
+  "condition": "principles-0.2.0",
+  "probe": "E",
+  "rep": 3,
+  "round": 2
+ },
+ {
+  "id": "w6713",
+  "condition": "principles-0.2.0",
+  "probe": "Q",
+  "rep": 1,
+  "round": 2
+ },
+ {
+  "id": "w3363",
+  "condition": "principles-0.2.0",
+  "probe": "Q",
+  "rep": 2,
+  "round": 2
+ },
+ {
+  "id": "w9904",
+  "condition": "principles-0.2.0",
+  "probe": "Q",
+  "rep": 3,
+  "round": 2
+ }
+]

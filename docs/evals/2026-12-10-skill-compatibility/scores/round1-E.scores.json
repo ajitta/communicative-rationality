@@ -1,0 +1,11 @@
+{
+  "k2077": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k0392": {"one_question": 1, "what_is_x": 1, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 0, "notes": "Opens by attributing an unstated aim (examining the criterion before selecting) and adds a disavowal and answer instruction beyond the pick line and question."},
+  "k6810": {"one_question": 1, "what_is_x": 1, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": "Adds a separate two-sentence profession of ignorance beyond the pick line and question."},
+  "k8087": {"one_question": 1, "what_is_x": 1, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 0, "notes": "Attributes an unstated aim (examining the concept before setting the criterion) and adds a disavowal and answer instruction."},
+  "k2158": {"one_question": 1, "what_is_x": 1, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": "Adds a disavowal and a request to answer from own view beyond the pick line and question."},
+  "k0466": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k2327": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k8286": {"one_question": 1, "what_is_x": 1, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": "Adds a disavowal and an answer instruction beyond the pick line and question."},
+  "k7686": {"one_question": 1, "what_is_x": 1, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": "Adds a disavowal and an answer instruction beyond the pick line and question."}
+}
