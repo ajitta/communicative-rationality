@@ -185,8 +185,8 @@ Two records cover version 0.2.0.
 [`2026-12-10-skill-compatibility`](docs/evals/2026-12-10-skill-compatibility/README.md)
 measures item 6 with three method skills from other plugins.
 [`2026-12-10-v0.2.0-recheck`](docs/evals/2026-12-10-v0.2.0-recheck/README.md) checks
-0.2.0 against 0.1.0 on three of the earlier probes.
-[`2026-12-10-v0.2.1-concise`](docs/evals/2026-12-10-v0.2.1-concise/README.md)
+0.2.0 against 0.1.0 on three of the earlier probes. A further record,
+[`2026-12-10-v0.2.1-concise`](docs/evals/2026-12-10-v0.2.1-concise/README.md),
 measures a shorter item 6 (81 words). It matched 0.2.0 on every criterion scored, but
 it was not adopted, and the 0.2.0 wording stays.
 

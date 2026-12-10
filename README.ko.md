@@ -177,7 +177,7 @@ Claude Code는 작업 폴더나 그 위 폴더에 `CLAUDE.md`나 `CLAUDE.local.m
 [`2026-12-10-skill-compatibility`](docs/evals/2026-12-10-skill-compatibility/README.md)는
 다른 플러그인의 방법 스킬 세 개와 함께 썼을 때 6번 조항을 측정했고,
 [`2026-12-10-v0.2.0-recheck`](docs/evals/2026-12-10-v0.2.0-recheck/README.md)는 이전 질문 세 개로
-0.2.0을 0.1.0과 비교했습니다.
+0.2.0을 0.1.0과 비교했습니다. 그 밖에
 [`2026-12-10-v0.2.1-concise`](docs/evals/2026-12-10-v0.2.1-concise/README.md)는 더 짧은
 6번 조항(81단어)을 측정했습니다. 채점한 모든 기준에서 0.2.0과 같았지만 채택하지 않았고,
 0.2.0 문구를 유지합니다.
