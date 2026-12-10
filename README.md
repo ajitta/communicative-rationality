@@ -21,19 +21,23 @@ in the [eval runs](docs/evals/):
 
 ## The principles
 
-| Principle | What it does in a reply | Without → with (preference form) |
+| Principle | What it does in a reply | Without → with (as a preference / as a skill) |
 |---|---|---|
-| **Comprehensibility** | Opens with one sentence naming the purpose behind the request, and keeps explicit requirements apart from inferred intentions | 0/18 → 8–13/18 |
-| **Truth** | Keeps facts, interpretations, hypotheses and value judgments apart where it matters, and seeks verification for contested or consequential claims | 0/18 → 11–12/18 |
-| **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D) and (U) as a provisional assessment, saying whose consent is missing | 2/3 → 3/3 |
-| **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | 7/18 → 18/18 |
-| **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a reasonable length: 3/3 |
+| **Comprehensibility** | Opens with one sentence naming the purpose behind the request, and keeps explicit requirements apart from inferred intentions | 0/9 → 8/9 / 18/18 |
+| **Truth** | Keeps facts, interpretations, hypotheses and value judgments apart where it matters, and seeks verification for contested or consequential claims | 0/9 → 4/9 / 10/18 |
+| **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D) and (U) as a provisional assessment, saying whose consent is missing | named the affected parties: 2/3 without, 3/3 / 6/6 with; not distinguishable at this size |
+| **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | 1/9 → 9/9 / 18/18 |
+| **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a reasonable length: 3/3 without, 3/3 / 5/6 with |
 | **Skill compatibility** (0.2.0, revised in 0.3.0) | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, puts what the principles call for where that method has a place for it, and never reports a check that did not happen | purpose inferred under skills that forbid it: 3/6 → 0/6 |
 
 The full text is in
 [`instructions/communicative-rationality.md`](instructions/communicative-rationality.md).
 [EXAMPLES.md](EXAMPLES.md) shows replies with and without it. Read
-[Evidence and limits](#evidence-and-limits) before relying on the numbers.
+[Evidence and limits](#evidence-and-limits) before relying on the numbers. The first five rows
+are the shipped wording of items 1–5 (unchanged since 0.1.0) on three probes at three runs each, scored by the same judges
+([skill-form record](docs/evals/2026-12-10-skill-form/README.md)). The
+[reanalysis](docs/evals/2026-12-10-interval-reanalysis/README.md) gives a 95% interval
+for every count.
 
 ## Install as a skill
 
@@ -192,16 +196,22 @@ it was not adopted.
 [`2026-12-10-clause6-revised`](docs/evals/2026-12-10-clause6-revised/README.md)
 measures the item 6 of 0.3.0, a revision of an outside proposal, against 0.2.0 on the
 same probes, in a second turn and with the subagent example above.
+[`2026-12-10-interval-reanalysis`](docs/evals/2026-12-10-interval-reanalysis/README.md)
+adds no runs. It puts 95% intervals and a check across probes on the counts quoted
+here.
 
 In short:
 
-- **As a preference.** Compared with no preference, the text made replies name the
-  purpose of the request (0/18 → 8–13/18), separate facts from judgments (0 → 11–12)
-  and disclose their limits (7 → 18). Every run still delivered what was asked.
+- **As a preference.** On three probes, with the same judges, the shipped wording
+  of items 1–5 made replies name the purpose of the request (0/9 → 8/9), separate facts from
+  judgments (0 → 4 of 9) and disclose their limits (1 → 9 of 9). Two earlier
+  wordings, scored on six probes, gave 8–13, 11–12 and 18 of 18 against 0, 0 and 7
+  with no preference. Every run still delivered what was asked.
   Without the purpose sentence and the length rule, the proposal wording named the
   purpose in 0 of 9 runs and answered the simple question at a reasonable length in 0
   of 3.
-- **As a loaded skill.** The purpose was named in 18 of 18 runs, and the rule that
+- **As a loaded skill.** The purpose was named in 18 of 18 runs, facts were kept
+  apart from judgments in 10 of 18 and limits disclosed in 18 of 18. The rule that
   affects others was handled in 6 of 6. The simple question got a reasonable-length
   answer in 5 of 6 runs, at 287–371 characters on average against 153 with no
   instructions. This held both when the request came with the invocation and when it
@@ -218,6 +228,17 @@ In short:
   turns, where the user's working hours invited one. With the revised
   text in Claude Code, the subagent example still led the subagent to invoke the skill
   in 3 of 3. This shows no loss against 0.2.0 at this size, not an improvement.
+- **Uncertainty.** On the probes used, the differences in naming the purpose,
+  separating facts from judgments and disclosing limits hold at 95%: the smallest
+  lower bound is +5 points. It is not established how far they carry to other
+  requests. The rate depends more on the probe than on the run. With three probes, a
+  sign test across probes cannot reach p < 0.05. Only one comparison passes one, and
+  it uses an earlier wording: facts versus judgments, higher on 6 of 6 probes.
+  - **Facts versus judgments.** With the same judges, the shipped wording kept facts
+    apart from judgments in 4 of 9 runs, against 7 of 9 for the owner's earlier
+    wording. The difference is not distinguishable at this size.
+  - **Normative rightness.** The 2/3 → 3/3 does not tell the conditions apart.
+  - **0.3.0.** Its 0/6 against 0/6 still allows a rise of up to 39 points.
 - **Limits.** Each cell has three runs. The probes, the rubric, most wordings and the
   Activation text were written by the same assistant that ran the evaluations, and
   the judges are the same model family. Only one probe concerns a rule that affects

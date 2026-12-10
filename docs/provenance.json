@@ -87,6 +87,14 @@
         "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md"
       ],
       "change": "Names of other plugins' skills removed from the descriptive files at the owner's request; the eval records keep them as measured."
+    },
+    {
+      "date": "2026-12-10",
+      "files": [
+        "README.md",
+        "README.ko.md"
+      ],
+      "change": "The principles table now quotes the shipped wording of items 1-5 from the skill-form record (P1-P3, same judges, as a preference and as a skill) instead of the original and revised wordings' P1-P6 ranges; the normative-rightness row says the conditions are not distinguishable. Evidence and limits links the interval reanalysis and adds an uncertainty summary."
     }
   ],
   "distribution_forms": [
