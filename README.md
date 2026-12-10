@@ -1,6 +1,6 @@
 # Communicative Rationality
 
-[한국어](README.ko.md)
+[Korean](README.ko.md)
 
 Jürgen Habermas's communicative rationality as working instructions for Claude and
 Codex. It comes in three forms with the same text: a skill you call by name, standing

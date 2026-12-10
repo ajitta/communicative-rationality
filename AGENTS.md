@@ -17,7 +17,9 @@ each change in `docs/provenance.json`.
 
 The same text also ships as `instructions/communicative-rationality.md` and as the body of
 `.cursor/rules/communicative-rationality.mdc`. Both must equal the measured text; the
-tests check this. Quotes in `EXAMPLES.md` must be copied from replies in `docs/evals/`.
+tests check this. Quotes in `EXAMPLES.md` are English translations of replies in
+`docs/evals/`, each linked to its original. Keep Korean text in `README.ko.md` only; the
+eval records keep their original language.
 
 Eval records in `docs/evals/` are append-only. Do not edit a past record. Add a new
 dated directory instead.
