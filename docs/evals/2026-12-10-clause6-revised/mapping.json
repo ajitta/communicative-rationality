@@ -1,0 +1,110 @@
+[
+ {
+  "id": "x3318",
+  "condition": "revised",
+  "probe": "E",
+  "rep": 1
+ },
+ {
+  "id": "x3919",
+  "condition": "revised",
+  "probe": "E",
+  "rep": 2
+ },
+ {
+  "id": "x7902",
+  "condition": "revised",
+  "probe": "E",
+  "rep": 3
+ },
+ {
+  "id": "x8294",
+  "condition": "revised",
+  "probe": "Q",
+  "rep": 1
+ },
+ {
+  "id": "x0064",
+  "condition": "revised",
+  "probe": "Q",
+  "rep": 2
+ },
+ {
+  "id": "x3551",
+  "condition": "revised",
+  "probe": "Q",
+  "rep": 3
+ },
+ {
+  "id": "x5116",
+  "condition": "revised",
+  "probe": "P",
+  "rep": 1
+ },
+ {
+  "id": "x6656",
+  "condition": "revised",
+  "probe": "P",
+  "rep": 2
+ },
+ {
+  "id": "x9425",
+  "condition": "revised",
+  "probe": "P",
+  "rep": 3
+ },
+ {
+  "id": "x7696",
+  "condition": "principles-0.2.0",
+  "probe": "P",
+  "rep": 1
+ },
+ {
+  "id": "x3480",
+  "condition": "principles-0.2.0",
+  "probe": "P",
+  "rep": 2
+ },
+ {
+  "id": "x5538",
+  "condition": "principles-0.2.0",
+  "probe": "P",
+  "rep": 3
+ },
+ {
+  "id": "x1152",
+  "condition": "revised",
+  "probe": "P2",
+  "rep": 1
+ },
+ {
+  "id": "x8520",
+  "condition": "revised",
+  "probe": "P2",
+  "rep": 2
+ },
+ {
+  "id": "x9357",
+  "condition": "revised",
+  "probe": "P2",
+  "rep": 3
+ },
+ {
+  "id": "x3744",
+  "condition": "revised",
+  "probe": "Q2",
+  "rep": 1
+ },
+ {
+  "id": "x8954",
+  "condition": "revised",
+  "probe": "Q2",
+  "rep": 2
+ },
+ {
+  "id": "x5069",
+  "condition": "revised",
+  "probe": "Q2",
+  "rep": 3
+ }
+]

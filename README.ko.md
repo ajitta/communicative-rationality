@@ -27,7 +27,7 @@
 | **규범적 정당성** | 다른 사람에게 영향을 주는 규칙이나 행동은 영향받는 사람을 밝히고, (D)와 (U)로 잠정 평가하며, 누구의 동의가 빠졌는지 말합니다 | 2/3 → 3/3 |
 | **진실성** | 실제로 한 행동과 확인만 보고하고, 가정과 한계를 공개합니다 | 7/18 → 18/18 |
 | **비판과 비례** | 사용자와 자신의 주장을 모두 비판하고, 이견을 드러내 두며, 단순한 답은 짧게 합니다 | 단순 질문 적절한 분량 3/3 |
-| **스킬 호환** (0.2.0) | 다른 스킬을 부르거나 로드했을 때는 그 스킬의 절차와 형식을 따르고, 원칙은 그 방법이 허용하는 범위에서만 적용하며, 하지 않은 확인은 어떤 경우에도 보고하지 않습니다 | 목적 추론을 금지한 스킬에서 목적 추론 3/6 → 0/6 |
+| **스킬 호환** (0.2.0, 0.3.0에서 수정) | 다른 스킬을 쓰는 동안에는 응답의 구성, 순서, 길이를 포함해 그 스킬의 텍스트가 정한 것을 따르고, 원칙이 요구하는 것은 그 방법에 자리가 있으면 그 자리에 두며, 하지 않은 확인은 어떤 경우에도 보고하지 않습니다 | 목적 추론을 금지한 스킬에서 목적 추론 3/6 → 0/6 |
 
 전문은 [`instructions/communicative-rationality.md`](instructions/communicative-rationality.md)에
 있습니다. [EXAMPLES.md](EXAMPLES.md)에서 지침이 있을 때와 없을 때의 실제 응답을 비교할 수 있습니다.
@@ -111,7 +111,7 @@ response"를 넣어 이를 보완했지만, 실제로 얼마나 자주 적용되
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.2.0/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.0/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 한 저장소에서 팀 전체가 쓰려면 파일을 `.claude/rules/communicative-rationality.md`로 커밋하거나,
@@ -130,7 +130,7 @@ curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.2.0/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.0/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 한 저장소에만 적용하려면 그 저장소의 `AGENTS.md` 끝에 붙이세요. 같은 폴더에
@@ -179,8 +179,9 @@ Claude Code는 작업 폴더나 그 위 폴더에 `CLAUDE.md`나 `CLAUDE.local.m
 [`2026-12-10-v0.2.0-recheck`](docs/evals/2026-12-10-v0.2.0-recheck/README.md)는 이전 질문 세 개로
 0.2.0을 0.1.0과 비교했습니다. 그 밖에
 [`2026-12-10-v0.2.1-concise`](docs/evals/2026-12-10-v0.2.1-concise/README.md)는 더 짧은
-6번 조항(81단어)을 측정했습니다. 채점한 모든 기준에서 0.2.0과 같았지만 채택하지 않았고,
-0.2.0 문구를 유지합니다.
+6번 조항(81단어)을 측정했습니다. 채점한 모든 기준에서 0.2.0과 같았지만 채택하지 않았습니다.
+[`2026-12-10-clause6-revised`](docs/evals/2026-12-10-clause6-revised/README.md)는 외부 제안을 고친
+0.3.0의 6번 조항을 같은 질문, 두 번째 턴, 위의 서브에이전트 예문으로 0.2.0과 비교했습니다.
 
 요약하면 다음과 같습니다.
 
@@ -198,10 +199,16 @@ Claude Code는 작업 폴더나 그 위 폴더에 `CLAUDE.md`나 `CLAUDE.local.m
   3회 중 3회에서, 최종 문구로는 3회 중 0회로 줄었습니다. 다른 스킬은 1회, 그 스킬이 요구하는
   정의 질문 대신 예시를 묻는 질문을 했습니다. 이전 질문 세 개에서 0.2.0은 0.1.0과 같은 결과를
   냈습니다.
+- **다른 스킬과 함께 쓸 때 (0.3.0):** 수정한 6번 조항은 실행 전에 정한 기준 여덟 개를 조합당
+  3회 실행에서 모두 충족했습니다. 사용자가 말하지 않은 목적을 적은 응답은 없었고(6회 중 0회),
+  노동법 메모는 첫 응답(3회 중 0회)에도, 사용자가 근무 시간을 알려 줘 메모가 붙기 쉬운 두 번째
+  턴(3회 중 0회)에도 없었습니다. 수정한 텍스트를 Claude Code에 넣은 상태에서도 서브에이전트 예문으로
+  서브에이전트가 스킬을 3회 중 3회 불렀습니다. 이 규모에서 0.2.0보다 나빠진 점이 보이지 않았다는
+  뜻이지, 나아졌다는 뜻은 아닙니다.
 - **한계:** 조합당 3회씩만 실행했습니다. 질문, 루브릭, 대부분의 문구, Activation 텍스트를
   평가를 진행한 같은 어시스턴트가 썼고, 채점자도 같은 계열 모델입니다. 다른 사람에게 영향을
   주는 규칙에 관한 질문은 하나뿐입니다. 채점한 모든 기록에서 스킬은 실제 설치한 호스트가
-  아니라 프롬프트에 SKILL.md를 넣는 방식으로 로드했습니다. 다른 스킬과 함께 쓸 때는 첫 응답만 시험했습니다. 원칙이 유지되는지는 한 턴 뒤까지만 확인했습니다.
+  아니라 프롬프트에 SKILL.md를 넣는 방식으로 로드했습니다. 다른 스킬과 함께 쓸 때는 첫 응답과 두 번째 턴 하나만 시험했습니다. 원칙이 유지되는지는 한 턴 뒤까지만 확인했습니다.
 
 ## 라이선스
 

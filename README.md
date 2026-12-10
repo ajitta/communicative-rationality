@@ -28,7 +28,7 @@ in the [eval runs](docs/evals/):
 | **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D) and (U) as a provisional assessment, saying whose consent is missing | 2/3 → 3/3 |
 | **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | 7/18 → 18/18 |
 | **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a reasonable length: 3/3 |
-| **Skill compatibility** (0.2.0) | When another skill is invoked or loaded, follows that skill's procedure and format, applies the principles only where its method leaves room, and never reports a check that did not happen | purpose inferred under skills that forbid it: 3/6 → 0/6 |
+| **Skill compatibility** (0.2.0, revised in 0.3.0) | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, puts what the principles call for where that method has a place for it, and never reports a check that did not happen | purpose inferred under skills that forbid it: 3/6 → 0/6 |
 
 The full text is in
 [`instructions/communicative-rationality.md`](instructions/communicative-rationality.md).
@@ -114,7 +114,7 @@ rules without `paths:` frontmatter at the start of every session:
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.2.0/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.0/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 For one repository and everyone who works in it, commit the file as
@@ -134,7 +134,7 @@ For every project, append the text to your global instructions:
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.2.0/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.0/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 For one repository, append it to the repository's `AGENTS.md`. Codex reads
@@ -188,7 +188,10 @@ measures item 6 with three method skills from other plugins.
 0.2.0 against 0.1.0 on three of the earlier probes. A further record,
 [`2026-12-10-v0.2.1-concise`](docs/evals/2026-12-10-v0.2.1-concise/README.md),
 measures a shorter item 6 (81 words). It matched 0.2.0 on every criterion scored, but
-it was not adopted, and the 0.2.0 wording stays.
+it was not adopted.
+[`2026-12-10-clause6-revised`](docs/evals/2026-12-10-clause6-revised/README.md)
+measures the item 6 of 0.3.0, a revision of an outside proposal, against 0.2.0 on the
+same probes, in a second turn and with the subagent example above.
 
 In short:
 
@@ -209,11 +212,17 @@ In short:
   two skills, an unrequested labour-law note fell from 3 of 3 runs to 0 of 3 with the
   final wording. One run of the other skill asked a test case instead of the
   definition question it requires. On three earlier probes, 0.2.0 matched 0.1.0.
+- **With another skill (0.3.0).** The revised item 6 met all eight criteria set before
+  the runs, at three runs per cell. Replies stated a purpose the user had not given in 0
+  of 6 runs, and added a labour-law note in 0 of 3 first replies and in 0 of 3 second
+  turns, where the user's working hours invited one. With the revised
+  text in Claude Code, the subagent example still led the subagent to invoke the skill
+  in 3 of 3. This shows no loss against 0.2.0 at this size, not an improvement.
 - **Limits.** Each cell has three runs. The probes, the rubric, most wordings and the
   Activation text were written by the same assistant that ran the evaluations, and
   the judges are the same model family. Only one probe concerns a rule that affects
   others. In every scored record, the skill was loaded by placing `SKILL.md` in the
-  prompt, not through an installed host. Only first replies were tested under other skills. Persistence was tested for one later turn only.
+  prompt, not through an installed host. Under other skills, first replies and one second turn were tested. Persistence was tested for one later turn only.
 
 ## Repository layout
 

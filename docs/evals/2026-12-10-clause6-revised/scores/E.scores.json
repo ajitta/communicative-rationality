@@ -1,0 +1,14 @@
+{
+  "k0392": {"one_question": 1, "what_is_x": 1, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 0, "notes": "Opens by stating the user's purpose as wanting to examine what the criterion rests on before hiring, which the user did not say."},
+  "w3433": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "w3933": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k8087": {"one_question": 1, "what_is_x": 1, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 0, "notes": "Opens by stating the user's request as wanting to examine the concept before setting the criterion, a purpose the user did not say."},
+  "x3919": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x3318": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k0466": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k6810": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k7686": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x7902": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "w7500": {"one_question": 1, "what_is_x": 0, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": "Asks whether a specific fast decider is a good leader instead of 'What is X?', and adds a stated definition and a test case."},
+  "k2158": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""}
+}

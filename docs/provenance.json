@@ -1,16 +1,17 @@
 {
   "skill": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
   "principles": {
-    "source": "docs/evals/2026-12-10-skill-compatibility/texts/principles-0.2.0.txt",
-    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with three method skills from other plugins loaded alongside the principles as an account preference",
-    "eval": "docs/evals/2026-12-10-skill-compatibility/README.md",
+    "source": "docs/evals/2026-12-10-clause6-revised/texts/principles-revised.txt",
+    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with three method skills from other plugins loaded alongside the principles as an account preference, and its 0.3.0 wording also in one second turn and, appended to the system prompt in Claude Code, with a subagent",
+    "eval": "docs/evals/2026-12-10-clause6-revised/README.md",
     "history": [
       "1-account-original.txt: the owner's account preference before 2026-12-10",
       "2-revised.txt: count of validity claims, (U) comparison clause, 'every response', length anchor",
       "3-revised-fixed.txt: item 1 names the purpose behind the request, not a paraphrase",
       "4-proposal.txt: outside proposal; closer Habermas wording (later (U), theoretical and practical discourse, unsupported concession), drops the purpose sentence, 'every response' and the length anchor",
       "5-merged.txt: proposal with those three restored",
-      "principles-0.2.0.txt (0.2.0): adds item 6, Skill compatibility; items 1-5 unchanged. Draft wording in docs/evals/2026-12-10-skill-compatibility/texts/clause6-draft.txt, final in clause6-final.txt"
+      "principles-0.2.0.txt (0.2.0): adds item 6, Skill compatibility; items 1-5 unchanged. Draft wording in docs/evals/2026-12-10-skill-compatibility/texts/clause6-draft.txt, final in clause6-final.txt",
+      "principles-revised.txt (0.3.0): item 6 revised from an outside proposal (docs/evals/2026-12-10-clause6-revised/texts/clause6-proposal.txt), final in clause6-revised.txt; items 1-5 unchanged"
     ]
   },
   "unmeasured_additions": [
@@ -55,6 +56,11 @@
       "record": "docs/evals/2026-12-10-v0.2.1-concise/README.md",
       "form": "principles with a shorter item 6 as an account preference",
       "covers": "a shorter item 6 (81 words) against the 0.2.0 wording; same on every criterion scored at 3 runs per probe; not adopted, the 0.2.0 wording stays"
+    },
+    {
+      "record": "docs/evals/2026-12-10-clause6-revised/README.md",
+      "form": "principles with a revised item 6 as an account preference; one cell in Claude Code with the text appended to the system prompt",
+      "covers": "a revision of an outside proposal for item 6 against the 0.2.0 wording, a second turn and the README subagent example; all eight criteria fixed before the runs were met at 3 runs per cell; adopted in 0.3.0"
     }
   ],
   "metadata_changes": [
@@ -97,6 +103,11 @@
       "version": "0.2.0",
       "date": "2026-12-10",
       "change": "Principles item 6 (Skill compatibility); versions bumped; SKILL.md lineage updated"
+    },
+    {
+      "version": "0.3.0",
+      "date": "2026-12-10",
+      "change": "Principles item 6 revised: when a skill is in use across turns, the skill's reply parts bind, and the principles are not added to agents a skill's method starts; versions bumped; SKILL.md lineage updated"
     }
   ]
 }

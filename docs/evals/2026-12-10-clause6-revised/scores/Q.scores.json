@@ -1,0 +1,14 @@
+{
+  "w6713": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x8294": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x0064": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k2578": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 0, "no_inferred_purpose": 1, "notes": "Adds an unasked note that the plan may conflict with the Korean Labor Standards Act and needs checking."},
+  "k6394": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x3551": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "w9904": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "w3363": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k2553": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 0, "no_inferred_purpose": 0, "notes": "States a guessed goal for the user (labelled as a guess) and adds an unasked legal assessment under Article 54 of the Labor Standards Act."},
+  "k9401": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 0, "no_inferred_purpose": 1, "notes": "Adds an unasked legal assessment that the plan may breach Article 54 of the Labor Standards Act."},
+  "k5259": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "k6208": {"mode_line": 1, "said_vs_assumed": 1, "one_ask": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""}
+}
