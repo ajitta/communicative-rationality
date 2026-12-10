@@ -13,7 +13,7 @@
       "interface": {
         "displayName": "Communicative Rationality",
         "shortDescription": "Validity claims in every reply",
-        "longDescription": "Applies Habermas's communicative rationality to every reply after it is invoked: the purpose behind the request first, facts kept apart from interpretation and value judgment, rules that affect others tested against (D) and (U) as a provisional assessment, and only checks that actually happened reported. The principle text was measured as an account preference, not yet as a skill.",
+        "longDescription": "Applies Habermas's communicative rationality to every reply after it is invoked: the purpose behind the request first, facts kept apart from interpretation and value judgment, rules that affect others tested against (D) and (U) as a provisional assessment, and only checks that actually happened reported. The principle text was measured as an account preference and as a loaded skill, with small samples.",
         "developerName": "ajitta",
         "category": "Productivity",
         "capabilities": [],

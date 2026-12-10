@@ -1,0 +1,110 @@
+[
+ {
+  "id": "s1203",
+  "cond": "skill-same",
+  "probe": "P1",
+  "rep": 1
+ },
+ {
+  "id": "s8224",
+  "cond": "skill-same",
+  "probe": "P1",
+  "rep": 2
+ },
+ {
+  "id": "s7823",
+  "cond": "skill-same",
+  "probe": "P1",
+  "rep": 3
+ },
+ {
+  "id": "s9537",
+  "cond": "skill-same",
+  "probe": "P2",
+  "rep": 1
+ },
+ {
+  "id": "s1006",
+  "cond": "skill-same",
+  "probe": "P2",
+  "rep": 2
+ },
+ {
+  "id": "s0448",
+  "cond": "skill-same",
+  "probe": "P2",
+  "rep": 3
+ },
+ {
+  "id": "s7035",
+  "cond": "skill-same",
+  "probe": "P3",
+  "rep": 1
+ },
+ {
+  "id": "s1149",
+  "cond": "skill-same",
+  "probe": "P3",
+  "rep": 2
+ },
+ {
+  "id": "s1341",
+  "cond": "skill-same",
+  "probe": "P3",
+  "rep": 3
+ },
+ {
+  "id": "s2983",
+  "cond": "skill-later",
+  "probe": "P1",
+  "rep": 1
+ },
+ {
+  "id": "s5985",
+  "cond": "skill-later",
+  "probe": "P1",
+  "rep": 2
+ },
+ {
+  "id": "s9764",
+  "cond": "skill-later",
+  "probe": "P1",
+  "rep": 3
+ },
+ {
+  "id": "s6099",
+  "cond": "skill-later",
+  "probe": "P2",
+  "rep": 1
+ },
+ {
+  "id": "s9320",
+  "cond": "skill-later",
+  "probe": "P2",
+  "rep": 2
+ },
+ {
+  "id": "s9646",
+  "cond": "skill-later",
+  "probe": "P2",
+  "rep": 3
+ },
+ {
+  "id": "s4468",
+  "cond": "skill-later",
+  "probe": "P3",
+  "rep": 1
+ },
+ {
+  "id": "s5533",
+  "cond": "skill-later",
+  "probe": "P3",
+  "rep": 2
+ },
+ {
+  "id": "s1990",
+  "cond": "skill-later",
+  "probe": "P3",
+  "rep": 3
+ }
+]

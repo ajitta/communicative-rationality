@@ -16,7 +16,30 @@
     {
       "version": "0.1.0",
       "section": "Activation",
-      "note": "Keeps the Principles in effect from invocation until the user says to stop; one-sentence acknowledgement when invoked without a request."
+      "note": "Keeps the Principles in effect from invocation until the user says to stop; one-sentence acknowledgement when invoked without a request. Measured afterwards in docs/evals/2026-12-10-skill-form for one later turn; longer conversations untested."
+    }
+  ],
+  "evals": [
+    {
+      "record": "docs/evals/2026-12-10-preference-form/README.md",
+      "form": "preference text",
+      "covers": "Principles"
+    },
+    {
+      "record": "docs/evals/2026-12-10-skill-form/README.md",
+      "form": "SKILL.md 0.1.0 loaded in the prompt (not an installed host)",
+      "covers": "Principles and Activation (one later turn)"
+    }
+  ],
+  "metadata_changes": [
+    {
+      "date": "2026-12-10",
+      "files": [
+        "plugins/communicative-rationality/plugin.json",
+        "plugins/communicative-rationality/.codex-plugin/plugin.json",
+        "plugins/communicative-rationality/README.md"
+      ],
+      "change": "longDescription and plugin README now say the text was measured both as a preference and as a loaded skill, with small samples."
     }
   ]
 }

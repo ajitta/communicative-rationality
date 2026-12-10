@@ -11,6 +11,6 @@ Call it by name: `/communicative-rationality:communicative-rationality` in Claud
 or `$communicative-rationality:communicative-rationality` in Codex. It does not load
 on its own.
 
-The principle text was measured as an account preference, not yet as a loaded skill.
+The principle text was measured as an account preference and as a loaded skill (placed in the prompt, not through an installed host).
 See the repository's `docs/evals/` and README:
 https://github.com/ajitta/communicative-rationality

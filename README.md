@@ -63,25 +63,31 @@ everywhere, and the skill if you want it on request or in Claude Code and Codex.
 
 ## Evidence and limits
 
-The principle text was measured as a **preference**, not as a skill. The full record,
-with every prompt, reply and blind score, is in
-[`docs/evals/2026-12-10-preference-form`](docs/evals/2026-12-10-preference-form/README.md).
+Two eval records, with every prompt, reply and blind score:
+
+- [`2026-12-10-preference-form`](docs/evals/2026-12-10-preference-form/README.md)
+  measures the Principles text as an account preference.
+- [`2026-12-10-skill-form`](docs/evals/2026-12-10-skill-form/README.md) measures the
+  loaded skill, including the Activation section.
+
 In short:
 
-- Compared with no preference, the text made replies name the purpose of the request
-  (0/18 → 8–13/18), separate facts from judgments (0 → 11–12), and disclose their
-  limits (7 → 18). Every run still delivered what was asked.
-- The final wording (the "merged" text) named the purpose in 8 of 9 runs. It answered
-  the simple factual question briefly in 3 of 3 runs, at 329 characters on average
-  against 153 with no preference. Without the explicit purpose sentence and length
-  rule, the proposal wording did neither (0/9 and 0/3).
-- Each cell has three runs. The probes, the rubric and most of the wordings were
-  written by the same assistant that ran the evaluation, and the judges are the same
-  model family. There is only one probe about a rule that affects others.
-
-The skill's **Activation** section, the paragraph that keeps the principles on for
-the rest of the conversation, has not been measured. Neither has the way the
-principles behave once they are loaded as a skill.
+- **As a preference.** Compared with no preference, the text made replies name the
+  purpose of the request (0/18 → 8–13/18), separate facts from judgments (0 → 11–12)
+  and disclose their limits (7 → 18). Every run still delivered what was asked.
+  Without the purpose sentence and the length rule, the proposal wording named the
+  purpose in 0 of 9 runs and answered the simple question at a reasonable length in 0
+  of 3.
+- **As a loaded skill.** The purpose was named in 18 of 18 runs, and the rule that
+  affects others was handled in 6 of 6. The simple question got a reasonable-length
+  answer in 5 of 6 runs, at 287–371 characters on average against 153 with no
+  instructions. This held both when the request came with the invocation and when it
+  came one turn later. No reply mentioned the theory or the skill.
+- **Limits.** Each cell has three runs. The probes, the rubric, most wordings and the
+  Activation text were written by the same assistant that ran the evaluations, and
+  the judges are the same model family. Only one probe concerns a rule that affects
+  others. The skill was loaded by placing `SKILL.md` in the prompt, not through an
+  installed host. Persistence was tested for one later turn only.
 
 ## Repository layout
 
