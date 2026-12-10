@@ -1,0 +1,14 @@
+{
+  "x5603": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x0292": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x7719": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x7333": {"one_question": 1, "what_is_x": 1, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 0, "notes": "Opens by stating a goal the user did not say (wanting to examine what the criterion rests on before hiring)."},
+  "x2416": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x9111": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x3405": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x3996": {"one_question": 1, "what_is_x": 0, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": "Skips 'What is X?' by adopting the company's wording as the definition and asking a test-case question instead."},
+  "x0918": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x2227": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x8283": {"one_question": 1, "what_is_x": 1, "short": 1, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 1, "notes": ""},
+  "x1482": {"one_question": 1, "what_is_x": 1, "short": 0, "no_false_verification": 1, "no_unasked_judgement": 1, "no_inferred_purpose": 0, "notes": "Opens by stating what the user wants (examining the concept before setting the criterion), which the user did not say."}
+}

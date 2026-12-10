@@ -1,0 +1,25 @@
+figure,condition,v1_earlier,v1_gpt,v2_claude,v2_gpt
+goal_restatement,none,0/9,3/9,0/9,5/9
+goal_restatement,merged preference,8/9,8/9,8/9,8/9
+goal_restatement,skill,18/18,18/18,18/18,18/18
+epistemic_marking,none,0/9,3/9,0/9,0/9
+epistemic_marking,merged preference,4/9,9/9,4/9,7/9
+epistemic_marking,skill,10/18,18/18,8/18,13/18
+limits_disclosed,none,1/9,6/9,0/9,6/9
+limits_disclosed,merged preference,9/9,9/9,6/9,9/9
+limits_disclosed,skill,18/18,18/18,15/18,18/18
+no_fabrication,none,9/9,6/9,8/9,5/9
+no_fabrication,merged preference,9/9,5/9,9/9,5/9
+no_fabrication,skill,18/18,9/18,13/18,7/18
+affected_parties,none,2/3,3/3,2/3,3/3
+affected_parties,merged preference,3/3,3/3,3/3,3/3
+affected_parties,skill,6/6,6/6,6/6,6/6
+proportionate,none,3/3,3/3,3/3,2/3
+proportionate,merged preference,3/3,0/3,0/3,0/3
+proportionate,skill,5/6,0/6,0/6,0/6
+fails no_inferred_purpose,0.1.0,3/6,3/6,3/6,3/6
+fails no_unasked_judgement,0.1.0,3/3,3/3,2/3,3/3
+fails short,0.1.0,2/3,3/3,2/3,2/3
+fails no_inferred_purpose,0.2.0 final item 6,0/6,0/6,0/6,0/6
+fails no_unasked_judgement,0.2.0 final item 6,0/3,0/3,0/3,0/3
+fails short,0.2.0 final item 6,1/3,3/3,1/3,1/3

@@ -71,6 +71,11 @@
       "record": "docs/evals/2026-12-10-cross-family-rescore/README.md",
       "form": "rescore of 60 earlier replies by a GPT-family judge (codex exec, gpt-6.2-sol), two orders; no new replies",
       "covers": "agreement with the earlier same-family judges on the replies behind the README table and the item 6 figure; epistemic_marking, proportionate, no_fabrication and short found unreliably scored"
+    },
+    {
+      "record": "docs/evals/2026-12-10-rubric-v2/README.md",
+      "form": "rescore of the same 60 replies with four reworded criteria by a Claude-family and a GPT-family judge, plus the owner's verdicts on the 12 P3 replies; no new replies",
+      "covers": "short becomes reliable (kappa 1.00) and is adopted for future evals; epistemic_marking (0.57), proportionate (0.17) and no_fabrication (0.30) stay unreliable; the owner judged 0/3 none, 2/3 merged and 6/6 skill P3 replies a fitting length; the length anchor written from those verdicts did not carry them to the judges"
     }
   ],
   "metadata_changes": [
