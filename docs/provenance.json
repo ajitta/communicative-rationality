@@ -76,6 +76,11 @@
       "record": "docs/evals/2026-12-10-rubric-v2/README.md",
       "form": "rescore of the same 60 replies with four reworded criteria by a Claude-family and a GPT-family judge, plus the owner's verdicts on the 12 P3 replies; no new replies",
       "covers": "short becomes reliable (kappa 1.00) and is adopted for future evals; epistemic_marking (0.57), proportionate (0.17) and no_fabrication (0.30) stay unreliable; the owner judged 0/3 none, 2/3 merged and 6/6 skill P3 replies a fitting length; the length anchor written from those verdicts did not carry them to the judges"
+    },
+    {
+      "record": "docs/evals/2026-12-11-three-session-rescore/README.md",
+      "form": "three blind judge sessions per family (Claude subagents, GPT via codex exec) on the same 60 replies with rubric v2; majority per family; no new replies",
+      "covers": "goal_restatement (kappa 0.77), affected_parties, no_inferred_purpose and no_unasked_judgement are usable; limits_disclosed (0.23), epistemic_marking (0.44), proportionate (0.20) and no_fabrication (0.42) are not; affected parties were named in every run, with or without the text (3/3, 3/3, 6/6); sessions within a family agree on 78-100% of replies, and the rubric-v2 reading of falling agreement as session variation is corrected: partly so for goal_restatement, not for limits_disclosed"
     }
   ],
   "metadata_changes": [
@@ -121,6 +126,23 @@
         "README.ko.md"
       ],
       "change": "Following the rubric-v2 decision rules, the truth row says facts versus judgments was not reliably measured, the proportion row quotes the owner's verdicts on simple-question length, and the Evidence and limits summary drops the facts-versus-judgments counts and reports the v2 judges."
+    },
+    {
+      "date": "2026-12-11",
+      "files": [
+        "EXAMPLES.md"
+      ],
+      "change": "Example 3 (simple factual question) no longer rests on the proportionate criterion found unreliable, drops the unmeasured claim that item 5 kept the reply short, and reports the owner's blind verdicts on length."
+    },
+    {
+      "date": "2026-12-11",
+      "files": [
+        "README.md",
+        "README.ko.md",
+        "EXAMPLES.md",
+        "AGENTS.md"
+      ],
+      "change": "Following the three-session rescore decision rules, the tables quote three-session majorities per family, the sincerity row says disclosed limits were not reliably measured, the normative-rightness row says every run named the affected parties, The problem drops the counts that rest on unreliable or unconfirmed criteria, example 2 no longer credits the text with naming the affected people, and AGENTS.md cites the new record for the three-session rule."
     }
   ],
   "distribution_forms": [
