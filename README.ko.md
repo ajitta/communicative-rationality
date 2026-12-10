@@ -108,7 +108,7 @@ response"를 넣어 이를 보완했지만, 실제로 얼마나 자주 적용되
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.1.0/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.2.0/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 한 저장소에서 팀 전체가 쓰려면 파일을 `.claude/rules/communicative-rationality.md`로 커밋하거나,
@@ -127,7 +127,7 @@ curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.1.0/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.2.0/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 한 저장소에만 적용하려면 그 저장소의 `AGENTS.md` 끝에 붙이세요. 같은 폴더에

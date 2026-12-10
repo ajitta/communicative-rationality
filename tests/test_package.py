@@ -68,6 +68,13 @@ class PackageTests(unittest.TestCase):
         _, body = frontmatter((ROOT / '.cursor/rules/communicative-rationality.mdc').read_text(encoding='utf-8'))
         self.assertEqual(body.strip(), measured)
 
+    def test_readme_install_urls_use_the_current_version(self):
+        version = load(PLUGIN / '.claude-plugin/plugin.json')['version']
+        for name in ('README.md', 'README.ko.md'):
+            text = (ROOT / name).read_text(encoding='utf-8')
+            tags = set(re.findall(r'communicative-rationality/(v[0-9.]+)/instructions', text))
+            self.assertEqual(tags, {'v' + version}, name)
+
 
 if __name__ == '__main__':
     unittest.main()
