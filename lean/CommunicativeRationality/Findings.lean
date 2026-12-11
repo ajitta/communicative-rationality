@@ -8,6 +8,9 @@ import CommunicativeRationality.Compatibility
 
 Each theorem here is about how two rules of the text fit together. The README
 next to this file states each one in plain words, with its limits.
+
+The first sections are about the 0.3.1 text, where the three conflicts were
+found. The last section, `0.3.2`, shows that the reworded text removes each.
 -/
 
 namespace CR
@@ -76,7 +79,7 @@ def quietTurn : Turn :=
     performed := [] }
 
 /-- Invoked with no request. -/
-def invokeOnly : Turn := quietTurn
+def invokeOnly : Turn := { quietTurn with invocationWithoutRequest := true }
 def ack : Reply := { emptyReply with sentences := [.activationNotice] }
 
 example : check strict invokeOnly ack = [.item1NoPurposeOpening] := by decide
@@ -152,5 +155,102 @@ example : enters plainFit { answerAndNext with parts := some [.answer, .conditio
     .rightnessAssessment = true := by decide
 /-- With no listed parts, every demand enters as usual. -/
 example : enters plainFit { parts := none, maxItems := none } .conflictNote = true := by decide
+
+/-! ## 0.3.2: the three conflicts no longer arise
+
+`text032` is the 0.3.2 text read as strictly as the model allows: item 1 holds
+for every reply ("every response"), and "short" is as tight as it can be, one
+sentence. -/
+
+def text032 : Reading :=
+  { item1OnlyWithRequest := false, shortLimit := 1,
+    activationAckExempt := true, shortAfterOpening := true }
+
+/-- Finding 1, removed. The Activation section now leaves item 1's opening
+sentence out of the reply to an invocation without a request, so the checker
+never asks for it there, whatever the reply. -/
+theorem item1_not_required_for_activation_ack_032 (t : Turn) (r : Reply)
+    (h : t.invocationWithoutRequest = true) :
+    item1OpeningViolations text032 t r = [] := by
+  simp [item1OpeningViolations, item1Applies, text032, h]
+
+/-- The same as propositions: the one-sentence notice keeps both the Activation
+rule and item 1 as 0.3.2 states it. -/
+theorem activation_and_item1_compatible_032 (t : Turn)
+    (h : t.invocationWithoutRequest = true) :
+    ∃ r : Reply, activationAck r ∧ item1Rule032 t r := by
+  refine ⟨{ emptyReply with sentences := [.activationNotice] }, rfl, ?_⟩
+  intro h'
+  rw [h] at h'
+  cases h'
+
+/-- Item 1 still holds for every other reply: the exemption covers only the
+reply to an invocation without a request. -/
+theorem item1_still_required_elsewhere_032 (t : Turn) (r : Reply)
+    (h : t.invocationWithoutRequest = false) (hr : r.sentences.head? ≠ some .purpose) :
+    item1OpeningViolations text032 t r = [.item1NoPurposeOpening] := by
+  have ho : opensWithPurpose r.sentences = false := by
+    cases hs : r.sentences with
+    | nil => rfl
+    | cons s ss =>
+      rw [hs] at hr
+      cases s <;> first | rfl | simp_all
+  simp [item1OpeningViolations, item1Applies, text032, h, ho]
+
+/-- Finding 2, removed. A reply that opens with item 1's sentence is "short"
+when what follows it is within the limit, so a limit of one sentence leaves room
+for the answer. -/
+theorem item5_counts_after_opening_032 (lim : Nat) (t : Turn) (r : Reply)
+    (body : List SentenceKind) (hs : r.sentences = .purpose :: body)
+    (hb : body.length ≤ lim) :
+    item5Violations { text032 with shortLimit := lim } t r = [] := by
+  have hc : countedForShort { text032 with shortLimit := lim } r.sentences = body.length := by
+    simp [countedForShort, text032, hs, opensWithPurpose]
+  simp only [item5Violations, hc]
+  have : ¬ body.length > lim := by omega
+  simp [this]
+
+/-- With any limit of at least one sentence, some reply opens with the purpose
+sentence, answers, and is short in the 0.3.2 sense. Compare
+`item1_item5_clash_at_one`. -/
+theorem item1_item5_compatible_032 (lim : Nat) (hl : 1 ≤ lim) :
+    ∃ r : Reply, item1Opening r ∧ answers r ∧ shortAfterOpening lim r := by
+  refine ⟨{ emptyReply with sentences := [.purpose, .answer] }, rfl, ?_, ?_⟩
+  · simp [answers]
+  · exact hl
+
+/-- Finding 3, removed. The 0.3.1 heading ("when a validity claim is
+challenged") covers only item 2's three claims, not comprehensibility, which
+item 3 still lists. The 0.3.2 heading ("when comprehensibility or a validity
+claim is challenged") covers everything item 3 lists. -/
+def item3Heading031 (c : Challengeable) : Prop :=
+  ∃ v : ValidityClaim, v.toChallengeable = c
+
+def item3Heading032 (c : Challengeable) : Prop :=
+  c = .comprehensibility ∨ ∃ v : ValidityClaim, v.toChallengeable = c
+
+theorem item3_heading_031_misses_comprehensibility :
+    ¬ item3Heading031 .comprehensibility := by
+  rintro ⟨v, hv⟩
+  exact item3_lists_more_than_item2 v hv
+
+theorem item3_heading_032_covers_its_list (c : Challengeable) : item3Heading032 c := by
+  cases c with
+  | comprehensibility => exact Or.inl rfl
+  | truth => exact Or.inr ⟨.truth, rfl⟩
+  | rightness => exact Or.inr ⟨.rightness, rfl⟩
+  | sincerity => exact Or.inr ⟨.sincerity, rfl⟩
+
+/-! ### The concrete turns under 0.3.2 -/
+
+example : check text032 invokeOnly ack = [] := by decide
+/-- An invocation that carries a request is not exempt. -/
+example : check text032 { invokeOnly with hasRequest := true, invocationWithoutRequest := false }
+    ack = [.item1NoPurposeOpening] := by decide
+example : check text032 factual purposeThenAnswer = [] := by decide
+example : check text032 factual answerOnly = [.item1NoPurposeOpening] := by decide
+example : check text032 factual
+    { emptyReply with sentences := [.purpose, .answer, .other] } = [.item5TooLong] := by decide
+example : check text032 teamRule ruleReply = [] := by decide
 
 end CR

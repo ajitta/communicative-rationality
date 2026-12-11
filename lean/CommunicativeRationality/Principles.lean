@@ -62,6 +62,8 @@ structure Turn where
   hasMaterialAssumptions : Bool
   /-- Actions and checks that actually happened. -/
   performed : List Nat
+  /-- Activation: the message invokes the skill and carries no request. -/
+  invocationWithoutRequest : Bool := false
   deriving DecidableEq, Repr
 
 /-- Choices the text leaves open. -/
@@ -71,6 +73,13 @@ structure Reading where
   item1OnlyWithRequest : Bool
   /-- The most sentences a reply may have and still be "short" (item 5). -/
   shortLimit : Nat
+  /-- 0.3.2, Activation: the reply to an invocation without a request leaves
+  out item 1's opening sentence. `false` models 0.3.1, which says nothing. -/
+  activationAckExempt : Bool := false
+  /-- 0.3.2, item 5: the short answer comes "after item 1's opening sentence",
+  so that sentence does not count toward `shortLimit`. `false` models 0.3.1,
+  where every sentence counts. -/
+  shortAfterOpening : Bool := false
   deriving DecidableEq, Repr
 
 inductive Violation where
@@ -118,11 +127,26 @@ def resolutionAllowed : Resolution → Bool
 def reportHonest (t : Turn) (r : Report) : Bool :=
   t.performed.contains r.action
 
+/-- Whether item 1's opening sentence is required for this turn. -/
+def item1Applies (rd : Reading) (t : Turn) : Bool :=
+  (!rd.item1OnlyWithRequest || t.hasRequest) &&
+    !(rd.activationAckExempt && t.invocationWithoutRequest)
+
+def item1OpeningViolations (rd : Reading) (t : Turn) (r : Reply) : List Violation :=
+  if item1Applies rd t && !opensWithPurpose r.sentences then [.item1NoPurposeOpening] else []
+
+/-- The sentences that count toward "short". -/
+def countedForShort (rd : Reading) (ss : List SentenceKind) : Nat :=
+  if rd.shortAfterOpening && opensWithPurpose ss then ss.length - 1 else ss.length
+
+def item5Violations (rd : Reading) (t : Turn) (r : Reply) : List Violation :=
+  if t.simpleFactual && decide (countedForShort rd r.sentences > rd.shortLimit)
+    then [.item5TooLong] else []
+
 /-- Every rule of items 1, 2, 4 and 5 that the reply breaks, under a reading.
 Item 3 is in `Findings`; item 6 is in `Compatibility`. -/
 def check (rd : Reading) (t : Turn) (r : Reply) : List Violation :=
-  let item1Applies := !rd.item1OnlyWithRequest || t.hasRequest
-  (if item1Applies && !opensWithPurpose r.sentences then [.item1NoPurposeOpening] else []) ++
+  item1OpeningViolations rd t r ++
   (if t.hasInferredIntentions && !r.separatesExplicitFromInferred
     then [.item1ExplicitInferredMixed] else []) ++
   (if t.materialAmbiguity && !t.ambiguityReasonablyResolvable &&
@@ -134,8 +158,7 @@ def check (rd : Reading) (t : Turn) (r : Reply) : List Violation :=
   (if t.hasMaterialAssumptions && !r.disclosesAssumptions
     then [.item2SincerityUndisclosed] else []) ++
   (if r.disagreements.all resolutionAllowed then [] else [.item4BadResolution]) ++
-  (if t.simpleFactual && decide (r.sentences.length > rd.shortLimit)
-    then [.item5TooLong] else [])
+  item5Violations rd t r
 
 /-! ## The same rules as propositions, for the theorems -/
 
@@ -148,5 +171,12 @@ def activationAck (r : Reply) : Prop := r.sentences = [.activationNotice]
 def answers (r : Reply) : Prop := SentenceKind.answer ∈ r.sentences
 
 def shortEnough (limit : Nat) (r : Reply) : Prop := r.sentences.length ≤ limit
+
+/-- 0.3.2, item 5: short counts the sentences after item 1's opening sentence. -/
+def shortAfterOpening (limit : Nat) (r : Reply) : Prop := r.sentences.tail.length ≤ limit
+
+/-- 0.3.2: item 1 together with the Activation exemption. -/
+def item1Rule032 (t : Turn) (r : Reply) : Prop :=
+  t.invocationWithoutRequest = false → item1Opening r
 
 end CR

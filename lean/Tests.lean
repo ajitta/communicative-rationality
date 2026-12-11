@@ -1,9 +1,10 @@
 import CommunicativeRationality
 
 /-!
-Runtime tests: `lake exe tests`. The same cases as the `example`s in
-`Findings.lean`, run by the compiled code, plus the string checks that the
-kernel cannot evaluate.
+Runtime tests: `lake exe tests`, run from `lean/`. The same cases as the
+`example`s in `Findings.lean`, run by the compiled code, plus the string checks
+that the kernel cannot evaluate, including that `SKILL.md` carries the 0.3.2
+phrases the model reads.
 -/
 
 open CR
@@ -31,12 +32,34 @@ def cases : List (String × Bool) :=
       governed false [.plain, .invoke false, .plain, .stop, .plain]
         == [false, true, true, false, false]),
     ("rightness blocked by a skill without question or condition",
-      !enters plainFit answerAndNext .rightnessAssessment) ]
+      !enters plainFit answerAndNext .rightnessAssessment),
+    ("0.3.2: activation reply passes item 1", check text032 invokeOnly ack == []),
+    ("0.3.2: purpose then answer is short at one",
+      check text032 factual purposeThenAnswer == []),
+    ("0.3.2: an answer without the purpose sentence is still flagged",
+      check text032 factual answerOnly == [.item1NoPurposeOpening]),
+    ("0.3.2: two sentences after the opening are too long at one",
+      check text032 factual { emptyReply with sentences := [.purpose, .answer, .other] }
+        == [.item5TooLong]) ]
+
+/-- The phrases of `SKILL.md` that the 0.3.2 readings in `Findings.lean` model.
+Each must occur exactly once in the shipped skill. -/
+def phrases032 : List String :=
+  [ "When comprehensibility or a validity claim is challenged",
+    "a short, direct answer after item 1's opening sentence",
+    "leave out item 1's opening sentence in that reply" ]
+
+def skillPath : System.FilePath :=
+  "../plugins/communicative-rationality/skills/communicative-rationality/SKILL.md"
 
 def main : IO UInt32 := do
+  let skill ← IO.FS.readFile skillPath
+  let textCases := phrases032.map fun ph =>
+    (s!"SKILL.md says: {ph}", (skill.splitOn ph).length == 2)
   let mut failed := 0
-  for (name, ok) in cases do
+  let all := cases ++ textCases
+  for (name, ok) in all do
     IO.println s!"{if ok then "ok  " else "FAIL"} {name}"
     unless ok do failed := failed + 1
-  IO.println s!"{cases.length - failed}/{cases.length} passed"
+  IO.println s!"{all.length - failed}/{all.length} passed"
   return (if failed == 0 then 0 else 1)

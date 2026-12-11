@@ -1,8 +1,8 @@
 {
   "skill": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
   "principles": {
-    "source": "docs/evals/2026-12-11-item6-governs/texts/principles-0.3.1.txt",
-    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with three method skills from other plugins loaded alongside the principles as an account preference, and its 0.3.0 wording also in one second turn and, appended to the system prompt in Claude Code, with a subagent; the 0.3.1 text differs from the measured 0.3.0 text in one word of item 6 (binds to governs) and was not run",
+    "source": "docs/evals/2026-12-11-lean-conflicts/texts/principles-0.3.2.txt",
+    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with three method skills from other plugins loaded alongside the principles as an account preference, and its 0.3.0 wording also in one second turn and, appended to the system prompt in Claude Code, with a subagent; the 0.3.1 text differs from the measured 0.3.0 text in one word of item 6 (binds to governs) and was not run; the 0.3.2 text adds 'comprehensibility or' to item 3 and 'after item 1's opening sentence' to item 5, checked only against a Lean 4 model of the text and not run",
     "eval": "docs/evals/2026-12-10-clause6-revised/README.md",
     "history": [
       "1-account-original.txt: the owner's account preference before 2026-12-10",
@@ -12,7 +12,8 @@
       "5-merged.txt: proposal with those three restored",
       "principles-0.2.0.txt (0.2.0): adds item 6, Skill compatibility; items 1-5 unchanged. Draft wording in docs/evals/2026-12-10-skill-compatibility/texts/clause6-draft.txt, final in clause6-final.txt",
       "principles-revised.txt (0.3.0): item 6 revised from an outside proposal (docs/evals/2026-12-10-clause6-revised/texts/clause6-proposal.txt), final in clause6-revised.txt; items 1-5 unchanged",
-      "principles-0.3.1.txt (0.3.1): in item 6, 'binds' becomes 'governs' so that one relation has one name; items 1-5 and the rest of item 6 unchanged; reviewed against dia-regula and by two independent reviewers, not run (docs/evals/2026-12-11-item6-governs)"
+      "principles-0.3.1.txt (0.3.1): in item 6, 'binds' becomes 'governs' so that one relation has one name; items 1-5 and the rest of item 6 unchanged; reviewed against dia-regula and by two independent reviewers, not run (docs/evals/2026-12-11-item6-governs)",
+      "principles-0.3.2.txt (0.3.2): item 3 says 'When comprehensibility or a validity claim is challenged' so that its heading covers the comprehensibility it lists; item 5's simple factual answer is short 'after item 1's opening sentence', so the purpose sentence does not count against 'short'; items 1, 2, 4 and 6 unchanged; checked against the Lean 4 model in lean/, not run (docs/evals/2026-12-11-lean-conflicts)"
     ]
   },
   "unmeasured_additions": [
@@ -20,6 +21,11 @@
       "version": "0.1.0",
       "section": "Activation",
       "note": "Keeps the Principles in effect from invocation until the user says to stop; one-sentence acknowledgement when invoked without a request. Measured afterwards in docs/evals/2026-12-10-skill-form for one later turn; longer conversations untested."
+    },
+    {
+      "version": "0.3.2",
+      "section": "Activation",
+      "note": "The one-sentence reply to an invocation without a request leaves out item 1's opening sentence, because there is no request yet whose purpose it could name. Removes the conflict between that reply and a strict reading of item 1 in the Lean 4 model (docs/evals/2026-12-11-lean-conflicts); not run."
     }
   ],
   "evals": [
@@ -112,6 +118,11 @@
       "record": "docs/evals/2026-12-11-item6-governs/README.md",
       "form": "text review only: the measured item 6 and two restructured drafts reviewed against dia-regula by the assistant and by two independent subagent reviewers; no runs, no scores",
       "covers": "a one-word change in item 6 (binds to governs), adopted in 0.3.1 as wording only and unmeasured; two restructured drafts that would fix the item's structure breach were not adopted, because the independent reviews found that they change how the measured item reads, including the sentence the skill-compatibility record names as the likely cause of the drop in labour-law notes"
+    },
+    {
+      "record": "docs/evals/2026-12-11-lean-conflicts/README.md",
+      "form": "text change checked against a Lean 4 model of the skill (lean/, built with Lean 4.20.0); no runs, no scores",
+      "covers": "three conflicts the model found in 0.3.1 (Activation and a strict item 1; items 1 and 5 if 'short' is one sentence; item 3's heading against its list) and the 0.3.2 wording that removes each in the model; adopted in 0.3.2 as wording only and unmeasured"
     }
   ],
   "metadata_changes": [
@@ -199,6 +210,14 @@
         "README.ko.md"
       ],
       "change": "Following the more-probes and multi-turn records, the normative-rightness, sincerity and critique rows add the new-probe results, the evidence section lists both records, adds a bullet on persistence later in a conversation, says the missing-consent definition did not carry to three more rule requests, adds the owner's fit verdicts on three more simple questions, and updates the limits on rule probes and persistence."
+    },
+    {
+      "date": "2026-12-11",
+      "files": [
+        "README.md",
+        "README.ko.md"
+      ],
+      "change": "Install URLs point at v0.3.2; the evidence section names the lean-conflicts record and says the figures for items 3 and 5 are for the wording before 0.3.2."
     }
   ],
   "distribution_forms": [

@@ -2,7 +2,9 @@
 # Vocabulary of the skill
 
 Types for what the skill's text talks about. The model follows the Principles
-section of `SKILL.md` 0.3.1. Each definition names the item it comes from.
+section of `SKILL.md` 0.3.2. Each definition names the item it comes from.
+Where 0.3.1 differs, the difference is a `Reading` field or a pair of
+definitions, so the findings about 0.3.1 stay checkable.
 -/
 
 namespace CR
@@ -15,7 +17,9 @@ inductive ValidityClaim where
   deriving DecidableEq, Repr
 
 /-- Item 3: what can be challenged. Item 3 lists four, because it adds the
-comprehensibility precondition of item 1 to the three claims of item 2. -/
+comprehensibility precondition of item 1 to the three claims of item 2. In 0.3.2
+its heading says so: "When comprehensibility or a validity claim is
+challenged". -/
 inductive Challengeable where
   | comprehensibility
   | truth
