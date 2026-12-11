@@ -96,6 +96,16 @@
       "record": "docs/evals/2026-12-11-limits-defined/README.md",
       "form": "three blind judge sessions per family on the 36 skill-form P1-P3 replies, limits_disclosed with the owner's definition (conditions after an answer do not count); P3 scored a second time after the first wording let the purpose sentence count; no new replies",
       "covers": "first pass kappa 1.00 but five P3 passes rested on the purpose sentence; with P3 rescored, combined kappa 0.76 (P3 alone 0.38); Claude majority 0/9, 6/9, 15/18 and GPT majority 0/9, 8/9, 17/18"
+    },
+    {
+      "record": "docs/evals/2026-12-11-more-probes/README.md",
+      "form": "54 new replies (three rule requests R1-R3 and three simple questions Q1-Q3, in English; none, merged preference, loaded skill 0.3.0; 3 runs each); three blind judge sessions per family, one criterion per bundle; the owner judged the 27 simple-question answers for fit, blind to conditions",
+      "covers": "missing_consent with the owner's definition not usable on R1-R3 (kappa 0.37; 8 of 9 splits are replies offering a say on details only); limits_disclosed usable on Q1-Q3 (kappa 0.85): 0/9, 6/9 or 8/9, 8/9; owner fit verdicts 4/9, 6/9, 8/9, with most 0s citing form rather than length"
+    },
+    {
+      "record": "docs/evals/2026-12-11-multi-turn/README.md",
+      "form": "27 new replies with the loaded skill 0.3.0, P1-P3 in English asked 1, 5 and 10 turns after the invocation, with 9 fixed short replies in between; three blind judge sessions per family on goal_restatement, limits_disclosed and (P2) missing_consent; context compaction not tested",
+      "covers": "all three usable (kappa 1.00, 0.92, 1.00); purpose named 6/9 at one turn and 9/9 at 5 and 10 turns; disclosed limits 9/9 or 8/9 at one turn and 4/9 at 5 and 10 turns; the later replies take the form of the fixed turns, so distance and content are not separated"
     }
   ],
   "metadata_changes": [
@@ -175,6 +185,14 @@
         "EXAMPLES.md"
       ],
       "change": "Following the two owner-defined rescores, the normative-rightness row quotes missing-consent counts per family, the sincerity row quotes disclosed-limit counts per family and says the families differ only on the simple question, The problem and the preference summary quote disclosed limits, the Judges list moves both criteria to agreed with the P3 caveat, and example 2 describes what the reply proposes and the split on it instead of saying it gives a way to obtain consent (owner-approved rewording)."
+    },
+    {
+      "date": "2026-12-11",
+      "files": [
+        "README.md",
+        "README.ko.md"
+      ],
+      "change": "Following the more-probes and multi-turn records, the normative-rightness, sincerity and critique rows add the new-probe results, the evidence section lists both records, adds a bullet on persistence later in a conversation, says the missing-consent definition did not carry to three more rule requests, adds the owner's fit verdicts on three more simple questions, and updates the limits on rule probes and persistence."
     }
   ],
   "distribution_forms": [
