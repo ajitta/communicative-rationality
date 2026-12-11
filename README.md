@@ -129,7 +129,7 @@ rules without `paths:` frontmatter at the start of every session:
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.0/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.1/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 For one repository and everyone who works in it, commit the file as
@@ -149,7 +149,7 @@ For every project, append the text to your global instructions:
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.0/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.1/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 For one repository, append it to the repository's `AGENTS.md`. Codex reads
@@ -218,6 +218,9 @@ Two records add new runs with the 0.3.0 text:
 rule requests and three more simple questions, and
 [`2026-12-11-multi-turn`](docs/evals/2026-12-11-multi-turn/README.md) asks the earlier
 probes after 4 and 9 unrelated turns.
+[`2026-12-11-item6-governs`](docs/evals/2026-12-11-item6-governs/README.md) records
+the one change in 0.3.1: in item 6, "binds" becomes "governs". It has no runs, so the
+item 6 figures below are for the 0.3.0 wording.
 
 In short:
 

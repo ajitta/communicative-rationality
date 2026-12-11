@@ -122,7 +122,7 @@ response"를 넣어 이를 보완했지만, 실제로 얼마나 자주 적용되
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.0/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.1/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 한 저장소에서 팀 전체가 쓰려면 파일을 `.claude/rules/communicative-rationality.md`로 커밋하거나,
@@ -141,7 +141,7 @@ curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.0/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.1/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 한 저장소에만 적용하려면 그 저장소의 `AGENTS.md` 끝에 붙이세요. 같은 폴더에
@@ -203,6 +203,9 @@ Claude Code는 작업 폴더나 그 위 폴더에 `CLAUDE.md`나 `CLAUDE.local.m
 [`2026-12-11-more-probes`](docs/evals/2026-12-11-more-probes/README.md)는 규칙 요청 세 개와
 단순 질문 세 개를 더 물었고, [`2026-12-11-multi-turn`](docs/evals/2026-12-11-multi-turn/README.md)은
 이전 질문들을 무관한 대화 4턴 뒤와 9턴 뒤에 물었습니다.
+[`2026-12-11-item6-governs`](docs/evals/2026-12-11-item6-governs/README.md)는 0.3.1의 유일한 변경인
+6번 조항의 "binds"를 "governs"로 바꾼 것을 기록합니다. 실행은 하지 않았으므로 아래 6번 조항 수치는
+0.3.0 문구의 수치입니다.
 
 요약하면 다음과 같습니다.
 

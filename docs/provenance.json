@@ -1,8 +1,8 @@
 {
   "skill": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
   "principles": {
-    "source": "docs/evals/2026-12-10-clause6-revised/texts/principles-revised.txt",
-    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with three method skills from other plugins loaded alongside the principles as an account preference, and its 0.3.0 wording also in one second turn and, appended to the system prompt in Claude Code, with a subagent",
+    "source": "docs/evals/2026-12-11-item6-governs/texts/principles-0.3.1.txt",
+    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with three method skills from other plugins loaded alongside the principles as an account preference, and its 0.3.0 wording also in one second turn and, appended to the system prompt in Claude Code, with a subagent; the 0.3.1 text differs from the measured 0.3.0 text in one word of item 6 (binds to governs) and was not run",
     "eval": "docs/evals/2026-12-10-clause6-revised/README.md",
     "history": [
       "1-account-original.txt: the owner's account preference before 2026-12-10",
@@ -11,7 +11,8 @@
       "4-proposal.txt: outside proposal; closer Habermas wording (later (U), theoretical and practical discourse, unsupported concession), drops the purpose sentence, 'every response' and the length anchor",
       "5-merged.txt: proposal with those three restored",
       "principles-0.2.0.txt (0.2.0): adds item 6, Skill compatibility; items 1-5 unchanged. Draft wording in docs/evals/2026-12-10-skill-compatibility/texts/clause6-draft.txt, final in clause6-final.txt",
-      "principles-revised.txt (0.3.0): item 6 revised from an outside proposal (docs/evals/2026-12-10-clause6-revised/texts/clause6-proposal.txt), final in clause6-revised.txt; items 1-5 unchanged"
+      "principles-revised.txt (0.3.0): item 6 revised from an outside proposal (docs/evals/2026-12-10-clause6-revised/texts/clause6-proposal.txt), final in clause6-revised.txt; items 1-5 unchanged",
+      "principles-0.3.1.txt (0.3.1): in item 6, 'binds' becomes 'governs' so that one relation has one name; items 1-5 and the rest of item 6 unchanged; reviewed against dia-regula and by two independent reviewers, not run (docs/evals/2026-12-11-item6-governs)"
     ]
   },
   "unmeasured_additions": [
@@ -106,6 +107,11 @@
       "record": "docs/evals/2026-12-11-multi-turn/README.md",
       "form": "27 new replies with the loaded skill 0.3.0, P1-P3 in English asked 1, 5 and 10 turns after the invocation, with 9 fixed short replies in between; three blind judge sessions per family on goal_restatement, limits_disclosed and (P2) missing_consent; context compaction not tested",
       "covers": "all three usable (kappa 1.00, 0.92, 1.00); purpose named 6/9 at one turn and 9/9 at 5 and 10 turns; disclosed limits 9/9 or 8/9 at one turn and 4/9 at 5 and 10 turns; the later replies take the form of the fixed turns, so distance and content are not separated"
+    },
+    {
+      "record": "docs/evals/2026-12-11-item6-governs/README.md",
+      "form": "text review only: the measured item 6 and two restructured drafts reviewed against dia-regula by the assistant and by two independent subagent reviewers; no runs, no scores",
+      "covers": "a one-word change in item 6 (binds to governs), adopted in 0.3.1 as wording only and unmeasured; two restructured drafts that would fix the item's structure breach were not adopted, because the independent reviews found that they change how the measured item reads, including the sentence the skill-compatibility record names as the likely cause of the drop in labour-law notes"
     }
   ],
   "metadata_changes": [
@@ -219,6 +225,11 @@
       "version": "0.3.0",
       "date": "2026-12-10",
       "change": "Principles item 6 revised: when a skill is in use across turns, the skill's reply parts bind, and the principles are not added to agents a skill's method starts; versions bumped; SKILL.md lineage updated"
+    },
+    {
+      "version": "0.3.1",
+      "date": "2026-12-11",
+      "change": "Principles item 6: 'binds' becomes 'governs' (wording only, not run); versions bumped; SKILL.md lineage and README install URLs updated"
     }
   ]
 }
