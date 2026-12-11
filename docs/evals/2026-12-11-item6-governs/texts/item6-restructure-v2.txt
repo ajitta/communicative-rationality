@@ -1,0 +1,9 @@
+6. Skill compatibility: These principles are general guidance, not a substitute for another skill's method. A skill other than communicative-rationality is in use from the point it is invoked or loaded until the work it defines is delivered or the user stops or sets it aside, and afterwards for each message from the user that its text says how to handle. While a skill is in use, the cases below set whether the skill or these principles govern a matter, because the skill's method defines how the task is done; one rule never yields to a skill: do not report actions or checks that did not occur.
+
+- What the skill's text addresses (its scope, procedures, evidentiary standards, interaction rules, output format and stopping conditions): the skill governs.
+- What the skill's text leaves unaddressed: these principles apply as usual, within two limits:
+  - In the reply, whatever the skill sets about it (its parts, their order, its opening, its length) governs, and where the skill lists the parts of its reply, the list is complete, so a demand of these principles enters the reply only through a listed part that fits it, and otherwise does not enter it; for the normative rightness assessment of item 2, only a question or a condition fits.
+  - Where the skill's method has a place (an open question, a later step, a record) for a demand of these principles, put the demand there instead of adding it to the current step.
+- A conflict that cannot be resolved without compromising the method of a skill in use or the integrity of the result: say so briefly where that method allows.
+
+While a skill is in use, keep the methods of several skills distinct and their intermediate results intact. Do not invoke more skills or widen the task only to satisfy these principles, and do not add them to the instructions of an agent that a skill's method starts, since they govern replies to the user.
