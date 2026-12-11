@@ -8,13 +8,15 @@ whether a sentence names the purpose behind a request, or whether a claim is
 consequential, is a judgment the model takes as given.
 
 Status: **built and checked** with Lean 4.20.0 (`leanprover/lean4:v4.20.0`) on
-2026-12-11, including the 0.3.2 additions and the text generator. `lake build`
-checks every theorem and every `example` with no `sorry` and no warnings;
-`lake exe tests` passes 23 of 23 (12 cases for 0.3.1, 4 for 0.3.2, 3 checks that
-`SKILL.md` carries the 0.3.2 phrases, and 4 checks of the generated text). The theorems use only Lean's standard axioms (`propext`, `Quot.sound`;
-`#print axioms`). The first build of the 0.3.1 model failed only on the layout of two
-structure literals in `Findings.lean`; no proof had to change. The 0.3.2 additions
-built on the first try.
+2026-12-11, including the 0.3.2 additions, the text generator and the redundancy
+proofs with their candidate text. `lake build` checks every theorem and every
+`example` with no `sorry` and no warnings; `lake exe tests` passes 30 of 30 (12
+cases for 0.3.1, 4 for 0.3.2, 3 checks that `SKILL.md` carries the 0.3.2 phrases,
+4 checks of the generated text, and 7 checks of the candidate text and the
+redundancy results). The theorems use only Lean's standard axioms (`propext`,
+`Quot.sound`; `#print axioms`). The first build of the 0.3.1 model failed only on
+the layout of two structure literals in `Findings.lean`; no proof had to change.
+The 0.3.2 additions built on the first try.
 
 Every result below is proved about this model, not about the skill text directly.
 Each holds only as far as the model's definitions match the text, and the limits
@@ -24,7 +26,7 @@ are stated with each one.
 cd lean
 lake build        # checks every theorem and every `example`
 lake exe tests    # runs the same cases as compiled code, plus string checks
-lake exe gen      # writes generated/SKILL.md and generated/REPORT.md
+lake exe gen      # writes generated/SKILL.md, REPORT.md, SKILL.candidate.md and CANDIDATE.md
 ```
 
 ## Files
@@ -38,6 +40,8 @@ lake exe gen      # writes generated/SKILL.md and generated/REPORT.md
 | `Findings.lean` | Theorems on how rules interact, and concrete cases |
 | `Source.lean` | The whole of `SKILL.md` as pieces, each tagged with where its words come from |
 | `Generate.lean` | Renders the pieces, counts characters by kind, compares with `SKILL.md` |
+| `Redundancy.lean` | Which rules follow from others in the model, and which do not |
+| `Candidate.lean` | A shorter candidate text: `Source.lean`'s pieces with the proved cuts applied |
 | `Gen.lean` | `lake exe gen`: writes `generated/SKILL.md` and `generated/REPORT.md` |
 | `Tests.lean` | Runtime tests |
 
@@ -212,6 +216,99 @@ Limits:
 `lake exe tests` checks that the generated text differs from `SKILL.md` only on
 the lines listed in `expectedDiffs`, that `generated/` is up to date, and that every
 character has a kind.
+
+## Cutting the text: what the model proves redundant
+
+Can the model make the skill shorter? `Redundancy.lean` states, as theorems,
+which sentences say nothing the model's other definitions do not already say,
+and `Candidate.lean` removes them from `Source.lean`'s pieces. `lake exe gen`
+writes the result to `generated/SKILL.candidate.md`, with every cut, its
+theorem and a line diff in `generated/CANDIDATE.md`. The shipped `SKILL.md` is
+not changed, and the candidate was not run.
+
+"Redundant" here means redundant in the model. A theorem shows that removing
+the words changes no verdict the model can give. It depends on the model's
+definitions, on the readings written into them, and on the judgments the model
+takes as given (`Turn.materialAmbiguity`, `FitRelation.fits` and the rest). A
+sentence that only tells the reader how to make one of those judgments has no
+counterpart in the model, so the model can neither cut it nor keep it. Whether a
+model following the shorter text does as well is a question for an eval, and the
+repo's records show why that matters: a shorter item 6 measured the same at 3
+runs per probe and was not adopted (`docs/evals/2026-12-10-v0.2.1-concise`).
+
+### No rule of the checker follows from the others
+
+`every_check_independent`: for each of the 15 rules the checker for items 1, 2,
+4 and 5 enforces, there is a turn and a reply that break that rule and no other.
+So a checker without any one of them accepts a reply the full checker rejects.
+In particular (D) does not follow from (U). None of the cuts below removes a rule
+of the checker; every cut removes a restatement.
+
+### Cuts the model proves (7)
+
+| Cut | Where | What the theorem shows | Rests on | Words cut | Measured wording? |
+|---|---|---|---|---:|---|
+| A | Activation, 2nd sentence | `invoking_reply_governed`: the first sentence already governs the reply to the invoking message, whatever it carries | The model has no rule that a reply answers its request, so "answer" is outside it | 10 | Yes, since 0.1.0 (one later turn) |
+| B | Item 2 heading, "(truth, rightness, sincerity)" | `item2_parenthetical_repeats_bullets`: the bullets name the same claims in the same order | A fact about the layout | 3 | Yes; added in revision 2 to fix the count of claims |
+| C | Item 3 heading, "When comprehensibility or a validity claim is challenged" | `item3_heading_is_list_domain`: the heading names exactly what the list pairs | Nothing beyond the model | 7 | "When a validity claim" yes; "comprehensibility or" not run |
+| D | Item 4, the generated forbidden list | `item4_split`, `item4_preserve_covers_dropped`: "Preserve … explicitly" already forbids dropping a disagreement silently | Nothing beyond the model | 0 against shipped | Gives the shipped, measured wording back |
+| E | Item 6, "One rule never yields: do not report …" | `never_yield_is_item2_sincerity`: the rule is item 2's sincerity rule on reports | Nothing beyond the model | 4 | Yes, since 0.2.0 |
+| F | Item 6, "This holds for the reply too: … governs, and" | `reply_clause_follows`: follows from "the skill governs" what it addresses | Reading: "output format" covers the reply's parts, order, opening and length (`ReplyAspect.aspect`) | 22 | Yes, run as part of 0.3.0's item 6; never removed in a run |
+| G | Item 6, "on whatever it leaves unaddressed, these principles apply as usual" | `unaddressed_clause_follows`: follows from Activation | Reading: item 6's "governs" is the only exception to Activation (`principlesApply`) | 10 | Yes, as for F |
+
+Words cut are whitespace-separated words; the totals are in `CANDIDATE.md`. Cut A
+also rewrites "If it carries none" as "If the invoking message carries no
+request", because its "it" pointed to the cut sentence. Cuts C and E replace the
+words with a short hand-written phrase; B and D compute the replacement from the
+model.
+
+| Part | Shipped 0.3.2 | Candidate | Change |
+|---|---:|---:|---:|
+| Activation section | 96 | 86 | −10 |
+| Principles section | 642 | 596 | −46 |
+| Body (below the frontmatter) | 745 | 689 | −56 |
+
+Cuts A, C and E are restatements whatever the readings are. B is about layout
+only. F and G hold only under the two readings in the table, which are
+definitions written for this purpose; each says what it rests on. G has a risk
+the model cannot show: without the clause, a reader could take a skill in use as
+setting the Principles aside altogether, and the model has no such reading
+because it defines the exception as closed. F and G came from the outside
+proposal for item 6, which was run as a whole, so no run tells what they
+contribute.
+
+### Tried, and does not hold
+
+- **Item 4's prohibitions.** Neither "Do not resolve disagreements through
+  strategic persuasion or unsupported concession" nor "Preserve unresolved
+  disagreements explicitly" follows from the other: each forbids an end the
+  other allows (`item4_do_not_not_implied`, `item4_preserve_not_implied`).
+- **"Revise conclusions when better reasons or evidence emerge."** In the model
+  it forbids nothing the other two do not (`item4_revise_is_no_prohibition`), but
+  the sentence asks the reader to revise, and the model has no obligation to
+  revise. Not cut.
+- **The 0.3.2 Activation exemption** ("leave out item 1's opening sentence in that
+  reply") is redundant only under the lenient reading, where item 1 binds only
+  replies to a request (`exemption_redundant_if_lenient`). Under the strict
+  reading the text supports ("every response"), it is what removes finding 1. Not
+  cut.
+- **Item 1's "Seek clarification" and item 3's "comprehensibility through
+  clarification".** Both ask for clarification, on different triggers: a material
+  ambiguity, and a challenge to comprehensibility. Both triggers are judgments the
+  model takes as given, and nothing links them, so neither can be shown to cover
+  the other. Not cut.
+- **Item 6's "Where the method has a place for something these principles call for
+  …, put it there".** It overlaps "a demand … enters the reply only through a listed
+  part that fits it" (`enters`), but it also speaks of later steps, and the model
+  has no steps. Not cut.
+- **The description's "Apply … to every reply for the rest of the conversation".**
+  It repeats Activation, but the host shows the description before the skill is
+  loaded. Left as host metadata.
+
+`lake exe tests` checks that the candidate files are up to date, that every edit
+matches exactly one piece of `Source.lean`, that the candidate's Activation and
+Principles sections are shorter, that item 4 stays as shipped, and the
+independence result as compiled code.
 
 ## What the text leaves open
 
