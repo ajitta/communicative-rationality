@@ -72,7 +72,9 @@ changed only where the conflict sits inside the Principles.
 The Lean model was extended with the 0.3.2 readings (`Reading.activationAckExempt`,
 `Reading.shortAfterOpening`, `Turn.invocationWithoutRequest`) and a `0.3.2` section in
 `lean/CommunicativeRationality/Findings.lean`. The 0.3.1 theorems are kept. See
-`lean/README.md` for the theorems per finding and for whether this was built.
+`lean/README.md` for the theorems per finding. It was built with Lean 4.20.0 on
+2026-12-11: `lake build` passed with no `sorry` and no warnings, and `lake exe tests`
+passed 19 of 19, including three checks that `SKILL.md` carries the 0.3.2 phrases.
 
 ## Limits
 

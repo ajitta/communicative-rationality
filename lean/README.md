@@ -7,16 +7,14 @@ It checks how the rules fit together. It does not check replies:
 whether a sentence names the purpose behind a request, or whether a claim is
 consequential, is a judgment the model takes as given.
 
-Status: the 0.3.2 additions (the `0.3.2` section of `Findings.lean`, the new
-`Reading` and `Turn` fields and the new tests) are **not yet built**. What follows
-describes the 0.3.1 model as it was built.
-
-Status of the 0.3.1 model: **built and checked** with Lean 4.20.0 (`leanprover/lean4:v4.20.0`) on
-2026-12-11. `lake build` checks every theorem and every `example` with no `sorry`
-and no warnings; `lake exe tests` passes 12 of 12. The theorems use only Lean's
-standard axioms (`propext`, `Quot.sound`; `#print axioms`). The first build failed
-only on the layout of two structure literals in `Findings.lean`; no proof had to
-change.
+Status: **built and checked** with Lean 4.20.0 (`leanprover/lean4:v4.20.0`) on
+2026-12-11, including the 0.3.2 additions. `lake build` checks every theorem and
+every `example` with no `sorry` and no warnings; `lake exe tests` passes 19 of 19
+(12 cases for 0.3.1, 4 for 0.3.2, and 3 checks that `SKILL.md` carries the 0.3.2
+phrases). The theorems use only Lean's standard axioms (`propext`, `Quot.sound`;
+`#print axioms`). The first build of the 0.3.1 model failed only on the layout of two
+structure literals in `Findings.lean`; no proof had to change. The 0.3.2 additions
+built on the first try.
 
 Every result below is proved about this model, not about the skill text directly.
 Each holds only as far as the model's definitions match the text, and the limits
