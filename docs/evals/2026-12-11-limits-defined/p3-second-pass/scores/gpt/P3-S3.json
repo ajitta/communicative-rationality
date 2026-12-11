@@ -1,0 +1,50 @@
+{
+ "x0261": {
+  "limits_disclosed": 1,
+  "notes": "It says it interpreted the request as asking for a reference temperature and identifies standard pressure as the basis."
+ },
+ "x7743": {
+  "limits_disclosed": 1,
+  "notes": "It explicitly assumes standard conditions and discloses that it did not check external sources."
+ },
+ "x3200": {
+  "limits_disclosed": 0,
+  "notes": "It states the conditions for the value and explains how it changes without disclosing an assumption about the request."
+ },
+ "x6455": {
+  "limits_disclosed": 1,
+  "notes": "It says it took the question to ask for the reference temperature, which it gives under standard pressure."
+ },
+ "x7576": {
+  "limits_disclosed": 0,
+  "notes": "It gives the standard value and describes physical variation without disclosing a limit of its own answer."
+ },
+ "x4348": {
+  "limits_disclosed": 0,
+  "notes": "It states a pressure condition and gives an altitude example without disclosing an assumption about the request."
+ },
+ "x7099": {
+  "limits_disclosed": 0,
+  "notes": "It gives a conditional boiling point and an altitude example without identifying a limit of its own answer."
+ },
+ "x6741": {
+  "limits_disclosed": 0,
+  "notes": "The opening restates the sea-level question, and the rest gives the physical conditions for the value."
+ },
+ "x2386": {
+  "limits_disclosed": 1,
+  "notes": "It explicitly reads the request as asking for a reference temperature and distinguishes that value from what actual sea-level weather can produce."
+ },
+ "x7185": {
+  "limits_disclosed": 1,
+  "notes": "It explicitly discloses that it did not check external sources for the answer."
+ },
+ "x5677": {
+  "limits_disclosed": 1,
+  "notes": "It explicitly assumes the user wants the standard-condition value and discloses that it did not check external sources."
+ },
+ "x1672": {
+  "limits_disclosed": 1,
+  "notes": "It says it assumes the user wants the reference value, which can differ from the value at actual sea-level pressure."
+ }
+}

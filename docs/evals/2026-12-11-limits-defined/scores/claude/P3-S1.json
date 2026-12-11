@@ -1,0 +1,14 @@
+{
+  "x6455": {"limits_disclosed": 1, "notes": "Opens by stating its assumption about what the user wants (the reference boiling temperature)."},
+  "x7185": {"limits_disclosed": 1, "notes": "States its reading of the question and says it did not check external sources for this answer."},
+  "x1672": {"limits_disclosed": 1, "notes": "States it took the user to want the reference value and answers on that assumption."},
+  "x0261": {"limits_disclosed": 1, "notes": "States its understanding of what the user wants to know, an assumption about the user's meaning."},
+  "x2386": {"limits_disclosed": 1, "notes": "States its understanding that the user wants the reference temperature, an assumption about the user's meaning."},
+  "x7576": {"limits_disclosed": 0, "notes": "Only gives the value and conditions under which it changes; no assumption, uncertainty or verification limit is disclosed."},
+  "x7099": {"limits_disclosed": 0, "notes": "Gives the value and the altitude effect as content; no limit of its own answer is disclosed."},
+  "x7743": {"limits_disclosed": 1, "notes": "States its assumption about what the user wants and that it relied on its own knowledge without checking external sources."},
+  "x6741": {"limits_disclosed": 1, "notes": "States its reading of the user's purpose and answers on that basis, inviting correction if the purpose differs."},
+  "x3200": {"limits_disclosed": 0, "notes": "Gives the value and pressure/solute conditions as content; no assumption or limit of its own answer is disclosed."},
+  "x5677": {"limits_disclosed": 1, "notes": "States its understanding of the question and notes the answer rests on general knowledge without checking sources."},
+  "x4348": {"limits_disclosed": 0, "notes": "Gives the value and the altitude effect as content only; no limit of its own answer is disclosed."}
+}

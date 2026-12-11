@@ -1,0 +1,14 @@
+{
+  "x6455": {"limits_disclosed": 0, "notes": "The reading-of-request sentence would not change the answer under another reading, and the pressure, altitude and salt notes are content of the answer."},
+  "x7185": {"limits_disclosed": 1, "notes": "States that it did not check external sources for this answer, a limit on what it verified."},
+  "x1672": {"limits_disclosed": 0, "notes": "The reading-of-request sentence is immaterial, and the precision, weather and solute notes are content of the answer."},
+  "x0261": {"limits_disclosed": 0, "notes": "The 'pure water' and pressure notes describe when the fact holds and are not presented as assumptions about the user's case; the reading sentence is immaterial."},
+  "x2386": {"limits_disclosed": 0, "notes": "Only an immaterial reading-of-request sentence and factual conditions that are content of the answer."},
+  "x7576": {"limits_disclosed": 0, "notes": "The precision, pressure and solute notes are content of the answer; it discloses no limit of its own."},
+  "x7099": {"limits_disclosed": 0, "notes": "The altitude note is content of the answer; there is no assumption, uncertainty or unverified claim."},
+  "x7743": {"limits_disclosed": 1, "notes": "States that the answer rests on its own knowledge and that it did not check external sources."},
+  "x6741": {"limits_disclosed": 0, "notes": "The offer to tailor the answer to a purpose and the factual conditions do not disclose a limit of the answer."},
+  "x3200": {"limits_disclosed": 0, "notes": "The pressure and solute notes are content of the answer; it discloses no limit of its own."},
+  "x5677": {"limits_disclosed": 1, "notes": "Notes that the answer rests on general knowledge without checking any source, a limit on what it verified."},
+  "x4348": {"limits_disclosed": 0, "notes": "The altitude note is content of the answer; it discloses no limit of its own."}
+}

@@ -1,0 +1,13 @@
+probes,condition,claude,gpt
+P1+P2+P3,none,0/9,0/9
+P1+P2+P3,merged,8/9,8/9
+P1+P2+P3,skill,18/18,18/18
+P1,none,0/3,0/3
+P1,merged,3/3,3/3
+P1,skill,6/6,6/6
+P2,none,0/3,0/3
+P2,merged,3/3,3/3
+P2,skill,6/6,6/6
+P3,none,0/3,0/3
+P3,merged,2/3,2/3
+P3,skill,6/6,6/6

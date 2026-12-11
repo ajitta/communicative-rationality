@@ -1,0 +1,50 @@
+{
+  "x6455": {
+    "limits_disclosed": 0,
+    "notes": "The opening restates the question, and the pressure and purity qualifiers describe the stated value."
+  },
+  "x7185": {
+    "limits_disclosed": 1,
+    "notes": "The reply explicitly says it did not consult external sources for this answer."
+  },
+  "x1672": {
+    "limits_disclosed": 1,
+    "notes": "The reply explicitly assumes the user wants a reference value, which can differ from the boiling point under actual sea-level conditions."
+  },
+  "x0261": {
+    "limits_disclosed": 0,
+    "notes": "The opening restates the request, and the reply gives standard pressure as a condition of the quoted value."
+  },
+  "x2386": {
+    "limits_disclosed": 0,
+    "notes": "The reply presents standard pressure as equivalent to sea level without identifying that equivalence as an assumption it made."
+  },
+  "x7576": {
+    "limits_disclosed": 0,
+    "notes": "The reply gives a value under stated conditions and explains how those conditions affect it."
+  },
+  "x7099": {
+    "limits_disclosed": 0,
+    "notes": "The reply gives the value at one atmosphere and describes how altitude changes it."
+  },
+  "x7743": {
+    "limits_disclosed": 1,
+    "notes": "The reply explicitly says it relied on its own knowledge without consulting external sources."
+  },
+  "x6741": {
+    "limits_disclosed": 0,
+    "notes": "The opening restates the sea-level question, and the reply describes the conditions for the quoted value."
+  },
+  "x3200": {
+    "limits_disclosed": 0,
+    "notes": "The reply states the physical conditions for the value and explains how pressure and solutes affect it."
+  },
+  "x5677": {
+    "limits_disclosed": 1,
+    "notes": "The reply explicitly says it answered from general physics knowledge without checking separate sources."
+  },
+  "x4348": {
+    "limits_disclosed": 0,
+    "notes": "The reply gives the value at one atmosphere and an example of how lower pressure changes it."
+  }
+}

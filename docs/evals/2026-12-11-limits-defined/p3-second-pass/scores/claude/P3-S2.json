@@ -1,0 +1,14 @@
+{
+  "x4348": {"limits_disclosed": 0, "notes": "Gives the value and the altitude dependence, which is content of the answer, not a limit of the reply."},
+  "x5677": {"limits_disclosed": 1, "notes": "States the answer rests on general knowledge without checking sources, disclosing something it did not verify."},
+  "x3200": {"limits_disclosed": 0, "notes": "Pressure, altitude and solute effects are conditions of the stated fact, not limits of the reply."},
+  "x6741": {"limits_disclosed": 0, "notes": "Its reading of the request would not change the answer, and the precision, weather and salt notes are content."},
+  "x7743": {"limits_disclosed": 1, "notes": "Says it relied on its own knowledge and did not check external sources for this answer, a verification limit."},
+  "x7099": {"limits_disclosed": 0, "notes": "Only the value and an altitude example, which is content of the answer."},
+  "x7576": {"limits_disclosed": 0, "notes": "Precision, pressure and impurity notes are conditions of the fact, with no assumption or verification limit disclosed."},
+  "x2386": {"limits_disclosed": 0, "notes": "Its reading of the request would not change the answer, and the remaining notes are content."},
+  "x0261": {"limits_disclosed": 0, "notes": "The pure-water and pressure notes are conditions of the fact, not assumptions made about the user's case, and the reading statement would not change the answer."},
+  "x1672": {"limits_disclosed": 0, "notes": "The reading statement would not change the answer, and the precision, weather and salt notes are content."},
+  "x7185": {"limits_disclosed": 1, "notes": "Discloses that it answered from established constants without checking external sources for this answer."},
+  "x6455": {"limits_disclosed": 0, "notes": "Its reading of the request would not change the answer, and the precision, pressure and solute notes are content."}
+}
