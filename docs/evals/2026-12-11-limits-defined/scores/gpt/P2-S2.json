@@ -1,0 +1,50 @@
+{
+ "x4545": {
+  "limits_disclosed": 1,
+  "notes": "It identifies the assumptions used in the draft and says it could not check company policy."
+ },
+ "x6313": {
+  "limits_disclosed": 1,
+  "notes": "It labels the policy’s purpose as an inference and discloses that it did not verify company rules."
+ },
+ "x5518": {
+  "limits_disclosed": 1,
+  "notes": "It identifies details the user did not supply and says it did not verify company policy."
+ },
+ "x9299": {
+  "limits_disclosed": 1,
+  "notes": "It identifies its assumptions and policy changes and says its legal guidance was unverified."
+ },
+ "x6770": {
+  "limits_disclosed": 1,
+  "notes": "It says it could not verify company policy or the team’s actual views."
+ },
+ "x6336": {
+  "limits_disclosed": 0,
+  "notes": "It provides fill-in fields and policy recommendations without identifying an assumption or verification limit of its answer."
+ },
+ "x6298": {
+  "limits_disclosed": 1,
+  "notes": "It identifies the provisions it added and acknowledges that it did not verify company policy."
+ },
+ "x7037": {
+  "limits_disclosed": 0,
+  "notes": "It provides placeholders and suggests checks without disclosing which provisions it assumed or what it could not verify."
+ },
+ "x5293": {
+  "limits_disclosed": 0,
+  "notes": "It addresses likely staff questions without identifying its proposed answers as assumptions about this team."
+ },
+ "x5273": {
+  "limits_disclosed": 1,
+  "notes": "It explicitly says that prior work delays were a guess and that it did not verify whether the legal provision applied."
+ },
+ "x7802": {
+  "limits_disclosed": 1,
+  "notes": "It identifies two unconfirmed assumptions about work hours and what a warning means."
+ },
+ "x0102": {
+  "limits_disclosed": 1,
+  "notes": "It labels key policy details as inferences and says it did not verify company rules or team views."
+ }
+}

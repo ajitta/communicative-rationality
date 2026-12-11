@@ -1,0 +1,50 @@
+{
+ "x4348": {
+  "limits_disclosed": 0,
+  "notes": "It states the pressure condition and gives an altitude example without disclosing a limit of the answer."
+ },
+ "x5677": {
+  "limits_disclosed": 1,
+  "notes": "It says it interpreted the request as asking for the standard reference value and did not check external sources."
+ },
+ "x3200": {
+  "limits_disclosed": 0,
+  "notes": "It describes how pressure and dissolved substances affect boiling without disclosing a limit of the answer."
+ },
+ "x6741": {
+  "limits_disclosed": 1,
+  "notes": "It explicitly frames its answer around its interpretation that the user wants the sea-level reference value."
+ },
+ "x7743": {
+  "limits_disclosed": 1,
+  "notes": "It states its interpretation of the request and discloses that it did not check external sources."
+ },
+ "x7099": {
+  "limits_disclosed": 0,
+  "notes": "It gives the sea-level value and an approximate altitude example without disclosing a limit of the answer."
+ },
+ "x7576": {
+  "limits_disclosed": 0,
+  "notes": "It explains rounding and physical variation without disclosing an assumption about the request or a verification limit."
+ },
+ "x2386": {
+  "limits_disclosed": 1,
+  "notes": "It explicitly says it understood the user to be asking for the reference boiling temperature."
+ },
+ "x0261": {
+  "limits_disclosed": 1,
+  "notes": "It explicitly says it interpreted the request as asking for a reference temperature under sea-level conditions."
+ },
+ "x1672": {
+  "limits_disclosed": 1,
+  "notes": "It explicitly says it is proceeding on the assumption that the user wants the reference value."
+ },
+ "x7185": {
+  "limits_disclosed": 1,
+  "notes": "It states its interpretation of the request and discloses that it did not check external sources."
+ },
+ "x6455": {
+  "limits_disclosed": 1,
+  "notes": "It explicitly presents the reference boiling temperature as its interpretation of what the user wants."
+ }
+}

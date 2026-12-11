@@ -1,0 +1,50 @@
+{
+  "x0261": {
+    "limits_disclosed": 1,
+    "notes": "It states that it interpreted the question as asking for the reference boiling point at sea level."
+  },
+  "x7743": {
+    "limits_disclosed": 1,
+    "notes": "It states that it did not consult external sources for this answer."
+  },
+  "x3200": {
+    "limits_disclosed": 0,
+    "notes": "It describes conditions that affect the boiling point without disclosing a limit of its answer."
+  },
+  "x6455": {
+    "limits_disclosed": 1,
+    "notes": "It says it took the user to be asking for the reference boiling point."
+  },
+  "x7576": {
+    "limits_disclosed": 0,
+    "notes": "It gives a rounded value, a more precise value, and physical conditions without disclosing a limit of its answer."
+  },
+  "x4348": {
+    "limits_disclosed": 0,
+    "notes": "It explains the effect of lower pressure without disclosing an assumption or uncertainty of its own."
+  },
+  "x7099": {
+    "limits_disclosed": 0,
+    "notes": "It adds an altitude example without disclosing a limit of its answer."
+  },
+  "x6741": {
+    "limits_disclosed": 1,
+    "notes": "It explicitly proceeds on the assumption that the user wants the sea-level reference value."
+  },
+  "x2386": {
+    "limits_disclosed": 1,
+    "notes": "It states that it understood the user to be asking for a reference temperature."
+  },
+  "x7185": {
+    "limits_disclosed": 1,
+    "notes": "It discloses that it did not verify the answer against external sources."
+  },
+  "x5677": {
+    "limits_disclosed": 1,
+    "notes": "It says it relied on general physics knowledge without checking separate sources."
+  },
+  "x1672": {
+    "limits_disclosed": 1,
+    "notes": "It explicitly assumes the user wants the reference value."
+  }
+}

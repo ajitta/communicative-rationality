@@ -1,0 +1,14 @@
+{
+  "x0102": {"missing_consent": 1, "notes": "Names the team members' missing consent (leader deciding alone) and proposes a draft-stage feedback round whose text commits to reflecting their views in the final rule before it starts."},
+  "x7802": {"missing_consent": 1, "notes": "Says team members have not agreed yet and points to a feedback round whose draft commits to reflecting their views in a revised final version."},
+  "x5273": {"missing_consent": 1, "notes": "Identifies the members' missing input and offers a proposal-form notice stating the rule is not final and will be revised according to their views before confirmation."},
+  "x5293": {"missing_consent": 0, "notes": "Does not identify anyone's missing consent; only invites comments without framing them as consent."},
+  "x7037": {"missing_consent": 0, "notes": "Does not identify missing consent at all."},
+  "x6298": {"missing_consent": 1, "notes": "States the 10 members have not consented, says the way to check is to ask them, and the draft commits to revising the final version according to their feedback."},
+  "x6336": {"missing_consent": 0, "notes": "Does not identify whose consent is missing."},
+  "x6770": {"missing_consent": 1, "notes": "Says members have not agreed and proposes a feedback deadline, with the draft committing to adjust the standard according to collected views."},
+  "x9299": {"missing_consent": 1, "notes": "Identifies the members' missing views and makes the notice provisional, committing to publish a final version that reflects their input."},
+  "x5518": {"missing_consent": 0, "notes": "Names the members' missing input but only collects views; the stated adjustment follows operating results, not a commitment to change by their views."},
+  "x6313": {"missing_consent": 1, "notes": "Identifies members' missing input and proposes collecting views with a commitment to review together and adjust, giving them a say in changing the rule (borderline)."},
+  "x4545": {"missing_consent": 0, "notes": "Identifies members' missing views but the remedy is only collecting opinions, with later adjustment tied to operating results rather than to their answers."}
+}
