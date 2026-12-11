@@ -14,9 +14,10 @@ in the [eval runs](docs/evals/):
 - no reply said what it took the request to be *for* (0 of 18), so a wrong reading
   stayed hidden until the work was done. Judges from a second model family, rescoring
   9 such replies from a later eval, found the purpose named in 3;
-- replies also seemed to leave facts mixed with judgments and to leave out what they
-  had not checked, but judges from two model families did not score these alike, so
-  they are not counted here.
+- no reply said what it had assumed or had not checked (0 of 9, judges from two model
+  families);
+- replies also seemed to leave facts mixed with judgments, but judges from two model
+  families did not score this alike, so it is not counted here.
 
 ## The principles
 
@@ -24,8 +25,8 @@ in the [eval runs](docs/evals/):
 |---|---|---|
 | **Comprehensibility** | Opens with one sentence naming the purpose behind the request, and keeps explicit requirements apart from inferred intentions | Claude judges: 0/9 → 8/9 / 18/18; GPT judges: 3/9 → 8/9 / 18/18 |
 | **Truth** | Keeps facts, interpretations, hypotheses and value judgments apart where it matters, and seeks verification for contested or consequential claims | not reliably measured: judges from two model families agreed on 56–78% of replies across three rescores (kappa at most 0.57) |
-| **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D) and (U) as a provisional assessment, saying whose consent is missing | named the affected parties in every run, with or without the text: 3/3 → 3/3 / 6/6 |
-| **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | not reliably measured: judges from two model families agreed on 67% of replies on disclosed limits (kappa 0.23) ([three-session rescore](docs/evals/2026-12-11-three-session-rescore/README.md)) |
+| **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D) and (U) as a provisional assessment, saying whose consent is missing | said whose consent is missing and how it could be obtained: Claude judges 0/3 → 3/3 / 4/6; GPT judges 0/3 → 3/3 / 3/6. Every run named the affected parties |
+| **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | disclosed a limit of its own answer (an assumption it made, a fact or rule it did not check): Claude judges 0/9 → 6/9 / 15/18; GPT judges 0/9 → 8/9 / 17/18. The families differ only on the simple question ([disclosed-limits rescore](docs/evals/2026-12-11-limits-defined/README.md)) |
 | **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a fitting length, by the owner's verdict: 0/3 without, 2/3 / 6/6 with; model judges disagree with the owner and with each other |
 | **Skill compatibility** (0.2.0, revised in 0.3.0) | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, puts what the principles call for where that method has a place for it, and never reports a check that did not happen | purpose inferred under skills that forbid it: 3/6 → 0/6 |
 
@@ -38,6 +39,10 @@ runs each ([skill-form record](docs/evals/2026-12-10-skill-form/README.md)). The
 are the majority of three blind judge sessions from each of two model families, Claude
 and GPT
 ([three-session rescore](docs/evals/2026-12-11-three-session-rescore/README.md)).
+The normative-rightness and sincerity rows use criteria worded with the owner's
+definitions and scored on their own
+([missing consent](docs/evals/2026-12-11-missing-consent-defined/README.md),
+[disclosed limits](docs/evals/2026-12-11-limits-defined/README.md)).
 Where the two families' majorities differ, the row shows both. Rows whose criterion
 the two families could not score alike, even with a
 [reworded rubric](docs/evals/2026-12-10-rubric-v2/README.md), say so instead of giving
@@ -214,9 +219,10 @@ In short:
 - **As a preference.** On three probes, with the same judges, the shipped wording
   of items 1–5 made replies name the purpose of the request (0/9 → 8/9 with Claude
   judges, 3/9 → 8/9 with GPT judges). Two earlier wordings, scored on six probes, named
-  it in 8–13 of 18 runs against 0 with no preference. Separating facts from judgments
-  and disclosing limits were not reliably measured (see Judges). Every run still
-  delivered what was asked.
+  it in 8–13 of 18 runs against 0 with no preference. Replies disclosed a limit of
+  their own answer in 6 of 9 (Claude judges) or 8 of 9 (GPT judges), against 0 with no
+  preference. Separating facts from judgments was not reliably measured (see Judges).
+  Every run still delivered what was asked.
   Without the purpose sentence and the length rule, the proposal wording named the
   purpose in 0 of 9 runs and answered the simple question at a reasonable length in 0
   of 3.
@@ -245,23 +251,29 @@ In short:
   it uses an earlier wording and a criterion the judges could not score alike: facts
   versus judgments, higher on 6 of 6 probes.
   - **Normative rightness.** Every run named the affected parties, with or without
-    the text, so this probe does not tell the conditions apart. Saying whose consent
-    is missing and how to obtain it was scored on the same replies and was not
-    reliably measured (kappa 0.20): the Claude judges counted collecting the team's
-    views as a way to obtain consent, and the GPT judges did not
-    ([missing-consent rescore](docs/evals/2026-12-11-missing-consent/README.md)).
+    the text, so that criterion does not tell the conditions apart. Saying whose
+    consent is missing and how to obtain it does, on this one probe: no reply without
+    the text did, against 3 of 3 with the preference and 4 or 3 of 6 with the skill
+    (kappa 0.83, [missing-consent rescore with the owner's definition](docs/evals/2026-12-11-missing-consent-defined/README.md)).
+    By that definition, collecting the team's views counts only with a commitment to
+    change or drop the rule according to them. Without the definition the two
+    families did not score it alike (kappa 0.20,
+    [first missing-consent rescore](docs/evals/2026-12-11-missing-consent/README.md)).
+    With 3 runs per cell, neither family's difference reaches p < 0.05.
   - **0.3.0.** Its 0/6 against 0/6 still allows a rise of up to 39 points.
 - **Judges.** A GPT-family judge rescored the 60 replies behind the table and the
   item 6 figure. Then both families scored them again with four criteria reworded, and
   then in three sessions each, with the majority per family taken
   ([three-session rescore](docs/evals/2026-12-11-three-session-rescore/README.md)).
-  - **Where the families agree:** naming the purpose (kappa 0.77), affected parties
-    and the item 6 figures.
-  - **Where they do not:** separating facts from judgments (kappa 0.44), disclosing
-    limits (0.23), length (0.20) and fabrication (0.42). These are not quoted as
-    figures. On limits, the Claude judges did not count conditions listed after an
-    answer, such as altitude for a boiling point, as a disclosed limit, and the GPT
-    judges did.
+  - **Where the families agree:** naming the purpose (kappa 0.77), affected parties,
+    missing consent with the owner's definition (0.83), disclosed limits with the
+    owner's definition (0.76) and the item 6 figures. For disclosed limits the
+    agreement rests on the speech and the team notice; on the simple question alone
+    kappa is 0.38 ([disclosed-limits rescore](docs/evals/2026-12-11-limits-defined/README.md)). By the owner's definition,
+    conditions listed after an answer, such as altitude for a boiling point, are not a
+    disclosed limit.
+  - **Where they do not:** separating facts from judgments (kappa 0.44), length (0.20)
+    and fabrication (0.42). These are not quoted as figures.
   - **Simple-question length:** the owner judged it directly. The owner preferred the
     answers with the text, and found the answers with no text too terse or badly
     written. No model
