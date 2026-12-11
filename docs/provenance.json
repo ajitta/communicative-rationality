@@ -86,6 +86,16 @@
       "record": "docs/evals/2026-12-11-missing-consent/README.md",
       "form": "three blind judge sessions per family (Claude subagents, GPT via codex exec) on the 12 skill-form P2 replies, one criterion (missing_consent) worded from item 2; majority per family; no new replies",
       "covers": "missing_consent is not usable (kappa 0.20, agreement 50%); both families fail all 3 no-text replies; Claude majority 0/3, 3/3, 6/6 and GPT majority 0/3, 2/3, 1/6; the split is whether collecting the affected people's views counts as a way to obtain their consent; sessions within each family agree on 12 of 12 replies"
+    },
+    {
+      "record": "docs/evals/2026-12-11-missing-consent-defined/README.md",
+      "form": "three blind judge sessions per family on the 12 skill-form P2 replies, missing_consent with the owner's definition (views count only with a commitment to change or drop the rule, or a direct ask for agreement); no new replies",
+      "covers": "usable (kappa 0.83); Claude majority 0/3, 3/3, 4/6 and GPT majority 0/3, 3/3, 3/6; neither none-vs-skill difference reaches p < 0.05; the reply quoted in EXAMPLES example 2 (s6099) is the one split"
+    },
+    {
+      "record": "docs/evals/2026-12-11-limits-defined/README.md",
+      "form": "three blind judge sessions per family on the 36 skill-form P1-P3 replies, limits_disclosed with the owner's definition (conditions after an answer do not count); P3 scored a second time after the first wording let the purpose sentence count; no new replies",
+      "covers": "first pass kappa 1.00 but five P3 passes rested on the purpose sentence; with P3 rescored, combined kappa 0.76 (P3 alone 0.38); Claude majority 0/9, 6/9, 15/18 and GPT majority 0/9, 8/9, 17/18"
     }
   ],
   "metadata_changes": [
@@ -156,6 +166,15 @@
         "README.ko.md"
       ],
       "change": "Following the missing-consent rescore decision rule 3, the evidence section says that naming whose consent is missing was scored on P2 and not reliably measured, and why; the table row and example 2 are unchanged."
+    },
+    {
+      "date": "2026-12-11",
+      "files": [
+        "README.md",
+        "README.ko.md",
+        "EXAMPLES.md"
+      ],
+      "change": "Following the two owner-defined rescores, the normative-rightness row quotes missing-consent counts per family, the sincerity row quotes disclosed-limit counts per family and says the families differ only on the simple question, The problem and the preference summary quote disclosed limits, the Judges list moves both criteria to agreed with the P3 caveat, and example 2 describes what the reply proposes and the split on it instead of saying it gives a way to obtain consent (owner-approved rewording)."
     }
   ],
   "distribution_forms": [
