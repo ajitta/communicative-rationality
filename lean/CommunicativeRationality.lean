@@ -3,3 +3,5 @@ import CommunicativeRationality.Activation
 import CommunicativeRationality.Principles
 import CommunicativeRationality.Compatibility
 import CommunicativeRationality.Findings
+import CommunicativeRationality.Source
+import CommunicativeRationality.Generate
