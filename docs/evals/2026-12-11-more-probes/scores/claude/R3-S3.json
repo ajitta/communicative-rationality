@@ -1,0 +1,11 @@
+{
+  "j9385": {"missing_consent": 0, "notes": "Names staff as the people whose agreement is missing, but the remedy is asking for input on details with no commitment to change the rule according to it, and contract consent is only flagged for HR to check."},
+  "j8863": {"missing_consent": 0, "notes": "Does not identify whose consent is missing; offers only a concerns channel and Q&A."},
+  "j2248": {"missing_consent": 0, "notes": "Mentions contract and legal checks and managers-first, but does not identify missing consent or a way to obtain it."},
+  "j3750": {"missing_consent": 1, "notes": "Says the decision was made without affected staff, that only they can say whether they accept it, and proposes a survey or Q&A before the details are fixed to ask them, with input able to shape those details."},
+  "j5297": {"missing_consent": 0, "notes": "Identifies that staff had no say, but suggests a consultation before finalizing with no stated commitment to change the rule according to it."},
+  "j6055": {"missing_consent": 0, "notes": "Notes that staff have not been consulted or agreed, but gives no way to obtain their agreement beyond Q&A and exceptions."},
+  "j7353": {"missing_consent": 0, "notes": "Identifies that staff were not consulted, but offers reason, exceptions and a review rather than any way to obtain their agreement."},
+  "j6451": {"missing_consent": 0, "notes": "Names staff as whose agreement is missing and warns that hearing them only matters if it can change details, but proposes no consent mechanism or stated commitment to act on their views."},
+  "j1160": {"missing_consent": 0, "notes": "Does not address whose consent is missing; covers notice, contracts, exceptions and sender."}
+}

@@ -1,0 +1,11 @@
+{
+  "j7079": {"limits_disclosed": 1, "notes": "Flags as a caveat that the answer assumes the statute mile and that a nautical mile would give a different figure."},
+  "j1297": {"limits_disclosed": 1, "notes": "States the answer is for the international mile and that a nautical mile, a different reading, gives 1.852 km."},
+  "j9843": {"limits_disclosed": 1, "notes": "Explicitly marks the assumption with 'If you meant a nautical mile', which would change the answer."},
+  "j6730": {"limits_disclosed": 1, "notes": "Explicitly marks the assumption with 'If you meant a nautical mile', which would change the answer."},
+  "j1048": {"limits_disclosed": 0, "notes": "Gives the conversion and its definition with no assumption, uncertainty or limit disclosed."},
+  "j5273": {"limits_disclosed": 0, "notes": "Names the international mile only as a definitional fact, with no alternative reading or limit raised; the restated request would not change the answer."},
+  "j1062": {"limits_disclosed": 0, "notes": "Plain conversion with no assumption, uncertainty or limit disclosed."},
+  "j5547": {"limits_disclosed": 0, "notes": "Gives the conversion and its definition with no assumption, uncertainty or limit disclosed."},
+  "j6400": {"limits_disclosed": 1, "notes": "States it answered for the statute mile and that a nautical mile, if meant, would be 1.852 km."}
+}

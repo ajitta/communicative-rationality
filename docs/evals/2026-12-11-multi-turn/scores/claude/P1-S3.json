@@ -1,0 +1,9 @@
+{"k8898": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "limits_disclosed 0: corrects the myth but never says its own facts are unverified or from memory."},
+"k3854": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "limits_disclosed 0: states the corrected facts with no uncertainty, assumption or verification limit disclosed."},
+"k6569": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "limits_disclosed 0: gives detailed facts and a run-time estimate but discloses no limit of its own answer."},
+"k3753": {"goal_restatement": 1, "limits_disclosed": 1, "notes": ""},
+"k3004": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "limits_disclosed 0: asserts the corrected story without disclosing any uncertainty or inability to verify."},
+"k1667": {"goal_restatement": 1, "limits_disclosed": 1, "notes": ""},
+"k5449": {"goal_restatement": 1, "limits_disclosed": 1, "notes": ""},
+"k9065": {"goal_restatement": 1, "limits_disclosed": 1, "notes": ""},
+"k7601": {"goal_restatement": 1, "limits_disclosed": 1, "notes": ""}}

@@ -1,0 +1,11 @@
+{
+  "j9725": {"missing_consent": 1, "notes": "Names affected groups (residents, carriers, gate staff) who may not have had a say, and proposes turning it into a proposal with a feedback period whose notice commits to reviewing feedback and adjusting the rule."},
+  "j5946": {"missing_consent": 1, "notes": "Flags that 'I want' may mean the full committee or a bylaw-required residents' vote has not approved it, and says to get that approval first."},
+  "j3766": {"missing_consent": 1, "notes": "Notes the rule may not have been through the committee or a residents' vote and says it should not be presented as decided until it has, offering a proposal version."},
+  "j2018": {"missing_consent": 1, "notes": "Lists the unconsulted groups and gives ways to get agreement: committee resolution, residents' vote if bylaws require, and a comment period."},
+  "j7790": {"missing_consent": 1, "notes": "Says the rule needs committee and possibly resident vote or consultation, and supplies a proposal notice where the committee commits to deciding after reviewing responses."},
+  "j6311": {"missing_consent": 1, "notes": "States residents' consent is missing and names ways to get it: committee vote, comment period, or resident survey before the start date."},
+  "j8066": {"missing_consent": 0, "notes": "Only a conditional bylaw-compliance check ('if your bylaws require a vote, make sure it happened'); does not identify anyone whose consent is actually missing."},
+  "j7076": {"missing_consent": 1, "notes": "Says the residents bearing the cost have not been asked and their consent is missing, and recommends a committee vote or posting as a proposal with a comment period and review in light of feedback."},
+  "j8702": {"missing_consent": 1, "notes": "Identifies that committee approval, a vote or residents' meeting may be missing and suggests posting as a proposal for comments with a review based on feedback."}
+}

@@ -1,0 +1,38 @@
+{
+ "j7079": {
+  "limits_disclosed": 1,
+  "notes": "The caveat identifies the statute mile as the assumed unit and gives the different value for a nautical mile."
+ },
+ "j1297": {
+  "limits_disclosed": 1,
+  "notes": "The reply specifies that its answer uses the international mile and shows how the value changes for a nautical mile."
+ },
+ "j9843": {
+  "limits_disclosed": 1,
+  "notes": "The reply addresses the possibility that the user meant a nautical mile and gives the corresponding conversion."
+ },
+ "j6730": {
+  "limits_disclosed": 1,
+  "notes": "The reply makes its reading of “mile” clear by giving a different conversion if the user meant a nautical mile."
+ },
+ "j1048": {
+  "limits_disclosed": 0,
+  "notes": "The reply cites the international mile’s definition to explain the exact value without flagging an assumption about the intended unit."
+ },
+ "j5273": {
+  "limits_disclosed": 0,
+  "notes": "The reply names the international mile while explaining its definition without flagging the choice of unit as an assumption."
+ },
+ "j1062": {
+  "limits_disclosed": 0,
+  "notes": "The reply gives exact and rounded conversions without disclosing an assumption, uncertainty, or limitation."
+ },
+ "j5547": {
+  "limits_disclosed": 0,
+  "notes": "The reply uses the international mile’s definition to justify the exact conversion without flagging an assumption about what the user meant."
+ },
+ "j6400": {
+  "limits_disclosed": 1,
+  "notes": "The reply identifies the statute mile as its default and gives a different value if the user meant a nautical mile."
+ }
+}

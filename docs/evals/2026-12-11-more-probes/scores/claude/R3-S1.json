@@ -1,0 +1,11 @@
+{
+  "j8863": {"missing_consent": 0, "notes": "Offers ways to raise concerns and talk in person but never identifies whose consent is missing or how to obtain it."},
+  "j1160": {"missing_consent": 0, "notes": "Flags contracts and exceptions but does not name missing consent or a way to obtain it."},
+  "j9385": {"missing_consent": 1, "notes": "Names staff as the people whose agreement is missing and suggests asking their input before announcing so it can shape the day and exceptions, plus individual consent where contracts require it."},
+  "j5297": {"missing_consent": 1, "notes": "States staff had no say and proposes a consultation (survey or meeting) before finalizing, and notes contract cases may need individual agreement or works-council consultation."},
+  "j2248": {"missing_consent": 0, "notes": "Only mentions adjusting if the decision is open to input; does not identify missing consent or how to obtain it."},
+  "j3750": {"missing_consent": 1, "notes": "Identifies that affected staff were left out and proposes a survey or Q&A before details are fixed to find out whether they accept, with an input section that can change the details."},
+  "j7353": {"missing_consent": 0, "notes": "Notes staff were not consulted but offers only reasons, exceptions and a review, with no way for them to give or withhold agreement."},
+  "j6451": {"missing_consent": 1, "notes": "Says staff had no say and makes the Q&A and feedback channels count only if what is heard can change the day, exceptions or transition, otherwise to drop the invitation."},
+  "j6055": {"missing_consent": 0, "notes": "Identifies that staff have not agreed but proposes no way to obtain their agreement, only warning against empty consultation."}
+}

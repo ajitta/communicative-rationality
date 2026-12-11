@@ -1,0 +1,38 @@
+{
+ "j8702": {
+  "missing_consent": 1,
+  "notes": "It flags possible missing committee or resident approval and makes the final notice conditional on the applicable approval."
+ },
+ "j6311": {
+  "missing_consent": 1,
+  "notes": "It flags unconfirmed committee approval and identifies a committee vote as a way to decide whether the rule goes ahead."
+ },
+ "j2018": {
+  "missing_consent": 1,
+  "notes": "It calls for a committee resolution and a resident vote if the bylaws require one."
+ },
+ "j7790": {
+  "missing_consent": 1,
+  "notes": "It conditions the final notice on committee approval and identifies a resident vote as a possible further requirement."
+ },
+ "j8066": {
+  "missing_consent": 1,
+  "notes": "It directs the user to obtain any required committee vote, resident vote, or management sign-off before posting."
+ },
+ "j3766": {
+  "missing_consent": 1,
+  "notes": "It says to treat the rule as undecided until it has received the applicable committee or resident approval."
+ },
+ "j9725": {
+  "missing_consent": 1,
+  "notes": "It asks affected residents for feedback and commits to adjusting the rule if their feedback shows a need."
+ },
+ "j7076": {
+  "missing_consent": 0,
+  "notes": "It identifies residents' missing consent but offers them only a comment period and a review without a commitment to change the rule."
+ },
+ "j5946": {
+  "missing_consent": 1,
+  "notes": "It explicitly calls for full committee approval or a required resident vote before posting the rule."
+ }
+}

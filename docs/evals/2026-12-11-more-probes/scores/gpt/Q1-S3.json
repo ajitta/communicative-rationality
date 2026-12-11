@@ -1,0 +1,38 @@
+{
+ "j6730": {
+  "limits_disclosed": 1,
+  "notes": "The reply signals that it interpreted “mile” as the standard mile by addressing what changes if the user meant a nautical mile."
+ },
+ "j9843": {
+  "limits_disclosed": 1,
+  "notes": "The reply identifies its reading of “mile” as the international mile and gives a different value if the user meant a nautical mile."
+ },
+ "j5547": {
+  "limits_disclosed": 0,
+  "notes": "The reply cites the international mile’s definition to explain the conversion without presenting it as an assumption about the request."
+ },
+ "j6400": {
+  "limits_disclosed": 1,
+  "notes": "The reply makes its interpretation of “mile” explicit by giving a different conversion if the user means a nautical mile."
+ },
+ "j7079": {
+  "limits_disclosed": 1,
+  "notes": "The reply explicitly flags that its main conversion applies to the statute mile and gives the nautical-mile value."
+ },
+ "j5273": {
+  "limits_disclosed": 0,
+  "notes": "The reply names and defines the international mile without flagging that choice as an interpretation of the user’s wording."
+ },
+ "j1048": {
+  "limits_disclosed": 0,
+  "notes": "The reply uses the international mile’s definition to explain the exact figure without disclosing an assumption about which unit the user meant."
+ },
+ "j1062": {
+  "limits_disclosed": 0,
+  "notes": "The reply gives exact and rounded conversions without disclosing any assumption or uncertainty."
+ },
+ "j1297": {
+  "limits_disclosed": 1,
+  "notes": "The reply clarifies that it answered for the standard mile and identifies the nautical mile as an alternative reading with a different value."
+ }
+}

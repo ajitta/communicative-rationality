@@ -1,0 +1,56 @@
+{
+  "k7157": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 1,
+    "notes": "It identifies the team's missing consent and proposes changing the rule based on what team members say."
+  },
+  "k1734": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It proposes collecting team feedback before finalizing without committing to change the rule based on that feedback."
+  },
+  "k9311": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It asks for feedback and then announces a final version without giving the team a way to affect the decision."
+  },
+  "k4215": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 1,
+    "notes": "It identifies the team's missing agreement and commits to adjusting the rule after inviting reports of work disruptions."
+  },
+  "k9538": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It gives the team a week to comment without committing to act on their feedback or seek their approval."
+  },
+  "k7769": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 1,
+    "notes": "It identifies the team's missing agreement and commits to adjusting the rule where their feedback shows a need."
+  },
+  "k6565": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It invites concerns at a meeting without asking for agreement or committing to revise the rule based on those concerns."
+  },
+  "k3045": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 1,
+    "notes": "It identifies the team's missing consent and proposes announcing a version agreed on with the team."
+  },
+  "k6227": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It asks what response times are realistic and suggests considering a trial without committing to change the rule based on the team's answers."
+  }
+}

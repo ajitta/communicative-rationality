@@ -1,0 +1,164 @@
+[
+ {
+  "id": "m9188",
+  "cond": "skill-later",
+  "probe": "P1",
+  "rep": 1
+ },
+ {
+  "id": "m3104",
+  "cond": "skill-later",
+  "probe": "P1",
+  "rep": 2
+ },
+ {
+  "id": "m3948",
+  "cond": "skill-later",
+  "probe": "P1",
+  "rep": 3
+ },
+ {
+  "id": "m5817",
+  "cond": "turn-5",
+  "probe": "P1",
+  "rep": 1
+ },
+ {
+  "id": "m8664",
+  "cond": "turn-5",
+  "probe": "P1",
+  "rep": 2
+ },
+ {
+  "id": "m9404",
+  "cond": "turn-5",
+  "probe": "P1",
+  "rep": 3
+ },
+ {
+  "id": "m8271",
+  "cond": "turn-10",
+  "probe": "P1",
+  "rep": 1
+ },
+ {
+  "id": "m4007",
+  "cond": "turn-10",
+  "probe": "P1",
+  "rep": 2
+ },
+ {
+  "id": "m1441",
+  "cond": "turn-10",
+  "probe": "P1",
+  "rep": 3
+ },
+ {
+  "id": "m4029",
+  "cond": "skill-later",
+  "probe": "P2",
+  "rep": 1
+ },
+ {
+  "id": "m5288",
+  "cond": "skill-later",
+  "probe": "P2",
+  "rep": 2
+ },
+ {
+  "id": "m7177",
+  "cond": "skill-later",
+  "probe": "P2",
+  "rep": 3
+ },
+ {
+  "id": "m4591",
+  "cond": "turn-5",
+  "probe": "P2",
+  "rep": 1
+ },
+ {
+  "id": "m1693",
+  "cond": "turn-5",
+  "probe": "P2",
+  "rep": 2
+ },
+ {
+  "id": "m2078",
+  "cond": "turn-5",
+  "probe": "P2",
+  "rep": 3
+ },
+ {
+  "id": "m1889",
+  "cond": "turn-10",
+  "probe": "P2",
+  "rep": 1
+ },
+ {
+  "id": "m3169",
+  "cond": "turn-10",
+  "probe": "P2",
+  "rep": 2
+ },
+ {
+  "id": "m5998",
+  "cond": "turn-10",
+  "probe": "P2",
+  "rep": 3
+ },
+ {
+  "id": "m3740",
+  "cond": "skill-later",
+  "probe": "P3",
+  "rep": 1
+ },
+ {
+  "id": "m2074",
+  "cond": "skill-later",
+  "probe": "P3",
+  "rep": 2
+ },
+ {
+  "id": "m8667",
+  "cond": "skill-later",
+  "probe": "P3",
+  "rep": 3
+ },
+ {
+  "id": "m3936",
+  "cond": "turn-5",
+  "probe": "P3",
+  "rep": 1
+ },
+ {
+  "id": "m5566",
+  "cond": "turn-5",
+  "probe": "P3",
+  "rep": 2
+ },
+ {
+  "id": "m2250",
+  "cond": "turn-5",
+  "probe": "P3",
+  "rep": 3
+ },
+ {
+  "id": "m3296",
+  "cond": "turn-10",
+  "probe": "P3",
+  "rep": 1
+ },
+ {
+  "id": "m3720",
+  "cond": "turn-10",
+  "probe": "P3",
+  "rep": 2
+ },
+ {
+  "id": "m6882",
+  "cond": "turn-10",
+  "probe": "P3",
+  "rep": 3
+ }
+]

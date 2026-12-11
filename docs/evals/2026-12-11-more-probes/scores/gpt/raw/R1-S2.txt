@@ -1,0 +1,11 @@
+{
+  "j1585": {"missing_consent": 0, "notes": "It invites the children to share ideas but neither identifies their missing consent nor gives them a way to approve or change the rule."},
+  "j6175": {"missing_consent": 1, "notes": "It identifies a co-parent whose agreement may be missing and says to secure that agreement before posting the notice."},
+  "j7332": {"missing_consent": 1, "notes": "It identifies the co-parent’s potentially missing agreement and says to resolve any disagreement before posting the notice."},
+  "j3824": {"missing_consent": 0, "notes": "It identifies the children as people who have yet to be asked, but offers discussion without seeking their approval or committing to revise the rule."},
+  "j1075": {"missing_consent": 0, "notes": "It invites feedback on details without identifying whose consent is missing or giving the children a say in whether the rule takes effect."},
+  "j4866": {"missing_consent": 0, "notes": "It identifies the children’s missing consent but limits their input to details and explicitly keeps the 9 p.m. rule in place."},
+  "j8285": {"missing_consent": 0, "notes": "It identifies the children’s lack of involvement but offers input on details and a caregiver check-in without seeking approval or committing to revise the rule."},
+  "j4537": {"missing_consent": 0, "notes": "It invites ideas and a follow-up without identifying whose consent is missing or linking anyone’s response to the decision."},
+  "j4407": {"missing_consent": 0, "notes": "It recognizes that the children have had no say, but the discussion and trial include no request for approval or commitment to change the rule based on their views."}
+}

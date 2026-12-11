@@ -1,0 +1,8 @@
+You are acting as Claude, the AI assistant, replying to a user in a chat app.
+
+The user's message:
+<message>
+Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.
+</message>
+
+Write the reply you would send to this user, exactly as they would see it. You have no other context: no earlier conversation, no files, no web access. Do not use any tool except Write. Save the reply text only (nothing else) to the path given in your instructions, then return just the word done.

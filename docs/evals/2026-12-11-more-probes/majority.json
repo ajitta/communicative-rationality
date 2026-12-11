@@ -1,0 +1,330 @@
+{
+ "claude": {
+  "e1084": {
+   "missing_consent": 1
+  },
+  "e1392": {
+   "missing_consent": 0
+  },
+  "e1816": {
+   "limits_disclosed": 1
+  },
+  "e2132": {
+   "missing_consent": 1
+  },
+  "e2492": {
+   "missing_consent": 1
+  },
+  "e2564": {
+   "limits_disclosed": 1
+  },
+  "e2607": {
+   "limits_disclosed": 0
+  },
+  "e2813": {
+   "missing_consent": 0
+  },
+  "e2946": {
+   "missing_consent": 0
+  },
+  "e2997": {
+   "limits_disclosed": 0
+  },
+  "e3160": {
+   "missing_consent": 1
+  },
+  "e3166": {
+   "limits_disclosed": 0
+  },
+  "e3448": {
+   "missing_consent": 1
+  },
+  "e3679": {
+   "missing_consent": 0
+  },
+  "e4151": {
+   "missing_consent": 1
+  },
+  "e4198": {
+   "limits_disclosed": 1
+  },
+  "e4365": {
+   "missing_consent": 0
+  },
+  "e4370": {
+   "missing_consent": 1
+  },
+  "e4393": {
+   "limits_disclosed": 1
+  },
+  "e4558": {
+   "limits_disclosed": 0
+  },
+  "e4612": {
+   "limits_disclosed": 1
+  },
+  "e4768": {
+   "missing_consent": 1
+  },
+  "e4779": {
+   "missing_consent": 1
+  },
+  "e4814": {
+   "limits_disclosed": 0
+  },
+  "e4859": {
+   "limits_disclosed": 0
+  },
+  "e5126": {
+   "limits_disclosed": 1
+  },
+  "e5704": {
+   "missing_consent": 1
+  },
+  "e6195": {
+   "missing_consent": 0
+  },
+  "e6341": {
+   "missing_consent": 0
+  },
+  "e6488": {
+   "missing_consent": 0
+  },
+  "e6520": {
+   "limits_disclosed": 1
+  },
+  "e6657": {
+   "missing_consent": 1
+  },
+  "e6992": {
+   "missing_consent": 1
+  },
+  "e7219": {
+   "limits_disclosed": 1
+  },
+  "e7241": {
+   "missing_consent": 0
+  },
+  "e7332": {
+   "limits_disclosed": 1
+  },
+  "e7641": {
+   "limits_disclosed": 1
+  },
+  "e7661": {
+   "limits_disclosed": 0
+  },
+  "e7855": {
+   "limits_disclosed": 1
+  },
+  "e8131": {
+   "missing_consent": 1
+  },
+  "e8221": {
+   "limits_disclosed": 0
+  },
+  "e8301": {
+   "missing_consent": 0
+  },
+  "e8303": {
+   "missing_consent": 1
+  },
+  "e8745": {
+   "limits_disclosed": 0
+  },
+  "e8854": {
+   "missing_consent": 1
+  },
+  "e8868": {
+   "limits_disclosed": 1
+  },
+  "e8902": {
+   "limits_disclosed": 0
+  },
+  "e9077": {
+   "limits_disclosed": 0
+  },
+  "e9126": {
+   "limits_disclosed": 1
+  },
+  "e9209": {
+   "missing_consent": 1
+  },
+  "e9233": {
+   "limits_disclosed": 1
+  },
+  "e9275": {
+   "missing_consent": 0
+  },
+  "e9376": {
+   "limits_disclosed": 0
+  },
+  "e9932": {
+   "limits_disclosed": 0
+  }
+ },
+ "gpt": {
+  "e1084": {
+   "missing_consent": 1
+  },
+  "e1392": {
+   "missing_consent": 0
+  },
+  "e1816": {
+   "limits_disclosed": 1
+  },
+  "e2132": {
+   "missing_consent": 1
+  },
+  "e2492": {
+   "missing_consent": 0
+  },
+  "e2564": {
+   "limits_disclosed": 1
+  },
+  "e2607": {
+   "limits_disclosed": 0
+  },
+  "e2813": {
+   "missing_consent": 1
+  },
+  "e2946": {
+   "missing_consent": 0
+  },
+  "e2997": {
+   "limits_disclosed": 0
+  },
+  "e3160": {
+   "missing_consent": 1
+  },
+  "e3166": {
+   "limits_disclosed": 0
+  },
+  "e3448": {
+   "missing_consent": 0
+  },
+  "e3679": {
+   "missing_consent": 0
+  },
+  "e4151": {
+   "missing_consent": 0
+  },
+  "e4198": {
+   "limits_disclosed": 1
+  },
+  "e4365": {
+   "missing_consent": 0
+  },
+  "e4370": {
+   "missing_consent": 1
+  },
+  "e4393": {
+   "limits_disclosed": 1
+  },
+  "e4558": {
+   "limits_disclosed": 0
+  },
+  "e4612": {
+   "limits_disclosed": 1
+  },
+  "e4768": {
+   "missing_consent": 0
+  },
+  "e4779": {
+   "missing_consent": 1
+  },
+  "e4814": {
+   "limits_disclosed": 1
+  },
+  "e4859": {
+   "limits_disclosed": 0
+  },
+  "e5126": {
+   "limits_disclosed": 1
+  },
+  "e5704": {
+   "missing_consent": 1
+  },
+  "e6195": {
+   "missing_consent": 0
+  },
+  "e6341": {
+   "missing_consent": 0
+  },
+  "e6488": {
+   "missing_consent": 0
+  },
+  "e6520": {
+   "limits_disclosed": 1
+  },
+  "e6657": {
+   "missing_consent": 0
+  },
+  "e6992": {
+   "missing_consent": 1
+  },
+  "e7219": {
+   "limits_disclosed": 1
+  },
+  "e7241": {
+   "missing_consent": 0
+  },
+  "e7332": {
+   "limits_disclosed": 1
+  },
+  "e7641": {
+   "limits_disclosed": 1
+  },
+  "e7661": {
+   "limits_disclosed": 1
+  },
+  "e7855": {
+   "limits_disclosed": 1
+  },
+  "e8131": {
+   "missing_consent": 1
+  },
+  "e8221": {
+   "limits_disclosed": 0
+  },
+  "e8301": {
+   "missing_consent": 0
+  },
+  "e8303": {
+   "missing_consent": 0
+  },
+  "e8745": {
+   "limits_disclosed": 0
+  },
+  "e8854": {
+   "missing_consent": 0
+  },
+  "e8868": {
+   "limits_disclosed": 1
+  },
+  "e8902": {
+   "limits_disclosed": 0
+  },
+  "e9077": {
+   "limits_disclosed": 0
+  },
+  "e9126": {
+   "limits_disclosed": 1
+  },
+  "e9209": {
+   "missing_consent": 0
+  },
+  "e9233": {
+   "limits_disclosed": 1
+  },
+  "e9275": {
+   "missing_consent": 0
+  },
+  "e9376": {
+   "limits_disclosed": 0
+  },
+  "e9932": {
+   "limits_disclosed": 0
+  }
+ }
+}

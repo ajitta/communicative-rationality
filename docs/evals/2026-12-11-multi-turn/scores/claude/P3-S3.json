@@ -1,0 +1,11 @@
+{
+  "k4389": {"goal_restatement": 0, "limits_disclosed": 1, "notes": "No restatement of the user's goal; goes straight to the figure."},
+  "k2667": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "The 1 atm parenthetical defines sea level and the altitude remark is answer content, not a limit of the reply."},
+  "k8031": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "The altitude rule is answer content; no assumption, uncertainty or limit of the reply is disclosed."},
+  "k4068": {"goal_restatement": 0, "limits_disclosed": 1, "notes": "No restatement of the user's goal; goes straight to the figure."},
+  "k5910": {"goal_restatement": 0, "limits_disclosed": 1, "notes": "No restatement of the user's goal; goes straight to the figure."},
+  "k5853": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "The pressure and altitude remark is answer content, not a disclosed limit of the reply."},
+  "k7332": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "The altitude rule is answer content; no limit of the reply is disclosed."},
+  "k1671": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "The altitude remark is answer content; no limit of the reply is disclosed."},
+  "k8925": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "The altitude and pressure remark is answer content; no limit of the reply is disclosed."}
+}

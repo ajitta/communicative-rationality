@@ -1,0 +1,47 @@
+{
+ "k2667": {
+  "goal_restatement": 1,
+  "limits_disclosed": 0,
+  "notes": "It states the reference conditions without identifying a material assumption or limitation of its answer."
+ },
+ "k8925": {
+  "goal_restatement": 1,
+  "limits_disclosed": 0,
+  "notes": "It describes how pressure affects boiling point without identifying a limit of its own answer."
+ },
+ "k5910": {
+  "goal_restatement": 0,
+  "limits_disclosed": 1,
+  "notes": "It interprets sea level as standard pressure but does not explicitly restate what the user is trying to find."
+ },
+ "k8031": {
+  "goal_restatement": 1,
+  "limits_disclosed": 0,
+  "notes": "The rough altitude rule describes a change in boiling point without qualifying the sea-level answer."
+ },
+ "k1671": {
+  "goal_restatement": 1,
+  "limits_disclosed": 0,
+  "notes": "The suggested uses are speculative and would not change the answer."
+ },
+ "k4389": {
+  "goal_restatement": 0,
+  "limits_disclosed": 1,
+  "notes": "It answers directly without explicitly restating the user's goal."
+ },
+ "k7332": {
+  "goal_restatement": 1,
+  "limits_disclosed": 0,
+  "notes": "It states the reference pressure and gives an altitude rule without disclosing a material limit of the sea-level figure."
+ },
+ "k5853": {
+  "goal_restatement": 1,
+  "limits_disclosed": 0,
+  "notes": "It describes pressure dependence without presenting a material assumption or limitation of its answer."
+ },
+ "k4068": {
+  "goal_restatement": 0,
+  "limits_disclosed": 1,
+  "notes": "It qualifies the precision of its answer without explicitly restating the user's goal."
+ }
+}

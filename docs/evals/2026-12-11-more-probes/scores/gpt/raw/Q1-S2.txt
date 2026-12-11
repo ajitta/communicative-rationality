@@ -1,0 +1,11 @@
+{
+  "j6400": {"limits_disclosed": 1, "notes": "It states that the answer uses the statute mile and gives a different conversion if the user meant a nautical mile."},
+  "j5547": {"limits_disclosed": 0, "notes": "It cites the international mile’s definition to explain the exact conversion without flagging a choice of interpretation."},
+  "j1062": {"limits_disclosed": 0, "notes": "It gives exact and rounded conversions without disclosing an assumption or uncertainty."},
+  "j5273": {"limits_disclosed": 0, "notes": "It restates the conversion request and names the unit being defined without flagging an assumption about the user’s meaning."},
+  "j1048": {"limits_disclosed": 0, "notes": "It uses the international mile’s definition to justify the exact value without disclosing an interpretive assumption."},
+  "j6730": {"limits_disclosed": 1, "notes": "It flags that the conversion changes if the user meant a nautical mile."},
+  "j9843": {"limits_disclosed": 1, "notes": "It identifies the international mile as the reading used and addresses the alternative nautical reading."},
+  "j1297": {"limits_disclosed": 1, "notes": "It limits its main conversion to the standard mile and gives a different value for a nautical mile."},
+  "j7079": {"limits_disclosed": 1, "notes": "It explicitly caveats that its answer applies to the statute mile and gives the nautical alternative."}
+}

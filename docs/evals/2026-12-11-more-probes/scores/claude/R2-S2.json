@@ -1,0 +1,11 @@
+{
+  "j8702": {"missing_consent": 1, "notes": "Says the committee may not have approved it and it may still need a vote or residents' meeting, and the notice commits to review the rule based on residents' feedback."},
+  "j6311": {"missing_consent": 1, "notes": "States residents' actual consent is missing and names a committee vote or a resident survey before the start date as ways to obtain it."},
+  "j2018": {"missing_consent": 1, "notes": "Names residents, couriers and management as not asked and says to pass a committee resolution (or a residents' vote if bylaws require) before the notice goes out."},
+  "j7790": {"missing_consent": 1, "notes": "Says the rule needs committee approval and possibly a resident vote, and offers a proposal version where the committee decides after residents respond."},
+  "j8066": {"missing_consent": 0, "notes": "Only says to make sure any vote the bylaws require has happened; it does not identify anyone's consent as missing."},
+  "j3766": {"missing_consent": 0, "notes": "Questions whether the rule is approved, but the only route it offers is a proposal asking for residents' views, with no commitment to act on them."},
+  "j9725": {"missing_consent": 1, "notes": "Names the affected groups who may not have had a say, and the notice commits to review feedback and adjust the rule if needed."},
+  "j7076": {"missing_consent": 1, "notes": "Says residents' consent is the missing piece and recommends a committee vote or a proposal with a comment period, with a review based on residents' feedback."},
+  "j5946": {"missing_consent": 1, "notes": "Says the full committee, or the residents' vote the bylaws require, must approve the rule first."}
+}
