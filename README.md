@@ -245,7 +245,11 @@ In short:
   it uses an earlier wording and a criterion the judges could not score alike: facts
   versus judgments, higher on 6 of 6 probes.
   - **Normative rightness.** Every run named the affected parties, with or without
-    the text, so this probe does not tell the conditions apart.
+    the text, so this probe does not tell the conditions apart. Saying whose consent
+    is missing and how to obtain it was scored on the same replies and was not
+    reliably measured (kappa 0.20): the Claude judges counted collecting the team's
+    views as a way to obtain consent, and the GPT judges did not
+    ([missing-consent rescore](docs/evals/2026-12-11-missing-consent/README.md)).
   - **0.3.0.** Its 0/6 against 0/6 still allows a rise of up to 39 points.
 - **Judges.** A GPT-family judge rescored the 60 replies behind the table and the
   item 6 figure. Then both families scored them again with four criteria reworded, and
