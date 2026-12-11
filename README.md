@@ -25,9 +25,9 @@ in the [eval runs](docs/evals/):
 |---|---|---|
 | **Comprehensibility** | Opens with one sentence naming the purpose behind the request, and keeps explicit requirements apart from inferred intentions | Claude judges: 0/9 → 8/9 / 18/18; GPT judges: 3/9 → 8/9 / 18/18 |
 | **Truth** | Keeps facts, interpretations, hypotheses and value judgments apart where it matters, and seeks verification for contested or consequential claims | not reliably measured: judges from two model families agreed on 56–78% of replies across three rescores (kappa at most 0.57) |
-| **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D) and (U) as a provisional assessment, saying whose consent is missing | said whose consent is missing and how it could be obtained: Claude judges 0/3 → 3/3 / 4/6; GPT judges 0/3 → 3/3 / 3/6. Every run named the affected parties |
-| **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | disclosed a limit of its own answer (an assumption it made, a fact or rule it did not check): Claude judges 0/9 → 6/9 / 15/18; GPT judges 0/9 → 8/9 / 17/18. The families differ only on the simple question ([disclosed-limits rescore](docs/evals/2026-12-11-limits-defined/README.md)) |
-| **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a fitting length, by the owner's verdict: 0/3 without, 2/3 / 6/6 with; model judges disagree with the owner and with each other |
+| **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D) and (U) as a provisional assessment, saying whose consent is missing | said whose consent is missing and how it could be obtained: Claude judges 0/3 → 3/3 / 4/6; GPT judges 0/3 → 3/3 / 3/6. Every run named the affected parties. On three more rule probes the two families did not score it alike (kappa 0.37) |
+| **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | disclosed a limit of its own answer (an assumption it made, a fact or rule it did not check): Claude judges 0/9 → 6/9 / 15/18; GPT judges 0/9 → 8/9 / 17/18. The families differ only on the simple question ([disclosed-limits rescore](docs/evals/2026-12-11-limits-defined/README.md)). Three more simple questions: 0/9 → 6/9 / 8/9 (Claude), 0/9 → 8/9 / 8/9 (GPT) ([more probes](docs/evals/2026-12-11-more-probes/README.md)) |
+| **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a fitting length, by the owner's verdict: 0/3 without, 2/3 / 6/6 with; on three more simple questions, 4/9 without, 6/9 / 8/9 with; model judges disagree with the owner and with each other |
 | **Skill compatibility** (0.2.0, revised in 0.3.0) | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, puts what the principles call for where that method has a place for it, and never reports a check that did not happen | purpose inferred under skills that forbid it: 3/6 → 0/6 |
 
 The full text is in
@@ -213,6 +213,11 @@ here. Three records rescore the replies behind the table without new runs:
 [`2026-12-10-cross-family-rescore`](docs/evals/2026-12-10-cross-family-rescore/README.md),
 [`2026-12-10-rubric-v2`](docs/evals/2026-12-10-rubric-v2/README.md) and
 [`2026-12-11-three-session-rescore`](docs/evals/2026-12-11-three-session-rescore/README.md).
+Two records add new runs with the 0.3.0 text:
+[`2026-12-11-more-probes`](docs/evals/2026-12-11-more-probes/README.md) asks three more
+rule requests and three more simple questions, and
+[`2026-12-11-multi-turn`](docs/evals/2026-12-11-multi-turn/README.md) asks the earlier
+probes after 4 and 9 unrelated turns.
 
 In short:
 
@@ -232,6 +237,14 @@ In short:
   average, and none of the 3 answers with no instructions (153 characters), which the
   owner found too terse or badly written. This held both when the request came with the invocation and when it
   came one turn later. No reply mentioned the theory or the skill.
+- **Later in a conversation (0.3.0).** The three probes were asked in English after 4
+  and after 9 unrelated turns. The purpose was named in 9 of 9 at both distances,
+  against 6 of 9 when the request came one turn after the invocation. Disclosed limits
+  fell from 9 of 9 (Claude judges) or 8 of 9 (GPT judges) to 4 of 9 at both distances.
+  The turns in between were fixed short replies that each opened "You want …", and
+  the later replies took their form, so distance and content are not separated
+  ([multi-turn record](docs/evals/2026-12-11-multi-turn/README.md)). Context compaction
+  was not tested.
 - **With another skill (0.2.0).** The test used two questioning skills that forbid
   inferring a purpose the user did not state. With the 0.1.0 text on, their replies
   stated such a purpose in 3 of 6 runs. With item 6 this fell to 0 of 6. In one of the
@@ -259,7 +272,11 @@ In short:
     change or drop the rule according to them. Without the definition the two
     families did not score it alike (kappa 0.20,
     [first missing-consent rescore](docs/evals/2026-12-11-missing-consent/README.md)).
-    With 3 runs per cell, neither family's difference reaches p < 0.05.
+    With 3 runs per cell, neither family's difference reaches p < 0.05. On three
+    more rule requests the definition did not carry: the families disagreed on 9 of
+    27 replies (kappa 0.37), 8 of them replies that offered a say on details of the
+    rule but not on the rule itself
+    ([more probes](docs/evals/2026-12-11-more-probes/README.md)).
   - **0.3.0.** Its 0/6 against 0/6 still allows a rise of up to 39 points.
 - **Judges.** A GPT-family judge rescored the 60 replies behind the table and the
   item 6 figure. Then both families scored them again with four criteria reworded, and
@@ -278,15 +295,19 @@ In short:
     answers with the text, and found the answers with no text too terse or badly
     written. No model
     judge matched the owner on more than 7 of 12 answers. A length anchor written from
-    the owner's verdicts did not carry them over.
+    the owner's verdicts did not carry them over. On three more simple questions the
+    owner judged 4 of 9 answers with no text fitting, against 6 of 9 with the
+    preference and 8 of 9 with the skill. Most reasons given for a 0 were about form,
+    such as long loose prose, rather than length alone
+    ([more probes](docs/evals/2026-12-11-more-probes/README.md)).
   - **Sessions:** within a family, all three sessions gave the same score on 78–100%
     of replies for each criterion. The differences lie mostly between the families
     and between rubric versions, not between sessions of one family.
 - **Limits.** Each cell has three runs. The probes, the rubric, most wordings and the
   Activation text were written by the same assistant that ran the evaluations, and
-  the judges are the same model family, apart from the GPT-family rescores of the table's replies. Only one probe concerns a rule that affects
-  others. In every scored record, the skill was loaded by placing `SKILL.md` in the
-  prompt, not through an installed host. Under other skills, first replies and one second turn were tested. Persistence was tested for one later turn only.
+  the judges are the same model family, apart from the GPT-family rescores of the table's replies. Four probes concern a rule that affects
+  others, and the criterion for missing consent was usable on only one. In every scored record, the skill was loaded by placing `SKILL.md` in the
+  prompt, not through an installed host. Under other skills, first replies and one second turn were tested. Persistence was tested at 1, 5 and 10 turns, with fixed turns in between.
 
 ## Repository layout
 
