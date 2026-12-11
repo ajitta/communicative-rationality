@@ -6,9 +6,16 @@ A Lean 4 model of the Activation and Principles sections of
 whether a sentence names the purpose behind a request, or whether a claim is
 consequential, is a judgment the model takes as given.
 
-Status: **not yet built.** The code was written without a Lean toolchain, so no
-theorem below has been checked by Lean. Treat each as a claim until `lake build`
-passes.
+Status: **built and checked** with Lean 4.20.0 (`leanprover/lean4:v4.20.0`) on
+2026-12-11. `lake build` checks every theorem and every `example` with no `sorry`
+and no warnings; `lake exe tests` passes 12 of 12. The theorems use only Lean's
+standard axioms (`propext`, `Quot.sound`; `#print axioms`). The first build failed
+only on the layout of two structure literals in `Findings.lean`; no proof had to
+change.
+
+Every result below is proved about this model, not about the skill text directly.
+Each holds only as far as the model's definitions match the text, and the limits
+are stated with each one.
 
 ```sh
 cd lean
@@ -29,34 +36,54 @@ lake exe tests    # runs the same cases as compiled code, plus string checks
 
 ## What the model shows
 
+Results that point to a tension in the text:
+
 1. **Activation and item 1 conflict on a strict reading.** Item 1 opens every reply
    with a sentence naming the purpose ("every response"). Activation answers an
    invocation without a request with one sentence saying the Principles are in
    effect. No reply does both (`activation_ack_breaks_strict_item1`). Read item 1 as
-   applying only when there is a request, and both hold. The text does not say which
-   reading is meant; item 5 ("not as a rigid checklist") points to the second.
+   applying only when there is a request, and both hold (the `lenient` case in
+   `Findings.lean`). The text does not say which reading is meant; item 5 ("not as a
+   rigid checklist") points to the second, and with no request there is no "purpose
+   behind the request" to name. Limit: the model takes sentence kinds as exclusive,
+   so one sentence cannot be both the purpose sentence and the activation notice.
 2. **Items 1 and 5 conflict if "short" means one sentence.** A simple factual answer
    that opens with the purpose sentence has at least two sentences
-   (`item1_item5_clash_at_one`). At two sentences both hold.
+   (`item1_item5_clash_at_one`). At two sentences both hold. Limit: the text does
+   not define "short", and this also rests on exclusive sentence kinds; a reader
+   who allows one sentence to name the purpose and give the answer has no conflict.
 3. **Item 3 is wider than item 2.** Item 3 says "when a validity claim is
    challenged" and lists comprehensibility; item 2 names three validity claims and
    item 1 calls comprehensibility a precondition (`item3_lists_more_than_item2`).
-   Habermas does count four claims with comprehensibility among them, so this is a
-   wording gap, not an error of theory. Item 3's four ways of answering a challenge
-   are all different (`redeem_injective`).
+   This is a wording mismatch, not two rules that cannot both be kept, and the
+   theorem only restates the definitions in `Basic.lean`. In his 1976 essay on
+   universal pragmatics Habermas counts comprehensibility as one of four claims;
+   later work treats it as a precondition, which is how item 1 uses it. Item 3's
+   four ways of answering a challenge are all different (`redeem_injective`).
 4. **Item 6 can keep the rightness assessment out entirely.** If a skill lists the
    parts of its reply and none is a question or a condition, the assessment cannot
-   enter (`rightness_needs_question_or_condition`).
-5. **The rule that never yields cannot break a skill's format** when the format is a
+   enter (`rightness_needs_question_or_condition`). This follows from item 6's own
+   wording and may be intended.
+5. **A skill can stay "in use" for the rest of the conversation.** Item 6 keeps a
+   skill in use after its work is delivered for each message its text says how to
+   handle; a skill that addresses every message never stops governing
+   (`in_use_forever_if_it_handles_everything`). Limit: the model reads the end of
+   the work as inclusive of the message that delivers it.
+
+Results that show rules fit together:
+
+6. **The rule that never yields cannot break a skill's format** when the format is a
    list of parts and a cap: dropping false reports keeps the reply conforming
    (`never_yield_keeps_format`). A skill that requires a part saying a check passed
    is outside this model.
-6. **A skill can stay "in use" for the rest of the conversation.** Item 6 keeps a
-   skill in use after its work is delivered for each message its text says how to
-   handle; a skill that addresses every message never stops governing
-   (`in_use_forever_if_it_handles_everything`).
 7. **Activation holds from invocation until stop** (`invocation_governs_until_stop`),
    and nothing is governed before an invocation (`nothing_before_invocation`).
+   Limit: the model takes the reply to the stop message as not governed.
+
+The concrete cases in `Findings.lean` and `Tests.lean` run the checker on
+invented turns (an activation, a simple factual question, a team rule that affects
+others). They show the checker flags what each rule forbids; they are not
+measurements of the skill and say nothing about how a model follows it.
 
 ## What the text leaves open
 

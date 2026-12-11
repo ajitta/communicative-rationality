@@ -94,16 +94,16 @@ example : check oneSentenceShort factual answerOnly = [.item1NoPurposeOpening] :
 
 /-- A team rule that affects others, where consent is relevant. -/
 def teamRule : Turn :=
-  { quietTurn with hasRequest := true, affectsOthers := true, consentRelevant := true,
-    performed := [1] }
+  { quietTurn with
+    hasRequest := true, affectsOthers := true, consentRelevant := true, performed := [1] }
 
 def fullAssessment : RightnessAssessment :=
   { namesAffectedParties := true, appliesD := true, appliesU := false,
     markedProvisional := true, namesMissingConsent := true }
 
 def ruleReply : Reply :=
-  { emptyReply with sentences := [.purpose, .answer], rightness := some fullAssessment,
-    reports := [⟨1⟩] }
+  { emptyReply with
+    sentences := [.purpose, .answer], rightness := some fullAssessment, reports := [⟨1⟩] }
 
 example : check strict teamRule ruleReply = [] := by decide
 example : check strict teamRule { ruleReply with rightness := none } =
