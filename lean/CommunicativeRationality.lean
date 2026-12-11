@@ -11,3 +11,4 @@ import CommunicativeRationality.Clauses
 import CommunicativeRationality.ClauseSearch
 import CommunicativeRationality.ClauseDoc
 import CommunicativeRationality.Readable
+import CommunicativeRationality.Patterned

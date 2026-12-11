@@ -31,7 +31,7 @@ cd lean
 lake build        # checks every theorem and every `example`
 lake exe tests    # runs the same cases as compiled code, plus string checks
 lake exe gen      # writes generated/SKILL.md, REPORT.md, SKILL.candidate.md, CANDIDATE.md, CLAUSES.md,
-                  # SKILL.readable.md and READABLE.md
+                  # SKILL.readable.md, READABLE.md, SKILL.patterned.md, PATTERNED.md and CHECK.md
 ```
 
 ## Files
@@ -51,6 +51,7 @@ lake exe gen      # writes generated/SKILL.md, REPORT.md, SKILL.candidate.md, CA
 | `ClauseSearch.lean` | A witness for every clause the checker runs, and the overlaps found at clause level |
 | `ClauseDoc.lean` | The shipped text cut at clause boundaries, with reasons as support links, and the before-and-after count |
 | `Readable.lean` | The clause model rendered in short sentences, with the proof that it states every clause exactly once and a words-per-sentence measure |
+| `Patterned.lean` | The clause model rendered from fields through fixed sentence patterns, with proofs that each clause is placed once, owns the modality words of its role and is said under exactly the conditions that guard it in the checker |
 | `Gen.lean` | `lake exe gen`: writes the files in `generated/` |
 | `Tests.lean` | Runtime tests |
 
@@ -523,6 +524,81 @@ Limits:
   disagreement", "Proportion"). These are new words with no clause behind them.
 - The checks are about which clause each unit claims to state. Whether its
   sentence says what the clause's definition says is not checked, as before.
+
+## Rendering the clauses from fields and fixed patterns
+
+The readable text above proves only bookkeeping: that each clause has a unit.
+Whether a hand-written sentence keeps its clause's condition, polarity and scope
+is left to the reader, and saying a shared condition once as a lead-in blurred
+scope in places ("Otherwise it does not enter the reply").
+
+`Patterned.lean` renders the same 88 clauses a third way, written to
+`generated/SKILL.patterned.md`. A clause is not a sentence but fields: an
+imperative (verb and object), a clause (subject, verb, rest, and whether it is
+negated), a question, or a phrase that another clause takes in a slot. Fixed
+patterns turn fields into sentences:
+
+- the words that carry modality are not in any hand-written text. The patterns
+  place "do not" for a prohibition stated as an imperative, "not" or "cannot" for
+  a negated form, "only" for a restriction, "except when", "until", "after",
+  "instead of" and "never" for exceptions;
+- conditions are not in the sentences either. A group lists the trigger clauses
+  that guard it, and the pattern says them once, as "If A and B:" before a list or
+  "If A, ..." before one clause; a group may hold one nested group;
+- no word refers outside its sentence: "it", "they", "this", "otherwise", "so",
+  "then" and the like are replaced by the noun again.
+
+What the kernel checks (`decide +kernel`, axioms `propext` only):
+
+- each clause is placed exactly once, in a sentence, a lead, a heading or a slot
+  (`patterned_states_each_clause_once`);
+- the keywords each clause owns match the role `Clauses.lean` gives it: a
+  prohibition owns one negation or one restricting "only", a duty none, a trigger
+  one condition word unless it is said as an attribute ("a material ambiguity"),
+  an exception one exception word, and nothing else owns these words
+  (`patterned_modality_matches_role`, `patterned_no_unowned_modality`);
+- for each of the 41 duties and prohibitions the checker runs and each of its 19
+  triggers, the text says the clause under the trigger exactly when switching the
+  trigger off at the clause's witness changes the checker's verdict on it
+  (`grouping_matches_checker`), and likewise for the two exceptions it runs
+  (`exceptions_match_checker`). So a list says its clauses under exactly the
+  conditions that guard them, and no condition reaches a clause it does not guard;
+- a condition said inside another clause's words ("that affects others") is said
+  inside its own group (`patterned_slotted_conditions_at_home`).
+
+`lake exe tests` adds the string checks: no hand-written leaf of a clause contains
+a modality word, no sentence contains a word that refers outside it, the clauses
+given a restricting "only" are those whose shipped words have one, and no
+sentence is over 25 words.
+
+Words per sentence, counted as for the readable text:
+
+| Text | Sentences | Words | Average | Longest | Over 20 words |
+|---|---:|---:|---:|---:|---:|
+| `generated/SKILL.readable.md` | 89 | 847 | 9.5 | 20 | 0 |
+| `generated/SKILL.patterned.md` | 77 | 901 | 11.7 | 25 | 4 |
+
+Of the 1007 words rendered (headings included), 16% come from the patterns, 9%
+from lists the model computes, 58% from hand-written leaves of clauses, 5% from
+reasons, 9% from the sentences the model leaves unmodelled and 2% from words no
+clause owns. `generated/PATTERNED.md` has these figures, written by `lake exe gen`.
+
+`generated/CHECK.md` is the table for a person: 26 rows. It lists each clause
+whose content words differ from its shipped words (16), the placements the
+checker does not test (3 rows covering 6 clauses), the unmodelled sentences that
+were reworded (2) and the lines with words no clause owns (5: three headings and
+two sentences around computed lists). Every other clause uses its shipped
+content words, rearranged only by the patterns.
+
+Limits:
+
+- That a leaf means its clause is still not checked. The table narrows where to
+  look; its word comparison is crude (function words dropped, a rough stem), so
+  it can miss a change of meaning that keeps the same words.
+- The text is longer than the readable one, because nouns replace pronouns.
+- The patterned text has not been run either. It rewords measured text, so
+  nothing here says a model follows it as well. It is a generated file, not a
+  proposal for `SKILL.md`; using it there would need an eval.
 
 ## What the text leaves open
 

@@ -136,8 +136,36 @@ def main : IO UInt32 := do
       ("the readable text's sentences are shorter on average than generated/SKILL.md's",
         let a := sentenceWords generatedSkill
         (readableWords.foldl (· + ·) 0) * a.length < (a.foldl (· + ·) 0) * readableWords.length) ]
+  let committedPatterned ← IO.FS.readFile "generated/SKILL.patterned.md"
+  let committedPatternedReport ← IO.FS.readFile "generated/PATTERNED.md"
+  let committedCheck ← IO.FS.readFile "generated/CHECK.md"
+  let patternedWords := sentenceWords patternedSkill
+  let patternedCases :=
+    [ ("generated/SKILL.patterned.md is up to date (run lake exe gen)",
+        committedPatterned == patternedSkill),
+      ("generated/PATTERNED.md is up to date (run lake exe gen)",
+        committedPatternedReport == patternedReport),
+      ("generated/CHECK.md is up to date (run lake exe gen)", committedCheck == checkTable),
+      ("the patterned text places every clause exactly once",
+        ClauseId.all.all (fun c => placements.count c == 1)),
+      ("every clause owns the modality words its role calls for", ClauseId.all.all modalityOk),
+      ("every checked clause is said under exactly the triggers that guard it",
+        checkerBody.all fun d => checkerTriggers.all fun c => triggerProbe c d == (pathConds d).contains c),
+      ("no leaf of a clause contains a modality word", leavesWithModalWords.isEmpty),
+      ("no sentence of the patterned text has a word that refers outside it",
+        sentencesWithAnaphora.isEmpty),
+      -- `sChecks` shares `sActions`' "only" in the shipped words ("Report only actions
+      -- actually performed and checks that actually occurred"); `descSoundsLike`'s
+      -- "only" means "merely".
+      ("the clauses with a restricting \"only\" are those whose shipped words have one",
+        (ClauseId.all.filter fun c => (clauseTexts c).any fun x => (lowerWords x).contains "only") ==
+          ClauseId.all.filter fun c =>
+            (onlyClauses.contains c && c != .sChecks) || c == .descSoundsLike),
+      (s!"no sentence of the patterned text is over {patternedMaxWords} words",
+        patternedWords.all (· ≤ patternedMaxWords)) ]
   let mut failed := 0
-  let all := cases ++ textCases ++ genCases ++ candidateCases ++ clauseCases ++ readableCases
+  let all := cases ++ textCases ++ genCases ++ candidateCases ++ clauseCases ++ readableCases ++
+    patternedCases
   for (name, ok) in all do
     IO.println s!"{if ok then "ok  " else "FAIL"} {name}"
     unless ok do failed := failed + 1
