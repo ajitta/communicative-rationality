@@ -7,3 +7,6 @@ import CommunicativeRationality.Source
 import CommunicativeRationality.Generate
 import CommunicativeRationality.Redundancy
 import CommunicativeRationality.Candidate
+import CommunicativeRationality.Clauses
+import CommunicativeRationality.ClauseSearch
+import CommunicativeRationality.ClauseDoc

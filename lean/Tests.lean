@@ -88,8 +88,30 @@ def main : IO UInt32 := do
           .item2RightnessNotProvisional, .item2RightnessNoMissingConsent,
           .item2SincerityUnperformedReport, .item2SincerityUndisclosed, .item4BadResolution,
           .item5TooLong].all fun v => check text032 (witness v).1 (witness v).2 == [v]) ]
+  let committedClauses ← IO.FS.readFile "generated/CLAUSES.md"
+  let clauseCases :=
+    [ ("the clause document renders the shipped SKILL.md byte for byte", clauseRender == skill),
+      ("generated/CLAUSES.md is up to date (run lake exe gen)", committedClauses == clauseReport skill),
+      ("Source.lean with cut D renders the shipped SKILL.md", render coarseShipped == skill),
+      ("the before column counts Source.lean's kinds on the shipped text",
+        Kind.all.all fun k => charsWas k == coarseChars k),
+      ("every character of the clause document has a kind",
+        (Kind.all.map charsNow).foldl (· + ·) 0 == clauseRender.length),
+      ("every clause is stated by some piece of the text",
+        ClauseId.all.all fun c => !(clauseTexts c).isEmpty),
+      ("only rule pieces state clauses",
+        clauseDoc.all fun p => p.clauses.isEmpty || p.kind == .rule),
+      ("every reason appears once and supports clauses the text states",
+        ReasonId.all.all fun r =>
+          (clauseDoc.filter (·.reason == some r)).length == 1 &&
+            r.supports.all fun c => !(clauseTexts c).isEmpty),
+      ("the reply that breaks nothing passes the clause checker", fineCheck witnessLimit {} {} == []),
+      ("every checker clause changes a verdict when dropped", checkerClauses.all clauseMatters),
+      ("the clause checker matches the coarse checker on the lifted cases",
+        agreesWithCoarse factual purposeThenAnswer && agreesWithCoarse teamRule ruleReply &&
+          agreesWithCoarse invokeOnly ack && agreesWithCoarse factual answerOnly) ]
   let mut failed := 0
-  let all := cases ++ textCases ++ genCases ++ candidateCases
+  let all := cases ++ textCases ++ genCases ++ candidateCases ++ clauseCases
   for (name, ok) in all do
     IO.println s!"{if ok then "ok  " else "FAIL"} {name}"
     unless ok do failed := failed + 1

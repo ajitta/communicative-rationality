@@ -8,15 +8,18 @@ whether a sentence names the purpose behind a request, or whether a claim is
 consequential, is a judgment the model takes as given.
 
 Status: **built and checked** with Lean 4.20.0 (`leanprover/lean4:v4.20.0`) on
-2026-12-11, including the 0.3.2 additions, the text generator and the redundancy
-proofs with their candidate text. `lake build` checks every theorem and every
-`example` with no `sorry` and no warnings; `lake exe tests` passes 30 of 30 (12
-cases for 0.3.1, 4 for 0.3.2, 3 checks that `SKILL.md` carries the 0.3.2 phrases,
-4 checks of the generated text, and 7 checks of the candidate text and the
-redundancy results). The theorems use only Lean's standard axioms (`propext`,
-`Quot.sound`; `#print axioms`). The first build of the 0.3.1 model failed only on
-the layout of two structure literals in `Findings.lean`; no proof had to change.
-The 0.3.2 additions built on the first try.
+2026-12-11, including the 0.3.2 additions, the text generator, the redundancy
+proofs with their candidate text, and the clause-level model. `lake build` checks
+every theorem and every `example` with no `sorry` and no warnings; `lake exe tests`
+passes 41 of 41 (12 cases for 0.3.1, 4 for 0.3.2, 3 checks that `SKILL.md` carries
+the 0.3.2 phrases, 4 checks of the generated text, 7 checks of the candidate text
+and the redundancy results, and 11 checks of the clause model). The theorems use
+only Lean's standard axioms (`propext`, `Quot.sound`; `#print axioms`). The first
+build of the 0.3.1 model failed only on the layout of two structure literals in
+`Findings.lean`; no proof had to change. The 0.3.2 additions built on the first
+try. The clause model's first build failed on the layout of two structure
+literals, one `simp` proof and one name that clashed with `Candidate.lean`; no
+definition of a clause had to change.
 
 Every result below is proved about this model, not about the skill text directly.
 Each holds only as far as the model's definitions match the text, and the limits
@@ -26,7 +29,7 @@ are stated with each one.
 cd lean
 lake build        # checks every theorem and every `example`
 lake exe tests    # runs the same cases as compiled code, plus string checks
-lake exe gen      # writes generated/SKILL.md, REPORT.md, SKILL.candidate.md and CANDIDATE.md
+lake exe gen      # writes generated/SKILL.md, REPORT.md, SKILL.candidate.md, CANDIDATE.md and CLAUSES.md
 ```
 
 ## Files
@@ -42,7 +45,10 @@ lake exe gen      # writes generated/SKILL.md, REPORT.md, SKILL.candidate.md and
 | `Generate.lean` | Renders the pieces, counts characters by kind, compares with `SKILL.md` |
 | `Redundancy.lean` | Which rules follow from others in the model, and which do not |
 | `Candidate.lean` | A shorter candidate text: `Source.lean`'s pieces with the proved cuts applied |
-| `Gen.lean` | `lake exe gen`: writes `generated/SKILL.md` and `generated/REPORT.md` |
+| `Clauses.lean` | Each sentence split into clauses (triggers, duties, prohibitions, exceptions), each its own definition, with a checker that can drop any one clause |
+| `ClauseSearch.lean` | A witness for every clause the checker runs, and the overlaps found at clause level |
+| `ClauseDoc.lean` | The shipped text cut at clause boundaries, with reasons as support links, and the before-and-after count |
+| `Gen.lean` | `lake exe gen`: writes the files in `generated/` |
 | `Tests.lean` | Runtime tests |
 
 ## What the model shows
@@ -309,6 +315,133 @@ contribute.
 matches exactly one piece of `Source.lean`, that the candidate's Activation and
 Principles sections are shorter, that item 4 stays as shipped, and the
 independence result as compiled code.
+
+## Splitting the sentences into clauses
+
+`Source.lean` gives each sentence one piece and mostly one rule, and the rule's
+judgment is one `Bool` the model takes as given. `Clauses.lean` goes one level
+down. Each sentence is split into clauses, each with its own definition and a
+role: a **trigger** (when a rule applies), a **duty**, a **prohibition**, an
+**exception**, a **scope** clause, or a **definition**. Each clause lists the
+mechanical steps its definition computes (the position of a sentence, how many
+sentences, whether something is present, whether every affected party is named,
+and so on) and the judgments it still leaves to the reader. `fineCheck` runs the
+62 clauses that apply to one reply, and a switch drops any one of them.
+`generated/CLAUSES.md` has the full table.
+
+| | Count |
+|---|---:|
+| Clauses | 88 |
+| run by the checker | 62 |
+| triggers, duties, prohibitions, exceptions | 25, 33, 13, 6 |
+| scope clauses, definitions | 5, 6 |
+| clauses computed / mixed / opaque / definition | 17 / 27 / 38 / 6 |
+| judgments left to the reader | 63 (`Source.lean` named 15) |
+| reasons linked to the clauses they support | 5 |
+
+A clause is *computed* when every step is mechanical, *mixed* when a mechanical
+step runs over judgments, and *opaque* when it is only a judgment.
+
+### How much of the text the model determines
+
+`ClauseDoc.lean` cuts the shipped `SKILL.md` at clause boundaries and renders it
+byte for byte. Each piece records the kind its text had in `Source.lean`, so the
+same characters can be counted both ways. (The earlier figures above count the
+generated text, which is 24 characters longer on item 4's line; these count the
+shipped text.) Shares without the frontmatter's metadata, 5,408 characters:
+
+| Kind | Before | After |
+|---|---:|---:|
+| derived | 10.6% | 16.1% |
+| rule | 56.9% | 64.7% |
+| reason | 4.7% | 4.7% |
+| unmodelled | 23.9% | 10.6% |
+| layout | 3.8% | 3.9% |
+
+Derived and rule text together went from 67.5% to 80.8%. Five lists the text
+gives inline are now computed from the model (the features that call for
+verification, what sincerity discloses, the aspects a skill can address, the
+aspects of a reply, the places a method can hold something), and text that had
+no counterpart now has clauses: the description's invocation by name, grounding
+claims in evidence, scrutiny of both sides' claims, and in item 6 the skill
+governing what it addresses, putting things in the method's place, keeping
+methods distinct, and not invoking more skills, widening the task or adding the
+Principles to an agent's instructions. What stays
+unmodelled is the preamble's two sentences, item 5's "Apply these principles
+adaptively", "Scale the depth of scrutiny …" and "Prioritize substantive
+results …", and item 6's "These principles are general guidance …".
+
+Of the rule text, 20.0% is in computed pieces, 29.8% mixed, 44.6% opaque and
+5.6% definitions. So most of what the model now states is still a judgment it
+takes as given; splitting moved the mechanical part into the model and named
+each judgment, nothing more.
+
+### What the clause-level search found
+
+- **Every checker clause matters** (`every_clause_matters`). For each of the 62,
+  a witness shows it changes a verdict when dropped: a duty or prohibition is the
+  only thing its witness breaks; a trigger or exception is what lets its witness
+  pass. Checked by `decide`.
+- **Cut A does not hold at this level** (`cut_A_fails_at_clause_level`). "answer
+  that request under the Principles" is a duty here, and dropping it lets a reply
+  to the invoking message pass without answering. The candidate text still
+  applies cut A, which rested on the coarse model having no such rule.
+- **New overlap, cut H** (`otherwise_is_contrapositive`). Item 6's ", and
+  otherwise does not enter it" is the contrapositive of "enters the reply only
+  through a listed part that fits it". The text never says that a demand that
+  fits must enter, so the clause does not add that either. Not applied to the
+  candidate.
+- **Known overlap, again** (`never_yield_is_two_sincerity_clauses`). The rule
+  that never yields is item 2's two clauses on reports joined (cut E).
+- **One judgment, two signs** (`opening_duty_is_ack_ban`,
+  `no_ack_reply_without_exemption`). Item 1's opening duty and "leave out item
+  1's opening sentence in that reply", read as a prohibition, are the same
+  judgment with opposite signs, so the exception cannot go: without it no reply
+  to an invocation without a request passes.
+- **A clause that follows from its reason** (`ack_ban_follows_from_its_reason`).
+  Read as a premise (with no request, no sentence names a goal), "because there
+  is no request yet whose purpose it could name" gives the prohibition. The
+  Activation reply's other duties do not (`ack_duties_leave_opening_open`).
+- **Partial**: "the list is complete, so" gives "only through a listed part" but
+  not "that fits it" (`listed_part_need_not_fit`); item 5's "direct" follows from
+  "short" at one sentence plus the Activation duty to answer, which holds only on
+  the invoking turn, and not at two sentences (`direct_from_short_and_answer`,
+  `direct_not_from_short_at_two`).
+- **Split apart**: in the coarse model "not a paraphrase" added nothing to
+  "naming the purpose", because a sentence was one or the other; with the two
+  judgments apart it matters (`fine_paraphrase_ban_independent`).
+- **Tried, no overlap**: external verification and disclosing an unverified
+  claim; a provisional assessment and not claiming agreement; item 1's
+  clarification and item 3's matching answer to a challenge.
+- **Agrees with the coarse checker**: on item 1's opening for any list of
+  sentences (`lift_item1_opening`), and on fourteen concrete turns
+  (`lift_agrees`).
+
+### Reasons
+
+The five "because", "since" and "so" pieces are support links to the clauses
+they back (`ReasonId.supports`). The model does not prove a reason true. Two
+links are examined by theorems (no request yet → the prohibition; the list is
+complete → only through a listed part). The other three are not modelled: one is
+a claim about how the text was measured, one about what a method defines, one
+about agents a skill starts.
+
+### Limits of the clause model
+
+- Every judgment is a field set from outside: whether a sentence names the goal,
+  whether a claim is current or consequential, whether a party is affected,
+  whether the reply scrutinizes the user's claims. They are smaller than before,
+  and still opaque.
+- The model takes the reply already divided into sentences, statements, reports,
+  named parties and disclosed items. That division is a reading, and even a
+  computed clause rests on it.
+- Roles and tiers are assigned by hand (`ClauseId.info`), as are the clause
+  boundaries in `ClauseDoc.lean`.
+- Item 6's clauses outside the checker (when a skill is in use, what it governs,
+  listed parts) are examined by their own theorems, not by witnesses.
+- The witnesses show that each clause changes a verdict in the model. They say
+  nothing about whether readers follow it; that needs a run, as `AGENTS.md`
+  describes.
 
 ## What the text leaves open
 
