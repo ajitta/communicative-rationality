@@ -122,7 +122,7 @@ response"를 넣어 이를 보완했지만, 실제로 얼마나 자주 적용되
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.1/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.2/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 한 저장소에서 팀 전체가 쓰려면 파일을 `.claude/rules/communicative-rationality.md`로 커밋하거나,
@@ -141,7 +141,7 @@ curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.1/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.2/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 한 저장소에만 적용하려면 그 저장소의 `AGENTS.md` 끝에 붙이세요. 같은 폴더에
@@ -206,6 +206,11 @@ Claude Code는 작업 폴더나 그 위 폴더에 `CLAUDE.md`나 `CLAUDE.local.m
 [`2026-12-11-item6-governs`](docs/evals/2026-12-11-item6-governs/README.md)는 0.3.1의 유일한 변경인
 6번 조항의 "binds"를 "governs"로 바꾼 것을 기록합니다. 실행은 하지 않았으므로 아래 6번 조항 수치는
 0.3.0 문구의 수치입니다.
+[`2026-12-11-lean-conflicts`](docs/evals/2026-12-11-lean-conflicts/README.md)는 텍스트의 Lean 4
+모델(`lean/`)이 찾은 충돌 세 가지가 그 모델 안에서 더는 생기지 않도록 고친 0.3.2의 변경을 기록합니다.
+3번 항목은 타당성 주장과 함께 이해 가능성을 따로 이름 붙이고, 5번 항목의 짧은 답은 1번 항목의 첫 문장
+뒤에 오며, 요청 없이 호출했을 때의 Activation 응답은 그 첫 문장을 뺍니다. 실행은 하지 않았으므로 아래
+3번과 5번 항목 수치는 0.3.2 이전 문구의 수치입니다.
 
 요약하면 다음과 같습니다.
 
