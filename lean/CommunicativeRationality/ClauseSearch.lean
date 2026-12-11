@@ -137,10 +137,11 @@ theorem every_clause_matters : checkerClauses.all clauseMatters = true := by dec
 
 /-! ## Cut A does not hold at this level
 
-Cut A in `Candidate.lean` removes "If the invoking message carries a request,
-answer that request under the Principles", because the coarse model had no rule
-that a reply answers its request. Here that sentence is two clauses, a trigger
-and a duty, and each matters. -/
+Cut A, which `Candidate.lean` applied until this model, removed "If the invoking
+message carries a request, answer that request under the Principles", because
+the coarse model had no rule that a reply answers its request. Here that
+sentence is two clauses, a trigger and a duty, and each matters, so the
+candidate no longer applies cut A. -/
 
 theorem cut_A_fails_at_clause_level :
     clauseMatters .actAnswer = true ∧ clauseMatters .actIfRequest = true := by decide

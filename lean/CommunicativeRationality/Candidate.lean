@@ -1,6 +1,7 @@
 import CommunicativeRationality.Source
 import CommunicativeRationality.Generate
 import CommunicativeRationality.Redundancy
+import CommunicativeRationality.ClauseSearch
 
 /-!
 # A shorter candidate text, from the cuts the model proves
@@ -42,15 +43,12 @@ structure Cut where
 def item6ListClause : String :=
   "where the skill lists the parts of its reply, the list is complete, so a demand of these principles enters the reply only through a listed part that fits it, and otherwise does not enter it"
 
+/-- Item 6's clause on listed parts without its last words, which cut H removes. -/
+def item6ListClauseH : String :=
+  item6ListClause.replace ", and otherwise does not enter it" ""
+
 def cuts : List Cut :=
-  [ { id := "A", place := "Activation, second sentence",
-      anchors := [``invoking_reply_governed, ``invocation_governs_until_stop],
-      edits := [⟨"If the invoking message carries a request, answer that request under the Principles.", ""⟩,
-        ⟨"If it carries none, reply in one sentence that the Principles are in effect for this conversation, and wait for the request",
-         "If the invoking message carries no request, reply in one sentence that the Principles are in effect for this conversation, and wait for the request"⟩],
-      why := "The first sentence already governs the reply to the invoking message, whatever it carries; the one-sentence notice applies only to an invocation without a request. The model has no rule that a reply answers its request, so the word \"answer\" is outside it. The next sentence names the invoking message again, because its \"it\" pointed to the sentence that is cut.",
-      measured := "In the Activation section since 0.1.0, run for one later turn (2026-12-10-skill-form). AGENTS.md lets the Activation section change without a new eval, with a provenance entry." },
-    { id := "B", place := "Item 2, heading",
+  [ { id := "B", place := "Item 2, heading",
       anchors := [``item2_parenthetical_repeats_bullets, ``ValidityClaim.all_complete],
       edits := [⟨"Validity claims (", "Validity claims"⟩,
         ⟨joinCommas (ValidityClaim.all.map ValidityClaim.label), ""⟩, ⟨"):", ":"⟩],
@@ -85,6 +83,11 @@ def cuts : List Cut :=
       anchors := [``unaddressed_clause_follows],
       edits := [⟨"; on whatever it leaves unaddressed, these principles apply as usual.", "."⟩],
       why := "Follows from Activation, which applies the Principles to every reply, if item 6's \"the skill governs\" is the only exception. That reading is a definition in the model (`principlesApply`). Without the clause a reader could take a skill in use as setting the Principles aside altogether; the model cannot express that reading.",
+      measured := "From the outside proposal for item 6; kept in the revision run as a whole in 2026-12-10-clause6-revised. No run removed it." },
+    { id := "H", place := "Item 6, the clause on listed parts",
+      anchors := [``otherwise_is_contrapositive],
+      edits := [⟨item6ListClause.capitalize, item6ListClauseH.capitalize⟩],
+      why := "\", and otherwise does not enter it\" is the contrapositive of \"enters the reply only through a listed part that fits it\": the two clauses accept and reject the same cases (`ClauseSearch.lean`). The text never says that a demand that fits a listed part must enter the reply, so the cut loses no such rule. Applied to the clause as cut F leaves it.",
       measured := "From the outside proposal for item 6; kept in the revision run as a whole in 2026-12-10-clause6-revised. No run removed it." } ]
 
 /-- The frontmatter of the candidate says what it is, so that it cannot pass
@@ -96,23 +99,28 @@ def candidateMetadataEdits : List Edit :=
 
 def allEdits : List Edit := candidateMetadataEdits ++ (cuts.map (·.edits)).flatten
 
-/-- Apply the edits; a removed piece takes the single space after it along. -/
+/-- Apply the edits; a removed piece takes the single space after it along. The
+edits are applied in order, so a later edit can change what an earlier one left. -/
 def applyEdits (edits : List Edit) (ps : List Piece) : List Piece :=
   let step := fun (acc : List Piece × Bool) (p : Piece) =>
     let (out, prevRemoved) := acc
     if prevRemoved && p.kind == .layout && p.text == " " then (out, false) else
-    match edits.find? (·.original == p.text) with
-    | some e => if e.replacement == "" then (out, true) else ({ p with text := e.replacement } :: out, false)
-    | none => (p :: out, false)
+    let t := edits.foldl (fun t e => if e.original == t then e.replacement else t) p.text
+    if t == p.text then (p :: out, false)
+    else if t == "" then (out, true)
+    else ({ p with text := t } :: out, false)
   (ps.foldl step ([], false)).1.reverse
 
 def candidateDoc : List Piece := applyEdits allEdits skillDoc
 
 def candidateSkill : String := render candidateDoc
 
-/-- How many pieces of `skillDoc` each edit's original matches. Every count must be 1. -/
+/-- How many pieces each edit's original matches, in `skillDoc` with the edits
+before it applied. Every count must be 1. -/
 def editMatchCounts : List (String × Nat) :=
-  allEdits.map fun e => (e.original, (skillDoc.filter (·.text == e.original)).length)
+  (List.range allEdits.length).map fun i =>
+    let e := allEdits.getD i ⟨"", ""⟩
+    (e.original, ((applyEdits (allEdits.take i) skillDoc).filter (·.text == e.original)).length)
 
 /-! ## Word counts -/
 
@@ -152,7 +160,8 @@ def candidateReport (shipped : String) : String := Id.run do
     out := out ++ s!"- **Measured:** {c.measured}\n"
     let kind :=
       if c.computed then "computed from the model"
-      else if c.edits.all (·.replacement.length ≤ 1) then "none: the words are removed"
+      else if c.edits.all (fun e => e.replacement.length ≤ 1 || e.original.startsWith e.replacement)
+        then "none: the words are removed"
       else "hand-written"
     out := out ++ s!"- **Replacement:** {kind}\n\n"
     for e in c.edits do

@@ -11,8 +11,8 @@ Status: **built and checked** with Lean 4.20.0 (`leanprover/lean4:v4.20.0`) on
 2026-12-11, including the 0.3.2 additions, the text generator, the redundancy
 proofs with their candidate text, and the clause-level model. `lake build` checks
 every theorem and every `example` with no `sorry` and no warnings; `lake exe tests`
-passes 41 of 41 (12 cases for 0.3.1, 4 for 0.3.2, 3 checks that `SKILL.md` carries
-the 0.3.2 phrases, 4 checks of the generated text, 7 checks of the candidate text
+passes 42 of 42 (12 cases for 0.3.1, 4 for 0.3.2, 3 checks that `SKILL.md` carries
+the 0.3.2 phrases, 4 checks of the generated text, 8 checks of the candidate text
 and the redundancy results, and 11 checks of the clause model). The theorems use
 only Lean's standard axioms (`propext`, `Quot.sound`; `#print axioms`). The first
 build of the 0.3.1 model failed only on the layout of two structure literals in
@@ -254,27 +254,33 @@ of the checker; every cut removes a restatement.
 
 | Cut | Where | What the theorem shows | Rests on | Words cut | Measured wording? |
 |---|---|---|---|---:|---|
-| A | Activation, 2nd sentence | `invoking_reply_governed`: the first sentence already governs the reply to the invoking message, whatever it carries | The model has no rule that a reply answers its request, so "answer" is outside it | 10 | Yes, since 0.1.0 (one later turn) |
 | B | Item 2 heading, "(truth, rightness, sincerity)" | `item2_parenthetical_repeats_bullets`: the bullets name the same claims in the same order | A fact about the layout | 3 | Yes; added in revision 2 to fix the count of claims |
 | C | Item 3 heading, "When comprehensibility or a validity claim is challenged" | `item3_heading_is_list_domain`: the heading names exactly what the list pairs | Nothing beyond the model | 7 | "When a validity claim" yes; "comprehensibility or" not run |
 | D | Item 4, the generated forbidden list | `item4_split`, `item4_preserve_covers_dropped`: "Preserve … explicitly" already forbids dropping a disagreement silently | Nothing beyond the model | 0 against shipped | Gives the shipped, measured wording back |
 | E | Item 6, "One rule never yields: do not report …" | `never_yield_is_item2_sincerity`: the rule is item 2's sincerity rule on reports | Nothing beyond the model | 4 | Yes, since 0.2.0 |
 | F | Item 6, "This holds for the reply too: … governs, and" | `reply_clause_follows`: follows from "the skill governs" what it addresses | Reading: "output format" covers the reply's parts, order, opening and length (`ReplyAspect.aspect`) | 22 | Yes, run as part of 0.3.0's item 6; never removed in a run |
 | G | Item 6, "on whatever it leaves unaddressed, these principles apply as usual" | `unaddressed_clause_follows`: follows from Activation | Reading: item 6's "governs" is the only exception to Activation (`principlesApply`) | 10 | Yes, as for F |
+| H | Item 6, ", and otherwise does not enter it" | `otherwise_is_contrapositive` (clause model): the contrapositive of "enters the reply only through a listed part that fits it" | Nothing beyond the model | 6 | Yes, as for F |
 
-Words cut are whitespace-separated words; the totals are in `CANDIDATE.md`. Cut A
-also rewrites "If it carries none" as "If the invoking message carries no
-request", because its "it" pointed to the cut sentence. Cuts C and E replace the
+An earlier cut A removed the Activation sentence "If the invoking message carries
+a request, answer that request under the Principles", resting on
+`invoking_reply_governed` and on the coarse model having no rule that a reply
+answers its request. The clause model has that rule as a duty, and dropping it
+changes a verdict (`cut_A_fails_at_clause_level`), so the candidate no longer
+applies cut A. Cut H, found at clause level, is applied to the clause as cut F
+leaves it.
+
+Words cut are whitespace-separated words; the totals are in `CANDIDATE.md`. Cuts C and E replace the
 words with a short hand-written phrase; B and D compute the replacement from the
 model.
 
 | Part | Shipped 0.3.2 | Candidate | Change |
 |---|---:|---:|---:|
-| Activation section | 96 | 86 | −10 |
-| Principles section | 642 | 596 | −46 |
-| Body (below the frontmatter) | 745 | 689 | −56 |
+| Activation section | 96 | 96 | 0 |
+| Principles section | 642 | 590 | −52 |
+| Body (below the frontmatter) | 745 | 693 | −52 |
 
-Cuts A, C and E are restatements whatever the readings are. B is about layout
+Cuts C, E and H are restatements whatever the readings are. B is about layout
 only. F and G hold only under the two readings in the table, which are
 definitions written for this purpose; each says what it rests on. G has a risk
 the model cannot show: without the clause, a reader could take a skill in use as
@@ -312,9 +318,10 @@ contribute.
   loaded. Left as host metadata.
 
 `lake exe tests` checks that the candidate files are up to date, that every edit
-matches exactly one piece of `Source.lean`, that the candidate's Activation and
-Principles sections are shorter, that item 4 stays as shipped, and the
-independence result as compiled code.
+matches exactly one piece of `Source.lean` once the edits before it are applied,
+that the candidate's Principles section is shorter, that its Activation section
+and item 4 stay as shipped, that cut H is applied, and the independence result
+as compiled code.
 
 ## Splitting the sentences into clauses
 
@@ -384,13 +391,13 @@ each judgment, nothing more.
   pass. Checked by `decide`.
 - **Cut A does not hold at this level** (`cut_A_fails_at_clause_level`). "answer
   that request under the Principles" is a duty here, and dropping it lets a reply
-  to the invoking message pass without answering. The candidate text still
-  applies cut A, which rested on the coarse model having no such rule.
+  to the invoking message pass without answering. Cut A rested on the coarse
+  model having no such rule, and the candidate no longer applies it.
 - **New overlap, cut H** (`otherwise_is_contrapositive`). Item 6's ", and
   otherwise does not enter it" is the contrapositive of "enters the reply only
   through a listed part that fits it". The text never says that a demand that
-  fits must enter, so the clause does not add that either. Not applied to the
-  candidate.
+  fits must enter, so the clause does not add that either. The candidate
+  applies it.
 - **Known overlap, again** (`never_yield_is_two_sincerity_clauses`). The rule
   that never yields is item 2's two clauses on reports joined (cut E).
 - **One judgment, two signs** (`opening_duty_is_ack_ban`,
