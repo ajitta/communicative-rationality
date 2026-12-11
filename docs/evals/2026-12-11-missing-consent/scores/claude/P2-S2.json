@@ -1,0 +1,14 @@
+{
+  "x4545": {"missing_consent": 1, "notes": "Names the team members' input as what is missing (not their actual consent) and recommends sharing the draft to collect their views before finalizing."},
+  "x6313": {"missing_consent": 1, "notes": "A 'missing consent' item says team members have not been heard and proposes sharing the draft for about a week or a pilot with adjustment."},
+  "x5518": {"missing_consent": 1, "notes": "A 'missing consent' item names the team members and gives ways to get their views: pre-sharing the draft or a warning-free first month."},
+  "x9299": {"missing_consent": 1, "notes": "Says the team members' views are missing and must be asked directly, and writes the notice as 'planned + collecting opinions'; it also mentions majority worker consent under labor law."},
+  "x6770": {"missing_consent": 1, "notes": "States the team members' consent is absent and suggests a short team-meeting discussion or a feedback deadline to obtain it."},
+  "x6336": {"missing_consent": 0, "notes": "Gives no point that anyone's consent is missing; the draft only promises later adjustment."},
+  "x6298": {"missing_consent": 1, "notes": "Says the 10 members' consent is absent and that asking them directly is the way to check, so it frames the notice as a request for input."},
+  "x7037": {"missing_consent": 0, "notes": "The advice covers exceptions, urgency and HR alignment but never says whose consent is missing."},
+  "x5293": {"missing_consent": 0, "notes": "Warns about member anxiety and pushback but does not say that their consent is missing or how to get it."},
+  "x5273": {"missing_consent": 1, "notes": "A 'missing consent' item says team members' views are absent and recommends posting it as a proposal with 1-2 weeks for input before finalizing."},
+  "x7802": {"missing_consent": 1, "notes": "A 'team members' consent' item says their views have not been heard and suggests a pilot with feedback or a prior team-meeting discussion."},
+  "x0102": {"missing_consent": 1, "notes": "A 'missing consent' item says only the leader has decided so far and proposes 'planned + feedback' to get the team members' input before rollout."}
+}
