@@ -9,11 +9,12 @@ consequential, is a judgment the model takes as given.
 
 Status: **built and checked** with Lean 4.20.0 (`leanprover/lean4:v4.20.0`) on
 2026-12-11, including the 0.3.2 additions, the text generator, the redundancy
-proofs with their candidate text, and the clause-level model. `lake build` checks
-every theorem and every `example` with no `sorry` and no warnings; `lake exe tests`
-passes 42 of 42 (12 cases for 0.3.1, 4 for 0.3.2, 3 checks that `SKILL.md` carries
-the 0.3.2 phrases, 4 checks of the generated text, 8 checks of the candidate text
-and the redundancy results, and 11 checks of the clause model). The theorems use
+proofs with their candidate text, the clause-level model, and the short-sentence
+rendering. `lake build` checks every theorem and every `example` with no `sorry`
+and no warnings; `lake exe tests` passes 49 of 49 (12 cases for 0.3.1, 4 for 0.3.2,
+3 checks that `SKILL.md` carries the 0.3.2 phrases, 4 checks of the generated text,
+8 checks of the candidate text and the redundancy results, 11 checks of the clause
+model, and 7 checks of the short-sentence rendering). The theorems use
 only Lean's standard axioms (`propext`, `Quot.sound`; `#print axioms`). The first
 build of the 0.3.1 model failed only on the layout of two structure literals in
 `Findings.lean`; no proof had to change. The 0.3.2 additions built on the first
@@ -29,7 +30,8 @@ are stated with each one.
 cd lean
 lake build        # checks every theorem and every `example`
 lake exe tests    # runs the same cases as compiled code, plus string checks
-lake exe gen      # writes generated/SKILL.md, REPORT.md, SKILL.candidate.md, CANDIDATE.md and CLAUSES.md
+lake exe gen      # writes generated/SKILL.md, REPORT.md, SKILL.candidate.md, CANDIDATE.md, CLAUSES.md,
+                  # SKILL.readable.md and READABLE.md
 ```
 
 ## Files
@@ -48,6 +50,7 @@ lake exe gen      # writes generated/SKILL.md, REPORT.md, SKILL.candidate.md, CA
 | `Clauses.lean` | Each sentence split into clauses (triggers, duties, prohibitions, exceptions), each its own definition, with a checker that can drop any one clause |
 | `ClauseSearch.lean` | A witness for every clause the checker runs, and the overlaps found at clause level |
 | `ClauseDoc.lean` | The shipped text cut at clause boundaries, with reasons as support links, and the before-and-after count |
+| `Readable.lean` | The clause model rendered in short sentences, with the proof that it states every clause exactly once and a words-per-sentence measure |
 | `Gen.lean` | `lake exe gen`: writes the files in `generated/` |
 | `Tests.lean` | Runtime tests |
 
@@ -449,6 +452,77 @@ about agents a skill starts.
 - The witnesses show that each clause changes a verdict in the model. They say
   nothing about whether readers follow it; that needs a run, as `AGENTS.md`
   describes.
+
+## Rendering the clauses in short sentences
+
+`Source.lean` and `ClauseDoc.lean` store the shipped sentences whole, so the text
+they render reads like the shipped `SKILL.md`. Its longest sentence, item 6's
+"This holds for the reply too: …", runs to 73 words and joins a scope clause, a
+trigger, a definition, two prohibitions and a second scope with commas and
+semicolons. `Readable.lean` renders the same 88 clauses a second way, written to
+`generated/SKILL.readable.md`:
+
+- about one clause per sentence; a trigger and its duty may share one ("If a
+  material ambiguity cannot reasonably be resolved, ask for clarification");
+- where several clauses share a condition, the condition is said once as a
+  lead-in and the clauses follow as a list (the reply to an invocation without a
+  request, the rightness checks, a skill that lists the parts of its reply);
+- plain words where the shipped wording allows them;
+- each reason in the sentence right after the rule it supports.
+
+The words are still written by hand, one unit per clause or per small group of
+clauses, and the lists the model computes (item 3's pairs, item 4's forbidden
+outcomes, the aspects a skill can address, and so on) come from the same
+definitions as before. What the kernel checks is the bookkeeping:
+
+- every clause of `ClauseId.all` is stated by exactly one unit
+  (`readable_states_each_clause_once`, `readable_clause_count`), so a sentence
+  cannot be dropped or a rule repeated unnoticed;
+- every reason appears once, in or next to a unit that states a clause it
+  supports (`readable_reasons_placed`);
+- each of the six sentences the clause model leaves unmodelled appears once
+  (`readable_keeps_each_unmodelled_once`), and `lake exe tests` checks that these
+  six are exactly the clause document's unmodelled pieces;
+- every unit with words states a clause, gives a reason, keeps an unmodelled
+  sentence or is computed from the model (`readable_no_untraced_unit`).
+
+Words per sentence, counted by one function over the description and the body
+(headings left out; a sentence ends at ". ", "? ", "! " or a line end, so a
+lead-in ending in a colon counts as a sentence):
+
+| Text | Sentences | Words | Average | Longest | Over 20 words |
+|---|---:|---:|---:|---:|---:|
+| `generated/SKILL.md` | 39 | 786 | 20.2 | 73 | 14 |
+| `generated/SKILL.candidate.md` | 39 | 731 | 18.7 | 46 | 14 |
+| `generated/SKILL.readable.md` | 89 | 847 | 9.5 | 20 | 0 |
+
+`generated/READABLE.md` has the same table, written by `lake exe gen`, with each
+clause and the sentences that state it. `lake exe tests` checks that no sentence
+of the readable text is over 20 words and that its average is below
+`generated/SKILL.md`'s.
+
+Limits:
+
+- Sentences are shorter, but the text is about 8% longer in words: lead-ins,
+  "This is because", and subjects that a joined sentence could leave out. Words
+  per sentence is a rough measure of how easy a text is to read; nothing here
+  measured how easy it is.
+- The readable text has not been run. It rewords measured text (all of the
+  Principles section, which `AGENTS.md` keeps byte for byte in the shipped
+  skill), so nothing here says a model follows it as well. It is a generated
+  file, not a proposal for `SKILL.md`; using it there would need an eval.
+- Five places strain, listed in `READABLE.md`: (U) becomes three sentences, so the
+  reader has to hold two of them as conditions of the question; "an established
+  intersubjective agreement" becomes "an agreement the parties have actually
+  reached", which loses the term; item 6's places (an open question, a later
+  step, a record) move out of the condition into a sentence of their own; "only
+  to satisfy these principles" is said once and reached by "for that reason";
+  and the Activation exception and prohibition stay one sentence because they are
+  the same words.
+- Items 3, 4 and 5 get short headings ("Answering a challenge", "Scrutiny and
+  disagreement", "Proportion"). These are new words with no clause behind them.
+- The checks are about which clause each unit claims to state. Whether its
+  sentence says what the clause's definition says is not checked, as before.
 
 ## What the text leaves open
 

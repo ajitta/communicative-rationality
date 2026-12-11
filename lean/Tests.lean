@@ -112,8 +112,32 @@ def main : IO UInt32 := do
       ("the clause checker matches the coarse checker on the lifted cases",
         agreesWithCoarse factual purposeThenAnswer && agreesWithCoarse teamRule ruleReply &&
           agreesWithCoarse invokeOnly ack && agreesWithCoarse factual answerOnly) ]
+  let committedReadable ← IO.FS.readFile "generated/SKILL.readable.md"
+  let committedReadableReport ← IO.FS.readFile "generated/READABLE.md"
+  let readableWords := sentenceWords readableSkill
+  let readableCases :=
+    [ ("generated/SKILL.readable.md is up to date (run lake exe gen)",
+        committedReadable == readableSkill),
+      ("generated/READABLE.md is up to date (run lake exe gen)",
+        committedReadableReport == readableReport),
+      ("the readable text states every clause exactly once",
+        ClauseId.all.all (fun c => readableClauses.count c == 1) &&
+          readableClauses.length == ClauseId.all.length),
+      ("the readable text gives every reason once, next to a clause it supports",
+        ReasonId.all.all (fun r => readableReasons.count r == 1) &&
+          reasonNextToRule readableUnits),
+      ("the readable text keeps exactly the clause document's unmodelled sentences",
+        (clauseDoc.filter (·.kind == .unmodelled)).map (·.text) ==
+          UnmodelledId.all.map UnmodelledId.source &&
+        UnmodelledId.all.all fun u =>
+          (readableUnits.filter fun x => x.unmodelled == some u).length == 1),
+      (s!"no sentence of the readable text is over {readableMaxWords} words",
+        readableWords.all (· ≤ readableMaxWords)),
+      ("the readable text's sentences are shorter on average than generated/SKILL.md's",
+        let a := sentenceWords generatedSkill
+        (readableWords.foldl (· + ·) 0) * a.length < (a.foldl (· + ·) 0) * readableWords.length) ]
   let mut failed := 0
-  let all := cases ++ textCases ++ genCases ++ candidateCases ++ clauseCases
+  let all := cases ++ textCases ++ genCases ++ candidateCases ++ clauseCases ++ readableCases
   for (name, ok) in all do
     IO.println s!"{if ok then "ok  " else "FAIL"} {name}"
     unless ok do failed := failed + 1
