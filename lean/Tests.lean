@@ -66,8 +66,30 @@ def main : IO UInt32 := do
       ("generated/REPORT.md is up to date (run lake exe gen)", committedReport == report skill),
       ("every character of the generated text has a kind",
         (Kind.all.map charsOf).foldl (· + ·) 0 == generatedSkill.length) ]
+  let committedCandidate ← IO.FS.readFile "generated/SKILL.candidate.md"
+  let committedCandidateReport ← IO.FS.readFile "generated/CANDIDATE.md"
+  let candidateCases :=
+    [ ("generated/SKILL.candidate.md is up to date (run lake exe gen)",
+        committedCandidate == candidateSkill),
+      ("generated/CANDIDATE.md is up to date (run lake exe gen)",
+        committedCandidateReport == candidateReport skill),
+      ("every edit of the candidate matches exactly one piece",
+        editMatchCounts.all (·.2 == 1)),
+      ("the candidate's Principles section is shorter than the shipped one",
+        wordCount (principlesOf candidateSkill) < wordCount (principlesOf skill)),
+      ("the candidate's Activation section is shorter than the shipped one",
+        wordCount (activationOf candidateSkill) < wordCount (activationOf skill)),
+      ("the candidate keeps item 4 as shipped",
+        (candidateSkill.splitOn "Do not resolve disagreements through strategic persuasion or unsupported concession.").length == 2),
+      ("every check of items 1, 2, 4 and 5 can be broken alone",
+        [Violation.item1NoPurposeOpening, .item1ExplicitInferredMixed, .item1NoClarification,
+          .item2TruthKindUnmarked, .item2TruthUnverified, .item2RightnessMissing,
+          .item2RightnessNoAffectedParties, .item2RightnessNoD, .item2RightnessNoU,
+          .item2RightnessNotProvisional, .item2RightnessNoMissingConsent,
+          .item2SincerityUnperformedReport, .item2SincerityUndisclosed, .item4BadResolution,
+          .item5TooLong].all fun v => check text032 (witness v).1 (witness v).2 == [v]) ]
   let mut failed := 0
-  let all := cases ++ textCases ++ genCases
+  let all := cases ++ textCases ++ genCases ++ candidateCases
   for (name, ok) in all do
     IO.println s!"{if ok then "ok  " else "FAIL"} {name}"
     unless ok do failed := failed + 1

@@ -5,3 +5,5 @@ import CommunicativeRationality.Compatibility
 import CommunicativeRationality.Findings
 import CommunicativeRationality.Source
 import CommunicativeRationality.Generate
+import CommunicativeRationality.Redundancy
+import CommunicativeRationality.Candidate
