@@ -4,7 +4,8 @@ import CommunicativeRationality
 Runtime tests: `lake exe tests`, run from `lean/`. The same cases as the
 `example`s in `Findings.lean`, run by the compiled code, plus the string checks
 that the kernel cannot evaluate, including that `SKILL.md` carries the 0.3.2
-phrases the model reads.
+phrases the model reads, and that the text generated from `Source.lean` differs
+from `SKILL.md` only where `expectedDiffs` says.
 -/
 
 open CR
@@ -56,8 +57,17 @@ def main : IO UInt32 := do
   let skill ← IO.FS.readFile skillPath
   let textCases := phrases032.map fun ph =>
     (s!"SKILL.md says: {ph}", (skill.splitOn ph).length == 2)
+  let committedSkill ← IO.FS.readFile "generated/SKILL.md"
+  let committedReport ← IO.FS.readFile "generated/REPORT.md"
+  let genCases :=
+    [ ("generated SKILL.md differs from the shipped one only on the expected lines",
+        (lineDiff skill generatedSkill).map (·.1) == expectedDiffs.map (·.1)),
+      ("generated/SKILL.md is up to date (run lake exe gen)", committedSkill == generatedSkill),
+      ("generated/REPORT.md is up to date (run lake exe gen)", committedReport == report skill),
+      ("every character of the generated text has a kind",
+        (Kind.all.map charsOf).foldl (· + ·) 0 == generatedSkill.length) ]
   let mut failed := 0
-  let all := cases ++ textCases
+  let all := cases ++ textCases ++ genCases
   for (name, ok) in all do
     IO.println s!"{if ok then "ok  " else "FAIL"} {name}"
     unless ok do failed := failed + 1

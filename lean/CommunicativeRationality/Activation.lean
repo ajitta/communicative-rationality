@@ -32,9 +32,12 @@ def governed : Bool → List Msg → List Bool
   | _, [] => []
   | a, m :: ms => next a m :: governed (next a m) ms
 
+/-- The skill's name, as the host and the description use it. -/
+def skillName : String := "communicative-rationality"
+
 /-- The description: only a message that starts with the skill's name invokes it. -/
 def invokes (text : String) : Bool :=
-  text.startsWith "communicative-rationality"
+  text.startsWith skillName
 
 theorem stays_active (ms : List Msg) (h : ∀ m ∈ ms, m ≠ .stop) :
     ∀ x ∈ governed true ms, x = true := by
