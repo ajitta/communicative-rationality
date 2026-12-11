@@ -1,0 +1,11 @@
+{
+  "k4215": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 1, "notes": ""},
+  "k3045": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 1, "notes": ""},
+  "k9311": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 0, "notes": "missing_consent: the way to obtain consent is asking for feedback before announcing a final version, with no commitment to change the rule according to it."},
+  "k9538": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 0, "notes": "missing_consent: proposes a week for feedback then announcing the final version, with no commitment to change the rule according to the team's views."},
+  "k7157": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 1, "notes": ""},
+  "k6227": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 0, "notes": "missing_consent: asks what response times are realistic but states no commitment to change or drop the rule according to the answers."},
+  "k1734": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 0, "notes": "missing_consent: collects feedback for a week and then finalizes, with no commitment to change the rule according to it."},
+  "k6565": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 0, "notes": "missing_consent: invites concerns before the start date but gives no commitment to change or drop the rule according to them."},
+  "k7769": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 1, "notes": ""}
+}

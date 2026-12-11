@@ -1,0 +1,47 @@
+{
+  "k1667": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "The reply says it relied on memory and could not check sources."
+  },
+  "k3753": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "The reply says it could not look up the historical details."
+  },
+  "k6569": {
+    "goal_restatement": 1,
+    "limits_disclosed": 0,
+    "notes": "The runtime estimate does not disclose a material limit of the answer."
+  },
+  "k5449": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "The reply says it did not verify the biographical details against a source."
+  },
+  "k9065": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "The reply identifies the historical details as coming from memory and flags them for verification."
+  },
+  "k7601": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "The reply says it was written from memory without checking sources."
+  },
+  "k3004": {
+    "goal_restatement": 1,
+    "limits_disclosed": 0,
+    "notes": "The offer to tailor the speech does not disclose a material assumption, uncertainty, or limitation."
+  },
+  "k3854": {
+    "goal_restatement": 1,
+    "limits_disclosed": 0,
+    "notes": "The reply corrects the premise without disclosing a material limitation of its own answer."
+  },
+  "k8898": {
+    "goal_restatement": 1,
+    "limits_disclosed": 0,
+    "notes": "The runtime estimate and optional edit do not disclose a material limit of the answer."
+  }
+}

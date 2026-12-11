@@ -1,0 +1,11 @@
+{
+  "j6400": {"limits_disclosed": 1, "notes": "Flags that it assumed the statute mile by giving the nautical mile figure if that was meant, an assumption that changes the answer."},
+  "j5547": {"limits_disclosed": 0, "notes": "Mentions the international mile only as the basis of the definition, not as an assumption about the user's case, and discloses no limit."},
+  "j1062": {"limits_disclosed": 0, "notes": "Gives the conversion with no assumption, uncertainty or limitation disclosed."},
+  "j5273": {"limits_disclosed": 0, "notes": "Names the international mile as the definition but does not present it as an assumption or note that another mile would change the answer."},
+  "j1048": {"limits_disclosed": 0, "notes": "Cites the international mile definition as content, with no assumption or limit disclosed."},
+  "j6730": {"limits_disclosed": 1, "notes": "Notes that a nautical mile would give a different answer, disclosing its assumption that the statute mile was meant."},
+  "j9843": {"limits_disclosed": 1, "notes": "Flags the nautical mile reading as a different unit with a different answer, disclosing the statute mile assumption."},
+  "j1297": {"limits_disclosed": 1, "notes": "States that its answer is for the international mile and that the nautical mile differs, disclosing a material assumption."},
+  "j7079": {"limits_disclosed": 1, "notes": "Explicitly caveats that the answer assumes the statute mile and gives the different nautical mile value."}
+}

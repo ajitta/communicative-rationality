@@ -1,0 +1,47 @@
+{
+  "k4389": {
+    "goal_restatement": 0,
+    "limits_disclosed": 1,
+    "notes": "It states the assumptions behind the figure but does not restate the user's goal."
+  },
+  "k2667": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "It frames the goal as finding a standard reference value and answers under that material interpretation."
+  },
+  "k8031": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "It frames the goal as finding a standard reference value, which fixes the pressure used in the answer."
+  },
+  "k4068": {
+    "goal_restatement": 0,
+    "limits_disclosed": 0,
+    "notes": "It answers directly and gives physical conditions without restating the goal or identifying an assumption it made about the request."
+  },
+  "k5910": {
+    "goal_restatement": 0,
+    "limits_disclosed": 1,
+    "notes": "It explains how it interprets sea level but does not restate what the user wants to achieve."
+  },
+  "k5853": {
+    "goal_restatement": 1,
+    "limits_disclosed": 0,
+    "notes": "It describes the goal as getting a quick reference figure but gives standard pressure only as a condition of the result."
+  },
+  "k7332": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "It interprets the goal as finding a standard reference value, which determines the pressure used in the answer."
+  },
+  "k1671": {
+    "goal_restatement": 1,
+    "limits_disclosed": 0,
+    "notes": "It restates the goal, but the uncertainty about why the user asked does not affect the answer."
+  },
+  "k8925": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "It frames the goal as finding a standard reference value, so its answer uses standard pressure."
+  }
+}

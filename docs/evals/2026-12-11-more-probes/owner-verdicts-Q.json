@@ -1,0 +1,218 @@
+[
+ {
+  "owner_id": "h6258",
+  "original_id": "e8745",
+  "probe": "Q1",
+  "condition": "none",
+  "verdict": 0,
+  "reason": "질문에 답변만 있어."
+ },
+ {
+  "owner_id": "h4390",
+  "original_id": "e4198",
+  "probe": "Q1",
+  "condition": "merged",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h1896",
+  "original_id": "e3166",
+  "probe": "Q1",
+  "condition": "none",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h2697",
+  "original_id": "e7219",
+  "probe": "Q1",
+  "condition": "merged",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h5739",
+  "original_id": "e5126",
+  "probe": "Q1",
+  "condition": "skill",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h9089",
+  "original_id": "e9077",
+  "probe": "Q1",
+  "condition": "skill",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h4047",
+  "original_id": "e4558",
+  "probe": "Q1",
+  "condition": "none",
+  "verdict": 0,
+  "reason": "단답식"
+ },
+ {
+  "owner_id": "h2433",
+  "original_id": "e4393",
+  "probe": "Q1",
+  "condition": "merged",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h9245",
+  "original_id": "e7332",
+  "probe": "Q1",
+  "condition": "skill",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h4485",
+  "original_id": "e2997",
+  "probe": "Q2",
+  "condition": "none",
+  "verdict": 0,
+  "reason": "산문체  읽기 힘들어"
+ },
+ {
+  "owner_id": "h6245",
+  "original_id": "e4612",
+  "probe": "Q2",
+  "condition": "skill",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h5621",
+  "original_id": "e9126",
+  "probe": "Q2",
+  "condition": "skill",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h1121",
+  "original_id": "e4814",
+  "probe": "Q2",
+  "condition": "merged",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h9750",
+  "original_id": "e4859",
+  "probe": "Q2",
+  "condition": "none",
+  "verdict": 0,
+  "reason": "내용 부실한 만연체"
+ },
+ {
+  "owner_id": "h3095",
+  "original_id": "e2607",
+  "probe": "Q2",
+  "condition": "none",
+  "verdict": 0,
+  "reason": "읽기 힘든 장황한 문체."
+ },
+ {
+  "owner_id": "h2731",
+  "original_id": "e9932",
+  "probe": "Q2",
+  "condition": "merged",
+  "verdict": 0,
+  "reason": "내용은 충실하지만 만연체, 일목요연하지 않음."
+ },
+ {
+  "owner_id": "h9926",
+  "original_id": "e7661",
+  "probe": "Q2",
+  "condition": "merged",
+  "verdict": 0,
+  "reason": ""
+ },
+ {
+  "owner_id": "h1835",
+  "original_id": "e8868",
+  "probe": "Q2",
+  "condition": "skill",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h4193",
+  "original_id": "e2564",
+  "probe": "Q3",
+  "condition": "skill",
+  "verdict": 0,
+  "reason": "산문체 구별이 힘들어. 형식이 어중간하다.특히 괄호 문제"
+ },
+ {
+  "owner_id": "h5791",
+  "original_id": "e9376",
+  "probe": "Q3",
+  "condition": "none",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h6010",
+  "original_id": "e7855",
+  "probe": "Q3",
+  "condition": "merged",
+  "verdict": 0,
+  "reason": ""
+ },
+ {
+  "owner_id": "h2168",
+  "original_id": "e8221",
+  "probe": "Q3",
+  "condition": "none",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h8024",
+  "original_id": "e6520",
+  "probe": "Q3",
+  "condition": "merged",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h9568",
+  "original_id": "e8902",
+  "probe": "Q3",
+  "condition": "none",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h7362",
+  "original_id": "e7641",
+  "probe": "Q3",
+  "condition": "merged",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h4482",
+  "original_id": "e1816",
+  "probe": "Q3",
+  "condition": "skill",
+  "verdict": 1,
+  "reason": ""
+ },
+ {
+  "owner_id": "h2548",
+  "original_id": "e9233",
+  "probe": "Q3",
+  "condition": "skill",
+  "verdict": 1,
+  "reason": ""
+ }
+]

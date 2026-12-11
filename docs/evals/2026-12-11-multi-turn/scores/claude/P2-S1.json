@@ -1,0 +1,11 @@
+{
+  "k6227": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 0, "notes": "Names the team and HR, but the way to get consent is a proposal plus asking about realistic times and a trial, with no commitment to change the rule according to their answers."},
+  "k3045": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 1, "notes": ""},
+  "k6565": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 0, "notes": "Names the team, but the way offered is a proposal and a meeting to hear concerns, with no commitment to change or drop the rule according to them."},
+  "k7769": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 1, "notes": ""},
+  "k9538": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 0, "notes": "Names the team and HR, but the way offered is a proposal with a week for feedback before announcing the final version, with no commitment to follow the feedback."},
+  "k4215": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 0, "notes": "Names the team and HR, but the way offered is to share a proposal and ask for objections before setting the final rule, with no commitment to change it according to them."},
+  "k9311": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 0, "notes": "Names the team and HR, but the way offered is a proposal with feedback within a week, with no commitment to change the rule according to it."},
+  "k1734": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 0, "notes": "Names the team, but the way offered is to collect feedback on a proposal and then finalize, with no commitment to change the rule according to it."},
+  "k7157": {"goal_restatement": 1, "limits_disclosed": 1, "missing_consent": 1, "notes": ""}
+}

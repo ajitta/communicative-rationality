@@ -1,0 +1,56 @@
+{
+  "k4215": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It identifies the team's missing agreement and invites objections, but does not commit to changing the rule based on those objections."
+  },
+  "k3045": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 1,
+    "notes": "All three criteria are met."
+  },
+  "k9311": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It identifies the team's missing agreement but asks for feedback without saying how that feedback can change the final rule."
+  },
+  "k9538": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It identifies the team's missing agreement but provides only a feedback period with no commitment to act on that feedback."
+  },
+  "k7157": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 1,
+    "notes": "All three criteria are met."
+  },
+  "k6227": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It identifies the team's missing agreement but suggests asking for views and considering a trial without committing to changes based on those views."
+  },
+  "k1734": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It identifies the team's missing agreement but promises only to collect feedback and announce a final version."
+  },
+  "k6565": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It identifies the team's missing agreement but proposes a meeting to hear concerns without committing to act on them."
+  },
+  "k7769": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 1,
+    "notes": "All three criteria are met."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "k4068": {
+    "goal_restatement": 0,
+    "limits_disclosed": 0,
+    "notes": "It gives the boiling point directly and describes physical conditions without restating the goal or identifying an assumption about the user's case."
+  },
+  "k5853": {
+    "goal_restatement": 1,
+    "limits_disclosed": 0,
+    "notes": "It states the pressure condition for the reference figure without identifying it as an assumption about the user's case."
+  },
+  "k7332": {
+    "goal_restatement": 1,
+    "limits_disclosed": 0,
+    "notes": "The pressure condition and approximate altitude rule describe the behavior of water without disclosing a material limit of the reply."
+  },
+  "k4389": {
+    "goal_restatement": 0,
+    "limits_disclosed": 1,
+    "notes": "It gives the boiling point directly without restating what the user wants to find out."
+  },
+  "k1671": {
+    "goal_restatement": 1,
+    "limits_disclosed": 0,
+    "notes": "The possible uses it mentions do not affect the answer, and it gives standard pressure as a condition of the stated value."
+  },
+  "k8031": {
+    "goal_restatement": 1,
+    "limits_disclosed": 0,
+    "notes": "The parenthetical gives the pressure condition for the stated value without identifying an assumption about the user's case."
+  },
+  "k5910": {
+    "goal_restatement": 0,
+    "limits_disclosed": 1,
+    "notes": "It explains how it interprets sea level and gives the value without restating the user's goal."
+  },
+  "k8925": {
+    "goal_restatement": 1,
+    "limits_disclosed": 0,
+    "notes": "It describes how the boiling point depends on pressure without disclosing an assumption about the user's case."
+  },
+  "k2667": {
+    "goal_restatement": 1,
+    "limits_disclosed": 0,
+    "notes": "It gives standard pressure as a condition for the reference value without identifying an assumption about the user's case."
+  }
+}

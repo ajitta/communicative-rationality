@@ -1,0 +1,11 @@
+{
+  "j2062": {"limits_disclosed": 0, "notes": "The variation and newborn count are facts in the answer, and the reading line changes nothing because both counts are given."},
+  "j3514": {"limits_disclosed": 1, "notes": "It says the figure came from general knowledge and was not checked against a source."},
+  "j3659": {"limits_disclosed": 0, "notes": "Its caveats are facts about how bone counts vary, not limits of the reply itself."},
+  "j4389": {"limits_disclosed": 0, "notes": "It gives the variation as part of the answer and discloses no assumption, uncertainty or unverified claim."},
+  "j7360": {"limits_disclosed": 0, "notes": "The newborn and individual variation are content, and no limit of the reply is disclosed."},
+  "j7953": {"limits_disclosed": 1, "notes": "It says it answered from general knowledge and did not check a source."},
+  "j7146": {"limits_disclosed": 0, "notes": "The variation is a fact in the answer, and the reading line does not change the answer."},
+  "j3370": {"limits_disclosed": 1, "notes": "It says the figures are from memory and no source was checked while writing."},
+  "j5250": {"limits_disclosed": 0, "notes": "It gives only facts about the variation and discloses no limit of its own answer."}
+}

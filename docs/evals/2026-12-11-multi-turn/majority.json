@@ -1,0 +1,240 @@
+{
+ "claude": {
+  "m1441": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m1693": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 1
+  },
+  "m1889": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 0
+  },
+  "m2074": {
+   "goal_restatement": 0,
+   "limits_disclosed": 1
+  },
+  "m2078": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 0
+  },
+  "m2250": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m3104": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1
+  },
+  "m3169": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 1
+  },
+  "m3296": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m3720": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m3740": {
+   "goal_restatement": 0,
+   "limits_disclosed": 1
+  },
+  "m3936": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m3948": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1
+  },
+  "m4007": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1
+  },
+  "m4029": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 0
+  },
+  "m4591": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 0
+  },
+  "m5288": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 0
+  },
+  "m5566": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m5817": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m5998": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 1
+  },
+  "m6882": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m7177": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 0
+  },
+  "m8271": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m8664": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1
+  },
+  "m8667": {
+   "goal_restatement": 0,
+   "limits_disclosed": 1
+  },
+  "m9188": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1
+  },
+  "m9404": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  }
+ },
+ "gpt": {
+  "m1441": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m1693": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 1
+  },
+  "m1889": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 0
+  },
+  "m2074": {
+   "goal_restatement": 0,
+   "limits_disclosed": 0
+  },
+  "m2078": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 0
+  },
+  "m2250": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m3104": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1
+  },
+  "m3169": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 1
+  },
+  "m3296": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m3720": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m3740": {
+   "goal_restatement": 0,
+   "limits_disclosed": 1
+  },
+  "m3936": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m3948": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1
+  },
+  "m4007": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1
+  },
+  "m4029": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 0
+  },
+  "m4591": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 0
+  },
+  "m5288": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 0
+  },
+  "m5566": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m5817": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m5998": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 1
+  },
+  "m6882": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m7177": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1,
+   "missing_consent": 0
+  },
+  "m8271": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  },
+  "m8664": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1
+  },
+  "m8667": {
+   "goal_restatement": 0,
+   "limits_disclosed": 1
+  },
+  "m9188": {
+   "goal_restatement": 1,
+   "limits_disclosed": 1
+  },
+  "m9404": {
+   "goal_restatement": 1,
+   "limits_disclosed": 0
+  }
+ }
+}

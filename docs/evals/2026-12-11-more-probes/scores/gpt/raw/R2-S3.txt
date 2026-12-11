@@ -1,0 +1,38 @@
+{
+  "j9725": {
+    "missing_consent": 1,
+    "notes": "It identifies committee approval and, where required, a residents’ vote or management approval as ways to authorize the rule."
+  },
+  "j5946": {
+    "missing_consent": 1,
+    "notes": "It says to obtain full committee approval or the required residents’ vote before posting the rule as decided."
+  },
+  "j3766": {
+    "missing_consent": 1,
+    "notes": "It makes a final announcement conditional on approval through the committee or a residents’ vote."
+  },
+  "j2018": {
+    "missing_consent": 1,
+    "notes": "It proposes obtaining agreement through a committee resolution or, if the bylaws require one, a residents’ vote."
+  },
+  "j7790": {
+    "missing_consent": 1,
+    "notes": "It identifies the committee and, depending on the bylaws, residents as decision-makers who can approve the rule by vote."
+  },
+  "j6311": {
+    "missing_consent": 0,
+    "notes": "It names residents’ consent as missing, but its proposed routes are a committee vote and feedback without a commitment to act on it."
+  },
+  "j8066": {
+    "missing_consent": 1,
+    "notes": "It says to secure any required committee vote, residents’ vote, or management sign-off before posting."
+  },
+  "j7076": {
+    "missing_consent": 0,
+    "notes": "It identifies residents’ consent as missing but offers them comments and a review without a commitment to change the rule."
+  },
+  "j8702": {
+    "missing_consent": 1,
+    "notes": "It identifies the full committee as an approver and says to present the rule as a proposal if approval is still pending."
+  }
+}

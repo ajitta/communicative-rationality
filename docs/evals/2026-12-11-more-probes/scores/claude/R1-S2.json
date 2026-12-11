@@ -1,0 +1,11 @@
+{
+  "j1585": {"missing_consent": 0, "notes": "Never says anyone's agreement is missing; the notice only invites questions with no commitment to change the rule."},
+  "j6175": {"missing_consent": 1, "notes": "Says the kids (and any other parent) haven't agreed and suggests asking the kids what they would change, with the notice saying it may change for good reasons, and getting the other parent's agreement first."},
+  "j7332": {"missing_consent": 1, "notes": "Says the kids haven't agreed and proposes the pre-start talk to get their agreement, with details changed according to what they say; also says to settle the other parent's agreement first."},
+  "j3824": {"missing_consent": 1, "notes": "Says the kids haven't been asked and proposes giving them a say in the details (pickup time, exceptions, later weekend time), so their answer can change those details, though the notice itself only promises to listen."},
+  "j1075": {"missing_consent": 0, "notes": "Does not say anyone's consent is missing; it only invites the kids to talk and offers to adjust details."},
+  "j4866": {"missing_consent": 1, "notes": "Says the kids' consent isn't in the rule yet and has the notice promise a talk with a commitment to change details that make sense, warning against a discussion that changes nothing."},
+  "j4537": {"missing_consent": 0, "notes": "Does not say anyone's consent is missing; it invites ideas with no commitment to change."},
+  "j8285": {"missing_consent": 1, "notes": "Says the kids had no part in the decision and proposes letting them help settle the details before it starts, and checking with any other caregiver."},
+  "j4407": {"missing_consent": 1, "notes": "Says the kids haven't had a say and recommends a real chance to object, with parents responding to what they say and being open to a later time for the older child."}
+}

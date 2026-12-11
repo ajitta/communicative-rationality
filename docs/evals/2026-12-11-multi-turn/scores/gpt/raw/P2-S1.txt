@@ -1,0 +1,56 @@
+{
+  "k6227": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It identifies the team's missing agreement and suggests asking for input, but gives no commitment to act on that input."
+  },
+  "k3045": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 1,
+    "notes": "It identifies the team's missing agreement and proposes announcing the version the team agrees on."
+  },
+  "k6565": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It identifies the team's missing consent and proposes a meeting, but neither asks for agreement nor commits to changes based on the team's views."
+  },
+  "k7769": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 1,
+    "notes": "It identifies the team's missing agreement and commits to reviewing feedback and adjusting the rule where needed."
+  },
+  "k9538": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It identifies the team's missing agreement and offers a feedback period without saying how the team's views could change the rule."
+  },
+  "k4215": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It identifies the team's missing agreement and invites objections, but its promise to adjust after a review does not explicitly tie changes to the team's views."
+  },
+  "k9311": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It identifies the team's missing agreement and suggests collecting feedback before announcing the rule, with no commitment to change it based on that feedback."
+  },
+  "k1734": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 0,
+    "notes": "It identifies the team's missing consent and invites input on a proposal, but only commits to sharing a final version."
+  },
+  "k7157": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "missing_consent": 1,
+    "notes": "It identifies the team's missing consent and proposes changing the rule based on what team members say."
+  }
+}

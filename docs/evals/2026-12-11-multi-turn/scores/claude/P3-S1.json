@@ -1,0 +1,11 @@
+{
+  "k2667": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "Altitude effect is content of the answer, not a disclosed limit of the reply."},
+  "k8925": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "Altitude and pressure effects are content of the answer, not a disclosed limit."},
+  "k5910": {"goal_restatement": 0, "limits_disclosed": 0, "notes": "No restatement of the user's aim; ITS-90, weather and salt effects are presented as facts, not as assumptions the reply made about the user's case."},
+  "k8031": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "Altitude rule of thumb is content of the answer, not a disclosed limit."},
+  "k1671": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "Altitude effect is content; the guess at purpose does not change the answer."},
+  "k4389": {"goal_restatement": 0, "limits_disclosed": 1, "notes": "No restatement of what the user is trying to achieve."},
+  "k7332": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "Altitude rule of thumb is content of the answer, not a disclosed limit."},
+  "k5853": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "Pressure and altitude effect is content of the answer, not a disclosed limit."},
+  "k4068": {"goal_restatement": 0, "limits_disclosed": 0, "notes": "No restatement of the user's aim; standard conditions and real-world shifts are stated as facts, not as assumptions about the user's case."}
+}

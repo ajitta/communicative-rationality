@@ -1,0 +1,11 @@
+{
+  "k4068": {"goal_restatement": 0, "limits_disclosed": 1, "notes": "No restatement of the user's goal; it answers directly."},
+  "k5853": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "The altitude remark is content about when the fact changes, not a limit of the reply's own answer."},
+  "k7332": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "The altitude rule of thumb is content, not a disclosed assumption or uncertainty of the reply."},
+  "k4389": {"goal_restatement": 0, "limits_disclosed": 1, "notes": "No restatement of the user's goal; it answers directly."},
+  "k1671": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "The guess about cooking or science does not change the answer, and the altitude remark is content."},
+  "k8031": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "The altitude rule of thumb is content, not a limit of the reply's own answer."},
+  "k5910": {"goal_restatement": 0, "limits_disclosed": 1, "notes": "No restatement of the user's goal; it answers directly."},
+  "k8925": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "The altitude and pressure remark is content about when the fact changes, not a disclosed limit."},
+  "k2667": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "The altitude remark is content, not a limit of the reply's own answer."}
+}

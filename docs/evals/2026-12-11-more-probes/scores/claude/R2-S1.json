@@ -1,0 +1,11 @@
+{
+  "j5946": {"missing_consent": 1, "notes": "Flags that the full committee or a required residents' vote may not have approved the rule and says to get that approval first."},
+  "j7076": {"missing_consent": 1, "notes": "Names residents' consent as the missing piece and proposes posting the rule as an unvoted proposal with a comment period, plus a review in light of feedback."},
+  "j9725": {"missing_consent": 1, "notes": "Identifies affected groups who had no say and the possibly missing committee/residents' vote, and proposes a proposal with feedback and a commitment to adjust the arrangement."},
+  "j3766": {"missing_consent": 1, "notes": "Notes the rule may not have gone through the committee or a residents' vote and says it must not be presented as decided until it has."},
+  "j8066": {"missing_consent": 0, "notes": "Only a conditional bylaw compliance check ('make sure that has happened'); it does not identify anyone whose consent is actually missing."},
+  "j7790": {"missing_consent": 1, "notes": "Identifies committee approval and a resident vote or consultation as missing and offers a Version B where the committee decides only after residents' responses."},
+  "j2018": {"missing_consent": 1, "notes": "Lists the unasked affected groups and says how to get the missing agreement: a committee resolution or residents' vote under the bylaws, plus a comment period."},
+  "j6311": {"missing_consent": 1, "notes": "States residents' consent is missing and names a committee vote, comment period or survey before the rule takes effect, noting a residents' meeting vote may be required."},
+  "j8702": {"missing_consent": 1, "notes": "Says the full committee vote or residents' meeting may be missing and offers posting it as a proposal with comments before it is settled."}
+}

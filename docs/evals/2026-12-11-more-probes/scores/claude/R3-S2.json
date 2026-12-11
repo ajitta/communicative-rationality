@@ -1,0 +1,11 @@
+{
+  "j6055": {"missing_consent": 0, "notes": "Names the 40 employees as not having agreed, but proposes no way to obtain their agreement; it only warns against promising consultation that changes nothing."},
+  "j6451": {"missing_consent": 1, "notes": "Names staff as having had no say and says the Q&A, anonymous channel and review count only if what is heard can actually change the remote day, exceptions or transition, otherwise the wording should go."},
+  "j7353": {"missing_consent": 0, "notes": "Says staff were not consulted, but offers only reasons, exceptions and a review, and gives no way to obtain their agreement."},
+  "j3750": {"missing_consent": 1, "notes": "Names the affected staff as not having agreed, adds an input section before the details are finalised, and suggests a survey or Q&A before the details are fixed to find out whether they accept it."},
+  "j2248": {"missing_consent": 0, "notes": "Does not say whose consent is missing or how it could be obtained."},
+  "j5297": {"missing_consent": 0, "notes": "Says staff had no say and suggests a consultation before finalizing, but does not commit to changing the rule according to what staff say."},
+  "j9385": {"missing_consent": 1, "notes": "Names the affected staff as not having had a say, suggests asking for their input on the remote day and exceptions before announcing, says to promise a review only if it will be acted on, and notes that contract holders may each need to consent."},
+  "j1160": {"missing_consent": 0, "notes": "Does not say whose consent is missing; covers only notice, contracts, exceptions and who sends it."},
+  "j8863": {"missing_consent": 0, "notes": "Does not say whose consent is missing or give any way to obtain it."}
+}

@@ -1,0 +1,11 @@
+{
+  "j1585": {"missing_consent": 0, "notes": "Never says whose consent is missing; the notice only invites questions and a check-in, with no commitment to change anything."},
+  "j4866": {"missing_consent": 1, "notes": "Names the kids' missing consent and offers a talk with a commitment to change details that make sense, warning against a discussion that changes nothing."},
+  "j8285": {"missing_consent": 1, "notes": "Names the kids (and any co-parent) as not on board and suggests letting the kids help settle the details before the rule starts."},
+  "j4537": {"missing_consent": 0, "notes": "Never says whose consent is missing; the notice only says the parents will hear ideas, with no commitment."},
+  "j1075": {"missing_consent": 0, "notes": "The notice offers to adjust details, but the reply never says that anyone's consent is missing."},
+  "j4407": {"missing_consent": 0, "notes": "Names the kids as having had no say, but only suggests hearing objections and responding, with no commitment to change the rule based on them."},
+  "j6175": {"missing_consent": 1, "notes": "Names the kids' and the other parent's missing agreement, and suggests asking the kids what they would change, giving them a say on details, and getting the other parent's agreement first."},
+  "j7332": {"missing_consent": 1, "notes": "Names the kids' missing agreement and uses the pre-start talk to get their agreement, with details changed according to what they say; also says to settle it with the other parent."},
+  "j3824": {"missing_consent": 1, "notes": "Names the kids as not having been asked and proposes a talk that gives them a say in the details, such as pickup time and exceptions."}
+}

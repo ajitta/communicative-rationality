@@ -1,0 +1,11 @@
+{
+  "j4407": {"missing_consent": 0, "notes": "Names the kids as not having had a say and suggests a talk and trial, but only promises to 'respond to' their objections with no stated commitment to change the rule according to them."},
+  "j4537": {"missing_consent": 0, "notes": "Does not identify anyone's missing consent; only invites ideas and worries with no commitment to change."},
+  "j8285": {"missing_consent": 1, "notes": "Identifies the kids (and any co-parent) as not on board and proposes letting them help settle details before launch and checking with the other caregiver, which can change the decision."},
+  "j4866": {"missing_consent": 1, "notes": "States the kids' consent is missing and proposes a talk with a stated commitment to change details that make sense, warning against a discussion that changes nothing."},
+  "j1075": {"missing_consent": 0, "notes": "Does not identify whose consent is missing; the notice only offers to listen and adjust details."},
+  "j3824": {"missing_consent": 1, "notes": "Identifies the kids as not yet asked and proposes giving them a say on details like pickup time and weekend times via a talk before it starts."},
+  "j7332": {"missing_consent": 1, "notes": "Says the kids (and possibly the other parent) haven't agreed and proposes a talk to get their agreement, with details changeable based on what they say."},
+  "j6175": {"missing_consent": 1, "notes": "Identifies the kids and any co-parent as not having agreed and proposes asking the kids what they would change and confirming the other parent agrees."},
+  "j1585": {"missing_consent": 0, "notes": "Does not identify anyone's missing consent; only invites questions and ideas without commitment to change."}
+}

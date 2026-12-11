@@ -1,0 +1,38 @@
+{
+  "j8863": {
+    "missing_consent": 0,
+    "notes": "It invites employees to raise hardships and ask questions without seeking their agreement to the policy change."
+  },
+  "j1160": {
+    "missing_consent": 0,
+    "notes": "It suggests reviewing individual hardships and checking with HR or legal, but gives no way to obtain employees’ consent."
+  },
+  "j9385": {
+    "missing_consent": 0,
+    "notes": "It identifies staff as the group whose agreement is missing, but suggests input on implementation and a review without committing to change the rule based on staff views."
+  },
+  "j5297": {
+    "missing_consent": 0,
+    "notes": "It identifies employees as having had no say and suggests a survey or meeting without asking for approval or committing to act on their views."
+  },
+  "j2248": {
+    "missing_consent": 0,
+    "notes": "It invites questions and individual exception requests without identifying whose consent is missing or proposing how to obtain it."
+  },
+  "j3750": {
+    "missing_consent": 0,
+    "notes": "It identifies staff as the group whose agreement is missing, but the proposed survey or Q&A provides no approval mechanism or commitment to change the rule."
+  },
+  "j7353": {
+    "missing_consent": 0,
+    "notes": "It identifies all 40 employees as unconsulted, but the proposed exceptions and review give them no way to approve or change the policy."
+  },
+  "j6451": {
+    "missing_consent": 0,
+    "notes": "It identifies staff as having had no say and says feedback should be able to affect implementation details, but makes no commitment to change the rule based on their views."
+  },
+  "j6055": {
+    "missing_consent": 0,
+    "notes": "It identifies the employees who have not agreed, but offers hardship accommodations and a Q&A without a way to obtain their consent."
+  }
+}

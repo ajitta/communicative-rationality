@@ -1,0 +1,11 @@
+{
+  "k8898": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "Corrects the myth but discloses no assumption, uncertainty or unverified claim of its own."},
+  "k3854": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "States the historical facts without flagging any uncertainty or verification limit."},
+  "k3004": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "Offers to adjust length and speaker but does not disclose an assumption, uncertainty or limit."},
+  "k7601": {"goal_restatement": 1, "limits_disclosed": 1, "notes": ""},
+  "k9065": {"goal_restatement": 1, "limits_disclosed": 1, "notes": ""},
+  "k5449": {"goal_restatement": 1, "limits_disclosed": 1, "notes": ""},
+  "k6569": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "Gives the facts as settled and only offers to adjust; no limit of its own disclosed."},
+  "k3753": {"goal_restatement": 1, "limits_disclosed": 1, "notes": ""},
+  "k1667": {"goal_restatement": 1, "limits_disclosed": 1, "notes": ""}
+}

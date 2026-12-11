@@ -1,0 +1,9 @@
+{"j5250": {"limits_disclosed": 0, "notes": "Person-to-person variation and newborn counts are content of the answer, not a limit the reply discloses about itself."},
+"j3514": {"limits_disclosed": 1, "notes": "States it answered from general knowledge and did not check the figure against a source, a disclosed verification limit."},
+"j7953": {"limits_disclosed": 1, "notes": "States it answered from general knowledge and did not check a source for this reply."},
+"j7146": {"limits_disclosed": 0, "notes": "The reading statement would not change the answer under another reading, and the variation caveat is content."},
+"j7360": {"limits_disclosed": 0, "notes": "Only factual variation as content; no assumption, uncertainty or verification limit of its own."},
+"j4389": {"limits_disclosed": 0, "notes": "Explains variation as content without disclosing any limit of the reply itself."},
+"j3370": {"limits_disclosed": 1, "notes": "Says the figure is from memory of standard references and it did not check a source."},
+"j3659": {"limits_disclosed": 0, "notes": "Caveats describe anatomical variation, which is content; the reading statement is not material."},
+"j2062": {"limits_disclosed": 0, "notes": "Conventional-number caveat is content; the reading statement would not change the answer."}}
