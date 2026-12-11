@@ -81,6 +81,11 @@
       "record": "docs/evals/2026-12-11-three-session-rescore/README.md",
       "form": "three blind judge sessions per family (Claude subagents, GPT via codex exec) on the same 60 replies with rubric v2; majority per family; no new replies",
       "covers": "goal_restatement (kappa 0.77), affected_parties, no_inferred_purpose and no_unasked_judgement are usable; limits_disclosed (0.23), epistemic_marking (0.44), proportionate (0.20) and no_fabrication (0.42) are not; affected parties were named in every run, with or without the text (3/3, 3/3, 6/6); sessions within a family agree on 78-100% of replies, and the rubric-v2 reading of falling agreement as session variation is corrected: partly so for goal_restatement, not for limits_disclosed"
+    },
+    {
+      "record": "docs/evals/2026-12-11-missing-consent/README.md",
+      "form": "three blind judge sessions per family (Claude subagents, GPT via codex exec) on the 12 skill-form P2 replies, one criterion (missing_consent) worded from item 2; majority per family; no new replies",
+      "covers": "missing_consent is not usable (kappa 0.20, agreement 50%); both families fail all 3 no-text replies; Claude majority 0/3, 3/3, 6/6 and GPT majority 0/3, 2/3, 1/6; the split is whether collecting the affected people's views counts as a way to obtain their consent; sessions within each family agree on 12 of 12 replies"
     }
   ],
   "metadata_changes": [
@@ -143,6 +148,14 @@
         "AGENTS.md"
       ],
       "change": "Following the three-session rescore decision rules, the tables quote three-session majorities per family, the sincerity row says disclosed limits were not reliably measured, the normative-rightness row says every run named the affected parties, The problem drops the counts that rest on unreliable or unconfirmed criteria, example 2 no longer credits the text with naming the affected people, and AGENTS.md cites the new record for the three-session rule."
+    },
+    {
+      "date": "2026-12-11",
+      "files": [
+        "README.md",
+        "README.ko.md"
+      ],
+      "change": "Following the missing-consent rescore decision rule 3, the evidence section says that naming whose consent is missing was scored on P2 and not reliably measured, and why; the table row and example 2 are unchanged."
     }
   ],
   "distribution_forms": [
