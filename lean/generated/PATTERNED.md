@@ -11,7 +11,7 @@ Written by `lake exe gen` from `CommunicativeRationality/Patterned.lean`. Do not
 | generated/SKILL.md (shipped wording, item 4 from the model) | 39 | 786 | 20.2 | 73 | 14 |
 | generated/SKILL.candidate.md (cuts applied) | 39 | 731 | 18.7 | 46 | 14 |
 | generated/SKILL.readable.md (short sentences) | 89 | 847 | 9.5 | 20 | 0 |
-| generated/SKILL.patterned.md (patterns over fields) | 76 | 906 | 11.9 | 30 | 5 |
+| generated/SKILL.patterned.md (patterns over fields) | 76 | 908 | 11.9 | 30 | 5 |
 
 Sentences over 20 words in the patterned text:
 
@@ -34,8 +34,8 @@ Words of the rendered text, headings included and the frontmatter's other keys e
 | hand-written leaves of clauses | 594 | 59% |
 | reasons | 48 | 5% |
 | sentences the model leaves unmodelled | 89 | 9% |
-| words around a computed list, and new headings | 24 | 2% |
-| total | 1012 | 100% |
+| words around a computed list, and new headings | 26 | 3% |
+| total | 1014 | 100% |
 
 Of the 88 clauses with leaves, 15 have a row in `CHECK.md`; the others use their clause's shipped content words.
 

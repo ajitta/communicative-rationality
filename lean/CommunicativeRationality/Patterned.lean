@@ -541,7 +541,9 @@ def pItem6 : List Block :=
             gi .i6RightnessOnly ] },
     .para
       [ .computed [``methodPlaces]
-          [ w "A method can have places outside the current step:",
+          -- An eval record calls these "the examples of a place in the method"
+          -- (docs/evals/2026-12-10-v0.2.1-concise), so the sentence says "such as".
+          [ w "A method can have places outside the current step, such as",
             md (joinOxford "or" (methodPlaces.map PartKind.label)) ] ],
     .group { conds := [.i6HasPlace], items := [gi .i6PutThere, gi .i6NotCurrent] },
     .para [.clause .i6Distinct],
@@ -1034,9 +1036,15 @@ def leavesWithModalWords : List (ClauseId × String) :=
 
 def patternedSentences : List String := sentencesOf patternedSkill
 
+/-- "such as" introduces examples and refers to nothing; drop "such" there. -/
+def dropSuchAs : List String → List String
+  | "such" :: "as" :: rest => "as" :: dropSuchAs rest
+  | x :: rest => x :: dropSuchAs rest
+  | [] => []
+
 def sentencesWithAnaphora : List String :=
   patternedSentences.filter fun s =>
-    let ws := lowerWords s
+    let ws := dropSuchAs (lowerWords s)
     ws.any anaphora.contains || demonstrativeThat ws
 
 /-! ## Measures -/

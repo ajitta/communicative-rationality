@@ -107,7 +107,7 @@ If the other skill lists the parts of the reply:
 - A demand that no listed part fits does not enter the reply.
 - Only a question or a condition fits item 2's normative rightness assessment.
 
-A method can have places outside the current step: an open question, a later step, or a record.
+A method can have places outside the current step, such as an open question, a later step, or a record.
 
 If the other skill's method has a place outside the current step for something the Principles call for:
 

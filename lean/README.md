@@ -606,10 +606,15 @@ notes or the other's verdicts. Both passed 19 rows. Four were reworded after tha
 - (U) had been split into a question and a new "Judge ..." sentence, which added
   a duty; it is one question again, at 30 words, so the limit above is 30.
 
-Three rows are open: the model treats as complete three lists the shipped text
-may give only as examples (what a skill sets about the reply, the aspects of a
-task, the places outside the current step). The text says them as complete lists,
-as the model does.
+Three rows asked whether a list the model treats as complete is only examples in
+the shipped text. Two more reviewers judged them from the shipped text, its
+history and the eval records, leaving `lean/` out. They disagreed on all three, so
+by the rule set for this check none changed on their word. The owner then chose
+to treat one as examples: the places outside the current step, which
+`docs/evals/2026-12-10-v0.2.1-concise/README.md` calls "the examples of a place in
+the method". That sentence now says "such as". What a skill sets about the reply
+and the aspects of a task are still said as complete lists, as the model has them;
+the records do not say which was meant.
 
 Limits:
 
