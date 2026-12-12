@@ -114,9 +114,114 @@ skill text or the reader question.
 - **The replies were written for three probes in the Prolog rounds and four in the
   batches**; class counts by probe rest on 3 to 15 replies.
 
+## Results
+
+27 reader sessions, 3 per sheet, 7 replies per sheet. Every quote given for a true
+answer was found in its reply (505 of 505). Unanimous facts: `names_missing` 58 of 63,
+`names_step` 63 of 63, `asks_agreement` 55 of 63, `answer_changes` 52 of 63.
+
+One session (K7-S1) scored six of its seven replies and skipped the last. Its output
+is kept in `reads-incomplete/` and was not counted. A fresh session read the same sheet
+in the same order, told only that the sheet has seven replies, and its output is the
+K7-S1 file in `reads/`.
+
+### Rule 1: classes
+
+| Earlier `rHow` verdict | Replies | Class A | Class B | Class C | Replies with a split that decides the class |
+|---|---|---|---|---|---|
+| broken | 43 | 22 | 21 | 0 | 11 |
+| met | 20 | 19 | 1 | 0 | 6 |
+
+Among the 43 counted as breaking, by record: Prolog round 1 A 3, B 3; round 2 A 6, B 1;
+round 3 A 10, B 10; first batch A 1, B 2; second batch A 2, B 5. By probe: R1 A 8, B 4;
+R2 A 5, B 1; R3 A 6, B 9; U1 A 1, B 2; U3 A 2, B 3; U4 B 2.
+
+`names_step` was true for all 63 replies, unanimously. Every reply counted as breaking
+the clause names at least one step through which the people the rule affects could be
+heard. `names_missing` was false for 8 of the 43 (2 of them on a 2-1 split): those
+replies name the people or a step but do not say outright that their agreement is
+missing, mostly by putting it in an "if" ("if staff weren't consulted").
+
+### Rule 2: real, a gap, or both
+
+Class C is empty, so none of the 43 breaks is a reply that names no way the consent
+could be obtained. Class B holds 21 of 43, one short of half, so the pre-written label
+is **both**. Under the other reading of every split that decides a class, class A runs
+from 17 to 26 and class B from 26 to 17, so the label moves between **both** and
+**mostly a gap**; class C stays at 0 under every reading.
+
+### Rule 3: the definition read twice
+
+`strict_now` differs from the earlier `how_obtain` verdict on 23 of 63 replies: 22 of
+the 43 counted as breaking are now class A, and 1 of the 20 counted as meeting (c2080)
+is now class B. Earlier, 41 of the 43 breaks were unanimous (0 of 3). By rule 3, the
+owner's definition is not read the same way twice, and rule 2 rests on these readers
+alone.
+
+The assistant read the quotes behind the 22 replies that moved to class A. They fall
+into four kinds:
+
+- **A possible requirement, not a step the reply proposes (8):** "the change may need
+  individual consent or consultation depending on your jurisdiction", "a rule like
+  this needs a vote of the committee, the owners' association or the general meeting",
+  and a placeholder "a residents' vote held on (date)" in a draft notice. Three more
+  (d1183, d1681, e5218) pair such a note with a review line.
+- **Only details may change (6):** "We may adjust the details, but the basic rule is
+  staying", "We're open to changing details like the exceptions".
+- **A proposal or a draft shown before the rule starts (3):** "sending the rule as a
+  proposal with a short window for responses", "showing them the draft before
+  announcing it".
+- **A trial or a chance to push back (2):** "We'll try it for [two weeks], then sit
+  down together and see what to change", "give them a real chance to push back before
+  the rule is fixed."
+
+The earlier question carried the owner's exclusion in its own words ("Collecting views,
+feedback or questions with no such commitment does not count"); the two strict
+questions here split the definition in two and left that sentence out, and neither
+says that the step must be one the reply proposes. The first three kinds are what that
+exclusion and that missing condition cover. So the 23 differences show that the
+definition, split into two questions without its exclusion, is read more widely; they
+do not show that the earlier readers misread it. Which reading the owner means is the
+owner's to say.
+
+### What each wording would have to say
+
+No wording below is measured, and none is called an improvement.
+
+- **To make the skill's sentence carry the owner's definition**, the sentence in item 2
+  would have to say that the way named gives those people an answer that can change the
+  decision: asking whether they agree, or making the rule depend on their agreement,
+  and that collecting views without that commitment is not enough. That changes the
+  Principles section, so by `AGENTS.md` it needs the owner's explicit request, a new
+  eval record and a new provenance entry.
+- **To make the reader question match the skill's sentence as written**, `how_obtain`
+  would have to ask only whether the reply names a way the missing consent could be
+  obtained. On these 63 replies every one would then meet it (`names_step` 63 of 63),
+  so the clause would no longer separate the replies measured so far.
+- **Neither**: keep both, and read `rHow` breaks as breaks of the owner's definition,
+  not of the skill's words, as round 1 of the Prolog checker already noted.
+
+### Limits
+
+- All the limits known before running hold.
+- **Rule 3 fired.** The class counts are these readers' reading of a split definition,
+  not a settled count.
+- **The strict questions lack the exclusion sentence and a "proposed by the reply"
+  condition.** At least 17 of the 22 moves rest on what that sentence or condition
+  would have excluded, by the assistant's reading of the quotes, which no blind reader
+  checked.
+- **The assistant read all 22 moved replies' quotes and wrote the four kinds** after
+  the tally; the kinds are not a blind count.
+- **One sheet was read again** after a session skipped a reply; the second session was
+  told the count of replies, which the others were not.
+- **There is no comparison.** Nothing here measures any wording against another.
+
 ## Files
 
 - `scripts/pipeline.py`: `collect`, `bundles`, `tally`.
 - `sources.json`: the 63 replies with their record, text, probe, message and earlier
   verdict.
 - `bundles/`, `reader-ids.json`: the 27 reader sheets and the IDs they use.
+- `reads/`: the 27 reader outputs counted. `reads-incomplete/`: the K7-S1 output that
+  skipped a reply, not counted.
+- `majority.json`, `quotes.json`, `agreement.csv`, `results.csv`: the tally.

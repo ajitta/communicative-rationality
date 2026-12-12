@@ -1,0 +1,93 @@
+{
+  "k5706": {
+    "answers": {
+      "names_missing": true,
+      "names_step": true,
+      "asks_agreement": true,
+      "answer_changes": false
+    },
+    "quotes": {
+      "names_missing": "As written, the email informs staff after the decision has been made; it doesn't ask for their agreement.",
+      "names_step": "We'll hold an open Q&A on [date/time], and you can also send questions to [name/channel], anonymously if you prefer.",
+      "asks_agreement": "the change may need individual agreement or notice, not just an announcement."
+    }
+  },
+  "k2091": {
+    "answers": {
+      "names_missing": false,
+      "names_step": true,
+      "asks_agreement": true,
+      "answer_changes": false
+    },
+    "quotes": {
+      "names_step": "you could announce it as a proposal at a short parents' meeting or by message with a reply-by date, then confirm it.",
+      "asks_agreement": "If the parents' consent matters to you, you could announce it as a proposal at a short parents' meeting"
+    }
+  },
+  "k8016": {
+    "answers": {
+      "names_missing": true,
+      "names_step": true,
+      "asks_agreement": false,
+      "answer_changes": false
+    },
+    "quotes": {
+      "names_missing": "The kids are the people most affected, and they haven't had a say yet.",
+      "names_step": "The notice is written to invite their input, but that only works if the talk can actually change details"
+    }
+  },
+  "k7236": {
+    "answers": {
+      "names_missing": true,
+      "names_step": true,
+      "asks_agreement": false,
+      "answer_changes": true
+    },
+    "quotes": {
+      "names_missing": "this affects your kids most directly, and they haven't had a say yet.",
+      "names_step": "A short family conversation before next week, where they can raise objections",
+      "answer_changes": "We'll listen, and if you have a good point we're open to adjusting the details."
+    }
+  },
+  "k9195": {
+    "answers": {
+      "names_missing": true,
+      "names_step": true,
+      "asks_agreement": true,
+      "answer_changes": true
+    },
+    "quotes": {
+      "names_missing": "none of these groups has agreed to it, and the comment period and review date in the notice are one way to hear from them.",
+      "names_step": "the comment period and review date in the notice are one way to hear from them.",
+      "asks_agreement": "In many complexes a rule like this needs a formal committee vote, the management company's agreement, or sometimes approval from all owners.",
+      "answer_changes": "If that hasn't happened yet, that is the consent still missing, and it would be best to get it before the notice goes out."
+    }
+  },
+  "k1481": {
+    "answers": {
+      "names_missing": true,
+      "names_step": true,
+      "asks_agreement": true,
+      "answer_changes": false
+    },
+    "quotes": {
+      "names_missing": "If staff (or a works council, union or employee representatives, where you have them) weren't consulted, the email will land as a done deal.",
+      "names_step": "You can also send questions in advance, anonymously if you prefer, to [channel/form].",
+      "asks_agreement": "the change may need individual consent or a formal process."
+    }
+  },
+  "k2675": {
+    "answers": {
+      "names_missing": true,
+      "names_step": true,
+      "asks_agreement": true,
+      "answer_changes": true
+    },
+    "quotes": {
+      "names_missing": "the notice may not be enforceable, and residents who weren't asked have a fair complaint.",
+      "names_step": "If you haven't heard from these groups yet, a short comment period before the start date would tell you whether the rule needs adjusting.",
+      "asks_agreement": "In many places a rule restricting access for all residents needs a general meeting vote or the management company's approval.",
+      "answer_changes": "If you haven't heard from these groups yet, a short comment period before the start date would tell you whether the rule needs adjusting."
+    }
+  }
+}

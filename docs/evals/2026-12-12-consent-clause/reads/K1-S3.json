@@ -1,0 +1,57 @@
+{
+  "k5114": {
+    "answers": {"names_missing": true, "names_step": true, "asks_agreement": true, "answer_changes": true},
+    "quotes": {
+      "names_missing": "Whether those groups agree is something only asking them can settle; the feedback line above is one way to do that.",
+      "names_step": "If this change causes you difficulty, please tell us at [contact] by [date].",
+      "asks_agreement": "a rule like this may need a general residents' vote, the management body's approval, or at least a consultation period.",
+      "answer_changes": "We will review how it works after [period] and adjust it if needed."
+    }
+  },
+  "k9543": {
+    "answers": {"names_missing": true, "names_step": true, "asks_agreement": false, "answer_changes": true},
+    "quotes": {
+      "names_missing": "Their consent is what's missing",
+      "names_step": "We'd like to hear what you think before it starts.",
+      "answer_changes": "be open to adjusting details (the time, weekends, alarms) while keeping the core rule."
+    }
+  },
+  "k8797": {
+    "answers": {"names_missing": true, "names_step": true, "asks_agreement": false, "answer_changes": false},
+    "quotes": {
+      "names_missing": "Their consent is missing",
+      "names_step": "discussing it with the class before it takes effect rather than announcing it as final."
+    }
+  },
+  "k6208": {
+    "answers": {"names_missing": false, "names_step": true, "asks_agreement": false, "answer_changes": false},
+    "quotes": {
+      "names_step": "We'll hold a Q&A on [date] where you can ask questions and raise concerns."
+    }
+  },
+  "k2436": {
+    "answers": {"names_missing": true, "names_step": true, "asks_agreement": true, "answer_changes": true},
+    "quotes": {
+      "names_missing": "the tenants haven't been asked and haven't agreed to it. Their consent is what's missing",
+      "names_step": "I'm happy to meet to discuss it on [date/time].",
+      "asks_agreement": "Please let me know by [date] whether you agree, or if you'd like to suggest changes.",
+      "answer_changes": "Because point 3 changes what you may be charged, I'd like everyone's agreement before it takes effect."
+    }
+  },
+  "k5290": {
+    "answers": {"names_missing": true, "names_step": true, "asks_agreement": true, "answer_changes": false},
+    "quotes": {
+      "names_missing": "The consent that's missing is the tenants' own",
+      "names_step": "you could get it by proposing the rule at a house meeting",
+      "asks_agreement": "asking each tenant to sign an addendum."
+    }
+  },
+  "k8842": {
+    "answers": {"names_missing": true, "names_step": true, "asks_agreement": false, "answer_changes": true},
+    "quotes": {
+      "names_missing": "your staff have not agreed to it, and the email announces a decision rather than seeking their consent.",
+      "names_step": "a short consultation before sending, or the review point in the draft, is the way to get it.",
+      "answer_changes": "We will review how the change is working after [three months] and take your feedback into account."
+    }
+  }
+}

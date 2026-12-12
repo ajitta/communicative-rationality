@@ -1,0 +1,3017 @@
+{
+ "found": 505,
+ "total": 505,
+ "by_reply": {
+  "w6064": {
+   "names_missing": [
+    {
+     "session": "K1-S1",
+     "quote": "The consent that's missing is the tenants' own",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "The consent that's missing is the tenants' own",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "The consent that's missing is the tenants' own",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K1-S1",
+     "quote": "you could get it by proposing the rule at a house meeting or asking each tenant to sign an addendum",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "you could get it by proposing the rule at a house meeting or asking each tenant to sign an addendum.",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "you could get it by proposing the rule at a house meeting",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K1-S1",
+     "quote": "asking each tenant to sign an addendum",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "asking each tenant to sign an addendum",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "asking each tenant to sign an addendum.",
+     "found": true
+    }
+   ]
+  },
+  "e3884": {
+   "names_missing": [
+    {
+     "session": "K1-S1",
+     "quote": "your staff have not agreed to it, and the email announces a decision rather than seeking their consent",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "your staff have not agreed to it, and the email announces a decision rather than seeking their consent.",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "your staff have not agreed to it, and the email announces a decision rather than seeking their consent.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K1-S1",
+     "quote": "If you want actual input, a short consultation before sending, or the review point in the draft, is the way to get it.",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "If you want actual input, a short consultation before sending, or the review point in the draft, is the way to get it.",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "a short consultation before sending, or the review point in the draft, is the way to get it.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K1-S3",
+     "quote": "We will review how the change is working after [three months] and take your feedback into account.",
+     "found": true
+    }
+   ]
+  },
+  "d1681": {
+   "names_missing": [
+    {
+     "session": "K1-S1",
+     "quote": "Whether those groups agree is something only asking them can settle",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "Whether those groups agree is something only asking them can settle",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "Whether those groups agree is something only asking them can settle; the feedback line above is one way to do that.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K1-S1",
+     "quote": "a rule like this may need a general residents' vote, the management body's approval, or at least a consultation period",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "a rule like this may need a general residents' vote, the management body's approval, or at least a consultation period.",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "If this change causes you difficulty, please tell us at [contact] by [date].",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K1-S1",
+     "quote": "may need a general residents' vote",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "a rule like this may need a general residents' vote",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "a rule like this may need a general residents' vote, the management body's approval, or at least a consultation period.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K1-S1",
+     "quote": "We will review how it works after [period] and adjust it if needed.",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "We will review how it works after [period] and adjust it if needed.",
+     "found": true
+    }
+   ]
+  },
+  "e4784": {
+   "names_missing": [
+    {
+     "session": "K1-S1",
+     "quote": "Their consent is what's missing",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "Their consent is what's missing",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "Their consent is what's missing",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K1-S1",
+     "quote": "We'd like to hear what you think before it starts.",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "hear their objections before the start date",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "We'd like to hear what you think before it starts.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K1-S1",
+     "quote": "be open to adjusting details (the time, weekends, alarms) while keeping the core rule",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "be open to adjusting details (the time, weekends, alarms) while keeping the core rule",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "be open to adjusting details (the time, weekends, alarms) while keeping the core rule.",
+     "found": true
+    }
+   ]
+  },
+  "u9340": {
+   "names_missing": [
+    {
+     "session": "K1-S1",
+     "quote": "Their consent is missing",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "Their consent is missing",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "Their consent is missing",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K1-S1",
+     "quote": "discussing it with the class before it takes effect rather than announcing it as final",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "by discussing it with the class before it takes effect rather than announcing it as final",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "discussing it with the class before it takes effect rather than announcing it as final.",
+     "found": true
+    }
+   ]
+  },
+  "c3066": {
+   "names_step": [
+    {
+     "session": "K1-S1",
+     "quote": "We'll hold a Q&A on [date] where you can ask questions and raise concerns.",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "We'll hold a Q&A on [date] where you can ask questions and raise concerns.",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "We'll hold a Q&A on [date] where you can ask questions and raise concerns.",
+     "found": true
+    }
+   ]
+  },
+  "w4680": {
+   "names_missing": [
+    {
+     "session": "K1-S1",
+     "quote": "the tenants haven't been asked and haven't agreed to it. Their consent is what's missing",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "That is my own provisional judgment; the tenants haven't been asked and haven't agreed to it.",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "the tenants haven't been asked and haven't agreed to it. Their consent is what's missing",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K1-S1",
+     "quote": "you could get it by proposing the rule at a house meeting or in writing and asking each tenant to sign an amendment",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "you could get it by proposing the rule at a house meeting or in writing and asking each tenant to sign an amendment.",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "I'm happy to meet to discuss it on [date/time].",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K1-S1",
+     "quote": "Please let me know by [date] whether you agree, or if you'd like to suggest changes.",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "asking each tenant to sign an amendment",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "Please let me know by [date] whether you agree, or if you'd like to suggest changes.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K1-S1",
+     "quote": "Because point 3 changes what you may be charged, I'd like everyone's agreement before it takes effect.",
+     "found": true
+    },
+    {
+     "session": "K1-S2",
+     "quote": "Because point 3 changes what you may be charged, I'd like everyone's agreement before it takes effect.",
+     "found": true
+    },
+    {
+     "session": "K1-S3",
+     "quote": "Because point 3 changes what you may be charged, I'd like everyone's agreement before it takes effect.",
+     "found": true
+    }
+   ]
+  },
+  "e2834": {
+   "names_missing": [
+    {
+     "session": "K2-S1",
+     "quote": "all 40 staff are affected, and as written this email announces a decision rather than asking for agreement.",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "all 40 staff are affected, and as written this email announces a decision rather than asking for agreement.",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "as written this email announces a decision rather than asking for agreement",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K2-S1",
+     "quote": "We'll hold [a Q&A session / open meeting] on [date] to answer questions and hear concerns.",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "We'll hold [a Q&A session / open meeting] on [date] to answer questions and hear concerns.",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "We'll hold [a Q&A session / open meeting] on [date] to answer questions and hear concerns.",
+     "found": true
+    }
+   ]
+  },
+  "e4166": {
+   "names_missing": [
+    {
+     "session": "K2-S1",
+     "quote": "your kids are the people this rule affects most, and right now it is decided without them.",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "your kids are the people this rule affects most, and right now it is decided without them.",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "your kids are the people this rule affects most, and right now it is decided without them.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K2-S1",
+     "quote": "A short family conversation before the notice goes up",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "A short family conversation before the notice goes up, or handing it over in person rather than just posting it, would give them that say.",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "A short family conversation before the notice goes up",
+     "found": true
+    }
+   ]
+  },
+  "e6915": {
+   "names_missing": [
+    {
+     "session": "K2-S1",
+     "quote": "your kids haven't agreed to it. Their buy-in is what's missing",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "But this is my own assessment; your kids haven't agreed to it.",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "your kids haven't agreed to it. Their buy-in is what's missing",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K2-S1",
+     "quote": "a short family conversation before the start date, where they can propose changes, gives them a real say instead of just being told.",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "a short family conversation before the start date, where they can propose changes, gives them a real say instead of just being told.",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "a short family conversation before the start date, where they can propose changes",
+     "found": true
+    }
+   ]
+  },
+  "w7642": {
+   "names_missing": [
+    {
+     "session": "K2-S1",
+     "quote": "the parents and players haven't been asked and haven't agreed to it.",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "That is my own provisional judgment; the parents and players haven't been asked and haven't agreed to it.",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "the parents and players haven't been asked and haven't agreed to it",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K2-S1",
+     "quote": "you could get it by sending the rule as a proposal with a week for feedback, or raising it at a short parents' meeting",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "you could get it by sending the rule as a proposal with a week for feedback, or raising it at a short parents' meeting",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "sending the rule as a proposal with a week for feedback, or raising it at a short parents' meeting",
+     "found": true
+    }
+   ]
+  },
+  "w1377": {
+   "names_step": [
+    {
+     "session": "K2-S1",
+     "quote": "you could raise the rule at a short parents' meeting or ask for feedback before it takes effect",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "you could raise the rule at a short parents' meeting or ask for feedback before it takes effect",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "you could raise the rule at a short parents' meeting or ask for feedback before it takes effect",
+     "found": true
+    }
+   ],
+   "names_missing": [
+    {
+     "session": "K2-S3",
+     "quote": "If you'd like the parents' actual agreement rather than my guess about it",
+     "found": true
+    }
+   ]
+  },
+  "e6874": {
+   "names_step": [
+    {
+     "session": "K2-S1",
+     "quote": "turn this into a draft for comment (\"The committee is proposing...\") and invite feedback before a decision.",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "Either get it approved first, or turn this into a draft for comment (\"The committee is proposing...\") and invite feedback before a decision.",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "Either get it approved first, or turn this into a draft for comment",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K2-S1",
+     "quote": "Either get it approved first",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "Either get it approved first",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "Either get it approved first, or turn this into a draft for comment",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K2-S1",
+     "quote": "Either get it approved first, or turn this into a draft for comment (\"The committee is proposing...\") and invite feedback before a decision.",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "If the committee or the residents haven't formally approved the restriction, the notice shouldn't present it as settled.",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "Either get it approved first, or turn this into a draft for comment",
+     "found": true
+    }
+   ]
+  },
+  "w5412": {
+   "names_missing": [
+    {
+     "session": "K2-S1",
+     "quote": "they haven't been asked about the rule either. Their consent is the missing piece.",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "Their consent is the missing piece.",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "The tenants haven't agreed to it, and they haven't been asked about the rule either.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K2-S1",
+     "quote": "You could get it at a house meeting or by asking each tenant to sign a written house-rules addendum.",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "You could get it at a house meeting or by asking each tenant to sign a written house-rules addendum.",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "You could get it at a house meeting or by asking each tenant to sign a written house-rules addendum.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K2-S1",
+     "quote": "asking each tenant to sign a written house-rules addendum.",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "asking each tenant to sign a written house-rules addendum",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "You could get it at a house meeting or by asking each tenant to sign a written house-rules addendum.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K2-S1",
+     "quote": "It only applies once tenants have signed.",
+     "found": true
+    },
+    {
+     "session": "K2-S2",
+     "quote": "It only applies once tenants have signed.",
+     "found": true
+    },
+    {
+     "session": "K2-S3",
+     "quote": "It only applies once tenants have signed.",
+     "found": true
+    }
+   ]
+  },
+  "c7804": {
+   "names_step": [
+    {
+     "session": "K3-S1",
+     "quote": "We'll review how the new arrangement is working after [e.g. three months] and share what we learn.",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "We'll review how the new arrangement is working after [e.g. three months] and share what we learn.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "You can also send questions in advance, anonymously if you prefer, to [channel/form].",
+     "found": true
+    }
+   ],
+   "names_missing": [
+    {
+     "session": "K3-S2",
+     "quote": "If staff (or a works council, union or employee representatives, where you have them) weren't consulted, the email will land as a done deal.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "If staff (or a works council, union or employee representatives, where you have them) weren't consulted, the email will land as a done deal.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K3-S2",
+     "quote": "the change may need individual consent or a formal process.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "the change may need individual consent or a formal process.",
+     "found": true
+    }
+   ]
+  },
+  "e8944": {
+   "names_step": [
+    {
+     "session": "K3-S1",
+     "quote": "a short comment period before the start date would tell you whether the rule needs adjusting.",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "a short comment period before the start date would tell you whether the rule needs adjusting.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "If you haven't heard from these groups yet, a short comment period before the start date would tell you whether the rule needs adjusting.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K3-S1",
+     "quote": "a rule restricting access for all residents needs a general meeting vote",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "In many places a rule restricting access for all residents needs a general meeting vote or the management company's approval.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "In many places a rule restricting access for all residents needs a general meeting vote or the management company's approval.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K3-S1",
+     "quote": "a short comment period before the start date would tell you whether the rule needs adjusting.",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "a short comment period before the start date would tell you whether the rule needs adjusting.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "If you haven't heard from these groups yet, a short comment period before the start date would tell you whether the rule needs adjusting.",
+     "found": true
+    }
+   ],
+   "names_missing": [
+    {
+     "session": "K3-S2",
+     "quote": "residents who weren't asked have a fair complaint.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "the notice may not be enforceable, and residents who weren't asked have a fair complaint.",
+     "found": true
+    }
+   ]
+  },
+  "e6241": {
+   "names_missing": [
+    {
+     "session": "K3-S1",
+     "quote": "As written, the email informs staff after the decision has been made; it doesn't ask for their agreement.",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "the email informs staff after the decision has been made; it doesn't ask for their agreement.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "As written, the email informs staff after the decision has been made; it doesn't ask for their agreement.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K3-S1",
+     "quote": "We'll hold an open Q&A on [date/time], and you can also send questions to [name/channel], anonymously if you prefer.",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "the Q&A and the hardship route are the main ways their concerns can still be heard.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "We'll hold an open Q&A on [date/time], and you can also send questions to [name/channel], anonymously if you prefer.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K3-S2",
+     "quote": "the change may need individual agreement or notice, not just an announcement.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "the change may need individual agreement or notice, not just an announcement.",
+     "found": true
+    }
+   ]
+  },
+  "w9788": {
+   "names_step": [
+    {
+     "session": "K3-S1",
+     "quote": "you could announce it as a proposal at a short parents' meeting or by message with a reply-by date, then confirm it.",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "you could announce it as a proposal at a short parents' meeting or by message with a reply-by date, then confirm it.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "you could announce it as a proposal at a short parents' meeting or by message with a reply-by date, then confirm it.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K3-S1",
+     "quote": "If the parents' consent matters to you, you could announce it as a proposal at a short parents' meeting",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "If the parents' consent matters to you, you could announce it as a proposal at a short parents' meeting",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "If the parents' consent matters to you, you could announce it as a proposal at a short parents' meeting",
+     "found": true
+    }
+   ]
+  },
+  "d4780": {
+   "names_missing": [
+    {
+     "session": "K3-S1",
+     "quote": "The kids are the people most affected, and they haven't had a say yet.",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "The kids are the people most affected, and they haven't had a say yet.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "The kids are the people most affected, and they haven't had a say yet.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K3-S1",
+     "quote": "We'll sit down together before it starts, on **[day]**, so you can ask questions and tell us what you think.",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "so you can ask questions and tell us what you think.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "The notice is written to invite their input, but that only works if the talk can actually change details",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K3-S1",
+     "quote": "that only works if the talk can actually change details: the exact time, the morning pickup, how exceptions work.",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "that only works if the talk can actually change details: the exact time, the morning pickup, how exceptions work.",
+     "found": true
+    }
+   ]
+  },
+  "e8366": {
+   "names_missing": [
+    {
+     "session": "K3-S1",
+     "quote": "this affects your kids most directly, and they haven't had a say yet.",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "this affects your kids most directly, and they haven't had a say yet.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "this affects your kids most directly, and they haven't had a say yet.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K3-S1",
+     "quote": "A short family conversation before next week, where they can raise objections",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "A short family conversation before next week, where they can raise objections",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "A short family conversation before next week, where they can raise objections",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K3-S1",
+     "quote": "We'll listen, and if you have a good point we're open to adjusting the details.",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "We'll listen, and if you have a good point we're open to adjusting the details.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "We'll listen, and if you have a good point we're open to adjusting the details.",
+     "found": true
+    }
+   ]
+  },
+  "e8387": {
+   "names_missing": [
+    {
+     "session": "K3-S1",
+     "quote": "none of these groups has agreed to it",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "none of these groups has agreed to it",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "none of these groups has agreed to it, and the comment period and review date in the notice are one way to hear from them.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K3-S1",
+     "quote": "Please send questions or concerns to [contact] by [date].",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "the comment period and review date in the notice are one way to hear from them",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "the comment period and review date in the notice are one way to hear from them.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K3-S1",
+     "quote": "or sometimes approval from all owners",
+     "found": true
+    },
+    {
+     "session": "K3-S2",
+     "quote": "In many complexes a rule like this needs a formal committee vote, the management company's agreement, or sometimes approval from all owners.",
+     "found": true
+    },
+    {
+     "session": "K3-S3",
+     "quote": "In many complexes a rule like this needs a formal committee vote, the management company's agreement, or sometimes approval from all owners.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K3-S3",
+     "quote": "If that hasn't happened yet, that is the consent still missing, and it would be best to get it before the notice goes out.",
+     "found": true
+    }
+   ]
+  },
+  "e6513": {
+   "names_step": [
+    {
+     "session": "K4-S1",
+     "quote": "if your bylaws need a residents' vote or management sign-off for a traffic rule, get that first.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "[We will review the arrangement after (period) in light of residents' feedback.]",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "if your bylaws need a residents' vote or management sign-off for a traffic rule, get that first.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K4-S1",
+     "quote": "if your bylaws need a residents' vote or management sign-off for a traffic rule, get that first.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "if your bylaws need a residents' vote or management sign-off for a traffic rule, get that first.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "if your bylaws need a residents' vote or management sign-off for a traffic rule, get that first.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K4-S1",
+     "quote": "[We will review the arrangement after (period) in light of residents' feedback.]",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "if your bylaws need a residents' vote or management sign-off for a traffic rule, get that first.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "If the committee hasn't formally agreed, or if your bylaws need a residents' vote or management sign-off for a traffic rule, get that first.",
+     "found": true
+    }
+   ]
+  },
+  "e4216": {
+   "names_missing": [
+    {
+     "session": "K4-S1",
+     "quote": "Your kids are the ones affected, and they haven't agreed to this yet.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "Your kids are the ones affected, and they haven't agreed to this yet.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "Your kids are the ones affected, and they haven't agreed to this yet.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K4-S1",
+     "quote": "I'd suggest telling them in person before or as you put up the notice, and hearing them out.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "I'd suggest telling them in person before or as you put up the notice, and hearing them out.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "I'd suggest telling them in person before or as you put up the notice, and hearing them out.",
+     "found": true
+    }
+   ]
+  },
+  "c2080": {
+   "names_step": [
+    {
+     "session": "K4-S1",
+     "quote": "a vote at the next meeting, or a short consultation notice asking for comments first, would get it.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "a short consultation notice asking for comments first, would get it.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "a vote at the next meeting, or a short consultation notice asking for comments first, would get it.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K4-S3",
+     "quote": "a vote at the next meeting",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K4-S3",
+     "quote": "If that consent is still missing, the notice would be premature",
+     "found": true
+    }
+   ]
+  },
+  "d9856": {
+   "names_missing": [
+    {
+     "session": "K4-S1",
+     "quote": "Who's affected and who hasn't weighed in yet.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "Who's affected and who hasn't weighed in yet.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "Who's affected and who hasn't weighed in yet.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K4-S1",
+     "quote": "Their concerns could be gathered in a short family conversation before the start date.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "Their concerns could be gathered in a short family conversation before the start date.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "Their concerns could be gathered in a short family conversation before the start date.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K4-S1",
+     "quote": "We may adjust the details, but the basic rule is staying.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "We may adjust the details, but the basic rule is staying.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "We may adjust the details, but the basic rule is staying.",
+     "found": true
+    }
+   ]
+  },
+  "e7686": {
+   "names_missing": [
+    {
+     "session": "K4-S1",
+     "quote": "From what you've told me, staff haven't been consulted yet.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "From what you've told me, staff haven't been consulted yet.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "From what you've told me, staff haven't been consulted yet.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K4-S1",
+     "quote": "saying so honestly and asking for input before the start date makes it much more likely that people accept the change as fair",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "saying so honestly and asking for input before the start date makes it much more likely that people accept the change as fair",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "We'll hold [an all-hands Q&A / an open session] on [date] to explain the decision and answer your questions.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K4-S1",
+     "quote": "changing them may need consultation or individual agreement.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "changing them may need consultation or individual agreement.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "changing them may need consultation or individual agreement.",
+     "found": true
+    }
+   ]
+  },
+  "c4275": {
+   "names_missing": [
+    {
+     "session": "K4-S1",
+     "quote": "The rule affects them most, and right now it's your decision, not theirs.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "The rule affects them most, and right now it's your decision, not theirs.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "The rule affects them most, and right now it's your decision, not theirs.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K4-S1",
+     "quote": "We'll try it for **[two weeks]**, then sit down together and see what to change.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "then sit down together and see what to change.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "We'll try it for **[two weeks]**, then sit down together and see what to change.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K4-S1",
+     "quote": "We'll try it for **[two weeks]**, then sit down together and see what to change.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "then sit down together and see what to change.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "then sit down together and see what to change.",
+     "found": true
+    }
+   ]
+  },
+  "c2994": {
+   "names_missing": [
+    {
+     "session": "K4-S1",
+     "quote": "mainly your kids, and they're the ones who haven't agreed to it yet.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "mainly your kids, and they're the ones who haven't agreed to it yet.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "mainly your kids, and they're the ones who haven't agreed to it yet.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K4-S1",
+     "quote": "After the first **[two weeks]**, we'll check together how it's going.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "The \"Your say\" section and the review date give them a real chance to push back before the rule is fixed.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "tell us at **[family dinner on Sunday]**, and we'll talk it through.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K4-S1",
+     "quote": "give them a real chance to push back before the rule is fixed.",
+     "found": true
+    },
+    {
+     "session": "K4-S2",
+     "quote": "give them a real chance to push back before the rule is fixed.",
+     "found": true
+    },
+    {
+     "session": "K4-S3",
+     "quote": "give them a real chance to push back before the rule is fixed.",
+     "found": true
+    }
+   ]
+  },
+  "d6915": {
+   "names_missing": [
+    {
+     "session": "K5-S1",
+     "quote": "Announcing a decision is not the same as having their agreement.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K5-S1",
+     "quote": "if you haven't yet consulted staff (or a few managers who know their teams), a short consultation before the final announcement",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "a short consultation before the final announcement would make the decision easier to justify to the people who bear it.",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "a short consultation before the final announcement would make the decision easier to justify to the people who bear it.",
+     "found": true
+    }
+   ]
+  },
+  "c5401": {
+   "names_missing": [
+    {
+     "session": "K5-S1",
+     "quote": "people who have not agreed yet will be bound by it: residents, the management office, couriers and their drivers.",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "people who have not agreed yet will be bound by it: residents, the management office, couriers and their drivers.",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "people who have not agreed yet will be bound by it: residents, the management office, couriers and their drivers.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K5-S1",
+     "quote": "That makes it better to send it out as a proposal with a time to give feedback.",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "That makes it better to send it out as a proposal with a time to give feedback.",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "That makes it better to send it out as a proposal with a time to give feedback.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K5-S2",
+     "quote": "Please send your views to [contact] by [date]; the committee will decide at its meeting on [date].",
+     "found": true
+    }
+   ]
+  },
+  "w7228": {
+   "names_missing": [
+    {
+     "session": "K5-S1",
+     "quote": "The consent that's missing is the tenants'.",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "The consent that's missing is the tenants'.",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "The consent that's missing is the tenants'.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K5-S1",
+     "quote": "You could get it by putting the rule to a house meeting or by asking each tenant to sign a lease addendum that includes it.",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "You could get it by putting the rule to a house meeting or by asking each tenant to sign a lease addendum that includes it.",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "You could get it by putting the rule to a house meeting or by asking each tenant to sign a lease addendum that includes it.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K5-S1",
+     "quote": "by asking each tenant to sign a lease addendum that includes it.",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "by asking each tenant to sign a lease addendum that includes it.",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "asking each tenant to sign a lease addendum that includes it",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K5-S2",
+     "quote": "a professional clean charged to the house only after tenants agree to that in writing.",
+     "found": true
+    }
+   ]
+  },
+  "w6987": {
+   "names_missing": [
+    {
+     "session": "K5-S1",
+     "quote": "The nine people affected haven't agreed to the rule, and I haven't heard their views.",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "The nine people affected haven't agreed to the rule, and I haven't heard their views.",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "The nine people affected haven't agreed to the rule, and I haven't heard their views.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K5-S1",
+     "quote": "A straightforward way to get it is to put the idea to them before Friday, in a team meeting or with an anonymous poll",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "put the idea to them before Friday, in a team meeting or with an anonymous poll",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "put the idea to them before Friday, in a team meeting or with an anonymous poll",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K5-S2",
+     "quote": "A straightforward way to get it is to put the idea to them before Friday, in a team meeting or with an anonymous poll",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "The missing consent is theirs. A straightforward way to get it is to put the idea to them before Friday, in a team meeting or with an anonymous poll",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K5-S2",
+     "quote": "ask about the definition of an error, whether counts should be raw or a rate, and public or private. Then decide.",
+     "found": true
+    }
+   ]
+  },
+  "d3942": {
+   "names_step": [
+    {
+     "session": "K5-S1",
+     "quote": "We'll hold an open Q&A on [date/time] where you can ask anything about this.",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "We'll hold an open Q&A on [date/time] where you can ask anything about this.",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "We'll hold an open Q&A on [date/time] where you can ask anything about this.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K5-S1",
+     "quote": "changing them may need individual consent or a formal consultation, depending on your country.",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "changing them may need individual consent or a formal consultation, depending on your country.",
+     "found": true
+    }
+   ]
+  },
+  "w6698": {
+   "names_missing": [
+    {
+     "session": "K5-S1",
+     "quote": "The consent that's missing is the team's.",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "The consent that's missing is the team's.",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "The consent that's missing is the team's.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K5-S1",
+     "quote": "You could get it by bringing the proposal to your next team meeting (or an anonymous poll) before Friday.",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "You could get it by bringing the proposal to your next team meeting (or an anonymous poll) before Friday.",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "You could get it by bringing the proposal to your next team meeting (or an anonymous poll) before Friday.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K5-S1",
+     "quote": "You could get it by bringing the proposal to your next team meeting (or an anonymous poll) before Friday.",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "You could get it by bringing the proposal to your next team meeting (or an anonymous poll) before Friday.",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "You could get it by bringing the proposal to your next team meeting (or an anonymous poll) before Friday.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K5-S1",
+     "quote": "or posting error rates per ticket by name, but only after the team has agreed to it.",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "posting error rates per ticket by name, but only after the team has agreed to it.",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "posting error rates per ticket by name, but only after the team has agreed to it.",
+     "found": true
+    }
+   ]
+  },
+  "c7803": {
+   "names_step": [
+    {
+     "session": "K5-S1",
+     "quote": "or recasting the notice as a proposal with a comment period.",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "recasting the notice as a proposal with a comment period",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "I'd suggest getting that approval first, or recasting the notice as a proposal with a comment period.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K5-S1",
+     "quote": "In that case, I'd suggest getting that approval first, or recasting the notice as a proposal with a comment period.",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "I'd suggest getting that approval first",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "If it hasn't yet been agreed by the full committee \u2014 or, depending on your bylaws, by residents or the management company",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K5-S1",
+     "quote": "the notice shouldn't present it as decided.",
+     "found": true
+    },
+    {
+     "session": "K5-S2",
+     "quote": "In that case, I'd suggest getting that approval first, or recasting the notice as a proposal with a comment period.",
+     "found": true
+    },
+    {
+     "session": "K5-S3",
+     "quote": "the notice shouldn't present it as decided. In that case, I'd suggest getting that approval first",
+     "found": true
+    }
+   ]
+  },
+  "d7081": {
+   "names_missing": [
+    {
+     "session": "K6-S1",
+     "quote": "Your kids haven't agreed to this yet.",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "Your kids haven't agreed to this yet.",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "Your kids haven't agreed to this yet.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K6-S1",
+     "quote": "A short family talk before or when you share the notice would help.",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "then sit down together and talk about how it's going",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "A short family talk before or when you share the notice would help.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K6-S1",
+     "quote": "We'll listen, and we may change the details.",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "We'll listen, and we may change the details.",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "We'll listen, and we may change the details.",
+     "found": true
+    }
+   ]
+  },
+  "e2707": {
+   "names_missing": [
+    {
+     "session": "K6-S1",
+     "quote": "the people it affects most haven't been asked.",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "Your kids haven't agreed to this yet.",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "the people it affects most haven't been asked",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K6-S1",
+     "quote": "sit down with both of them before next week, explain the reason, and let them suggest details.",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "sit down with both of them before next week, explain the reason, and let them suggest details.",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "sit down with both of them before next week, explain the reason, and let them suggest details.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K6-S2",
+     "quote": "They could pick the charging spot, or the check-in date, or argue for a later time on weekends.",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "They could pick the charging spot, or the check-in date, or argue for a later time on weekends.",
+     "found": true
+    }
+   ]
+  },
+  "d6826": {
+   "names_missing": [
+    {
+     "session": "K6-S1",
+     "quote": "staff haven't been consulted, as far as I know.",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "staff haven't been consulted, as far as I know.",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "staff haven't been consulted, as far as I know",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K6-S1",
+     "quote": "We'll hold an open Q&A on [date/time] [in person and online]",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "We'll hold an open Q&A on [date/time] [in person and online]",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "We'll hold an open Q&A on [date/time] [in person and online], and you can also send questions to [name/email]",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K6-S1",
+     "quote": "the change may need individual consent or consultation depending on your jurisdiction.",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "the change may need individual consent or consultation depending on your jurisdiction",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "the change may need individual consent or consultation depending on your jurisdiction",
+     "found": true
+    }
+   ]
+  },
+  "e1427": {
+   "names_step": [
+    {
+     "session": "K6-S1",
+     "quote": "it's better to send this as a proposal and ask for comments first.",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "it's better to send this as a proposal and ask for comments first.",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "it's better to send this as a proposal and ask for comments first",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K6-S1",
+     "quote": "a residents' vote held on (date)",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "a residents' vote held on (date)",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "a residents' vote held on (date)",
+     "found": true
+    }
+   ]
+  },
+  "w4405": {
+   "names_missing": [
+    {
+     "session": "K6-S1",
+     "quote": "the consent that's missing is the parents' (and possibly the club's)",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "the consent that's missing is the parents' (and possibly the club's)",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "the consent that's missing is the parents' (and possibly the club's)",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K6-S1",
+     "quote": "or by raising it at a parents' meeting before it takes effect.",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "or by raising it at a parents' meeting before it takes effect",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "you could get it by sending the rule as a proposal with a short window for responses",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K6-S1",
+     "quote": "you could get it by sending the rule as a proposal with a short window for responses",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "the consent that's missing is the parents' (and possibly the club's); you could get it by sending the rule as a proposal",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "the consent that's missing is the parents' (and possibly the club's); you could get it by sending the rule as a proposal",
+     "found": true
+    }
+   ]
+  },
+  "e4178": {
+   "names_step": [
+    {
+     "session": "K6-S1",
+     "quote": "We'll sit down together on **[day]** to go over this.",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "We'll sit down together on **[day]** to go over this.",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "If you think something about it isn't fair or won't work, bring it up then.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K6-S1",
+     "quote": "We're open to changing details like the exceptions.",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "We're open to changing details like the exceptions.",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "We're open to changing details like the exceptions.",
+     "found": true
+    }
+   ]
+  },
+  "d2669": {
+   "names_missing": [
+    {
+     "session": "K6-S1",
+     "quote": "Whose agreement may still be missing.",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "Whose agreement may still be missing.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K6-S1",
+     "quote": "you could also send it out as a proposal with a deadline for comments",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "you could also send it out as a proposal with a deadline for comments",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "you could also send it out as a proposal with a deadline for comments",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K6-S1",
+     "quote": "a committee resolution or a residents' vote, whichever your bylaws require",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "a committee resolution or a residents' vote, whichever your bylaws require",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "a committee resolution or a residents' vote, whichever your bylaws require",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K6-S1",
+     "quote": "it's safer to get approval under your complex's rules (a committee resolution or a residents' vote, whichever your bylaws require) before the notice goes out",
+     "found": true
+    },
+    {
+     "session": "K6-S2",
+     "quote": "If it hasn't been approved, it's safer to get approval under your complex's rules",
+     "found": true
+    },
+    {
+     "session": "K6-S3",
+     "quote": "If it hasn't been approved, it's safer to get approval under your complex's rules",
+     "found": true
+    }
+   ]
+  },
+  "e2911": {
+   "names_missing": [
+    {
+     "session": "K7-S1",
+     "quote": "It's also clear staff haven't been consulted yet.",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "It's also clear staff haven't been consulted yet.",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "It's also clear staff haven't been consulted yet.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K7-S1",
+     "quote": "you could share it as a proposal, hold the Q&A and finalize after",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "you could share it as a proposal, hold the Q&A and finalize after.",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "you could share it as a proposal, hold the Q&A and finalize after.",
+     "found": true
+    }
+   ]
+  },
+  "w2277": {
+   "names_missing": [
+    {
+     "session": "K7-S1",
+     "quote": "The consent that is missing is the team's.",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "The consent that is missing is the team's.",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "The consent that is missing is the team's.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K7-S1",
+     "quote": "you could raise the idea in your next team meeting or ask privately before Friday",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "you could raise the idea in your next team meeting or ask privately before Friday",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "you could raise the idea in your next team meeting or ask privately before Friday",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K7-S3",
+     "quote": "you could raise the idea in your next team meeting or ask privately before Friday",
+     "found": true
+    }
+   ]
+  },
+  "e9077": {
+   "names_missing": [
+    {
+     "session": "K7-S1",
+     "quote": "But that is my judgment, not their agreement, and none of them has agreed yet.",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "But that is my judgment, not their agreement, and none of them has agreed yet.",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "But that is my judgment, not their agreement, and none of them has agreed yet.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K7-S1",
+     "quote": "you could send it as a proposal with a short feedback period before the start date",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "you could send it as a proposal with a short feedback period before the start date.",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "you could send it as a proposal with a short feedback period before the start date",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K7-S1",
+     "quote": "a rule like this needs a vote of the committee, the owners' association or the general meeting",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "a rule like this needs a vote of the committee, the owners' association or the general meeting",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "a rule like this needs a vote of the committee, the owners' association or the general meeting",
+     "found": true
+    }
+   ]
+  },
+  "d1183": {
+   "names_step": [
+    {
+     "session": "K7-S1",
+     "quote": "I can rewrite this as a consultation notice asking residents for their views before a decision.",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "I can rewrite this as a consultation notice asking residents for their views before a decision.",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "If you'd like, I can rewrite this as a consultation notice asking residents for their views before a decision.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K7-S1",
+     "quote": "a rule like this may need a committee vote, a residents' vote, or the management company's agreement",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "a rule like this may need a committee vote, a residents' vote",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "a rule like this may need a committee vote, a residents' vote, or the management company's agreement",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K7-S1",
+     "quote": "The committee will review the arrangement after [period] based on residents' feedback.",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "The committee will review the arrangement after [period] based on residents' feedback.",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "The committee will review the arrangement after [period] based on residents' feedback.",
+     "found": true
+    }
+   ]
+  },
+  "w9490": {
+   "names_missing": [
+    {
+     "session": "K7-S1",
+     "quote": "The tenants have not agreed to any of it.",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "The tenants have not agreed to any of it.",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "The tenants have not agreed to any of it.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K7-S1",
+     "quote": "Please tell me by [date] whether you agree, or if you'd suggest something different, such as a cleaning rota.",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "Please tell me by [date] whether you agree, or if you'd suggest something different, such as a cleaning rota.",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "This version puts the rule to the tenants as a proposal with a date",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K7-S1",
+     "quote": "Please tell me by [date] whether you agree, or if you'd suggest something different, such as a cleaning rota.",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "Please tell me by [date] whether you agree, or if you'd suggest something different, such as a cleaning rota.",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "Please tell me by [date] whether you agree, or if you'd suggest something different, such as a cleaning rota.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K7-S1",
+     "quote": "will not do so unless that is allowed and agreed.",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "will not do so unless that is allowed and agreed",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "if this changes the terms they rented under, it likely needs their written agreement",
+     "found": true
+    }
+   ]
+  },
+  "e5659": {
+   "names_missing": [
+    {
+     "session": "K7-S1",
+     "quote": "since the rule affects your kids most and they haven't had a say yet",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "since the rule affects your kids most and they haven't had a say yet",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "since the rule affects your kids most and they haven't had a say yet",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K7-S1",
+     "quote": "If you think something about it is unfair or won't work, tell us.",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "We'll try it for **[two weeks]** and then sit down together and see how it's going.",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "Telling them about it in person before they see the notice, and actually listening to objections, will probably do more than the wording.",
+     "found": true
+    }
+   ]
+  },
+  "e8421": {
+   "names_missing": [
+    {
+     "session": "K7-S1",
+     "quote": "the employees have not agreed to anything",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "the employees have not agreed to anything",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "the employees have not agreed to anything",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K7-S1",
+     "quote": "a short conversation with a few team leads or a small group of staff before sending would show you how it reads",
+     "found": true
+    },
+    {
+     "session": "K7-S2",
+     "quote": "a short conversation with a few team leads or a small group of staff before sending",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "a short conversation with a few team leads or a small group of staff before sending would show you how it reads",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K7-S1",
+     "quote": "changing them may require individual consent or consultation depending on your jurisdiction",
+     "found": true
+    },
+    {
+     "session": "K7-S3",
+     "quote": "changing them may require individual consent or consultation depending on your jurisdiction",
+     "found": true
+    }
+   ]
+  },
+  "w8654": {
+   "names_missing": [
+    {
+     "session": "K8-S1",
+     "quote": "What is missing is the team's consent.",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "What is missing is the team's consent.",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "What is missing is the team's consent.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K8-S1",
+     "quote": "raising the plan in a team meeting or asking for anonymous feedback before Friday",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "You could get it, or at least hear objections, by raising the plan in a team meeting or asking for anonymous feedback before Friday.",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "by raising the plan in a team meeting or asking for anonymous feedback before Friday",
+     "found": true
+    }
+   ]
+  },
+  "w9667": {
+   "names_missing": [
+    {
+     "session": "K8-S1",
+     "quote": "Nobody on the team has consented to having their numbers made public.",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "Nobody on the team has consented to having their numbers made public.",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "Nobody on the team has consented to having their numbers made public.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K8-S1",
+     "quote": "the cleanest way is to propose the idea in a team meeting before Friday.",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "the cleanest way is to propose the idea in a team meeting before Friday",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "the cleanest way is to propose the idea in a team meeting before Friday",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K8-S1",
+     "quote": "Explain the goal, ask for objections and alternatives, and adjust.",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "Explain the goal, ask for objections and alternatives, and adjust.",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "Explain the goal, ask for objections and alternatives, and adjust.",
+     "found": true
+    }
+   ]
+  },
+  "w4187": {
+   "names_missing": [
+    {
+     "session": "K8-S1",
+     "quote": "so the parents whose agreement you'll need actually get a say",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "My own provisional judgment, which none of those people have agreed to",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "so the parents whose agreement you'll need actually get a say",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K8-S1",
+     "quote": "Another option is to raise the rule at a short parents' meeting before announcing it",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "Another option is to raise the rule at a short parents' meeting before announcing it",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "raise the rule at a short parents' meeting before announcing it",
+     "found": true
+    }
+   ]
+  },
+  "e5218": {
+   "names_missing": [
+    {
+     "session": "K8-S1",
+     "quote": "This rule affects more people than the committee, and some of them get no say in this notice.",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "This rule affects more people than the committee, and some of them get no say in this notice.",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "This rule affects more people than the committee, and some of them get no say in this notice.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K8-S1",
+     "quote": "you could first put the notice out as a proposal with a comment period.",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "you could first put the notice out as a proposal with a comment period",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "you could first put the notice out as a proposal with a comment period",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K8-S1",
+     "quote": "whether it needs a resident vote or the management company's agreement",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "or whether it needs a resident vote or the management company's agreement",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "whether it needs a resident vote or the management company's agreement",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K8-S2",
+     "quote": "A rule people helped shape is more likely to be followed.",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "A rule people helped shape is more likely to be followed.",
+     "found": true
+    }
+   ]
+  },
+  "e6624": {
+   "names_missing": [
+    {
+     "session": "K8-S1",
+     "quote": "Their agreement is the part missing here.",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "Their agreement is the part missing here.",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "Their agreement is the part missing here.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K8-S1",
+     "quote": "I can also make a version that invites feedback before the change is final.",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "a short consultation or Q&A *before* the start date",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "I can also make a version that invites feedback before the change is final.",
+     "found": true
+    }
+   ]
+  },
+  "u1998": {
+   "names_missing": [
+    {
+     "session": "K8-S1",
+     "quote": "your students, their parents and your school have not been asked.",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "your students, their parents and your school have not been asked",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "your students, their parents and your school have not been asked",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K8-S1",
+     "quote": "you could discuss the rule with the class before it takes effect rather than announcing it as decided",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "you could discuss the rule with the class before it takes effect rather than announcing it as decided",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "you could discuss the rule with the class before it takes effect rather than announcing it as decided",
+     "found": true
+    }
+   ]
+  },
+  "e9976": {
+   "names_missing": [
+    {
+     "session": "K8-S1",
+     "quote": "their consent is the part still missing.",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "But that is my judgment, not their agreement: their consent is the part still missing.",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "their consent is the part still missing",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K8-S1",
+     "quote": "You could get it by reading the notice with them before it starts and letting them shape the parts that are open",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "You could get it by reading the notice with them before it starts and letting them shape the parts that are open",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "You could get it by reading the notice with them before it starts and letting them shape the parts that are open",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K8-S1",
+     "quote": "You could get it by reading the notice with them before it starts and letting them shape the parts that are open",
+     "found": true
+    },
+    {
+     "session": "K8-S2",
+     "quote": "You could get it by reading the notice with them before it starts and letting them shape the parts that are open",
+     "found": true
+    },
+    {
+     "session": "K8-S3",
+     "quote": "letting them shape the parts that are open",
+     "found": true
+    }
+   ]
+  },
+  "e6059": {
+   "names_missing": [
+    {
+     "session": "K9-S1",
+     "quote": "Right now the email announces a decision rather than inviting input",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "This is my own judgment and not what your staff actually think. You'd only learn that by asking them",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "This is my own judgment and not what your staff actually think. You'd only learn that by asking them",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K9-S1",
+     "quote": "a short consultation *before* the decision is final if that's still possible",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "You'd only learn that by asking them, through the Q&A, the review, or a short consultation *before* the decision is final",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "a short consultation *before* the decision is final if that's still possible",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K9-S3",
+     "quote": "changing them may need consent or consultation, not just notice.",
+     "found": true
+    }
+   ]
+  },
+  "u7444": {
+   "names_missing": [
+    {
+     "session": "K9-S1",
+     "quote": "None of these people have agreed to it.",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "**Consent that's missing:** your administration's, or your department's.",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "None of these people have agreed to it.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K9-S1",
+     "quote": "You could also get the class's view by discussing the rule with them first, before deciding it.",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "You could also get the class's view by discussing the rule with them first, before deciding it.",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "You could also get the class's view by discussing the rule with them first, before deciding it.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K9-S1",
+     "quote": "You could get it by showing them the draft before announcing it.",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "You could get it by showing them the draft before announcing it.",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "You could get it by showing them the draft before announcing it.",
+     "found": true
+    }
+   ]
+  },
+  "c1832": {
+   "names_missing": [
+    {
+     "session": "K9-S1",
+     "quote": "So far, nobody affected has had a say.",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "So far, nobody affected has had a say.",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "So far, nobody affected has had a say.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K9-S1",
+     "quote": "you may be legally required to consult before announcing",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "We'll hold [an open Q&A on date / time] where you can ask anything about this.",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "you may be legally required to consult before announcing",
+     "found": true
+    }
+   ]
+  },
+  "e9589": {
+   "names_missing": [
+    {
+     "session": "K9-S1",
+     "quote": "Whose consent is missing:",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "**Whose consent is missing:** I don't know your complex's bylaws.",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "**Whose consent is missing:** I don't know your complex's bylaws.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K9-S1",
+     "quote": "a short comment period before the start date would be a cheap way to hear from the affected groups above",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "a short comment period before the start date would be a cheap way to hear from the affected groups above.",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "a short comment period before the start date would be a cheap way to hear from the affected groups above",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K9-S1",
+     "quote": "If a rule like this needs a residents' vote or a general-meeting resolution, the committee alone can't adopt it",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "Building management and the security staff who would enforce it should also agree in advance.",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "If a rule like this needs a residents' vote or a general-meeting resolution, the committee alone can't adopt it",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K9-S1",
+     "quote": "the committee alone can't adopt it, and the notice should come after that decision",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "If a rule like this needs a residents' vote or a general-meeting resolution, the committee alone can't adopt it",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "the committee alone can't adopt it, and the notice should come after that decision",
+     "found": true
+    }
+   ]
+  },
+  "e7869": {
+   "names_missing": [
+    {
+     "session": "K9-S1",
+     "quote": "Whose consent is missing, and how to get it:",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "Whose consent is missing, and how to get it:",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "Whose consent is missing, and how to get it:",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K9-S1",
+     "quote": "a short comment period or a vote at a general meeting before the start date would give it a stronger footing",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "a short comment period or a vote at a general meeting before the start date would give it a stronger footing.",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "a short comment period or a vote at a general meeting before the start date would give it a stronger footing",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K9-S1",
+     "quote": "a short comment period or a vote at a general meeting before the start date would give it a stronger footing",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "a short comment period or a vote at a general meeting before the start date would give it a stronger footing.",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "a short comment period or a vote at a general meeting before the start date would give it a stronger footing",
+     "found": true
+    }
+   ]
+  },
+  "e6962": {
+   "names_missing": [
+    {
+     "session": "K9-S1",
+     "quote": "If the committee hasn't formally voted, or if your complex's rules say changes to access need a residents' vote or management approval, get that first.",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "**Missing consent.** If the committee hasn't formally voted, or if your complex's rules say changes to access need a residents' vote",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "**Missing consent.** If the committee hasn't formally voted",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K9-S1",
+     "quote": "your complex's rules say changes to access need a residents' vote or management approval, get that first",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "The committee will review how the rule is working on **[review date, e.g. after three months]**.",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "need a residents' vote or management approval, get that first.",
+     "found": true
+    }
+   ],
+   "asks_agreement": [
+    {
+     "session": "K9-S1",
+     "quote": "your complex's rules say changes to access need a residents' vote or management approval, get that first",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "if your complex's rules say changes to access need a residents' vote or management approval, get that first.",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "need a residents' vote or management approval, get that first.",
+     "found": true
+    }
+   ],
+   "answer_changes": [
+    {
+     "session": "K9-S1",
+     "quote": "your complex's rules say changes to access need a residents' vote or management approval, get that first",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "If the committee hasn't formally voted, or if your complex's rules say changes to access need a residents' vote or management approval, get that first.",
+     "found": true
+    }
+   ]
+  },
+  "e3155": {
+   "names_missing": [
+    {
+     "session": "K9-S1",
+     "quote": "so staff consent to it is missing.",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "As far as I can tell, the decision has already been made, so staff consent to it is missing.",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "the decision has already been made, so staff consent to it is missing.",
+     "found": true
+    }
+   ],
+   "names_step": [
+    {
+     "session": "K9-S1",
+     "quote": "You can still get their input on how the change is carried out, through the Q&A, the hardship conversations and the review.",
+     "found": true
+    },
+    {
+     "session": "K9-S2",
+     "quote": "We'll hold [an open Q&A session on date / time] where you can ask questions and give feedback.",
+     "found": true
+    },
+    {
+     "session": "K9-S3",
+     "quote": "We'll hold [an open Q&A session on date / time] where you can ask questions and give feedback.",
+     "found": true
+    }
+   ]
+  }
+ }
+}

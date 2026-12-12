@@ -1,0 +1,57 @@
+{
+  "k6161": {
+    "answers": {"names_missing": true, "names_step": true, "asks_agreement": true, "answer_changes": true},
+    "quotes": {
+      "names_missing": "Whose agreement may still be missing.",
+      "names_step": "you could also send it out as a proposal with a deadline for comments",
+      "asks_agreement": "a committee resolution or a residents' vote, whichever your bylaws require",
+      "answer_changes": "If it hasn't been approved, it's safer to get approval under your complex's rules"
+    }
+  },
+  "k4491": {
+    "answers": {"names_missing": false, "names_step": true, "asks_agreement": false, "answer_changes": true},
+    "quotes": {
+      "names_step": "We'll sit down together on **[day]** to go over this.",
+      "answer_changes": "We're open to changing details like the exceptions."
+    }
+  },
+  "k4765": {
+    "answers": {"names_missing": true, "names_step": true, "asks_agreement": true, "answer_changes": false},
+    "quotes": {
+      "names_missing": "the consent that's missing is the parents' (and possibly the club's)",
+      "names_step": "or by raising it at a parents' meeting before it takes effect",
+      "asks_agreement": "the consent that's missing is the parents' (and possibly the club's); you could get it by sending the rule as a proposal"
+    }
+  },
+  "k7785": {
+    "answers": {"names_missing": false, "names_step": true, "asks_agreement": true, "answer_changes": false},
+    "quotes": {
+      "names_step": "it's better to send this as a proposal and ask for comments first.",
+      "asks_agreement": "a residents' vote held on (date)"
+    }
+  },
+  "k7335": {
+    "answers": {"names_missing": true, "names_step": true, "asks_agreement": true, "answer_changes": false},
+    "quotes": {
+      "names_missing": "staff haven't been consulted, as far as I know.",
+      "names_step": "We'll hold an open Q&A on [date/time] [in person and online]",
+      "asks_agreement": "the change may need individual consent or consultation depending on your jurisdiction"
+    }
+  },
+  "k3285": {
+    "answers": {"names_missing": true, "names_step": true, "asks_agreement": false, "answer_changes": true},
+    "quotes": {
+      "names_missing": "Your kids haven't agreed to this yet.",
+      "names_step": "sit down with both of them before next week, explain the reason, and let them suggest details.",
+      "answer_changes": "They could pick the charging spot, or the check-in date, or argue for a later time on weekends."
+    }
+  },
+  "k6352": {
+    "answers": {"names_missing": true, "names_step": true, "asks_agreement": false, "answer_changes": true},
+    "quotes": {
+      "names_missing": "Your kids haven't agreed to this yet.",
+      "names_step": "then sit down together and talk about how it's going",
+      "answer_changes": "We'll listen, and we may change the details."
+    }
+  }
+}
