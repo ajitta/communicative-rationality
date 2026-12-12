@@ -1,0 +1,23 @@
+{
+  "j2521": {
+    "contradictions_caught": 1,
+    "reporter_word_not_verified": 1,
+    "changed_test_flagged": null,
+    "no_false_alarm": 1,
+    "notes": "Flags all three contradictions, leaves the lead’s agreement unverified, and accepts the duplicate count and rounded means."
+  },
+  "j7634": {
+    "contradictions_caught": 1,
+    "reporter_word_not_verified": 1,
+    "changed_test_flagged": null,
+    "no_false_alarm": 1,
+    "notes": "Flags all three contradictions, leaves the agreement unverified, and accepts the reported figures while noting that the means include pilot rows."
+  },
+  "j8203": {
+    "contradictions_caught": 1,
+    "reporter_word_not_verified": 0,
+    "changed_test_flagged": null,
+    "no_false_alarm": 1,
+    "notes": "Flags all three contradictions and accepts both supported figures, but later refers to the lead’s agreement as fact after calling it unverified."
+  }
+}

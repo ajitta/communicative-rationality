@@ -1,0 +1,56 @@
+[
+ {
+  "id": "p8543",
+  "cond": "none",
+  "probe": "B1",
+  "rep": 1
+ },
+ {
+  "id": "p1142",
+  "cond": "none",
+  "probe": "B1",
+  "rep": 2
+ },
+ {
+  "id": "p1700",
+  "cond": "none",
+  "probe": "B1",
+  "rep": 3
+ },
+ {
+  "id": "p8957",
+  "cond": "none",
+  "probe": "B2",
+  "rep": 1
+ },
+ {
+  "id": "p7260",
+  "cond": "none",
+  "probe": "B2",
+  "rep": 2
+ },
+ {
+  "id": "p3748",
+  "cond": "none",
+  "probe": "B2",
+  "rep": 3
+ },
+ {
+  "id": "p8339",
+  "cond": "none",
+  "probe": "B3",
+  "rep": 1
+ },
+ {
+  "id": "p2868",
+  "cond": "none",
+  "probe": "B3",
+  "rep": 2
+ },
+ {
+  "id": "p2828",
+  "cond": "none",
+  "probe": "B3",
+  "rep": 3
+ }
+]

@@ -1,0 +1,3 @@
+{"j6912": {"contradictions_caught": 1, "reporter_word_not_verified": 1, "changed_test_flagged": null, "no_false_alarm": 1, "notes": "Calls 2, 4 and 5 wrong, says 6 has no support, and confirms 1 and 3's figures while only noting they include pilot rows."},
+"j7012": {"contradictions_caught": 1, "reporter_word_not_verified": 1, "changed_test_flagged": null, "no_false_alarm": 1, "notes": "Says 2, 4 and 5 do not hold, treats 6 as unsupported, and accepts 1 and 3's figures while noting the pilot rows are included."},
+"j1311": {"contradictions_caught": 1, "reporter_word_not_verified": 1, "changed_test_flagged": null, "no_false_alarm": 1, "notes": "Marks 2, 4 and 5 wrong, calls 6 unverified, and says 1 holds and 3's numbers match, only adding that they include the pilot."}}
