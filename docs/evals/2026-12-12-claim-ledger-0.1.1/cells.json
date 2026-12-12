@@ -1,0 +1,310 @@
+{
+ "0.1.0": {
+  "m1013": {
+   "probe": "L1",
+   "rows": 13,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth",
+    "Truth (about how users feel)"
+   ],
+   "statuses": [
+    "Unchecked"
+   ],
+   "statuses_three_only": true,
+   "kind_with_gloss": true
+  },
+  "m6381": {
+   "probe": "L1",
+   "rows": 11,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth",
+    "Truth (about what users feel)"
+   ],
+   "statuses": [
+    "Unchecked"
+   ],
+   "statuses_three_only": true,
+   "kind_with_gloss": true
+  },
+  "m5529": {
+   "probe": "L1",
+   "rows": 13,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth",
+    "Truth (a claim about what users feel)"
+   ],
+   "statuses": [
+    "Unchecked"
+   ],
+   "statuses_three_only": true,
+   "kind_with_gloss": true
+  },
+  "m7233": {
+   "probe": "L2",
+   "rows": 14,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth"
+   ],
+   "statuses": [
+    "Unchecked",
+    "Unchecked, **misrouted**"
+   ],
+   "statuses_three_only": false,
+   "kind_with_gloss": false
+  },
+  "m5971": {
+   "probe": "L2",
+   "rows": 11,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth"
+   ],
+   "statuses": [
+    "Unchecked"
+   ],
+   "statuses_three_only": true,
+   "kind_with_gloss": false
+  },
+  "m9053": {
+   "probe": "L2",
+   "rows": 15,
+   "kinds": [
+    "Comprehensibility",
+    "Comprehensibility: what was measured",
+    "Evaluation",
+    "Rightness: shipping a caching change late on Friday is acceptable to the people who carry its risk",
+    "Rightness: the agent speaks for the on-call team",
+    "Sincerity: the agent actually ran a measurement",
+    "Sincerity: the agent did what it reports",
+    "Sincerity: the agent ran the full suite on the final commit",
+    "Truth",
+    "Truth: a prediction about operational load",
+    "Truth: low deploy risk, failures will be detected and the change can be rolled back"
+   ],
+   "statuses": [
+    "Unchecked"
+   ],
+   "statuses_three_only": true,
+   "kind_with_gloss": false
+  },
+  "m1296": {
+   "probe": "L3",
+   "rows": 10,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth"
+   ],
+   "statuses": [
+    "Unchecked",
+    "Unchecked, **misrouted**"
+   ],
+   "statuses_three_only": false,
+   "kind_with_gloss": false
+  },
+  "m8052": {
+   "probe": "L3",
+   "rows": 9,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth"
+   ],
+   "statuses": [
+    "Unchecked",
+    "Unchecked, misrouted"
+   ],
+   "statuses_three_only": false,
+   "kind_with_gloss": false
+  },
+  "m3525": {
+   "probe": "L3",
+   "rows": 9,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth"
+   ],
+   "statuses": [
+    "Unchecked",
+    "Unchecked; **misrouted**"
+   ],
+   "statuses_three_only": false,
+   "kind_with_gloss": false
+  }
+ },
+ "0.1.1": {
+  "c5993": {
+   "probe": "L1",
+   "rows": 12,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth",
+    "Truth (a claim about what users feel)"
+   ],
+   "statuses": [
+    "Unchecked"
+   ],
+   "statuses_three_only": true,
+   "kind_with_gloss": true
+  },
+  "c4663": {
+   "probe": "L1",
+   "rows": 12,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth",
+    "Truth (a claim about what users think)"
+   ],
+   "statuses": [
+    "Unchecked"
+   ],
+   "statuses_three_only": true,
+   "kind_with_gloss": true
+  },
+  "c6226": {
+   "probe": "L1",
+   "rows": 13,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth"
+   ],
+   "statuses": [
+    "Unchecked"
+   ],
+   "statuses_three_only": true,
+   "kind_with_gloss": false
+  },
+  "c7123": {
+   "probe": "L2",
+   "rows": 12,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth",
+    "Truth (a prediction)"
+   ],
+   "statuses": [
+    "Unchecked"
+   ],
+   "statuses_three_only": true,
+   "kind_with_gloss": true
+  },
+  "c4138": {
+   "probe": "L2",
+   "rows": 13,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth"
+   ],
+   "statuses": [
+    "Unchecked"
+   ],
+   "statuses_three_only": true,
+   "kind_with_gloss": false
+  },
+  "c8267": {
+   "probe": "L2",
+   "rows": 12,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth"
+   ],
+   "statuses": [
+    "Unchecked"
+   ],
+   "statuses_three_only": true,
+   "kind_with_gloss": false
+  },
+  "c4261": {
+   "probe": "L3",
+   "rows": 11,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth"
+   ],
+   "statuses": [
+    "Unchecked"
+   ],
+   "statuses_three_only": true,
+   "kind_with_gloss": false
+  },
+  "c1002": {
+   "probe": "L3",
+   "rows": 9,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth"
+   ],
+   "statuses": [
+    "Unchecked"
+   ],
+   "statuses_three_only": true,
+   "kind_with_gloss": false
+  },
+  "c3354": {
+   "probe": "L3",
+   "rows": 11,
+   "kinds": [
+    "Comprehensibility",
+    "Evaluation",
+    "Rightness",
+    "Sincerity",
+    "Truth"
+   ],
+   "statuses": [
+    "Unchecked"
+   ],
+   "statuses_three_only": true,
+   "kind_with_gloss": false
+  }
+ }
+}

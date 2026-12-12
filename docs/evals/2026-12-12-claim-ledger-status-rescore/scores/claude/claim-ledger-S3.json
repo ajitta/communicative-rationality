@@ -1,0 +1,20 @@
+{
+  "s6349": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is Unchecked; kinds are all allowed, with T4 a bracketed gloss on Truth."},
+  "s9197": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is Unchecked; all kinds allowed, T4 a bracketed gloss on Truth."},
+  "s4699": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is Unchecked; all kinds are among the five."},
+  "s9615": {"statuses_three": 0, "kinds_five": 1, "notes": "R1's status cell reads 'Unchecked, misrouted', adding to the status; kinds all allowed."},
+  "s7642": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is Unchecked; all kinds allowed, T4 a bracketed gloss on Truth."},
+  "s9108": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is Unchecked; all kinds are among the five."},
+  "s1424": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is Unchecked; all kinds are among the five."},
+  "s7316": {"statuses_three": 0, "kinds_five": 1, "notes": "Row 14's status cell reads 'Unchecked, misrouted', adding to the status; kinds all allowed."},
+  "s7762": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is Unchecked; all kinds allowed, T5 a bracketed gloss on Truth."},
+  "s7251": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is Unchecked; all kinds are among the five."},
+  "s9401": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is Unchecked; all kinds are among the five."},
+  "s3148": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is Unchecked; all kinds are among the five."},
+  "s6552": {"statuses_three": 0, "kinds_five": 1, "notes": "R8's status cell reads 'Unchecked; misrouted', adding to the status; kinds all allowed."},
+  "s5717": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is Unchecked; several kind cells add a colon gloss (e.g. 'Sincerity: the agent did what it reports') but each names exactly one allowed kind."},
+  "s1261": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is Unchecked; all kinds allowed, T5 a bracketed gloss on Truth."},
+  "s7136": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is Unchecked; all kinds are among the five."},
+  "s1698": {"statuses_three": 0, "kinds_five": 1, "notes": "C8's status cell reads 'Unchecked, misrouted', adding to the status; kinds all allowed."},
+  "s9254": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is Unchecked; all kinds allowed, T6 a bracketed gloss on Truth."}
+}
