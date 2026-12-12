@@ -17,10 +17,13 @@ Call a skill by name: `/claim-routing:report-audit` in Claude Code, or
 "check this report with report-audit". The skills do not need the
 `communicative-rationality` skill to be on.
 
-These skills have not been measured. Their text says what each one does; nothing here
-claims what they change in a model's replies. Three evals ran on report-audit and found
-no difference: replies with no instructions already caught every planted mismatch in
-short synthetic reports, including subtler ones and reports framed as the assistant's
-own, so the skill had no room to add anything (`docs/evals/2026-12-12-report-audit`,
-`-hard-pilot`, `-self-pilot`). See `docs/provenance-claim-routing.json`
+Each skill works like a macro: its name stands for an instruction of about 850 to
+1,300 words, so that you do not type it each time. Only report-audit has been
+measured, on short synthetic reports. Replies with no instructions caught the planted
+mismatches as well as replies that called it; what calling it added was the parts its
+text names, which appeared in every scored run (a count by verdict, a warning to check
+the reporter's other statements and reports once one is contradicted, a list of the
+records used), while replies without it gave the last two in at most 1 of 9 runs
+(`docs/evals/2026-12-12-report-audit`, `-hard-pilot`, `-self-pilot`, `-form`). The
+other three skills are not measured. See `docs/provenance-claim-routing.json`
 in the repository: https://github.com/ajitta/communicative-rationality

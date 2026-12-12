@@ -2,7 +2,7 @@
   "plugin": "plugins/claim-routing",
   "version": "0.1.0",
   "measured": false,
-  "note": "No eval has shown what these skills change in a model's replies; nothing in this repository claims it. An eval record in docs/evals/ is needed before any such claim.",
+  "note": "Each skill is a named instruction of about 850 to 1,300 words, loaded when called. Only report-audit has been measured: it caught no more planted mismatches than replies with no instructions, and its replies contained the parts its text names (see evals). The other three skills are not measured; nothing in this repository claims that any of them improves a model's replies.",
   "evals": [
     {
       "record": "docs/evals/2026-12-12-report-audit",
@@ -21,6 +21,12 @@
       "skill": "none run (baseline pilot)",
       "result": "On the same fixtures framed as the assistant's own earlier report, replies with no instructions again passed every criterion (9/9 by both judge families); no probe was kept.",
       "decision": "Measurement of report-audit in this form stopped, by the owner's earlier choice. Not tried: records opened with tools, very long records."
+    },
+    {
+      "record": "docs/evals/2026-12-12-report-audit-form",
+      "skill": "report-audit 0.1.0 (rescore of the first record's 27 replies)",
+      "result": "Count line by verdict 7/9, 5/9, 9/9; escalation to the reporter's other statements and reports 0/9, 0/9, 9/9; records listed 0/9, 1/9, 9/9 (none, mode, skill; both judge families alike). The verdict table was not scored alike (kappa 0.55).",
+      "decision": "The owner described the skills as macros (2026-12-12); the READMEs describe them so and give these counts."
     }
   ],
   "skills": [
