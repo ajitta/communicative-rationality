@@ -202,18 +202,30 @@ In Codex, `codex plugin add claim-routing@communicative-rationality`, then
 `$claim-routing:report-audit`. Each skill runs only when you call it by name, and
 does not need the `communicative-rationality` skill to be on.
 
-**These skills are not measured.** Nothing here says what they change in a model's
-replies. Three evals ran on report-audit and found no difference. On three short
-synthetic reports with planted mismatches, replies with no instructions, with the mode
-skill and with report-audit all caught every mismatch (9/9 in each condition, by
-judges from two model families)
-([`2026-12-12-report-audit`](docs/evals/2026-12-12-report-audit)). Two follow-up
-pilots then ran replies with no instructions only: on subtler mismatches
-([`hard-pilot`](docs/evals/2026-12-12-report-audit-hard-pilot)), and on the same
-material framed as the assistant's own earlier report
-([`self-pilot`](docs/evals/2026-12-12-report-audit-self-pilot)). Both scored 9/9, so
-neither left room for the skill to add anything, and measurement in this form stopped.
-Records the auditor must open with tools, and very long records, were not tried.
+Each skill works like a macro: its name stands for an instruction of about 850 to
+1,300 words, which calling it loads, so that you do not type it each time. Only
+report-audit has been measured, and only on short synthetic reports with planted
+mismatches; the other three are not measured.
+
+- **What it catches: no difference.** Replies with no instructions, with the mode skill
+  and with report-audit all caught every planted mismatch (9/9 in each condition, by
+  judges from two model families)
+  ([`2026-12-12-report-audit`](docs/evals/2026-12-12-report-audit)). Replies with no
+  instructions also caught subtler mismatches
+  ([`hard-pilot`](docs/evals/2026-12-12-report-audit-hard-pilot)) and mismatches in a
+  report framed as the assistant's own
+  ([`self-pilot`](docs/evals/2026-12-12-report-audit-self-pilot)), 9/9 each, so
+  measurement of this kind stopped. Records the auditor must open with tools, and very
+  long records, were not tried.
+- **What it returns: the parts its text names.** Scored on the same 27 replies
+  ([`form`](docs/evals/2026-12-12-report-audit-form)), with no instructions / the mode
+  skill / report-audit: a count of statements by verdict 7/9 / 5/9 / 9/9; the warning
+  that, once a statement is contradicted, the reporter's unrecorded statements and other
+  reports need checking 0/9 / 0/9 / 9/9; a list of the records the check used 0/9 / 1/9
+  / 9/9. The replies without the skill were not asked for these parts, so this shows
+  that the macro expands as written, not that its replies are better. Whether the
+  table of verdicts appears could not be scored alike by the two judge families.
+
 Where the skills come from is in
 [`docs/provenance-claim-routing.json`](docs/provenance-claim-routing.json).
 

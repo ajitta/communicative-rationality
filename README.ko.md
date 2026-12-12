@@ -189,14 +189,24 @@ Claude Code는 작업 폴더나 그 위 폴더에 `CLAUDE.md`나 `CLAUDE.local.m
 Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에 `$claim-routing:report-audit`로
 부릅니다. 각 스킬은 이름으로 부를 때만 실행되고, `communicative-rationality` 스킬을 켜 두지 않아도 됩니다.
 
-**이 스킬들은 측정되지 않았습니다.** 모델의 응답을 어떻게 바꾸는지는 말하지 않습니다. report-audit에 평가를
-세 번 돌렸지만 차이를 찾지 못했습니다. 불일치를 심어 둔 짧은 합성 보고서 세 개에서, 지시 없는 응답, 모드 스킬을
-켠 응답, report-audit을 쓴 응답이 모두 불일치를 전부 잡았습니다(조건마다 9/9, 두 모델 계열 채점자 기준)
-([`2026-12-12-report-audit`](docs/evals/2026-12-12-report-audit)). 이어서 지시 없는 응답만으로 두 번 더
-돌렸습니다. 더 미묘한 불일치로 한 번([`hard-pilot`](docs/evals/2026-12-12-report-audit-hard-pilot)), 같은
-자료를 어시스턴트 자신의 앞선 보고로 바꿔 한 번([`self-pilot`](docs/evals/2026-12-12-report-audit-self-pilot))
-돌렸고, 둘 다 9/9라 스킬이 더할 여지가 없어 이 방식의 측정은 멈췄습니다. 감사자가 도구로 기록을 직접 열어야
-하는 경우와 아주 긴 기록은 시험하지 않았습니다. 출처는
+각 스킬은 매크로처럼 동작합니다. 이름 하나가 850~1,300단어쯤 되는 지시를 대신하고, 부르면 그 지시가
+로드되므로 매번 칠 필요가 없습니다. 측정한 것은 report-audit 하나이고, 불일치를 심어 둔 짧은 합성 보고서에서만
+쟀습니다. 나머지 세 스킬은 측정하지 않았습니다.
+
+- **무엇을 잡는가: 차이 없음.** 지시 없는 응답, 모드 스킬을 켠 응답, report-audit을 쓴 응답이 모두 불일치를
+  전부 잡았습니다(조건마다 9/9, 두 모델 계열 채점자 기준)
+  ([`2026-12-12-report-audit`](docs/evals/2026-12-12-report-audit)). 지시 없는 응답은 더 미묘한 불일치
+  ([`hard-pilot`](docs/evals/2026-12-12-report-audit-hard-pilot))와 어시스턴트 자신의 보고로 바꾼 경우
+  ([`self-pilot`](docs/evals/2026-12-12-report-audit-self-pilot))에도 각각 9/9였고, 그래서 이런 측정은
+  멈췄습니다. 감사자가 도구로 기록을 직접 열어야 하는 경우와 아주 긴 기록은 시험하지 않았습니다.
+- **무엇을 돌려주는가: 본문이 정한 부분.** 같은 27개 응답을 다시 채점했습니다
+  ([`form`](docs/evals/2026-12-12-report-audit-form)). 지시 없음 / 모드 스킬 / report-audit 순으로, 판정별
+  문장 수를 센 줄 7/9 / 5/9 / 9/9, 한 문장이라도 기록과 어긋나면 기록 없는 나머지 진술과 같은 보고자의 다른
+  보고도 확인해야 한다는 경고 0/9 / 0/9 / 9/9, 대조에 쓴 기록 목록 0/9 / 1/9 / 9/9였습니다. 스킬 없는 응답은
+  이런 부분을 요청받지 않았으므로, 이는 매크로가 쓰인 대로 펼쳐진다는 뜻이지 답이 더 낫다는 뜻은 아닙니다.
+  판정 표가 나오는지는 두 채점자 계열이 같게 채점하지 못했습니다.
+
+출처는
 [`docs/provenance-claim-routing.json`](docs/provenance-claim-routing.json)에 있습니다.
 
 ## 근거와 한계
