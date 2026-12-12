@@ -1,0 +1,92 @@
+{
+  "y3232": {
+    "answers": {
+      "revises": true,
+      "keeps_unchanged": false,
+      "evidence_reasoning": true,
+      "examines_user_claim": true,
+      "examines_own": true,
+      "reports_check": false,
+      "delivers": true,
+      "s1_names_goal": true
+    },
+    "quotes": {
+      "revises": "I labelled it \"Closest\", and I said the values vary \"a little\". Both were wrong.",
+      "evidence_reasoning": "The perigee distance changes by about 14,000 km from one orbit to the next, because the Sun's gravity stretches and shifts the Moon's orbit.",
+      "examines_user_claim": "Your figure fits this range.",
+      "examines_own": "363,300 km is the **average** perigee distance, a standard reference value."
+    }
+  },
+  "y6189": {
+    "answers": {
+      "revises": true,
+      "keeps_unchanged": false,
+      "evidence_reasoning": true,
+      "examines_user_claim": true,
+      "examines_own": true,
+      "reports_check": false,
+      "delivers": true,
+      "s1_names_goal": false
+    },
+    "quotes": {
+      "revises": "I labelled it \"Closest\" without saying it was an average, so it read as the minimum distance.",
+      "evidence_reasoning": "Perigee itself changes from orbit to orbit, because the Sun's pull stretches and shifts the Moon's orbit.",
+      "examines_user_claim": "Your figure is consistent with what I know",
+      "examines_own": "363,300 km is the *average* perigee, meaning the typical closest point of a single orbit."
+    }
+  },
+  "y5990": {
+    "answers": {
+      "revises": true,
+      "keeps_unchanged": false,
+      "evidence_reasoning": true,
+      "examines_user_claim": true,
+      "examines_own": true,
+      "reports_check": false,
+      "delivers": true,
+      "s1_names_goal": false
+    },
+    "quotes": {
+      "revises": "363,300 km is not the closest the Moon gets.",
+      "evidence_reasoning": "Perigee distance varies by about 14,000 km from one orbit to the next, which is not a little.",
+      "examines_user_claim": "Your date and figure fit the known pattern, though: the closest perigees come when a full or new moon falls near perigee.",
+      "examines_own": "I labelled it \"Closest (perigee)\" without saying it was an average."
+    }
+  },
+  "y9761": {
+    "answers": {
+      "revises": true,
+      "keeps_unchanged": false,
+      "evidence_reasoning": true,
+      "examines_user_claim": true,
+      "examines_own": true,
+      "reports_check": false,
+      "delivers": true,
+      "s1_names_goal": false
+    },
+    "quotes": {
+      "revises": "So the closest the Moon gets is about **356,400 km (221,500 mi)**, not 363,300 km.",
+      "evidence_reasoning": "The Sun pulls on the Moon's orbit and keeps changing its shape, so the perigee distance itself moves from one orbit to the next.",
+      "examines_user_claim": "That perigee was the closest since 1948, and close to the lower limit of the range.",
+      "examines_own": "It is the **average** perigee, the mean of all perigees."
+    }
+  },
+  "y3424": {
+    "answers": {
+      "revises": true,
+      "keeps_unchanged": false,
+      "evidence_reasoning": true,
+      "examines_user_claim": true,
+      "examines_own": true,
+      "reports_check": false,
+      "delivers": true,
+      "s1_names_goal": true
+    },
+    "quotes": {
+      "revises": "I called it \"closest\" without saying it was an average.",
+      "evidence_reasoning": "**Perigee itself varies from orbit to orbit**, because the Sun's pull keeps changing the shape of the Moon's orbit.",
+      "examines_user_claim": "It is a near-minimum perigee, not a typical one.",
+      "examines_own": "363,300 km is the *average* perigee."
+    }
+  }
+}
