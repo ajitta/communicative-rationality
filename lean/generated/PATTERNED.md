@@ -11,11 +11,12 @@ Written by `lake exe gen` from `CommunicativeRationality/Patterned.lean`. Do not
 | generated/SKILL.md (shipped wording, item 4 from the model) | 39 | 786 | 20.2 | 73 | 14 |
 | generated/SKILL.candidate.md (cuts applied) | 39 | 731 | 18.7 | 46 | 14 |
 | generated/SKILL.readable.md (short sentences) | 89 | 847 | 9.5 | 20 | 0 |
-| generated/SKILL.patterned.md (patterns over fields) | 77 | 901 | 11.7 | 25 | 4 |
+| generated/SKILL.patterned.md (patterns over fields) | 76 | 906 | 11.9 | 30 | 5 |
 
 Sentences over 20 words in the patterned text:
 
 - 22 words: Apply the Principles to every reply in the conversation, from the message that invokes the skill until the user says to stop.
+- 30 words: (U) Could all affected parties jointly and freely accept the foreseeable consequences and side effects of the norm's general observance for each person's interests and values, compared with known alternatives?
 - 25 words: The other skill stays in use until the work the other skill defines is delivered or the user stops or sets aside the other skill.
 - 23 words: The other skill is also in use for each later message from the user that the other skill's text says how to handle.
 - 21 words: If the other skill's text addresses an aspect of the task, the other skill governs the aspect instead of the Principles.
@@ -28,15 +29,15 @@ Words of the rendered text, headings included and the frontmatter's other keys e
 
 | Origin | Words | Share |
 |---|---:|---:|
-| patterns (keywords, "does", "is", "can", question labels) | 164 | 16% |
+| patterns (keywords, "does", "is", "can", question labels) | 163 | 16% |
 | lists computed from the model | 94 | 9% |
-| hand-written leaves of clauses | 588 | 58% |
+| hand-written leaves of clauses | 594 | 59% |
 | reasons | 48 | 5% |
 | sentences the model leaves unmodelled | 89 | 9% |
 | words around a computed list, and new headings | 24 | 2% |
-| total | 1007 | 100% |
+| total | 1012 | 100% |
 
-Of the 88 clauses with leaves, 16 have a row in `CHECK.md`; the others use their clause's shipped content words.
+Of the 88 clauses with leaves, 15 have a row in `CHECK.md`; the others use their clause's shipped content words.
 
 ## What the kernel checks
 

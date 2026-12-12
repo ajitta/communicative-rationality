@@ -569,26 +569,47 @@ What the kernel checks (`decide +kernel`, axioms `propext` only):
 `lake exe tests` adds the string checks: no hand-written leaf of a clause contains
 a modality word, no sentence contains a word that refers outside it, the clauses
 given a restricting "only" are those whose shipped words have one, and no
-sentence is over 25 words.
+sentence is over 30 words.
 
 Words per sentence, counted as for the readable text:
 
 | Text | Sentences | Words | Average | Longest | Over 20 words |
 |---|---:|---:|---:|---:|---:|
 | `generated/SKILL.readable.md` | 89 | 847 | 9.5 | 20 | 0 |
-| `generated/SKILL.patterned.md` | 77 | 901 | 11.7 | 25 | 4 |
+| `generated/SKILL.patterned.md` | 76 | 906 | 11.9 | 30 | 5 |
 
-Of the 1007 words rendered (headings included), 16% come from the patterns, 9%
-from lists the model computes, 58% from hand-written leaves of clauses, 5% from
+Of the 1012 words rendered (headings included), 16% come from the patterns, 9%
+from lists the model computes, 59% from hand-written leaves of clauses, 5% from
 reasons, 9% from the sentences the model leaves unmodelled and 2% from words no
 clause owns. `generated/PATTERNED.md` has these figures, written by `lake exe gen`.
 
-`generated/CHECK.md` is the table for a person: 26 rows. It lists each clause
-whose content words differ from its shipped words (16), the placements the
+`generated/CHECK.md` is the table for a person: 25 rows. It lists each clause
+whose content words differ from its shipped words (15), the placements the
 checker does not test (3 rows covering 6 clauses), the unmodelled sentences that
 were reworded (2) and the lines with words no clause owns (5: three headings and
 two sentences around computed lists). Every other clause uses its shipped
 content words, rearranged only by the patterns.
+
+On 2026-12-12 the 26 rows the table then had were read by two reviewers (model
+subagents, not people) working separately, each given the clause's Lean
+definition, the shipped words and the rendered sentence but not the table's own
+notes or the other's verdicts. Both passed 19 rows. Four were reworded after that:
+
+- "If the purpose is only to satisfy the Principles" read as a condition on the
+  user's purpose, which item 1 defines; it is now "If invoking more skills or
+  widening the task would serve only to satisfy the Principles";
+- "a request that merely sounds like an invocation" narrowed the shipped "only
+  sounds like this"; it is now "sounds like the skill's subject";
+- "Except when the invoking message does not carry a request" could be read as
+  exempting every later reply; it is now "Except in the reply to an invoking
+  message that does not carry a request" (`ackExempt` is about one turn);
+- (U) had been split into a question and a new "Judge ..." sentence, which added
+  a duty; it is one question again, at 30 words, so the limit above is 30.
+
+Three rows are open: the model treats as complete three lists the shipped text
+may give only as examples (what a skill sets about the reply, the aspects of a
+task, the places outside the current step). The text says them as complete lists,
+as the model does.
 
 Limits:
 

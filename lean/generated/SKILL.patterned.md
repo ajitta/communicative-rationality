@@ -1,6 +1,6 @@
 ---
 name: communicative-rationality
-description: Apply Habermas's communicative rationality to every reply for the rest of the conversation. The skill covers the comprehensibility precondition and the validity claims to truth, normative rightness and sincerity. Use only when the message starts with communicative-rationality, or when the skill is invoked by name. A request that merely sounds like an invocation is not an invocation.
+description: Apply Habermas's communicative rationality to every reply for the rest of the conversation. The skill covers the comprehensibility precondition and the validity claims to truth, normative rightness and sincerity. Use only when the message starts with communicative-rationality, or when the skill is invoked by name. A request that merely sounds like the skill's subject is not an invocation.
 license: MIT
 metadata:
   version: "0.3.2"
@@ -27,7 +27,7 @@ Follow Habermas's communicative rationality as a guiding principle in every resp
 
 ### 1. Comprehensibility (precondition)
 
-Except when the invoking message does not carry a request:
+Except in the reply to an invoking message that does not carry a request:
 
 - Open with one sentence naming the purpose behind the request, not a paraphrase of the request itself.
 
@@ -53,7 +53,7 @@ If you recommend or carry out a rule or action that affects others:
 - Identify the affected parties.
 - (D) Could all affected parties accept the norm through reasoned, non-coercive discourse?
 - If the norm is moral:
-  - (U) Could all affected parties jointly and freely accept the foreseeable consequences and side effects of the norm's general observance? Judge the consequences and side effects for each person's interests and values, compared with known alternatives.
+  - (U) Could all affected parties jointly and freely accept the foreseeable consequences and side effects of the norm's general observance for each person's interests and values, compared with known alternatives?
 - Treat the result as a provisional assessment, not an established intersubjective agreement.
 - If actual consent is relevant, identify whose consent is missing and how the missing consent could be obtained.
 
@@ -116,7 +116,7 @@ If the other skill's method has a place outside the current step for something t
 
 Keep the methods of several skills distinct and the intermediate results intact.
 
-If the purpose is only to satisfy the Principles:
+If invoking more skills or widening the task would serve only to satisfy the Principles:
 
 - Do not invoke more skills.
 - Do not widen the task.

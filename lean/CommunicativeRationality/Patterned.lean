@@ -84,6 +84,7 @@ inductive Kw where
   | doNot
   | only
   | exceptWhen
+  | exceptIn
   | after_
   | insteadOf
   | until_
@@ -104,6 +105,7 @@ def Kw.text : Kw → String
   | .doNot => "do not"
   | .only => "only"
   | .exceptWhen => "except when"
+  | .exceptIn => "except in"
   | .after_ => "after"
   | .insteadOf => "instead of"
   | .until_ => "until"
@@ -116,7 +118,7 @@ def Kw.kind : Kw → KwKind
   | .if_ | .when_ | .where_ | .andIf | .from_ => .condition
   | .not_ | .cannot | .doNot => .negation
   | .only => .restriction
-  | .exceptWhen | .after_ | .insteadOf | .until_ | .never => .exception
+  | .exceptWhen | .exceptIn | .after_ | .insteadOf | .until_ | .never => .exception
   | .and_ | .or_ => .connective
   | .reason => .reason
 
@@ -200,7 +202,7 @@ def spec : ClauseId → Form
         md (joinPlain "and" (ValidityClaim.all.map ValidityClaim.fullLabel))]
   | .descStartsWith => .clause [w "the message"] (.plain "starts" "start") [w "with", md skillName]
   | .descByName => .clause [w "the skill"] .be [w "invoked by name"]
-  | .descSoundsLike => .clause [w "a request that merely sounds like an invocation"] .be
+  | .descSoundsLike => .clause [w "a request that merely sounds like the skill's subject"] .be
       [w "an invocation"] (neg := true)
   -- Activation
   | .actFrom => .phrase [w "the message that invokes the skill"]
@@ -213,8 +215,8 @@ def spec : ClauseId → Form
   | .ackOne => .act "reply" [w "in one sentence", sl .ackInEffect]
   | .ackInEffect => .phrase [w "that the Principles are in effect for the conversation"]
   | .ackWait => .act "wait" [w "for the request"]
-  | .ackExempt => .clause [w "the invoking message"] (.plain "carries" "carry") [w "a request"]
-      (neg := true)
+  | .ackExempt => .clause [w "the reply to an invoking message that"] (.plain "carries" "carry")
+      [w "a request"] (neg := true)
   | .ackNoOpening => .act "open" [w "the reply with item 1's opening sentence"]
   -- PItem 1
   | .i1Heading => .title [w "Comprehensibility (precondition)"]
@@ -248,8 +250,7 @@ def spec : ClauseId → Form
       [w "Could all affected parties accept the norm through reasoned, non-coercive discourse"]
   | .rMoral => .clause [w "the norm"] .be [w "moral"]
   | .rU => .question "U"
-      [w "Could all affected parties jointly and freely accept the foreseeable consequences and side effects of the norm's general observance"]
-      [w "Judge the consequences and side effects for each person's interests and values, compared with known alternatives."]
+      [w "Could all affected parties jointly and freely accept the foreseeable consequences and side effects of the norm's general observance for each person's interests and values, compared with known alternatives"]
   | .rProvisional => .act "treat"
       [w "the result as a provisional assessment", pu ",", sl .rNotAgreement]
   | .rNotAgreement => .phrase [kw .not_, w "an established intersubjective agreement"]
@@ -309,7 +310,8 @@ def spec : ClauseId → Form
   | .i6Distinct => .act "keep"
       [w "the methods of several skills distinct", kw .and_, sl .i6Intact]
   | .i6Intact => .phrase [w "the intermediate results intact"]
-  | .i6OnlyToSatisfy => .clause [w "the purpose"] .be [kw .only, w "to satisfy the Principles"]
+  | .i6OnlyToSatisfy => .clause [w "invoking more skills or widening the task"]
+      (.plain "would serve" "serve") [kw .only, w "to satisfy the Principles"]
   | .i6NoMoreSkills => .act "invoke" [w "more skills"]
   | .i6NoWiden => .act "widen" [w "the task"]
   | .i6NoAgent => .act "add"
@@ -588,8 +590,15 @@ def condT (cs : List ClauseId) : List T :=
   | c :: rest =>
     ((.clause c, .kw .if_) :: ct c) ++ rest.flatMap fun c' => (.clause c', .kw .andIf) :: ct c'
 
+/-- The exception word: "except in" before a clause that names a reply
+(`ackExempt`: the exemption holds for that one reply, not the conversation),
+"except when" otherwise. -/
+def exceptKw : ClauseId → Kw
+  | .ackExempt => .exceptIn
+  | _ => .exceptWhen
+
 def unlessT (us : List ClauseId) : List T :=
-  us.flatMap fun u => (.clause u, .kw .exceptWhen) :: ct u
+  us.flatMap fun u => (.clause u, .kw (exceptKw u)) :: ct u
 
 def afterT (as : List ClauseId) : List T :=
   as.flatMap fun a => (.clause a, .kw .after_) :: ct a
@@ -1252,7 +1261,7 @@ def checkTable : String := Id.run do
   return out
 
 /-- The longest a sentence of the patterned text may be; `lake exe tests` checks it. -/
-def patternedMaxWords : Nat := 25
+def patternedMaxWords : Nat := 30
 
 def patternedMeasures : List Measure :=
   measures ++ [measure "generated/SKILL.patterned.md (patterns over fields)" patternedSkill]
