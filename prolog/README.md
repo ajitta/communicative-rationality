@@ -8,7 +8,9 @@ into SWI-Prolog and adds a way to get the facts about a real reply.
 The shipped skill is now 0.3.3 (`docs/evals/2026-12-12-principles-0.3.3`). Its two
 added sentences are not clauses of their own here: `tDistinguish` and `rProvisional`
 already ask what they ask for, and the catalogue still follows the Lean model of
-0.3.2.
+0.3.2. The shipped skill is now 0.3.4 (`docs/evals/2026-12-12-principles-0.3.4`), whose
+consent sentence carries the words of the `how_obtain` question; `rHow` and that
+question are unchanged.
 
 It scores replies after they are written. It does not run inside the skill and does
 not block a reply.

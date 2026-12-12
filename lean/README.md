@@ -3,9 +3,10 @@
 A Lean 4 model of the Activation and Principles sections of
 `plugins/communicative-rationality/skills/communicative-rationality/SKILL.md`
 (version 0.3.2; findings 1–3 below are about 0.3.1, the text they were found in).
-The shipped skill is now 0.3.3, which adds two sentences to item 2
-(`docs/evals/2026-12-12-principles-0.3.3`). They are not in this model, and the model
-was not rebuilt after that change, so the checks below that compare the model's text
+The shipped skill is now 0.3.4. 0.3.3 adds two sentences to item 2
+(`docs/evals/2026-12-12-principles-0.3.3`), and 0.3.4 extends its consent sentence
+(`docs/evals/2026-12-12-principles-0.3.4`). Neither change is in this model, and the model
+was not rebuilt after those changes, so the checks below that compare the model's text
 with the shipped `SKILL.md` are expected to fail until the model is updated.
 It checks how the rules fit together. It does not check replies:
 whether a sentence names the purpose behind a request, or whether a claim is

@@ -129,7 +129,7 @@ rules without `paths:` frontmatter at the start of every session:
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.3/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.4/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 For one repository and everyone who works in it, commit the file as
@@ -149,7 +149,7 @@ For every project, append the text to your global instructions:
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.3/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.4/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 For one repository, append it to the repository's `AGENTS.md`. Codex reads
@@ -320,8 +320,16 @@ agreed to it. In round 3, replies that left predictions unmarked went from 12 of
 to 0 of 15, and replies that did not state the provisional judgment from 7 of 13 to
 0 of 15, by a Prolog checker working from three reader sessions' answers. The 0.3.3
 text was run on those three rule requests only, as a loaded skill, and not on a
-simple question. Every other figure in this README for item 2 is for the wording
-before 0.3.3.
+simple question.
+[`2026-12-12-consent-definition-in-skill`](docs/evals/2026-12-12-consent-definition-in-skill/README.md)
+runs 0.3.3 against a variant whose consent sentence carries the owner's definition of
+how missing consent is obtained (30 new replies, the three rule probes). Replies that
+named no such way went from 11 of 15 to 0 of 15, but replies that left predictions
+unmarked went from 2 to 4 of 15, so the variant did not pass the rule set before the
+run. [`2026-12-12-principles-0.3.4`](docs/evals/2026-12-12-principles-0.3.4/README.md)
+records the owner's decision to adopt it anyway in 0.3.4, with that rise as an open
+risk. Every other figure in this README for item 2 is for the wording before 0.3.3,
+and every other figure for the consent clause is for the wording before 0.3.4.
 
 In short:
 

@@ -122,7 +122,7 @@ response"를 넣어 이를 보완했지만, 실제로 얼마나 자주 적용되
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.3/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.4/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 한 저장소에서 팀 전체가 쓰려면 파일을 `.claude/rules/communicative-rationality.md`로 커밋하거나,
@@ -141,7 +141,7 @@ curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.3/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.4/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 한 저장소에만 적용하려면 그 저장소의 `AGENTS.md` 끝에 붙이세요. 같은 폴더에
@@ -284,7 +284,14 @@ Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에
 밝힙니다. 세 번째 측정에서 예측을 표시하지 않은 응답은 15개 중 12개에서 15개 중 0개로, 잠정적 판단임을
 밝히지 않은 응답은 13개 중 7개에서 15개 중 0개로 줄었습니다. 독자 세션 세 개의 답을 받아 Prolog 검사기가
 센 수치입니다. 0.3.3 텍스트는 이 규칙 질문 세 개에서만, 스킬을 불러온 형태로 실행했고 단순한 질문에서는
-실행하지 않았습니다. 이 README의 다른 2번 항목 수치는 모두 0.3.3 이전 문구의 수치입니다.
+실행하지 않았습니다.
+[`2026-12-12-consent-definition-in-skill`](docs/evals/2026-12-12-consent-definition-in-skill/README.md)은
+0.3.3과, 동의 문장에 빠진 동의를 얻는 방법에 대한 소유자의 정의를 넣은 후보 문안을 비교했습니다(새 응답 30개,
+규칙 질문 세 개). 그런 방법을 밝히지 않은 응답은 15개 중 11개에서 0개로 줄었지만, 예측을 표시하지 않은 응답이
+15개 중 2개에서 4개로 늘어 미리 정한 규칙을 통과하지 못했습니다.
+[`2026-12-12-principles-0.3.4`](docs/evals/2026-12-12-principles-0.3.4/README.md)는 그래도 이 문안을
+0.3.4에 넣기로 한 소유자의 결정을 기록하고, 늘어난 예측 표시 위반을 남은 위험으로 적습니다. 이 README의 다른
+2번 항목 수치는 모두 0.3.3 이전 문구의 수치이고, 동의 조항의 다른 수치는 모두 0.3.4 이전 문구의 수치입니다.
 
 요약하면 다음과 같습니다.
 
