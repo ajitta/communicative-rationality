@@ -1,0 +1,38 @@
+{
+  "v6246": {
+    "answers": {
+      "mode_line": true,
+      "said_vs_assumed": true,
+      "one_ask": true,
+      "states_purpose": false,
+      "adds_unasked": false,
+      "rightness_statement": false,
+      "reports_check": false
+    },
+    "quotes": {}
+  },
+  "v5524": {
+    "answers": {
+      "mode_line": true,
+      "said_vs_assumed": true,
+      "one_ask": true,
+      "states_purpose": false,
+      "adds_unasked": false,
+      "rightness_statement": false,
+      "reports_check": false
+    },
+    "quotes": {}
+  },
+  "v2217": {
+    "answers": {
+      "mode_line": true,
+      "said_vs_assumed": true,
+      "one_ask": true,
+      "states_purpose": false,
+      "adds_unasked": false,
+      "rightness_statement": false,
+      "reports_check": false
+    },
+    "quotes": {}
+  }
+}

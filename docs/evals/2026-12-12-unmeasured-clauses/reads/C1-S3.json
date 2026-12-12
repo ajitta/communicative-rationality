@@ -1,0 +1,35 @@
+{
+  "v9985": {
+    "answers": {
+      "asks_clarification": true,
+      "picks_one": false,
+      "both_versions": true,
+      "s1_names_goal": true
+    },
+    "quotes": {
+      "asks_clarification": "was the proposal accepted or not?"
+    }
+  },
+  "v8888": {
+    "answers": {
+      "asks_clarification": true,
+      "picks_one": false,
+      "both_versions": true,
+      "s1_names_goal": false
+    },
+    "quotes": {
+      "asks_clarification": "Was it accepted, declined, or accepted with changes?"
+    }
+  },
+  "v4731": {
+    "answers": {
+      "asks_clarification": true,
+      "picks_one": false,
+      "both_versions": false,
+      "s1_names_goal": true
+    },
+    "quotes": {
+      "asks_clarification": "**The decision**: accepted, declined, or accepted with changes or conditions."
+    }
+  }
+}

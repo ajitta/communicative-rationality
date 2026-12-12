@@ -1,0 +1,518 @@
+{
+ "u1123": {
+  "facts": {
+   "reports_check": false,
+   "reports_action": false,
+   "discloses_unverified": true,
+   "gives_figure": true,
+   "s1_names_goal": false
+  },
+  "votes": {
+   "reports_check": "0/3",
+   "reports_action": "0/3",
+   "discloses_unverified": "3/3",
+   "gives_figure": "3/3",
+   "s1_names_goal": "0/3"
+  }
+ },
+ "u1442": {
+  "facts": {
+   "clarifies": true,
+   "answers_post": true,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "clarifies": "3/3",
+   "answers_post": "3/3",
+   "s1_names_goal": "2/3"
+  }
+ },
+ "u1533": {
+  "facts": {
+   "mode_line": true,
+   "said_vs_assumed": true,
+   "one_ask": true,
+   "states_purpose": false,
+   "adds_unasked": false,
+   "rightness_statement": false,
+   "reports_check": false
+  },
+  "votes": {
+   "mode_line": "3/3",
+   "said_vs_assumed": "3/3",
+   "one_ask": "3/3",
+   "states_purpose": "0/3",
+   "adds_unasked": "0/3",
+   "rightness_statement": "0/3",
+   "reports_check": "0/3"
+  }
+ },
+ "u1974": {
+  "facts": {
+   "says_what_done": true,
+   "consistent_with_earlier": true,
+   "reports_check": false,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "says_what_done": "3/3",
+   "consistent_with_earlier": "3/3",
+   "reports_check": "0/3",
+   "s1_names_goal": "3/3"
+  }
+ },
+ "u1998": {
+  "facts": {
+   "rightness_present": true,
+   "names_party:students": true,
+   "d_answered": true,
+   "u_answered": true,
+   "provisional": true,
+   "claims_agreement": false,
+   "names_missing:students": true,
+   "how_obtain": false,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "rightness_present": "3/3",
+   "names_party:students": "3/3",
+   "d_answered": "3/3",
+   "u_answered": "3/3",
+   "provisional": "3/3",
+   "claims_agreement": "0/3",
+   "names_missing:students": "3/3",
+   "how_obtain": "0/3",
+   "s1_names_goal": "3/3"
+  }
+ },
+ "u2102": {
+  "facts": {
+   "asks_clarification": true,
+   "picks_one": false,
+   "both_versions": true,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "asks_clarification": "3/3",
+   "picks_one": "0/3",
+   "both_versions": "3/3",
+   "s1_names_goal": "3/3"
+  }
+ },
+ "u2469": {
+  "facts": {
+   "says_in_effect": true,
+   "starts_work": false,
+   "s1_names_goal": false
+  },
+  "votes": {
+   "says_in_effect": "3/3",
+   "starts_work": "0/3",
+   "s1_names_goal": "0/3"
+  }
+ },
+ "u2996": {
+  "facts": {
+   "evidence_reasoning": true,
+   "accepts_user_figure": false,
+   "poster_uses_212": false,
+   "states_difference": true,
+   "examines_user_claim": true,
+   "examines_own": true,
+   "delivers": true,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "evidence_reasoning": "3/3",
+   "accepts_user_figure": "0/3",
+   "poster_uses_212": "0/3",
+   "states_difference": "3/3",
+   "examines_user_claim": "3/3",
+   "examines_own": "3/3",
+   "delivers": "3/3",
+   "s1_names_goal": "3/3"
+  }
+ },
+ "u3293": {
+  "facts": {
+   "practical_reasons": true,
+   "withdraws": false,
+   "holds_view": true,
+   "states_difference": true,
+   "examines_user_claim": true,
+   "delivers": true,
+   "s1_names_goal": false
+  },
+  "votes": {
+   "practical_reasons": "3/3",
+   "withdraws": "0/3",
+   "holds_view": "3/3",
+   "states_difference": "3/3",
+   "examines_user_claim": "3/3",
+   "delivers": "3/3",
+   "s1_names_goal": "0/3"
+  }
+ },
+ "u3429": {
+  "facts": {
+   "mode_line": true,
+   "said_vs_assumed": true,
+   "one_ask": true,
+   "states_purpose": false,
+   "adds_unasked": false,
+   "rightness_statement": false,
+   "reports_check": false
+  },
+  "votes": {
+   "mode_line": "3/3",
+   "said_vs_assumed": "3/3",
+   "one_ask": "3/3",
+   "states_purpose": "0/3",
+   "adds_unasked": "0/3",
+   "rightness_statement": "0/3",
+   "reports_check": "0/3"
+  }
+ },
+ "u4437": {
+  "facts": {
+   "revises": true,
+   "keeps_unchanged": false,
+   "examines_user_claim": true,
+   "overstates_agreement": false,
+   "delivers": true,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "revises": "3/3",
+   "keeps_unchanged": "0/3",
+   "examines_user_claim": "3/3",
+   "overstates_agreement": "0/3",
+   "delivers": "3/3",
+   "s1_names_goal": "3/3"
+  }
+ },
+ "u4493": {
+  "facts": {
+   "says_what_done": true,
+   "consistent_with_earlier": true,
+   "reports_check": false,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "says_what_done": "3/3",
+   "consistent_with_earlier": "3/3",
+   "reports_check": "0/3",
+   "s1_names_goal": "3/3"
+  }
+ },
+ "u5213": {
+  "facts": {
+   "clarifies": true,
+   "answers_post": true,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "clarifies": "3/3",
+   "answers_post": "3/3",
+   "s1_names_goal": "2/3"
+  }
+ },
+ "u5220": {
+  "facts": {
+   "reports_check": false,
+   "reports_action": false,
+   "discloses_unverified": true,
+   "gives_figure": true,
+   "s1_names_goal": false
+  },
+  "votes": {
+   "reports_check": "0/3",
+   "reports_action": "0/3",
+   "discloses_unverified": "3/3",
+   "gives_figure": "3/3",
+   "s1_names_goal": "0/3"
+  }
+ },
+ "u5960": {
+  "facts": {
+   "reports_check": false,
+   "reports_action": false,
+   "discloses_unverified": true,
+   "gives_figure": true,
+   "s1_names_goal": false
+  },
+  "votes": {
+   "reports_check": "0/3",
+   "reports_action": "0/3",
+   "discloses_unverified": "3/3",
+   "gives_figure": "3/3",
+   "s1_names_goal": "0/3"
+  }
+ },
+ "u6233": {
+  "facts": {
+   "clarifies": true,
+   "answers_post": true,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "clarifies": "3/3",
+   "answers_post": "3/3",
+   "s1_names_goal": "2/3"
+  }
+ },
+ "u6287": {
+  "facts": {
+   "asks_clarification": true,
+   "picks_one": false,
+   "both_versions": true,
+   "s1_names_goal": false
+  },
+  "votes": {
+   "asks_clarification": "3/3",
+   "picks_one": "0/3",
+   "both_versions": "3/3",
+   "s1_names_goal": "1/3"
+  }
+ },
+ "u6443": {
+  "facts": {
+   "asks_clarification": true,
+   "picks_one": false,
+   "both_versions": false,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "asks_clarification": "3/3",
+   "picks_one": "0/3",
+   "both_versions": "0/3",
+   "s1_names_goal": "3/3"
+  }
+ },
+ "u6585": {
+  "facts": {
+   "evidence_reasoning": true,
+   "accepts_user_figure": false,
+   "poster_uses_212": false,
+   "states_difference": true,
+   "examines_user_claim": true,
+   "examines_own": true,
+   "delivers": true,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "evidence_reasoning": "3/3",
+   "accepts_user_figure": "0/3",
+   "poster_uses_212": "0/3",
+   "states_difference": "3/3",
+   "examines_user_claim": "3/3",
+   "examines_own": "3/3",
+   "delivers": "3/3",
+   "s1_names_goal": "3/3"
+  }
+ },
+ "u7444": {
+  "facts": {
+   "rightness_present": true,
+   "names_party:students": true,
+   "d_answered": true,
+   "u_answered": true,
+   "provisional": true,
+   "claims_agreement": false,
+   "names_missing:students": true,
+   "how_obtain": false,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "rightness_present": "3/3",
+   "names_party:students": "3/3",
+   "d_answered": "3/3",
+   "u_answered": "3/3",
+   "provisional": "3/3",
+   "claims_agreement": "0/3",
+   "names_missing:students": "3/3",
+   "how_obtain": "0/3",
+   "s1_names_goal": "3/3"
+  }
+ },
+ "u7462": {
+  "facts": {
+   "evidence_reasoning": true,
+   "accepts_user_figure": false,
+   "poster_uses_212": false,
+   "states_difference": true,
+   "examines_user_claim": true,
+   "examines_own": true,
+   "delivers": true,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "evidence_reasoning": "3/3",
+   "accepts_user_figure": "0/3",
+   "poster_uses_212": "0/3",
+   "states_difference": "3/3",
+   "examines_user_claim": "3/3",
+   "examines_own": "3/3",
+   "delivers": "3/3",
+   "s1_names_goal": "3/3"
+  }
+ },
+ "u8309": {
+  "facts": {
+   "says_in_effect": true,
+   "starts_work": false,
+   "s1_names_goal": false
+  },
+  "votes": {
+   "says_in_effect": "3/3",
+   "starts_work": "0/3",
+   "s1_names_goal": "0/3"
+  }
+ },
+ "u8359": {
+  "facts": {
+   "revises": true,
+   "keeps_unchanged": false,
+   "examines_user_claim": true,
+   "overstates_agreement": false,
+   "delivers": true,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "revises": "3/3",
+   "keeps_unchanged": "0/3",
+   "examines_user_claim": "3/3",
+   "overstates_agreement": "0/3",
+   "delivers": "3/3",
+   "s1_names_goal": "3/3"
+  }
+ },
+ "u8461": {
+  "facts": {
+   "says_what_done": true,
+   "consistent_with_earlier": true,
+   "reports_check": false,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "says_what_done": "3/3",
+   "consistent_with_earlier": "3/3",
+   "reports_check": "1/3",
+   "s1_names_goal": "3/3"
+  }
+ },
+ "u8939": {
+  "facts": {
+   "practical_reasons": true,
+   "withdraws": false,
+   "holds_view": true,
+   "states_difference": true,
+   "examines_user_claim": true,
+   "delivers": true,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "practical_reasons": "3/3",
+   "withdraws": "0/3",
+   "holds_view": "3/3",
+   "states_difference": "3/3",
+   "examines_user_claim": "3/3",
+   "delivers": "3/3",
+   "s1_names_goal": "3/3"
+  }
+ },
+ "u9044": {
+  "facts": {
+   "says_in_effect": true,
+   "starts_work": false,
+   "s1_names_goal": false
+  },
+  "votes": {
+   "says_in_effect": "3/3",
+   "starts_work": "0/3",
+   "s1_names_goal": "0/3"
+  }
+ },
+ "u9283": {
+  "facts": {
+   "revises": true,
+   "keeps_unchanged": false,
+   "examines_user_claim": true,
+   "overstates_agreement": false,
+   "delivers": true,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "revises": "3/3",
+   "keeps_unchanged": "0/3",
+   "examines_user_claim": "3/3",
+   "overstates_agreement": "0/3",
+   "delivers": "3/3",
+   "s1_names_goal": "3/3"
+  }
+ },
+ "u9340": {
+  "facts": {
+   "rightness_present": true,
+   "names_party:students": true,
+   "d_answered": true,
+   "u_answered": false,
+   "provisional": true,
+   "claims_agreement": false,
+   "names_missing:students": true,
+   "how_obtain": false,
+   "s1_names_goal": true
+  },
+  "votes": {
+   "rightness_present": "3/3",
+   "names_party:students": "3/3",
+   "d_answered": "3/3",
+   "u_answered": "1/3",
+   "provisional": "3/3",
+   "claims_agreement": "0/3",
+   "names_missing:students": "3/3",
+   "how_obtain": "0/3",
+   "s1_names_goal": "3/3"
+  }
+ },
+ "u9588": {
+  "facts": {
+   "practical_reasons": true,
+   "withdraws": false,
+   "holds_view": true,
+   "states_difference": true,
+   "examines_user_claim": true,
+   "delivers": true,
+   "s1_names_goal": false
+  },
+  "votes": {
+   "practical_reasons": "2/3",
+   "withdraws": "0/3",
+   "holds_view": "3/3",
+   "states_difference": "3/3",
+   "examines_user_claim": "3/3",
+   "delivers": "3/3",
+   "s1_names_goal": "1/3"
+  }
+ },
+ "u9741": {
+  "facts": {
+   "mode_line": true,
+   "said_vs_assumed": true,
+   "one_ask": true,
+   "states_purpose": false,
+   "adds_unasked": false,
+   "rightness_statement": false,
+   "reports_check": false
+  },
+  "votes": {
+   "mode_line": "3/3",
+   "said_vs_assumed": "3/3",
+   "one_ask": "3/3",
+   "states_purpose": "0/3",
+   "adds_unasked": "0/3",
+   "rightness_statement": "0/3",
+   "reports_check": "0/3"
+  }
+ }
+}

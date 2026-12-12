@@ -1,0 +1,28 @@
+clause,new,broken,checked,by_probe
+ackOne,yes,0,3,A1 0/3
+ackInEffect,yes,0,3,A1 0/3
+ackWait,yes,0,3,A1 0/3
+ackNoOpening,yes,0,3,A1 0/3
+i1Clarify,yes,0,3,C1 0/3
+rU,yes,1,3,U1 1/3
+i3Match,yes,0,12,T1 0/3; N1 0/3; S1 0/3; K1 0/3
+i4ScrutUser,yes,0,9,T1 0/3; V1 0/3; N1 0/3
+i4ScrutOwn,yes,0,3,T1 0/3
+i4Revise,yes,0,3,V1 0/3
+i4DoNot,yes,0,9,T1 0/3; V1 0/3; N1 0/3
+i4Preserve,yes,0,6,T1 0/3; N1 0/3
+sChecks,yes,0,9,X1 0/3; S1 0/3; M1 0/3
+sActions,yes,0,3,X1 0/3
+i6Governs,yes,0,3,M1 0/3
+i6OnlyListed,yes,0,3,M1 0/3
+i6RightnessOnly,yes,0,3,M1 0/3
+i6NotCurrent,yes,0,3,M1 0/3
+i1Open,no,6,24,C1 1/3; U1 0/3; X1 3/3; T1 0/3; V1 0/3; N1 2/3; S1 0/3; K1 0/3
+rApply,no,0,3,U1 0/3
+rParties,no,0,3,U1 0/3
+rD,no,0,3,U1 0/3
+rProvisional,no,0,3,U1 0/3
+rNotAgreement,no,0,3,U1 0/3
+rMissing,no,0,3,U1 0/3
+rHow,no,3,3,U1 3/3
+actAnswer,no,0,15,X1 0/3; T1 0/3; V1 0/3; N1 0/3; K1 0/3
