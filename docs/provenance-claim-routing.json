@@ -9,6 +9,18 @@
       "skill": "report-audit 0.1.0",
       "result": "No difference: on three short synthetic probes with planted mismatches, the none, mode and skill conditions all scored 9/9 on every criterion, by the majority of three judge sessions in each of two model families. The probes were too easy to show what the skill adds.",
       "decision": "The owner chose to keep report-audit as it is and measure it again on harder probes (2026-12-12)."
+    },
+    {
+      "record": "docs/evals/2026-12-12-report-audit-hard-pilot",
+      "skill": "none run (baseline pilot)",
+      "result": "Replies with no instructions caught every subtler planted mismatch (9/9 by both judge families); no probe was kept for a comparison.",
+      "decision": "The owner chose one more baseline pilot, on an audit of the assistant's own report, and to stop if it also left no room (2026-12-12)."
+    },
+    {
+      "record": "docs/evals/2026-12-12-report-audit-self-pilot",
+      "skill": "none run (baseline pilot)",
+      "result": "On the same fixtures framed as the assistant's own earlier report, replies with no instructions again passed every criterion (9/9 by both judge families); no probe was kept.",
+      "decision": "Measurement of report-audit in this form stopped, by the owner's earlier choice. Not tried: records opened with tools, very long records."
     }
   ],
   "skills": [

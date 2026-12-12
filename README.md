@@ -203,13 +203,18 @@ In Codex, `codex plugin add claim-routing@communicative-rationality`, then
 does not need the `communicative-rationality` skill to be on.
 
 **These skills are not measured.** Nothing here says what they change in a model's
-replies. One eval has run, on report-audit, and it found no difference: on three short
-synthetic reports with planted mismatches, replies with no instructions, with the
-mode skill and with report-audit all caught every mismatch (9/9 in each condition, by
-judges from two model families). The probes were too easy to show what the skill adds
-or fails to add; harder probes are next
-([`docs/evals/2026-12-12-report-audit`](docs/evals/2026-12-12-report-audit)). Where the
-skills come from is in
+replies. Three evals ran on report-audit and found no difference. On three short
+synthetic reports with planted mismatches, replies with no instructions, with the mode
+skill and with report-audit all caught every mismatch (9/9 in each condition, by
+judges from two model families)
+([`2026-12-12-report-audit`](docs/evals/2026-12-12-report-audit)). Two follow-up
+pilots then ran replies with no instructions only: on subtler mismatches
+([`hard-pilot`](docs/evals/2026-12-12-report-audit-hard-pilot)), and on the same
+material framed as the assistant's own earlier report
+([`self-pilot`](docs/evals/2026-12-12-report-audit-self-pilot)). Both scored 9/9, so
+neither left room for the skill to add anything, and measurement in this form stopped.
+Records the auditor must open with tools, and very long records, were not tried.
+Where the skills come from is in
 [`docs/provenance-claim-routing.json`](docs/provenance-claim-routing.json).
 
 ## Evidence and limits

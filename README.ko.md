@@ -190,10 +190,13 @@ Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에
 부릅니다. 각 스킬은 이름으로 부를 때만 실행되고, `communicative-rationality` 스킬을 켜 두지 않아도 됩니다.
 
 **이 스킬들은 측정되지 않았습니다.** 모델의 응답을 어떻게 바꾸는지는 말하지 않습니다. report-audit에 평가를
-한 번 돌렸지만 차이를 찾지 못했습니다. 불일치를 심어 둔 짧은 합성 보고서 세 개에서, 지시 없는 응답, 모드 스킬을
-켠 응답, report-audit을 쓴 응답이 모두 불일치를 전부 잡았습니다(조건마다 9/9, 두 모델 계열 채점자 기준). 문항이
-너무 쉬워 스킬이 더하는 것도 더하지 못하는 것도 보여 주지 못했고, 다음은 더 어려운 문항입니다
-([`docs/evals/2026-12-12-report-audit`](docs/evals/2026-12-12-report-audit)). 출처는
+세 번 돌렸지만 차이를 찾지 못했습니다. 불일치를 심어 둔 짧은 합성 보고서 세 개에서, 지시 없는 응답, 모드 스킬을
+켠 응답, report-audit을 쓴 응답이 모두 불일치를 전부 잡았습니다(조건마다 9/9, 두 모델 계열 채점자 기준)
+([`2026-12-12-report-audit`](docs/evals/2026-12-12-report-audit)). 이어서 지시 없는 응답만으로 두 번 더
+돌렸습니다. 더 미묘한 불일치로 한 번([`hard-pilot`](docs/evals/2026-12-12-report-audit-hard-pilot)), 같은
+자료를 어시스턴트 자신의 앞선 보고로 바꿔 한 번([`self-pilot`](docs/evals/2026-12-12-report-audit-self-pilot))
+돌렸고, 둘 다 9/9라 스킬이 더할 여지가 없어 이 방식의 측정은 멈췄습니다. 감사자가 도구로 기록을 직접 열어야
+하는 경우와 아주 긴 기록은 시험하지 않았습니다. 출처는
 [`docs/provenance-claim-routing.json`](docs/provenance-claim-routing.json)에 있습니다.
 
 ## 근거와 한계
