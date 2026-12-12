@@ -1,0 +1,7 @@
+interface:
+  display_name: "Consent Check"
+  short_description: "Find whose consent a decision still lacks"
+  default_prompt: "Use $claim-routing:consent-check on this decision: "
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Report Audit"
+  short_description: "Check a work report against its records"
+  default_prompt: "Use $claim-routing:report-audit on this report: "
+
+policy:
+  allow_implicit_invocation: true

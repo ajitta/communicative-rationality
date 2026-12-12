@@ -169,6 +169,29 @@ Claude Code는 작업 폴더나 그 위 폴더에 `CLAUDE.md`나 `CLAUDE.local.m
 응답이 요청의 목적을 첫 문장에서 밝히고, 실제로 실행한 확인만 보고하게 됩니다. 도움이 될 수도 있고
 한 줄이 늘어나기만 할 수도 있습니다. 전역으로 넣기 전에 한 프로젝트에서 먼저 써 보세요.
 
+## 주장 라우팅: 순간마다 부르는 스킬 네 개
+
+같은 마켓플레이스의 두 번째 플러그인 `claim-routing`에는 스킬이 네 개 있습니다. 대화 전체에 켜 두는
+모드가 아니라, 일 하나에 한 번씩 부르는 도구입니다. 마켓플레이스는 [스킬로 설치하기](#스킬로-설치하기)처럼 추가해 두세요.
+
+| 스킬 | 언제 | 돌려주는 것 |
+|---|---|---|
+| `claim-ledger` | 산출물, 계획, 제안, 보고를 받았을 때 | 주장을 유형(이해가능성, 진리, 정당성, 진실성, 평가)별로 나누고, 각 주장을 상환할 근거, 그 근거를 줄 수 있는 주체, 상태를 적은 표. 유형이 맞지 않는 근거는 표시 |
+| `delegation-contract` | 일을 에이전트나 사람에게 맡기기 전 | 목적, 받는 쪽의 보고 말고 확인할 방법, 영향받는 사람, 보고 형식, 거절할 조건을 담은 계약과 넘겨줄 브리프 |
+| `report-audit` | 작업 보고와 그 기록이 있을 때 | 보고의 문장마다 diff, 로그, 테스트 출력과 대조한 판정: 일치, 불일치, 기록 없음 |
+| `consent-check` | 다른 사람에게 영향을 주는 결정 전 | 영향받는 사람, (D)·(U)에 비춘 잠정 판정, 빠진 동의와 얻는 방법 |
+
+```text
+/plugin install claim-routing@communicative-rationality
+/claim-routing:report-audit 위 에이전트의 보고를 git diff와 대조해 줘.
+```
+
+Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에 `$claim-routing:report-audit`로
+부릅니다. 각 스킬은 이름으로 부를 때만 실행되고, `communicative-rationality` 스킬을 켜 두지 않아도 됩니다.
+
+**이 스킬들은 측정하지 않았습니다.** 평가를 돌리지 않았으므로 모델의 응답을 어떻게 바꾸는지는 말하지
+않습니다. 출처는 [`docs/provenance-claim-routing.json`](docs/provenance-claim-routing.json)에 있습니다.
+
 ## 근거와 한계
 
 평가 기록은 두 개이며, 모든 프롬프트, 응답, 블라인드 채점 결과가 들어 있습니다.

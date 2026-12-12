@@ -1,0 +1,7 @@
+interface:
+  display_name: "Claim Ledger"
+  short_description: "Sort an output's claims by the reason that can redeem each"
+  default_prompt: "Use $claim-routing:claim-ledger on this output: "
+
+policy:
+  allow_implicit_invocation: true

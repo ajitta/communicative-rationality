@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "claim-routing",
+  "version": "0.1.0",
+  "description": "Four skills you call by name, each for a moment when a claim needs its own kind of reason: a ledger of the claims an output makes, a contract before delegating work, an audit of a work report against its records, and a consent check before a decision that affects other people. Not yet measured.",
+  "author": {
+    "name": "ajitta"
+  },
+  "repository": "https://github.com/ajitta/communicative-rationality",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Claim Routing",
+        "shortDescription": "Route each claim to the reason that can settle it",
+        "longDescription": "claim-ledger sorts the claims of an output, plan or report into comprehensibility, truth, rightness, sincerity and evaluation, and records what kind of reason can redeem each and who can give it. delegation-contract writes the terms and the brief before work is handed to an agent or a person. report-audit sets each statement of a work report against diffs, logs and test output. consent-check names whom a decision affects, tests it provisionally against (D) and (U), and says whose consent is missing. No eval has measured these skills yet.",
+        "developerName": "ajitta",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "Use $claim-routing:claim-ledger on this output: "
+      }
+    }
+  }
+}

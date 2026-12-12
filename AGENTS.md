@@ -21,6 +21,14 @@ tests check this. Quotes in `EXAMPLES.md` are English translations of replies in
 `docs/evals/`, each linked to its original. Keep Korean text in `README.ko.md` only; the
 eval records keep their original language.
 
+A second plugin, `plugins/claim-routing`, ships four skills: claim-ledger,
+delegation-contract, report-audit and consent-check. They are not measured: describe
+what each skill does and never what it improves, until an eval record in `docs/evals/`
+measures it. Keep its three manifests, its marketplace entry and each skill's
+`metadata.version` aligned on identity and version, and keep both marketplace paths
+pointed at its directory. Record each change to a skill's text in
+`docs/provenance-claim-routing.json`.
+
 Eval records in `docs/evals/` are append-only. Do not edit a past record. Add a new
 dated directory instead.
 
@@ -29,6 +37,7 @@ Checks:
 ```sh
 python -m unittest discover -s tests -v
 claude plugin validate --strict plugins/communicative-rationality
+claude plugin validate --strict plugins/claim-routing
 claude plugin validate --strict .
 ```
 

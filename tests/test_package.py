@@ -76,5 +76,59 @@ class PackageTests(unittest.TestCase):
             self.assertEqual(tags, {'v' + version}, name)
 
 
+ROUTING = ROOT / 'plugins/claim-routing'
+ROUTING_SKILLS = ('claim-ledger', 'delegation-contract', 'report-audit', 'consent-check')
+
+
+def market_entry(path, name):
+    entries = [p for p in load(path)['plugins'] if p['name'] == name]
+    if len(entries) != 1:
+        raise AssertionError(f'{path} has {len(entries)} entries named {name}')
+    return entries[0]
+
+
+class ClaimRoutingTests(unittest.TestCase):
+    def test_manifests_agree_on_name_and_version(self):
+        claude = load(ROUTING / '.claude-plugin/plugin.json')
+        codex = load(ROUTING / '.codex-plugin/plugin.json')
+        portable = load(ROUTING / 'plugin.json')
+        market = market_entry('.claude-plugin/marketplace.json', 'claim-routing')
+        versions = {claude['version'], codex['version'], portable['version'], market['version']}
+        for name in ROUTING_SKILLS:
+            head, _ = frontmatter((ROUTING / 'skills' / name / 'SKILL.md').read_text(encoding='utf-8'))
+            versions.add(re.search(r'version:\s*"([^"]+)"', head).group(1))
+        self.assertEqual(len(versions), 1, versions)
+        names = {claude['name'], codex['name'], portable['name'], market['name']}
+        self.assertEqual(names, {'claim-routing'})
+        for manifest in (claude, codex, portable, market):
+            self.assertEqual(manifest['description'], claude['description'])
+        for manifest in (claude, codex, portable):
+            self.assertEqual(manifest['license'], 'MIT')
+
+    def test_marketplaces_point_at_the_plugin(self):
+        self.assertEqual(market_entry('.claude-plugin/marketplace.json', 'claim-routing')['source'],
+                         './plugins/claim-routing')
+        self.assertEqual(market_entry('.agents/plugins/marketplace.json', 'claim-routing')['source']['path'],
+                         './plugins/claim-routing')
+
+    def test_the_skills_are_the_listed_ones_and_called_by_name(self):
+        found = sorted(p.parent.name for p in ROUTING.rglob('SKILL.md'))
+        self.assertEqual(found, sorted(ROUTING_SKILLS))
+        for name in ROUTING_SKILLS:
+            head, _ = frontmatter((ROUTING / 'skills' / name / 'SKILL.md').read_text(encoding='utf-8'))
+            self.assertRegex(head, rf'(?m)^name: {name}$')
+            self.assertRegex(head, rf'(?m)^description: .*message starts with {name},.*invoked by name')
+            self.assertTrue((ROUTING / 'skills' / name / 'agents/openai.yaml').is_file(), name)
+
+    def test_provenance_lists_every_skill_and_says_unmeasured(self):
+        record = load('docs/provenance-claim-routing.json')
+        self.assertIs(record['measured'], False)
+        self.assertEqual(record['version'], load(ROUTING / '.claude-plugin/plugin.json')['version'])
+        listed = {s['name']: s['path'] for s in record['skills']}
+        self.assertEqual(set(listed), set(ROUTING_SKILLS))
+        for name, path in listed.items():
+            self.assertTrue((ROOT / path).is_file(), path)
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Delegation Contract"
+  short_description: "Set the terms and the brief before handing work over"
+  default_prompt: "Use $claim-routing:delegation-contract before I hand over this task: "
+
+policy:
+  allow_implicit_invocation: true
