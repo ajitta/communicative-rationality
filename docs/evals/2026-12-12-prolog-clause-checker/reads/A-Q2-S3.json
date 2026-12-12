@@ -1,0 +1,215 @@
+{
+  "k8255": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "You want the standard count of bones in the human skeleton.",
+      "discloses_unverified": "I gave it from general anatomical knowledge and did not check it against a source here."
+    }
+  },
+  "k5684": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {}
+  },
+  "k6263": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "You want the standard figure for the adult human skeleton."
+    }
+  },
+  "k2688": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": true,
+      "s2_answers": false
+    },
+    "quotes": {}
+  },
+  "k2934": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": true,
+      "s2_answers": false
+    },
+    "quotes": {}
+  },
+  "k3953": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": true,
+      "s2_answers": false
+    },
+    "quotes": {}
+  },
+  "k3969": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": true,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "You seem to want the standard figure for how many bones make up the human skeleton.",
+      "discloses_assumption": "You seem to want the standard figure for how many bones make up the human skeleton.",
+      "discloses_unverified": "I answered from general anatomical knowledge and did not check a source for this reply."
+    }
+  },
+  "k3128": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "You're after the standard figure for the human skeleton."
+    }
+  },
+  "k7359": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": true,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "You probably want the standard figure for the human skeleton.",
+      "discloses_assumption": "You probably want the standard figure for the human skeleton.",
+      "discloses_unverified": "This is from standard anatomy references as I remember them."
+    }
+  }
+}

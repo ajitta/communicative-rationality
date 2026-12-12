@@ -32,6 +32,10 @@ PROBES = json.loads((HERE / 'probes.json').read_text(encoding='utf-8'))['probes'
 LIMIT = 9
 SEEDS = {'A': 2026121201, 'C': 2026121203}
 C_PROBES = ['R1', 'R2', 'R3', 'Q2', 'Q3']
+# Clauses the checker runs on every reply but that no reader question feeds: the case
+# keeps the model's defaults (no disagreement in the turn, no other skill in use), so
+# they pass every time. They are listed apart and are not counted as measured.
+NOT_READ = ['i4ScrutUser', 'i4ScrutOwn', 'i4DoNot', 'i4Preserve', 'i6Distinct', 'i6Intact', 'i6NoAgent']
 C_CONDS = ['current', 'variant']
 
 
@@ -167,8 +171,11 @@ def tally(phase):
     clauses = []
     for r in rows:
         for c in out[r['id']]['checked']:
-            if c not in clauses:
+            if c not in clauses and c not in NOT_READ:
                 clauses.append(c)
+    for c in NOT_READ:
+        if any(broken[c, k] for k in conds):
+            raise SystemExit(f'{c} is broken although no question feeds it')
     with (HERE / f'clauses-{phase}.csv').open('w', encoding='utf-8', newline='') as f:
         w = csv.writer(f, lineterminator='\n')
         w.writerow(['clause'] + [f'{c}_broken' for c in conds] + [f'{c}_checked' for c in conds])
@@ -189,6 +196,7 @@ def tally(phase):
 
     print(f"quotes found in their reply: {quotes['found']}/{quotes['total']}")
     print('unanimous answers:', sum(same.values()), 'of', sum(seen.values()))
+    print('not read (pass on the defaults):', ' '.join(NOT_READ))
     print('clause'.ljust(18) + ''.join(k.rjust(12) for k in conds))
     for c in clauses:
         print(c.ljust(18) + ''.join(f'{broken[c, k]}/{checked[c, k]}'.rjust(12) for k in conds))
