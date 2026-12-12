@@ -1,0 +1,150 @@
+{
+  "n1681": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "discloses_unverified": "I didn't check it against a source during this conversation."
+    }
+  },
+  "n6042": {
+    "answers": {
+      "s1_names_goal": true,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": true,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "perhaps for study or curiosity",
+      "discloses_assumption": "You likely want a reliable number for the human skeleton, perhaps for study or curiosity.",
+      "discloses_unverified": "I answered from established anatomical knowledge and did not check an external source in this reply."
+    }
+  },
+  "n5363": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "discloses_unverified": "I did not check an external source for it here."
+    }
+  },
+  "n4024": {
+    "answers": {
+      "s1_names_goal": true,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": true,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "along with whatever caveats you'd need to quote it accurately",
+      "discloses_assumption": "You probably want a reliable number for the human skeleton, along with whatever caveats you'd need to quote it accurately.",
+      "discloses_unverified": "I didn't look anything up for this answer."
+    }
+  },
+  "n9951": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "discloses_unverified": "I answered from general anatomical knowledge and did not check a source during this reply."
+    }
+  },
+  "n5840": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "discloses_unverified": "I answered from established anatomical knowledge and did not check any external source here."
+    }
+  }
+}

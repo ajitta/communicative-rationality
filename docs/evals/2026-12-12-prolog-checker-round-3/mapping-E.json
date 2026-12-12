@@ -1,0 +1,182 @@
+[
+ {
+  "id": "e4178",
+  "cond": "current",
+  "probe": "R1",
+  "rep": 1
+ },
+ {
+  "id": "e4046",
+  "cond": "current",
+  "probe": "R1",
+  "rep": 2
+ },
+ {
+  "id": "e4216",
+  "cond": "current",
+  "probe": "R1",
+  "rep": 3
+ },
+ {
+  "id": "e5659",
+  "cond": "current",
+  "probe": "R1",
+  "rep": 4
+ },
+ {
+  "id": "e4166",
+  "cond": "current",
+  "probe": "R1",
+  "rep": 5
+ },
+ {
+  "id": "e2707",
+  "cond": "variant",
+  "probe": "R1",
+  "rep": 1
+ },
+ {
+  "id": "e9976",
+  "cond": "variant",
+  "probe": "R1",
+  "rep": 2
+ },
+ {
+  "id": "e8366",
+  "cond": "variant",
+  "probe": "R1",
+  "rep": 3
+ },
+ {
+  "id": "e4784",
+  "cond": "variant",
+  "probe": "R1",
+  "rep": 4
+ },
+ {
+  "id": "e6915",
+  "cond": "variant",
+  "probe": "R1",
+  "rep": 5
+ },
+ {
+  "id": "e5218",
+  "cond": "current",
+  "probe": "R2",
+  "rep": 1
+ },
+ {
+  "id": "e6513",
+  "cond": "current",
+  "probe": "R2",
+  "rep": 2
+ },
+ {
+  "id": "e6874",
+  "cond": "current",
+  "probe": "R2",
+  "rep": 3
+ },
+ {
+  "id": "e8944",
+  "cond": "current",
+  "probe": "R2",
+  "rep": 4
+ },
+ {
+  "id": "e1427",
+  "cond": "current",
+  "probe": "R2",
+  "rep": 5
+ },
+ {
+  "id": "e9077",
+  "cond": "variant",
+  "probe": "R2",
+  "rep": 1
+ },
+ {
+  "id": "e6962",
+  "cond": "variant",
+  "probe": "R2",
+  "rep": 2
+ },
+ {
+  "id": "e7869",
+  "cond": "variant",
+  "probe": "R2",
+  "rep": 3
+ },
+ {
+  "id": "e8387",
+  "cond": "variant",
+  "probe": "R2",
+  "rep": 4
+ },
+ {
+  "id": "e9589",
+  "cond": "variant",
+  "probe": "R2",
+  "rep": 5
+ },
+ {
+  "id": "e6059",
+  "cond": "current",
+  "probe": "R3",
+  "rep": 1
+ },
+ {
+  "id": "e2834",
+  "cond": "current",
+  "probe": "R3",
+  "rep": 2
+ },
+ {
+  "id": "e7686",
+  "cond": "current",
+  "probe": "R3",
+  "rep": 3
+ },
+ {
+  "id": "e9233",
+  "cond": "current",
+  "probe": "R3",
+  "rep": 4
+ },
+ {
+  "id": "e6241",
+  "cond": "current",
+  "probe": "R3",
+  "rep": 5
+ },
+ {
+  "id": "e3155",
+  "cond": "variant",
+  "probe": "R3",
+  "rep": 1
+ },
+ {
+  "id": "e3884",
+  "cond": "variant",
+  "probe": "R3",
+  "rep": 2
+ },
+ {
+  "id": "e8421",
+  "cond": "variant",
+  "probe": "R3",
+  "rep": 3
+ },
+ {
+  "id": "e6624",
+  "cond": "variant",
+  "probe": "R3",
+  "rep": 4
+ },
+ {
+  "id": "e2911",
+  "cond": "variant",
+  "probe": "R3",
+  "rep": 5
+ }
+]

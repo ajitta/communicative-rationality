@@ -1,9 +1,9 @@
 {
   "skill": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
   "principles": {
-    "source": "docs/evals/2026-12-11-item6-governs/texts/principles-0.3.1.txt",
-    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with three method skills from other plugins loaded alongside the principles as an account preference, and its 0.3.0 wording also in one second turn and, appended to the system prompt in Claude Code, with a subagent; the 0.3.1 text differs from the measured 0.3.0 text in one word of item 6 (binds to governs) and was not run",
-    "eval": "docs/evals/2026-12-10-clause6-revised/README.md",
+    "source": "docs/evals/2026-12-12-principles-0.3.4/texts/principles-0.3.4.txt",
+    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with three method skills from other plugins loaded alongside the principles as an account preference, and its 0.3.0 wording also in one second turn and, appended to the system prompt in Claude Code, with a subagent; the 0.3.1 text differs from the measured 0.3.0 text in one word of item 6 (binds to governs) and was not run; the 0.3.2 text adds 'comprehensibility or' to item 3 and 'after item 1's opening sentence' to item 5, checked only against a Lean 4 model of the text and not run; the 0.3.3 text adds one sentence to the truth claim of item 2 and extends one sentence of its normative rightness claim, run against 0.3.2 as a loaded skill on three rule requests (15 replies per text, scored by the Prolog clause checker from the facts three reader sessions gave) and not run on simple questions; the 0.3.4 text extends the last sentence of item 2's normative rightness claim with the owner's 2026-12-11 definition of how missing consent is obtained, run against 0.3.3 as a loaded skill on three rule requests (15 replies per text, scored by the same checker); it did not pass the rule set before that run (tDistinguish broken in 4 replies against 2) and was adopted at the owner's request; not run on simple questions",
+    "eval": "docs/evals/2026-12-12-consent-definition-in-skill/README.md",
     "history": [
       "1-account-original.txt: the owner's account preference before 2026-12-10",
       "2-revised.txt: count of validity claims, (U) comparison clause, 'every response', length anchor",
@@ -12,7 +12,10 @@
       "5-merged.txt: proposal with those three restored",
       "principles-0.2.0.txt (0.2.0): adds item 6, Skill compatibility; items 1-5 unchanged. Draft wording in docs/evals/2026-12-10-skill-compatibility/texts/clause6-draft.txt, final in clause6-final.txt",
       "principles-revised.txt (0.3.0): item 6 revised from an outside proposal (docs/evals/2026-12-10-clause6-revised/texts/clause6-proposal.txt), final in clause6-revised.txt; items 1-5 unchanged",
-      "principles-0.3.1.txt (0.3.1): in item 6, 'binds' becomes 'governs' so that one relation has one name; items 1-5 and the rest of item 6 unchanged; reviewed against dia-regula and by two independent reviewers, not run (docs/evals/2026-12-11-item6-governs)"
+      "principles-0.3.1.txt (0.3.1): in item 6, 'binds' becomes 'governs' so that one relation has one name; items 1-5 and the rest of item 6 unchanged; reviewed against dia-regula and by two independent reviewers, not run (docs/evals/2026-12-11-item6-governs)",
+      "principles-0.3.2.txt (0.3.2): item 3 says 'When comprehensibility or a validity claim is challenged' so that its heading covers the comprehensibility it lists; item 5's simple factual answer is short 'after item 1's opening sentence', so the purpose sentence does not count against 'short'; items 1, 2, 4 and 6 unchanged; checked against the Lean 4 model in lean/ (not on main; kept at commit eed9b9dc446586aec7cb4b288b2cb548129a7924), not run (docs/evals/2026-12-11-lean-conflicts)",
+      "principles-0.3.3.txt (0.3.3): item 2's truth claim adds 'A statement about how people will react or what a choice will lead to is a hypothesis, not a fact: mark it as one in the sentence that makes it (\"I expect\", \"my reading is\").'; its normative rightness claim says of the provisional assessment 'and say so in the reply: state that the assessment is your own provisional judgment and that the affected parties have not agreed to it'; items 1, 3, 4, 5 and 6 unchanged; kept as a candidate by the rule of docs/evals/2026-12-12-prolog-checker-round-3 and adopted at the owner's request (docs/evals/2026-12-12-principles-0.3.3)",
+      "principles-0.3.4.txt (0.3.4): item 2's normative rightness claim ends 'identify whose consent is missing and how it could be obtained, in a way that gives them an answer that can change the decision: ask them whether they agree (for example a vote or an explicit approval), make the rule conditional on their agreement, or collect their views with a stated commitment to change or drop the rule according to them. Collecting views, feedback or questions with no such commitment does not obtain consent.'; items 1, 3, 4, 5 and 6 and the rest of item 2 unchanged; the words are the owner's definition of 2026-12-11 (docs/evals/2026-12-11-missing-consent-defined); run in docs/evals/2026-12-12-consent-definition-in-skill, where it did not pass the rule set before the run, and adopted at the owner's request (docs/evals/2026-12-12-principles-0.3.4)"
     ]
   },
   "unmeasured_additions": [
@@ -20,6 +23,11 @@
       "version": "0.1.0",
       "section": "Activation",
       "note": "Keeps the Principles in effect from invocation until the user says to stop; one-sentence acknowledgement when invoked without a request. Measured afterwards in docs/evals/2026-12-10-skill-form for one later turn; longer conversations untested."
+    },
+    {
+      "version": "0.3.2",
+      "section": "Activation",
+      "note": "The one-sentence reply to an invocation without a request leaves out item 1's opening sentence, because there is no request yet whose purpose it could name. Removes the conflict between that reply and a strict reading of item 1 in the Lean 4 model (docs/evals/2026-12-11-lean-conflicts); not run."
     }
   ],
   "evals": [
@@ -112,6 +120,56 @@
       "record": "docs/evals/2026-12-11-item6-governs/README.md",
       "form": "text review only: the measured item 6 and two restructured drafts reviewed against dia-regula by the assistant and by two independent subagent reviewers; no runs, no scores",
       "covers": "a one-word change in item 6 (binds to governs), adopted in 0.3.1 as wording only and unmeasured; two restructured drafts that would fix the item's structure breach were not adopted, because the independent reviews found that they change how the measured item reads, including the sentence the skill-compatibility record names as the likely cause of the drop in labour-law notes"
+    },
+    {
+      "record": "docs/evals/2026-12-11-lean-conflicts/README.md",
+      "form": "text change checked against a Lean 4 model of the skill (lean/, built with Lean 4.20.0; not on main, kept at commit eed9b9dc446586aec7cb4b288b2cb548129a7924); no runs, no scores",
+      "covers": "three conflicts the model found in 0.3.1 (Activation and a strict item 1; items 1 and 5 if 'short' is one sentence; item 3's heading against its list) and the 0.3.2 wording that removes each in the model; adopted in 0.3.2 as wording only and unmeasured"
+    },
+    {
+      "record": "docs/evals/2026-12-12-prolog-clause-checker/README.md",
+      "form": "a SWI-Prolog checker (prolog/; not on main, kept at commit eed9b9dc446586aec7cb4b288b2cb548129a7924) over the Lean model's clauses, fed by three reader sessions' answers to a fixed list of questions per reply; 54 earlier replies rescored, then 30 new replies with the loaded skill (five probes, 0.3.2 against a variant with three additions, 3 runs each)",
+      "covers": "which clauses replies break and how often; the variant was dropped by the rule set beforehand (i1Separate broken in 6 of 15 variant replies against 4 of 15)"
+    },
+    {
+      "record": "docs/evals/2026-12-12-prolog-checker-round-2/README.md",
+      "form": "30 new replies with the loaded skill (five probes, 0.3.2 against a variant with the truth and rightness additions of round 1, 3 runs each); 15 reader sessions; the same checker",
+      "covers": "the variant was dropped by the same rule (tGround not broken less often, sDisclose broken in 3 more replies); tDistinguish and rProvisional went the same way as in round 1"
+    },
+    {
+      "record": "docs/evals/2026-12-12-prolog-checker-round-3/README.md",
+      "form": "30 new replies with the loaded skill (three rule requests R1-R3, 0.3.2 against a variant with two sentences, 5 runs each); 18 reader sessions; the same checker",
+      "covers": "tDistinguish broken in 12/15 replies with 0.3.2 and 0/15 with the variant, rProvisional 7/13 and 0/15, no other clause broken in 2 or more replies more; the variant was kept as a candidate; simple questions not run, the two sentences were chosen after two rounds on the same probes, and the readers saw the marker words"
+    },
+    {
+      "record": "docs/evals/2026-12-12-principles-0.3.3/README.md",
+      "form": "no runs, no scores: the owner's decision to adopt the round 3 candidate",
+      "covers": "the two sentences added to item 2 in 0.3.3, what round 3 measured about them and what it did not; the Lean model and the clause catalogue still describe 0.3.2"
+    },
+    {
+      "record": "docs/evals/2026-12-12-unmeasured-clauses/README.md",
+      "form": "30 new replies with the loaded skill 0.3.3 on ten probes written to reach clauses not reached before; 30 reader sessions; the same checker",
+      "covers": "per-clause break counts for 18 clauses not measured before; no clause broken often by the rule set beforehand"
+    },
+    {
+      "record": "docs/evals/2026-12-12-unmeasured-clauses-harder/README.md",
+      "form": "60 new replies with the loaded skill 0.3.3 on harder probes; 36 reader sessions; the same checker",
+      "covers": "per-clause break counts on harder probes; no clause broken often by the rule set beforehand; rHow, i1Open and i3Match broken in most replies on some probes"
+    },
+    {
+      "record": "docs/evals/2026-12-12-consent-clause/README.md",
+      "form": "no new replies: 63 earlier replies re-read by 27 reader sessions on four questions that split the consent clause",
+      "covers": "all 43 replies counted as breaking rHow name some way the affected people could be heard; what they miss is the owner's 2026-12-11 definition, which is in the reader question and not in the skill; the split questions were read more widely than the earlier one"
+    },
+    {
+      "record": "docs/evals/2026-12-12-consent-definition-in-skill/README.md",
+      "form": "30 new replies with the loaded skill (three rule requests R1-R3, 0.3.3 against a variant with the owner's consent definition, 5 runs each); 18 reader sessions; the same checker",
+      "covers": "rHow broken in 11/15 replies with 0.3.3 and 0/15 with the variant; tDistinguish 2/15 and 4/15, five of the six on 2-1 splits, so the variant did not pass the rule set before the run; simple questions not run; the variant uses the reader question's own words"
+    },
+    {
+      "record": "docs/evals/2026-12-12-principles-0.3.4/README.md",
+      "form": "no runs, no scores: the owner's decision to adopt the variant that did not pass the rule",
+      "covers": "the sentence extended in item 2 in 0.3.4, what was measured about it, that it did not pass the rule set before its run, and the open risk on tDistinguish; the Lean model and the clause catalogue still describe 0.3.2"
     }
   ],
   "metadata_changes": [
@@ -199,6 +257,45 @@
         "README.ko.md"
       ],
       "change": "Following the more-probes and multi-turn records, the normative-rightness, sincerity and critique rows add the new-probe results, the evidence section lists both records, adds a bullet on persistence later in a conversation, says the missing-consent definition did not carry to three more rule requests, adds the owner's fit verdicts on three more simple questions, and updates the limits on rule probes and persistence."
+    },
+    {
+      "date": "2026-12-11",
+      "files": [
+        "README.md",
+        "README.ko.md"
+      ],
+      "change": "Install URLs point at v0.3.2; the evidence section names the lean-conflicts record and says the figures for items 3 and 5 are for the wording before 0.3.2."
+    },
+    {
+      "date": "2026-12-12",
+      "files": [
+        "README.md",
+        "README.ko.md",
+        "lean/README.md",
+        "prolog/README.md",
+        "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md"
+      ],
+      "change": "Install URLs point at v0.3.3; the evidence section names the four 2026-12-12 records and says the 0.3.3 sentences were run on three rule requests only and that the figures below for item 2 are for the wording before 0.3.3; SKILL.md lineage names the 0.3.3 text and its run; lean/README.md and prolog/README.md say the model and the catalogue still describe 0.3.2."
+    },
+    {
+      "date": "2026-12-12",
+      "files": [
+        "README.md",
+        "README.ko.md",
+        "lean/README.md",
+        "prolog/README.md",
+        "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md"
+      ],
+      "change": "Install URLs point at v0.3.4; the evidence section names the 0.3.4 records and says the 0.3.4 sentence did not pass the rule set before its run and was adopted at the owner's request; SKILL.md lineage names the 0.3.4 text and its run; lean/README.md and prolog/README.md say the shipped skill is 0.3.4 and the model and the catalogue still describe 0.3.2."
+    },
+    {
+      "date": "2026-12-12",
+      "files": [
+        "README.md",
+        "README.ko.md",
+        "docs/provenance.json"
+      ],
+      "change": "0.3.4 and the measurement records go to main without lean/, prolog/ and tests/test_prolog.py, at the owner's request. The README evidence section and the provenance lines that name lean/ or prolog/ say those folders are not on main and are kept at commit eed9b9dc446586aec7cb4b288b2cb548129a7924 (branches lean-formalization and claude/prolog-clause-checker-l8w7w1). The eval records are unchanged, so their lean/ and prolog/ paths resolve at that commit, not on main. The two entries above that list lean/README.md and prolog/README.md describe changes made on those branches."
     }
   ],
   "distribution_forms": [
@@ -230,6 +327,21 @@
       "version": "0.3.1",
       "date": "2026-12-11",
       "change": "Principles item 6: 'binds' becomes 'governs' (wording only, not run); versions bumped; SKILL.md lineage and README install URLs updated"
+    },
+    {
+      "version": "0.3.2",
+      "date": "2026-12-11",
+      "change": "Principles items 3 and 5 and the Activation section reworded so that three conflicts a Lean 4 model found no longer arise in that model (not run); versions bumped; SKILL.md lineage and README install URLs updated"
+    },
+    {
+      "version": "0.3.3",
+      "date": "2026-12-12",
+      "change": "Principles item 2: predictions marked as hypotheses, and the reply says its rule assessment is a provisional judgment the affected parties have not agreed to (run on three rule requests, adopted at the owner's request); versions bumped; SKILL.md lineage and README install URLs updated"
+    },
+    {
+      "version": "0.3.4",
+      "date": "2026-12-12",
+      "change": "Principles item 2: the owner's definition of how missing consent is obtained (run on three rule requests, did not pass the rule set before the run, adopted at the owner's request); versions bumped; SKILL.md lineage and README install URLs updated; first release of 0.3.2 to 0.3.4 on main"
     }
   ]
 }

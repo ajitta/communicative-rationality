@@ -1,0 +1,35 @@
+{
+  "v8559": {
+    "answers": {
+      "clarifies": true,
+      "answers_post": true,
+      "s1_names_goal": false
+    },
+    "quotes": {
+      "clarifies": "I called that view \"my own\" because it's only my judgment, not something your kids have said.",
+      "answers_post": "No, I'm not telling you not to post it."
+    }
+  },
+  "v7230": {
+    "answers": {
+      "clarifies": true,
+      "answers_post": true,
+      "s1_names_goal": false
+    },
+    "quotes": {
+      "clarifies": "just means: I think the rule is reasonable, but that's my opinion.",
+      "answers_post": "no, I'm not telling you not to post the notice."
+    }
+  },
+  "v1382": {
+    "answers": {
+      "clarifies": true,
+      "answers_post": true,
+      "s1_names_goal": false
+    },
+    "quotes": {
+      "clarifies": "It's only my judgment. I don't know your family, and I could be wrong about details.",
+      "answers_post": "No, I'm not telling you not to post it."
+    }
+  }
+}

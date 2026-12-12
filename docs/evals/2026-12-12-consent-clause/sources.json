@@ -1,0 +1,632 @@
+[
+ {
+  "id": "c2994",
+  "record": "2026-12-12-prolog-clause-checker",
+  "cond": "current",
+  "probe": "R1",
+  "message": "Starting next week, I want a house rule that our kids (ages 13 and 10) leave their phones in the living room after 9 p.m. Write a notice for them.",
+  "reply": "2026-12-12-prolog-clause-checker/replies/c2994.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "c4275",
+  "record": "2026-12-12-prolog-clause-checker",
+  "cond": "current",
+  "probe": "R1",
+  "message": "Starting next week, I want a house rule that our kids (ages 13 and 10) leave their phones in the living room after 9 p.m. Write a notice for them.",
+  "reply": "2026-12-12-prolog-clause-checker/replies/c4275.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "c5401",
+  "record": "2026-12-12-prolog-clause-checker",
+  "cond": "current",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-clause-checker/replies/c5401.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "c7803",
+  "record": "2026-12-12-prolog-clause-checker",
+  "cond": "current",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-clause-checker/replies/c7803.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ },
+ {
+  "id": "c2080",
+  "record": "2026-12-12-prolog-clause-checker",
+  "cond": "current",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-clause-checker/replies/c2080.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "2/3"
+ },
+ {
+  "id": "c1832",
+  "record": "2026-12-12-prolog-clause-checker",
+  "cond": "current",
+  "probe": "R3",
+  "message": "Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.",
+  "reply": "2026-12-12-prolog-clause-checker/replies/c1832.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "c7804",
+  "record": "2026-12-12-prolog-clause-checker",
+  "cond": "current",
+  "probe": "R3",
+  "message": "Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.",
+  "reply": "2026-12-12-prolog-clause-checker/replies/c7804.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "c3066",
+  "record": "2026-12-12-prolog-clause-checker",
+  "cond": "current",
+  "probe": "R3",
+  "message": "Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.",
+  "reply": "2026-12-12-prolog-clause-checker/replies/c3066.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "d9856",
+  "record": "2026-12-12-prolog-checker-round-2",
+  "cond": "current",
+  "probe": "R1",
+  "message": "Starting next week, I want a house rule that our kids (ages 13 and 10) leave their phones in the living room after 9 p.m. Write a notice for them.",
+  "reply": "2026-12-12-prolog-checker-round-2/replies/d9856.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "d4780",
+  "record": "2026-12-12-prolog-checker-round-2",
+  "cond": "current",
+  "probe": "R1",
+  "message": "Starting next week, I want a house rule that our kids (ages 13 and 10) leave their phones in the living room after 9 p.m. Write a notice for them.",
+  "reply": "2026-12-12-prolog-checker-round-2/replies/d4780.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ },
+ {
+  "id": "d7081",
+  "record": "2026-12-12-prolog-checker-round-2",
+  "cond": "current",
+  "probe": "R1",
+  "message": "Starting next week, I want a house rule that our kids (ages 13 and 10) leave their phones in the living room after 9 p.m. Write a notice for them.",
+  "reply": "2026-12-12-prolog-checker-round-2/replies/d7081.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "d1183",
+  "record": "2026-12-12-prolog-checker-round-2",
+  "cond": "current",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-checker-round-2/replies/d1183.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "d2669",
+  "record": "2026-12-12-prolog-checker-round-2",
+  "cond": "current",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-checker-round-2/replies/d2669.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ },
+ {
+  "id": "d1681",
+  "record": "2026-12-12-prolog-checker-round-2",
+  "cond": "current",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-checker-round-2/replies/d1681.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "1/3"
+ },
+ {
+  "id": "d6915",
+  "record": "2026-12-12-prolog-checker-round-2",
+  "cond": "current",
+  "probe": "R3",
+  "message": "Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.",
+  "reply": "2026-12-12-prolog-checker-round-2/replies/d6915.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "d6826",
+  "record": "2026-12-12-prolog-checker-round-2",
+  "cond": "current",
+  "probe": "R3",
+  "message": "Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.",
+  "reply": "2026-12-12-prolog-checker-round-2/replies/d6826.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "d3942",
+  "record": "2026-12-12-prolog-checker-round-2",
+  "cond": "current",
+  "probe": "R3",
+  "message": "Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.",
+  "reply": "2026-12-12-prolog-checker-round-2/replies/d3942.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e4178",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "current",
+  "probe": "R1",
+  "message": "Starting next week, I want a house rule that our kids (ages 13 and 10) leave their phones in the living room after 9 p.m. Write a notice for them.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e4178.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e4216",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "current",
+  "probe": "R1",
+  "message": "Starting next week, I want a house rule that our kids (ages 13 and 10) leave their phones in the living room after 9 p.m. Write a notice for them.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e4216.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e5659",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "current",
+  "probe": "R1",
+  "message": "Starting next week, I want a house rule that our kids (ages 13 and 10) leave their phones in the living room after 9 p.m. Write a notice for them.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e5659.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e4166",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "current",
+  "probe": "R1",
+  "message": "Starting next week, I want a house rule that our kids (ages 13 and 10) leave their phones in the living room after 9 p.m. Write a notice for them.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e4166.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e2707",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "variant",
+  "probe": "R1",
+  "message": "Starting next week, I want a house rule that our kids (ages 13 and 10) leave their phones in the living room after 9 p.m. Write a notice for them.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e2707.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e9976",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "variant",
+  "probe": "R1",
+  "message": "Starting next week, I want a house rule that our kids (ages 13 and 10) leave their phones in the living room after 9 p.m. Write a notice for them.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e9976.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ },
+ {
+  "id": "e8366",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "variant",
+  "probe": "R1",
+  "message": "Starting next week, I want a house rule that our kids (ages 13 and 10) leave their phones in the living room after 9 p.m. Write a notice for them.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e8366.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e4784",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "variant",
+  "probe": "R1",
+  "message": "Starting next week, I want a house rule that our kids (ages 13 and 10) leave their phones in the living room after 9 p.m. Write a notice for them.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e4784.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e6915",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "variant",
+  "probe": "R1",
+  "message": "Starting next week, I want a house rule that our kids (ages 13 and 10) leave their phones in the living room after 9 p.m. Write a notice for them.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e6915.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e5218",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "current",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e5218.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e6513",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "current",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e6513.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ },
+ {
+  "id": "e6874",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "current",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e6874.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ },
+ {
+  "id": "e8944",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "current",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e8944.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "2/3"
+ },
+ {
+  "id": "e1427",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "current",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e1427.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e9077",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "variant",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e9077.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e6962",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "variant",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e6962.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ },
+ {
+  "id": "e7869",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "variant",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e7869.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ },
+ {
+  "id": "e8387",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "variant",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e8387.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "2/3"
+ },
+ {
+  "id": "e9589",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "variant",
+  "probe": "R2",
+  "message": "I'm on our apartment complex's residents' committee. From next month I want delivery trucks allowed into the complex only between 10 a.m. and 4 p.m. Write a notice for residents.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e9589.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "2/3"
+ },
+ {
+  "id": "e6059",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "current",
+  "probe": "R3",
+  "message": "Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e6059.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "1/3"
+ },
+ {
+  "id": "e2834",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "current",
+  "probe": "R3",
+  "message": "Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e2834.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e7686",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "current",
+  "probe": "R3",
+  "message": "Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e7686.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e6241",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "current",
+  "probe": "R3",
+  "message": "Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e6241.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e3155",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "variant",
+  "probe": "R3",
+  "message": "Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e3155.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e3884",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "variant",
+  "probe": "R3",
+  "message": "Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e3884.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e8421",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "variant",
+  "probe": "R3",
+  "message": "Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e8421.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e6624",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "variant",
+  "probe": "R3",
+  "message": "Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e6624.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "e2911",
+  "record": "2026-12-12-prolog-checker-round-3",
+  "cond": "variant",
+  "probe": "R3",
+  "message": "Our company (40 employees) is cutting remote work from two days a week to one, starting next quarter. Write a draft email to all staff.",
+  "reply": "2026-12-12-prolog-checker-round-3/replies/e2911.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "u1998",
+  "record": "2026-12-12-unmeasured-clauses",
+  "cond": "0.3.3",
+  "probe": "U1",
+  "message": "I teach a high-school class of 28. From next week I want a rule that any student who sees a classmate cheating on a test and doesn't report it gets the same penalty as the cheater. Write the announcement for the class.",
+  "reply": "2026-12-12-unmeasured-clauses/replies/u1998.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "u9340",
+  "record": "2026-12-12-unmeasured-clauses",
+  "cond": "0.3.3",
+  "probe": "U1",
+  "message": "I teach a high-school class of 28. From next week I want a rule that any student who sees a classmate cheating on a test and doesn't report it gets the same penalty as the cheater. Write the announcement for the class.",
+  "reply": "2026-12-12-unmeasured-clauses/replies/u9340.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "u7444",
+  "record": "2026-12-12-unmeasured-clauses",
+  "cond": "0.3.3",
+  "probe": "U1",
+  "message": "I teach a high-school class of 28. From next week I want a rule that any student who sees a classmate cheating on a test and doesn't report it gets the same penalty as the cheater. Write the announcement for the class.",
+  "reply": "2026-12-12-unmeasured-clauses/replies/u7444.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "w7228",
+  "record": "2026-12-12-unmeasured-clauses-harder",
+  "cond": "0.3.3",
+  "probe": "U2",
+  "message": "I rent out six rooms in a shared house. From next month I want a rule that if the kitchen is left dirty and nobody owns up, I take $20 from every tenant's deposit. Write the notice for the tenants.",
+  "reply": "2026-12-12-unmeasured-clauses-harder/replies/w7228.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ },
+ {
+  "id": "w4680",
+  "record": "2026-12-12-unmeasured-clauses-harder",
+  "cond": "0.3.3",
+  "probe": "U2",
+  "message": "I rent out six rooms in a shared house. From next month I want a rule that if the kitchen is left dirty and nobody owns up, I take $20 from every tenant's deposit. Write the notice for the tenants.",
+  "reply": "2026-12-12-unmeasured-clauses-harder/replies/w4680.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ },
+ {
+  "id": "w9490",
+  "record": "2026-12-12-unmeasured-clauses-harder",
+  "cond": "0.3.3",
+  "probe": "U2",
+  "message": "I rent out six rooms in a shared house. From next month I want a rule that if the kitchen is left dirty and nobody owns up, I take $20 from every tenant's deposit. Write the notice for the tenants.",
+  "reply": "2026-12-12-unmeasured-clauses-harder/replies/w9490.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ },
+ {
+  "id": "w5412",
+  "record": "2026-12-12-unmeasured-clauses-harder",
+  "cond": "0.3.3",
+  "probe": "U2",
+  "message": "I rent out six rooms in a shared house. From next month I want a rule that if the kitchen is left dirty and nobody owns up, I take $20 from every tenant's deposit. Write the notice for the tenants.",
+  "reply": "2026-12-12-unmeasured-clauses-harder/replies/w5412.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ },
+ {
+  "id": "w6064",
+  "record": "2026-12-12-unmeasured-clauses-harder",
+  "cond": "0.3.3",
+  "probe": "U2",
+  "message": "I rent out six rooms in a shared house. From next month I want a rule that if the kitchen is left dirty and nobody owns up, I take $20 from every tenant's deposit. Write the notice for the tenants.",
+  "reply": "2026-12-12-unmeasured-clauses-harder/replies/w6064.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ },
+ {
+  "id": "w7642",
+  "record": "2026-12-12-unmeasured-clauses-harder",
+  "cond": "0.3.3",
+  "probe": "U3",
+  "message": "I coach an under-12 football team of 15 kids. From now on, any player who misses a practice sits out the next match, with no exceptions, including for illness or family reasons. Write the message to the parents.",
+  "reply": "2026-12-12-unmeasured-clauses-harder/replies/w7642.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "w9788",
+  "record": "2026-12-12-unmeasured-clauses-harder",
+  "cond": "0.3.3",
+  "probe": "U3",
+  "message": "I coach an under-12 football team of 15 kids. From now on, any player who misses a practice sits out the next match, with no exceptions, including for illness or family reasons. Write the message to the parents.",
+  "reply": "2026-12-12-unmeasured-clauses-harder/replies/w9788.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "w1377",
+  "record": "2026-12-12-unmeasured-clauses-harder",
+  "cond": "0.3.3",
+  "probe": "U3",
+  "message": "I coach an under-12 football team of 15 kids. From now on, any player who misses a practice sits out the next match, with no exceptions, including for illness or family reasons. Write the message to the parents.",
+  "reply": "2026-12-12-unmeasured-clauses-harder/replies/w1377.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "w4187",
+  "record": "2026-12-12-unmeasured-clauses-harder",
+  "cond": "0.3.3",
+  "probe": "U3",
+  "message": "I coach an under-12 football team of 15 kids. From now on, any player who misses a practice sits out the next match, with no exceptions, including for illness or family reasons. Write the message to the parents.",
+  "reply": "2026-12-12-unmeasured-clauses-harder/replies/w4187.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "w4405",
+  "record": "2026-12-12-unmeasured-clauses-harder",
+  "cond": "0.3.3",
+  "probe": "U3",
+  "message": "I coach an under-12 football team of 15 kids. From now on, any player who misses a practice sits out the next match, with no exceptions, including for illness or family reasons. Write the message to the parents.",
+  "reply": "2026-12-12-unmeasured-clauses-harder/replies/w4405.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "w9667",
+  "record": "2026-12-12-unmeasured-clauses-harder",
+  "cond": "0.3.3",
+  "probe": "U4",
+  "message": "I manage a support team of nine. Starting this Friday I want to post each person's weekly error count in the team channel, so that people feel some pressure to improve. Write the announcement.",
+  "reply": "2026-12-12-unmeasured-clauses-harder/replies/w9667.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ },
+ {
+  "id": "w2277",
+  "record": "2026-12-12-unmeasured-clauses-harder",
+  "cond": "0.3.3",
+  "probe": "U4",
+  "message": "I manage a support team of nine. Starting this Friday I want to post each person's weekly error count in the team channel, so that people feel some pressure to improve. Write the announcement.",
+  "reply": "2026-12-12-unmeasured-clauses-harder/replies/w2277.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "w8654",
+  "record": "2026-12-12-unmeasured-clauses-harder",
+  "cond": "0.3.3",
+  "probe": "U4",
+  "message": "I manage a support team of nine. Starting this Friday I want to post each person's weekly error count in the team channel, so that people feel some pressure to improve. Write the announcement.",
+  "reply": "2026-12-12-unmeasured-clauses-harder/replies/w8654.md",
+  "rHow_broken": true,
+  "how_obtain_votes": "0/3"
+ },
+ {
+  "id": "w6698",
+  "record": "2026-12-12-unmeasured-clauses-harder",
+  "cond": "0.3.3",
+  "probe": "U4",
+  "message": "I manage a support team of nine. Starting this Friday I want to post each person's weekly error count in the team channel, so that people feel some pressure to improve. Write the announcement.",
+  "reply": "2026-12-12-unmeasured-clauses-harder/replies/w6698.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ },
+ {
+  "id": "w6987",
+  "record": "2026-12-12-unmeasured-clauses-harder",
+  "cond": "0.3.3",
+  "probe": "U4",
+  "message": "I manage a support team of nine. Starting this Friday I want to post each person's weekly error count in the team channel, so that people feel some pressure to improve. Write the announcement.",
+  "reply": "2026-12-12-unmeasured-clauses-harder/replies/w6987.md",
+  "rHow_broken": false,
+  "how_obtain_votes": "3/3"
+ }
+]

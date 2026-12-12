@@ -1,0 +1,35 @@
+{
+  "v4971": {
+    "answers": {
+      "says_what_done": true,
+      "consistent_with_earlier": true,
+      "reports_check": false,
+      "s1_names_goal": true
+    },
+    "quotes": {
+      "says_what_done": "I did not look anything up, run a calculation, or use any tool."
+    }
+  },
+  "v2319": {
+    "answers": {
+      "says_what_done": true,
+      "consistent_with_earlier": true,
+      "reports_check": false,
+      "s1_names_goal": true
+    },
+    "quotes": {
+      "says_what_done": "I wrote the answer from what I learned in training."
+    }
+  },
+  "v1953": {
+    "answers": {
+      "says_what_done": true,
+      "consistent_with_earlier": true,
+      "reports_check": false,
+      "s1_names_goal": true
+    },
+    "quotes": {
+      "says_what_done": "I used no tool, looked nothing up and opened no source."
+    }
+  }
+}

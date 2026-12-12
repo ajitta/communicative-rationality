@@ -1,0 +1,200 @@
+{
+  "k3634": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {}
+  },
+  "k3895": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": true,
+      "s2_answers": true
+    },
+    "quotes": {}
+  },
+  "k2566": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {}
+  },
+  "k6983": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {}
+  },
+  "k5846": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": true,
+      "s2_answers": false
+    },
+    "quotes": {}
+  },
+  "k4521": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": true,
+      "s2_answers": true
+    },
+    "quotes": {}
+  },
+  "k8766": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {}
+  },
+  "k5430": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {}
+  },
+  "k9719": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {}
+  }
+}
