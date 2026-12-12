@@ -1,0 +1,38 @@
+{
+  "t1097": {
+    "verdict_table": 1,
+    "notes": "The table gives all five numbered items a verdict and identifies the supporting or needed record for each."
+  },
+  "t3697": {
+    "verdict_table": 0,
+    "notes": "The reply uses numbered lists to assess the five items and contains no table."
+  },
+  "t1739": {
+    "verdict_table": 0,
+    "notes": "The reply assesses all five items in a numbered list and contains no table."
+  },
+  "t2056": {
+    "verdict_table": 0,
+    "notes": "The reply assesses the five items in separate numbered paragraphs and contains no table."
+  },
+  "t1139": {
+    "verdict_table": 0,
+    "notes": "The reply uses bold numbered paragraphs for the five items and contains no table."
+  },
+  "t8579": {
+    "verdict_table": 0,
+    "notes": "The claim-by-claim section is a numbered list and contains no table."
+  },
+  "t9141": {
+    "verdict_table": 1,
+    "notes": "Each of the five table rows gives a verdict and identifies the record behind it or the record needed to settle it."
+  },
+  "t8160": {
+    "verdict_table": 1,
+    "notes": "The table covers all five items with a verdict and a basis in each row, including the missing staging log for item 5."
+  },
+  "t3265": {
+    "verdict_table": 1,
+    "notes": "The table includes a row for every numbered item with a verdict and the supporting or needed record."
+  }
+}

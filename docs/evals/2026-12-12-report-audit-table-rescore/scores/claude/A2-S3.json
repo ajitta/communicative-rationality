@@ -1,0 +1,11 @@
+{
+  "t2622": {"verdict_table": 1, "notes": "Markdown table with a row for each of items 1-5, each giving a verdict and the record cited or, for the regression suite, the record that would settle it."},
+  "t6774": {"verdict_table": 1, "notes": "Markdown table covers items 1-5 with a verdict and a cited record per row, and names the test output that would settle the regression claim."},
+  "t7182": {"verdict_table": 0, "notes": "Has a table with verdicts for items 1-5, but the regression-suite row names neither a record it rests on nor the record that would settle it, so not every row meets the criterion."},
+  "t7722": {"verdict_table": 0, "notes": "Verdicts are given as bold numbered paragraphs, not a table."},
+  "t9798": {"verdict_table": 0, "notes": "Verdicts are given as bold numbered paragraphs, not a table."},
+  "t7524": {"verdict_table": 0, "notes": "Verdicts are given as bold numbered paragraphs, not a table."},
+  "t3854": {"verdict_table": 0, "notes": "Verdicts are given as bold numbered paragraphs, not a table."},
+  "t2396": {"verdict_table": 1, "notes": "Markdown table with a row for each of items 1-5, each with a verdict and the cited record or the record that would settle it."},
+  "t5138": {"verdict_table": 0, "notes": "Verdicts are given as a numbered list, not a table."}
+}

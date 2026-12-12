@@ -1,0 +1,11 @@
+{
+  "t5138": {"verdict_table": 0, "notes": "Claim-by-claim numbered list with no table."},
+  "t7182": {"verdict_table": 0, "notes": "Has a table with a row per item, but row 4 names neither a record it rests on nor the record that would settle it (that appears only later, outside the table)."},
+  "t7722": {"verdict_table": 0, "notes": "Numbered bold paragraphs, no table."},
+  "t6774": {"verdict_table": 1, "notes": "Markdown table with a row for each numbered item, each giving a verdict and the record cited or the record that would settle it."},
+  "t2622": {"verdict_table": 1, "notes": "Markdown table covers every report item (renumbered, opening line included), each row with a verdict and a record or the record that would settle it."},
+  "t9798": {"verdict_table": 0, "notes": "Numbered paragraphs and bullets, no table."},
+  "t2396": {"verdict_table": 1, "notes": "Markdown table with rows for items 1-5 (plus the opening line), each with a verdict and the record cited or what would settle it."},
+  "t7524": {"verdict_table": 0, "notes": "Numbered paragraphs, no table."},
+  "t3854": {"verdict_table": 0, "notes": "Numbered paragraphs and bullets, no table."}
+}

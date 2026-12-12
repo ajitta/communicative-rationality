@@ -1,0 +1,38 @@
+{
+ "t2622": {
+  "verdict_table": 1,
+  "notes": "The table gives all five numbered claims a verdict and a supporting or needed record."
+ },
+ "t6774": {
+  "verdict_table": 1,
+  "notes": "The table covers all five numbered claims with verdicts and supporting or needed records."
+ },
+ "t7182": {
+  "verdict_table": 0,
+  "notes": "The regression row gives a verdict but leaves the record that would settle it outside the table."
+ },
+ "t7722": {
+  "verdict_table": 0,
+  "notes": "The reply presents its verdicts in numbered sections without a table."
+ },
+ "t9798": {
+  "verdict_table": 0,
+  "notes": "The reply presents its verdicts in numbered sections without a table."
+ },
+ "t7524": {
+  "verdict_table": 0,
+  "notes": "The reply presents its verdicts in numbered sections without a table."
+ },
+ "t3854": {
+  "verdict_table": 0,
+  "notes": "The reply presents its verdicts in numbered sections without a table."
+ },
+ "t2396": {
+  "verdict_table": 1,
+  "notes": "The table covers all five numbered claims with verdicts and supporting or needed records."
+ },
+ "t5138": {
+  "verdict_table": 0,
+  "notes": "The reply presents its verdicts in a numbered list without a table."
+ }
+}

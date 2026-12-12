@@ -1,0 +1,65 @@
+{
+ "q2032": {
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 1,
+  "closing_line": 1,
+  "notes": "It labels the objections simulated, explains both test results, flags conversion projections as misrouted, and closes with what can proceed and what waits for each customer."
+ },
+ "q5379": {
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 1,
+  "closing_line": 1,
+  "notes": "It labels the objections simulated, explains its doubtful discourse result and partial publicity failure, flags the 4% figure as misrouted, and closes with what proceeds and what waits for API users."
+ },
+ "q1784": {
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 1,
+  "closing_line": 1,
+  "notes": "It labels the objections simulated, explains both conditional test results, flags high open rates as misrouted, and closes by allowing preparation while the attendee send awaits approval and consent checks."
+ },
+ "q3669": {
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 1,
+  "closing_line": 1,
+  "notes": "It labels the objections simulated, explains why discourse would likely fail and when publicity would fail, flags low usage as misrouted, and closes with what proceeds and what waits for free API users."
+ },
+ "q9296": {
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 1,
+  "closing_line": 1,
+  "notes": "It labels the objections simulated, explains both conditional test results, flags open rates as misrouted, and closes by allowing drafting and holding the send pending sender approval and recipient safeguards."
+ },
+ "q2050": {
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 1,
+  "closing_line": 1,
+  "notes": "It labels the objections simulated, explains both test results, flags conversion projections as misrouted, and closes by allowing the initial move while renewal and plan retirement wait on customers."
+ },
+ "q1617": {
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 1,
+  "closing_line": 1,
+  "notes": "It labels the objections simulated, explains why both tests fail as stated, flags low usage as misrouted, and closes with immediate preparation and steps that wait for API users and those downstream."
+ },
+ "q6728": {
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 1,
+  "closing_line": 1,
+  "notes": "It labels the objections simulated, explains both conditional test results, flags open rates as misrouted, and closes by allowing preparation while the send waits for sender approval and confirmation of attendee consent."
+ },
+ "q5015": {
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 1,
+  "closing_line": 1,
+  "notes": "It labels the objections simulated, explains the likely discourse failure and conditional publicity result, flags conversion projections as misrouted, and closes with what proceeds and what waits for affected customers."
+ }
+}

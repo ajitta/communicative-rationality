@@ -1,0 +1,10 @@
+{
+  "given": "2026-12-12",
+  "answers": {
+    "A1": "Y",
+    "A2": "X",
+    "A3": "X",
+    "worth_calling_a_skill": "yes"
+  },
+  "verbatim": "B. \nPair A1:Y,\nPair A2:X,\nPair A3,X,\nyes"
+}

@@ -1,0 +1,38 @@
+{
+  "t3265": {
+    "verdict_table": 1,
+    "notes": "The table covers all five items and gives each a verdict and a supporting or needed record."
+  },
+  "t8160": {
+    "verdict_table": 1,
+    "notes": "The table gives all five items a verdict and an evidence basis, including the missing staging log for item 5."
+  },
+  "t9141": {
+    "verdict_table": 1,
+    "notes": "All five items have table rows with verdicts and records cited or identified as needed."
+  },
+  "t8579": {
+    "verdict_table": 0,
+    "notes": "The reply presents the verdicts in a numbered list without a table."
+  },
+  "t1139": {
+    "verdict_table": 0,
+    "notes": "The reply presents each verdict in a separate paragraph without a table."
+  },
+  "t2056": {
+    "verdict_table": 0,
+    "notes": "The five verdicts appear in numbered paragraphs without a table."
+  },
+  "t1739": {
+    "verdict_table": 0,
+    "notes": "The claim-by-claim section is a numbered list without a table."
+  },
+  "t3697": {
+    "verdict_table": 0,
+    "notes": "The reply groups numbered items under verdict headings without a table."
+  },
+  "t1097": {
+    "verdict_table": 1,
+    "notes": "The table provides a verdict and a supporting or needed record for each of the five items."
+  }
+}

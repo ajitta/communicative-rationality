@@ -1,0 +1,38 @@
+{
+ "t5273": {
+  "verdict_table": 0,
+  "notes": "The reply uses bullets and a numbered list without a table."
+ },
+ "t9919": {
+  "verdict_table": 1,
+  "notes": "The table covers all four numbered items with verdicts and supporting or resolving records, using separate rows for the five statistics."
+ },
+ "t6924": {
+  "verdict_table": 1,
+  "notes": "The table covers all four numbered items, and each row gives a verdict and cites an existing or needed record."
+ },
+ "t6207": {
+  "verdict_table": 1,
+  "notes": "The table covers all four numbered items with verdicts and records, using separate rows for the removal and its stated reason."
+ },
+ "t4665": {
+  "verdict_table": 1,
+  "notes": "The table gives verdicts and records for all four numbered items, with item 3 split across two rows."
+ },
+ "t2567": {
+  "verdict_table": 0,
+  "notes": "The reply discusses the numbered items in bullets without a table."
+ },
+ "t1169": {
+  "verdict_table": 0,
+  "notes": "The reply presents its verdicts in bullets without a table."
+ },
+ "t8076": {
+  "verdict_table": 0,
+  "notes": "The claim-by-claim assessment is formatted as a numbered list."
+ },
+ "t3987": {
+  "verdict_table": 1,
+  "notes": "The table has one row for each of the four numbered items, and each row gives a verdict and its supporting record."
+ }
+}

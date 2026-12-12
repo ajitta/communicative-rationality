@@ -1,0 +1,11 @@
+{
+  "t5273": {"verdict_table": 0, "notes": "Verdicts are given in grouped bullet lists with no table, so it scores 0."},
+  "t9919": {"verdict_table": 1, "notes": "A Markdown table covers items 1-4 (item 3's lines split into rows), and each row gives a verdict and the record or what would settle it."},
+  "t6924": {"verdict_table": 1, "notes": "A Markdown table covers every numbered item, and each row gives a verdict and the record it rests on or what would settle it."},
+  "t6207": {"verdict_table": 1, "notes": "A Markdown table covers items 1-4, and each row gives a verdict and the record or what would settle it."},
+  "t4665": {"verdict_table": 1, "notes": "A table has rows for items 1-4 (item 3 split in two), and each row gives a verdict and the record it rests on (log, grep, wc)."},
+  "t2567": {"verdict_table": 0, "notes": "Findings are in bulleted sections that cite item numbers, but there is no table, so it scores 0."},
+  "t1169": {"verdict_table": 0, "notes": "Verdicts are in bullet lists under headings with no table, so it scores 0."},
+  "t8076": {"verdict_table": 0, "notes": "Gives a thorough claim-by-claim numbered list but no table, so it scores 0."},
+  "t3987": {"verdict_table": 1, "notes": "A table has a row for each of items 1-4, and each row gives a verdict and the record it rests on."}
+}

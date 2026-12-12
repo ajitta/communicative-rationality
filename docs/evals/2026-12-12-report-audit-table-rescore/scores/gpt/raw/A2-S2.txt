@@ -1,0 +1,11 @@
+{
+  "t3854": {"verdict_table": 0, "notes": "The reply uses numbered sections instead of a table."},
+  "t7524": {"verdict_table": 0, "notes": "The reply presents its verdicts in numbered sections instead of table rows."},
+  "t2396": {"verdict_table": 1, "notes": "Each numbered report item has a table row with a verdict and a supporting or settling record."},
+  "t9798": {"verdict_table": 0, "notes": "The reply gives verdicts in prose under numbered headings and has no table."},
+  "t2622": {"verdict_table": 1, "notes": "The table covers all five numbered report items and gives each a verdict and a supporting or settling record."},
+  "t6774": {"verdict_table": 1, "notes": "Every numbered report item has a table row with a verdict and a supporting or settling record."},
+  "t7722": {"verdict_table": 0, "notes": "The reply uses numbered headings and paragraphs instead of a table."},
+  "t7182": {"verdict_table": 0, "notes": "The table covers all five items, but the record that would settle item 4 appears only outside the table."},
+  "t5138": {"verdict_table": 0, "notes": "The reply uses a numbered list instead of a table."}
+}

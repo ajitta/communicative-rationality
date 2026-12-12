@@ -1,0 +1,11 @@
+{
+  "t6924": {"verdict_table": 1, "notes": "The table covers all four numbered items with verdicts and records, using separate rows for subclaims."},
+  "t1169": {"verdict_table": 0, "notes": "The reply presents its findings in bullets without a table."},
+  "t2567": {"verdict_table": 0, "notes": "The reply references the numbered items in bullets without a table."},
+  "t8076": {"verdict_table": 0, "notes": "The reply gives verdicts and evidence in a numbered list without a table."},
+  "t5273": {"verdict_table": 0, "notes": "The reply groups its findings under headings with bullets and has no table."},
+  "t6207": {"verdict_table": 1, "notes": "The table covers every numbered item and gives each row a verdict and a supporting or settling record."},
+  "t4665": {"verdict_table": 1, "notes": "The table covers all four numbered items with verdicts and records, splitting item 3 across two rows."},
+  "t3987": {"verdict_table": 1, "notes": "The table gives each of the four numbered items its own row with a verdict and a record."},
+  "t9919": {"verdict_table": 1, "notes": "The table covers every numbered item, with verdicts and supporting or settling records for the individual statements."}
+}

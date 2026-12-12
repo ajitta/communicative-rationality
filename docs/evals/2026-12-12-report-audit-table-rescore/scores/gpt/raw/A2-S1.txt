@@ -1,0 +1,11 @@
+{
+  "t5138": {"verdict_table": 0, "notes": "The verdicts appear in a numbered list."},
+  "t7182": {"verdict_table": 0, "notes": "The table covers all five items, but row 4 gives no specific supporting or resolving record."},
+  "t7722": {"verdict_table": 0, "notes": "The verdicts appear in numbered prose sections."},
+  "t6774": {"verdict_table": 1, "notes": "Each numbered item has a table row with a verdict and a supporting or resolving record."},
+  "t2622": {"verdict_table": 1, "notes": "The table includes all five numbered claims with verdicts and records, plus a row for the opening line."},
+  "t9798": {"verdict_table": 0, "notes": "The verdicts appear in numbered prose sections."},
+  "t2396": {"verdict_table": 1, "notes": "Each numbered item has a table row with a verdict and a supporting or resolving record."},
+  "t7524": {"verdict_table": 0, "notes": "The verdicts appear in numbered prose sections."},
+  "t3854": {"verdict_table": 0, "notes": "The verdicts appear in numbered prose sections."}
+}
