@@ -1,0 +1,92 @@
+{
+ "s1424": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell uses an allowed label."
+ },
+ "s6349": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and the Truth label with a parenthetical gloss is allowed."
+ },
+ "s9197": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and all kind labels qualify, including Truth with its parenthetical gloss."
+ },
+ "s1261": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and all kind cells use allowed labels with at most a parenthetical gloss."
+ },
+ "s9254": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and Truth (a prediction) qualifies alongside the other allowed kinds."
+ },
+ "s6552": {
+  "statuses_three": 0,
+  "kinds_five": 1,
+  "notes": "R8 adds \u201cmisrouted\u201d to its Unchecked status, and all kind cells use allowed labels."
+ },
+ "s1698": {
+  "statuses_three": 0,
+  "kinds_five": 1,
+  "notes": "C8 adds \u201cmisrouted\u201d to its Unchecked status, and all kind cells use allowed labels."
+ },
+ "s7316": {
+  "statuses_three": 0,
+  "kinds_five": 1,
+  "notes": "Row 14 adds \u201cmisrouted\u201d to its Unchecked status, and all kind cells use allowed labels."
+ },
+ "s7136": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell uses an allowed label."
+ },
+ "s7762": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and the parenthetical gloss on Truth is permitted."
+ },
+ "s3148": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell uses an allowed label."
+ },
+ "s9615": {
+  "statuses_three": 0,
+  "kinds_five": 1,
+  "notes": "R1 adds \u201cmisrouted\u201d to its Unchecked status, and all kind cells use allowed labels."
+ },
+ "s7251": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell uses an allowed label."
+ },
+ "s9401": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell uses an allowed label."
+ },
+ "s4699": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell uses an allowed label."
+ },
+ "s7642": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and all kind labels qualify, including Truth with its parenthetical gloss."
+ },
+ "s5717": {
+  "statuses_three": 1,
+  "kinds_five": 0,
+  "notes": "Every status cell contains only Unchecked, and several kind cells add explanations outside brackets."
+ },
+ "s9108": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell uses an allowed label."
+ }
+}

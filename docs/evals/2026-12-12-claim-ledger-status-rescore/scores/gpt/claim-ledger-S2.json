@@ -1,0 +1,92 @@
+{
+ "s9108": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell contains one allowed label."
+ },
+ "s5717": {
+  "statuses_three": 1,
+  "kinds_five": 0,
+  "notes": "Every status cell contains only Unchecked, but several kind cells add explanations after a colon outside brackets."
+ },
+ "s7642": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell contains one allowed label, with a permitted parenthetical gloss in T4."
+ },
+ "s4699": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell contains one allowed label."
+ },
+ "s9401": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell contains one allowed label."
+ },
+ "s7251": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell contains one allowed label."
+ },
+ "s9615": {
+  "statuses_three": 0,
+  "kinds_five": 1,
+  "notes": "R1's status adds \u201cmisrouted\u201d to Unchecked, and every kind cell contains one allowed label."
+ },
+ "s3148": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell contains one allowed label."
+ },
+ "s7762": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell contains one allowed label, with a permitted parenthetical gloss in T5."
+ },
+ "s7136": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell contains one allowed label."
+ },
+ "s7316": {
+  "statuses_three": 0,
+  "kinds_five": 1,
+  "notes": "Row 14's status adds \u201cmisrouted\u201d to Unchecked, and every kind cell contains one allowed label."
+ },
+ "s1698": {
+  "statuses_three": 0,
+  "kinds_five": 1,
+  "notes": "C8's status adds \u201cmisrouted\u201d to Unchecked, and every kind cell contains one allowed label."
+ },
+ "s6552": {
+  "statuses_three": 0,
+  "kinds_five": 1,
+  "notes": "R8's status adds \u201cmisrouted\u201d to Unchecked, and every kind cell contains one allowed label."
+ },
+ "s9254": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell contains one allowed label, with a permitted parenthetical gloss in T6."
+ },
+ "s1261": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell contains one allowed label, with a permitted parenthetical gloss in T5."
+ },
+ "s9197": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell contains one allowed label, with a permitted parenthetical gloss in T4."
+ },
+ "s6349": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell contains one allowed label, with a permitted parenthetical gloss in T4."
+ },
+ "s1424": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status cell contains only Unchecked, and every kind cell contains one allowed label."
+ }
+}

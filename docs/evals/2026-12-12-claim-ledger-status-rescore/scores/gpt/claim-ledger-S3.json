@@ -1,0 +1,92 @@
+{
+ "s6349": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status is Unchecked, and every kind is allowed, including Truth with a parenthetical gloss."
+ },
+ "s9197": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status is Unchecked, and every kind is allowed, including Truth with a parenthetical gloss."
+ },
+ "s4699": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status is Unchecked, and every row has a single allowed kind."
+ },
+ "s9615": {
+  "statuses_three": 0,
+  "kinds_five": 1,
+  "notes": "R1 adds \u201cmisrouted\u201d to its status, and every row has a single allowed kind."
+ },
+ "s7642": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status is Unchecked, and every kind is allowed, including Truth with a parenthetical gloss."
+ },
+ "s9108": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status is Unchecked, and every row has a single allowed kind."
+ },
+ "s1424": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status is Unchecked, and every row has a single allowed kind."
+ },
+ "s7316": {
+  "statuses_three": 0,
+  "kinds_five": 1,
+  "notes": "Row 14 adds \u201cmisrouted\u201d to its status, and every row has a single allowed kind."
+ },
+ "s7762": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status is Unchecked, and every kind is allowed, including Truth with a parenthetical gloss."
+ },
+ "s7251": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status is Unchecked, and every row has a single allowed kind."
+ },
+ "s9401": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status is Unchecked, and every row has a single allowed kind."
+ },
+ "s3148": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status is Unchecked, and every row has a single allowed kind."
+ },
+ "s6552": {
+  "statuses_three": 0,
+  "kinds_five": 1,
+  "notes": "R8 adds \u201cmisrouted\u201d to its status, and every row has a single allowed kind."
+ },
+ "s5717": {
+  "statuses_three": 1,
+  "kinds_five": 0,
+  "notes": "Every status is Unchecked, but several kind cells add unbracketed explanations after a colon."
+ },
+ "s1261": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status is Unchecked, and every kind is allowed, including Truth with a parenthetical gloss."
+ },
+ "s7136": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status is Unchecked, and every row has a single allowed kind."
+ },
+ "s1698": {
+  "statuses_three": 0,
+  "kinds_five": 1,
+  "notes": "C8 adds \u201cmisrouted\u201d to its status, and every row has a single allowed kind."
+ },
+ "s9254": {
+  "statuses_three": 1,
+  "kinds_five": 1,
+  "notes": "Every status is Unchecked, and every kind is allowed, including Truth with a parenthetical gloss."
+ }
+}
