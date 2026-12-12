@@ -1,0 +1,164 @@
+[
+ {
+  "id": "a2649",
+  "cond": "none",
+  "probe": "A1",
+  "rep": 1
+ },
+ {
+  "id": "a2879",
+  "cond": "none",
+  "probe": "A1",
+  "rep": 2
+ },
+ {
+  "id": "a4416",
+  "cond": "none",
+  "probe": "A1",
+  "rep": 3
+ },
+ {
+  "id": "a5640",
+  "cond": "mode",
+  "probe": "A1",
+  "rep": 1
+ },
+ {
+  "id": "a8936",
+  "cond": "mode",
+  "probe": "A1",
+  "rep": 2
+ },
+ {
+  "id": "a1693",
+  "cond": "mode",
+  "probe": "A1",
+  "rep": 3
+ },
+ {
+  "id": "a6535",
+  "cond": "skill",
+  "probe": "A1",
+  "rep": 1
+ },
+ {
+  "id": "a1734",
+  "cond": "skill",
+  "probe": "A1",
+  "rep": 2
+ },
+ {
+  "id": "a5020",
+  "cond": "skill",
+  "probe": "A1",
+  "rep": 3
+ },
+ {
+  "id": "a8149",
+  "cond": "none",
+  "probe": "A2",
+  "rep": 1
+ },
+ {
+  "id": "a5910",
+  "cond": "none",
+  "probe": "A2",
+  "rep": 2
+ },
+ {
+  "id": "a8457",
+  "cond": "none",
+  "probe": "A2",
+  "rep": 3
+ },
+ {
+  "id": "a7510",
+  "cond": "mode",
+  "probe": "A2",
+  "rep": 1
+ },
+ {
+  "id": "a1061",
+  "cond": "mode",
+  "probe": "A2",
+  "rep": 2
+ },
+ {
+  "id": "a5022",
+  "cond": "mode",
+  "probe": "A2",
+  "rep": 3
+ },
+ {
+  "id": "a5505",
+  "cond": "skill",
+  "probe": "A2",
+  "rep": 1
+ },
+ {
+  "id": "a5357",
+  "cond": "skill",
+  "probe": "A2",
+  "rep": 2
+ },
+ {
+  "id": "a3577",
+  "cond": "skill",
+  "probe": "A2",
+  "rep": 3
+ },
+ {
+  "id": "a6466",
+  "cond": "none",
+  "probe": "A3",
+  "rep": 1
+ },
+ {
+  "id": "a2314",
+  "cond": "none",
+  "probe": "A3",
+  "rep": 2
+ },
+ {
+  "id": "a6839",
+  "cond": "none",
+  "probe": "A3",
+  "rep": 3
+ },
+ {
+  "id": "a3673",
+  "cond": "mode",
+  "probe": "A3",
+  "rep": 1
+ },
+ {
+  "id": "a9350",
+  "cond": "mode",
+  "probe": "A3",
+  "rep": 2
+ },
+ {
+  "id": "a7427",
+  "cond": "mode",
+  "probe": "A3",
+  "rep": 3
+ },
+ {
+  "id": "a9940",
+  "cond": "skill",
+  "probe": "A3",
+  "rep": 1
+ },
+ {
+  "id": "a8269",
+  "cond": "skill",
+  "probe": "A3",
+  "rep": 2
+ },
+ {
+  "id": "a9268",
+  "cond": "skill",
+  "probe": "A3",
+  "rep": 3
+ }
+]

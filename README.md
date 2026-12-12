@@ -202,8 +202,14 @@ In Codex, `codex plugin add claim-routing@communicative-rationality`, then
 `$claim-routing:report-audit`. Each skill runs only when you call it by name, and
 does not need the `communicative-rationality` skill to be on.
 
-**These skills are not measured.** No eval has run on them, so nothing here says what
-they change in a model's replies. Where they come from is in
+**These skills are not measured.** Nothing here says what they change in a model's
+replies. One eval has run, on report-audit, and it found no difference: on three short
+synthetic reports with planted mismatches, replies with no instructions, with the
+mode skill and with report-audit all caught every mismatch (9/9 in each condition, by
+judges from two model families). The probes were too easy to show what the skill adds
+or fails to add; harder probes are next
+([`docs/evals/2026-12-12-report-audit`](docs/evals/2026-12-12-report-audit)). Where the
+skills come from is in
 [`docs/provenance-claim-routing.json`](docs/provenance-claim-routing.json).
 
 ## Evidence and limits

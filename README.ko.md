@@ -189,8 +189,12 @@ Claude Code는 작업 폴더나 그 위 폴더에 `CLAUDE.md`나 `CLAUDE.local.m
 Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에 `$claim-routing:report-audit`로
 부릅니다. 각 스킬은 이름으로 부를 때만 실행되고, `communicative-rationality` 스킬을 켜 두지 않아도 됩니다.
 
-**이 스킬들은 측정하지 않았습니다.** 평가를 돌리지 않았으므로 모델의 응답을 어떻게 바꾸는지는 말하지
-않습니다. 출처는 [`docs/provenance-claim-routing.json`](docs/provenance-claim-routing.json)에 있습니다.
+**이 스킬들은 측정되지 않았습니다.** 모델의 응답을 어떻게 바꾸는지는 말하지 않습니다. report-audit에 평가를
+한 번 돌렸지만 차이를 찾지 못했습니다. 불일치를 심어 둔 짧은 합성 보고서 세 개에서, 지시 없는 응답, 모드 스킬을
+켠 응답, report-audit을 쓴 응답이 모두 불일치를 전부 잡았습니다(조건마다 9/9, 두 모델 계열 채점자 기준). 문항이
+너무 쉬워 스킬이 더하는 것도 더하지 못하는 것도 보여 주지 못했고, 다음은 더 어려운 문항입니다
+([`docs/evals/2026-12-12-report-audit`](docs/evals/2026-12-12-report-audit)). 출처는
+[`docs/provenance-claim-routing.json`](docs/provenance-claim-routing.json)에 있습니다.
 
 ## 근거와 한계
 
