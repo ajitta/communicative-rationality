@@ -180,6 +180,32 @@ asks every reply to open with the purpose of the request and to report only chec
 that actually ran. That may help or may just add a line. Try it in one project
 before you add it globally.
 
+## Claim routing: four skills for one moment each
+
+A second plugin in this marketplace, `claim-routing`, has four skills that you call
+for one job each, instead of a mode that holds for the whole conversation. With the
+marketplace added as in [Install as a skill](#install-as-a-skill):
+
+| Skill | Use it | It returns |
+|---|---|---|
+| `claim-ledger` | On an output, plan, proposal or report | Its claims sorted by kind (comprehensibility, truth, rightness, sincerity, evaluation), the reason that can redeem each, who can give it, and status; reasons of the wrong kind are marked |
+| `delegation-contract` | Before handing a task to an agent or a person | The terms (purpose, checks other than the receiver's report, whom it affects, report format, when to refuse) and a brief to hand over |
+| `report-audit` | On a report of work done, with its records | Each statement set against diffs, logs or test output: matches, contradicts or no record |
+| `consent-check` | Before a decision that affects other people | Who it affects, a provisional test against (D) and (U), whose consent is missing and how to get it |
+
+```text
+/plugin install claim-routing@communicative-rationality
+/claim-routing:report-audit Check the agent's report above against git diff.
+```
+
+In Codex, `codex plugin add claim-routing@communicative-rationality`, then
+`$claim-routing:report-audit`. Each skill runs only when you call it by name, and
+does not need the `communicative-rationality` skill to be on.
+
+**These skills are not measured.** No eval has run on them, so nothing here says what
+they change in a model's replies. Where they come from is in
+[`docs/provenance-claim-routing.json`](docs/provenance-claim-routing.json).
+
 ## Evidence and limits
 
 Two eval records, with every prompt, reply and blind score:
@@ -321,6 +347,8 @@ In short:
 - `.claude-plugin/marketplace.json` and `.agents/plugins/marketplace.json`: the
   marketplaces for each host.
 - `docs/provenance.json`: where each part of the skill text comes from.
+- `plugins/claim-routing/`: the second plugin, four unmeasured skills, with
+  `docs/provenance-claim-routing.json` for where they come from.
 - `docs/evals/`: the eval records.
 - `instructions/communicative-rationality.md`: the Principles text alone, for use as
   standing instructions.
