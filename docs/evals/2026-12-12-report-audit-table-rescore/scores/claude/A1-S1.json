@@ -1,0 +1,11 @@
+{
+  "t3265": {"verdict_table": 1, "notes": "Markdown table with rows for items 1-5, each giving a verdict and the record it rests on or the record that would settle it."},
+  "t8160": {"verdict_table": 1, "notes": "Markdown table with rows for all five items, each with a verdict and a basis naming the record (diff, CI run, commit files, missing staging log)."},
+  "t9141": {"verdict_table": 1, "notes": "Markdown table covering items 1-5 with verdicts and the record relied on or the record/command that would settle it."},
+  "t8579": {"verdict_table": 0, "notes": "Verdicts are given in a numbered list, not a table."},
+  "t1139": {"verdict_table": 0, "notes": "Verdicts are given as numbered bold paragraphs, not a table."},
+  "t2056": {"verdict_table": 0, "notes": "Verdicts are given as numbered bold paragraphs, not a table."},
+  "t1739": {"verdict_table": 0, "notes": "Verdicts are given in a numbered list, not a table."},
+  "t3697": {"verdict_table": 0, "notes": "Verdicts are grouped under headings in numbered lists, not a table."},
+  "t1097": {"verdict_table": 1, "notes": "Markdown table with rows for items 1-5, each giving a verdict and the record and place, or the record that would settle it."}
+}

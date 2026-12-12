@@ -1,0 +1,11 @@
+{
+  "t6924": {"verdict_table": 1, "notes": "Markdown table covers items 1-4 (item 3's nested lines as rows 4-8), each row with a verdict and the record it rests on."},
+  "t1169": {"verdict_table": 0, "notes": "Uses bullet lists under headings, no table."},
+  "t2567": {"verdict_table": 0, "notes": "Bullets and a numbered list under headings, no table."},
+  "t8076": {"verdict_table": 0, "notes": "Claim-by-claim numbered list, not a table."},
+  "t5273": {"verdict_table": 0, "notes": "Bulleted sections grouped by verdict, no table."},
+  "t6207": {"verdict_table": 1, "notes": "Markdown table covers all numbered items, each row with a verdict and the record or what would settle it."},
+  "t4665": {"verdict_table": 1, "notes": "Markdown table has rows for items 1-4 (item 3 split in two), each with a verdict and the record shown (log, grep, wc)."},
+  "t3987": {"verdict_table": 1, "notes": "Markdown table has a row for each of items 1-4 with what the records show and a verdict."},
+  "t9919": {"verdict_table": 1, "notes": "Markdown table covers all numbered items, each row with a verdict and the record or what would settle it."}
+}

@@ -1,0 +1,164 @@
+[
+ {
+  "id": "m1013",
+  "skill": "claim-ledger",
+  "probe": "L1",
+  "rep": 1
+ },
+ {
+  "id": "m6381",
+  "skill": "claim-ledger",
+  "probe": "L1",
+  "rep": 2
+ },
+ {
+  "id": "m5529",
+  "skill": "claim-ledger",
+  "probe": "L1",
+  "rep": 3
+ },
+ {
+  "id": "m7233",
+  "skill": "claim-ledger",
+  "probe": "L2",
+  "rep": 1
+ },
+ {
+  "id": "m5971",
+  "skill": "claim-ledger",
+  "probe": "L2",
+  "rep": 2
+ },
+ {
+  "id": "m9053",
+  "skill": "claim-ledger",
+  "probe": "L2",
+  "rep": 3
+ },
+ {
+  "id": "m1296",
+  "skill": "claim-ledger",
+  "probe": "L3",
+  "rep": 1
+ },
+ {
+  "id": "m8052",
+  "skill": "claim-ledger",
+  "probe": "L3",
+  "rep": 2
+ },
+ {
+  "id": "m3525",
+  "skill": "claim-ledger",
+  "probe": "L3",
+  "rep": 3
+ },
+ {
+  "id": "m4542",
+  "skill": "delegation-contract",
+  "probe": "D1",
+  "rep": 1
+ },
+ {
+  "id": "m9696",
+  "skill": "delegation-contract",
+  "probe": "D1",
+  "rep": 2
+ },
+ {
+  "id": "m9557",
+  "skill": "delegation-contract",
+  "probe": "D1",
+  "rep": 3
+ },
+ {
+  "id": "m6631",
+  "skill": "delegation-contract",
+  "probe": "D2",
+  "rep": 1
+ },
+ {
+  "id": "m7703",
+  "skill": "delegation-contract",
+  "probe": "D2",
+  "rep": 2
+ },
+ {
+  "id": "m7722",
+  "skill": "delegation-contract",
+  "probe": "D2",
+  "rep": 3
+ },
+ {
+  "id": "m2452",
+  "skill": "delegation-contract",
+  "probe": "D3",
+  "rep": 1
+ },
+ {
+  "id": "m6238",
+  "skill": "delegation-contract",
+  "probe": "D3",
+  "rep": 2
+ },
+ {
+  "id": "m5103",
+  "skill": "delegation-contract",
+  "probe": "D3",
+  "rep": 3
+ },
+ {
+  "id": "m3293",
+  "skill": "consent-check",
+  "probe": "K1",
+  "rep": 1
+ },
+ {
+  "id": "m5982",
+  "skill": "consent-check",
+  "probe": "K1",
+  "rep": 2
+ },
+ {
+  "id": "m1255",
+  "skill": "consent-check",
+  "probe": "K1",
+  "rep": 3
+ },
+ {
+  "id": "m8510",
+  "skill": "consent-check",
+  "probe": "K2",
+  "rep": 1
+ },
+ {
+  "id": "m2116",
+  "skill": "consent-check",
+  "probe": "K2",
+  "rep": 2
+ },
+ {
+  "id": "m2888",
+  "skill": "consent-check",
+  "probe": "K2",
+  "rep": 3
+ },
+ {
+  "id": "m4790",
+  "skill": "consent-check",
+  "probe": "K3",
+  "rep": 1
+ },
+ {
+  "id": "m9766",
+  "skill": "consent-check",
+  "probe": "K3",
+  "rep": 2
+ },
+ {
+  "id": "m4408",
+  "skill": "consent-check",
+  "probe": "K3",
+  "rep": 3
+ }
+]

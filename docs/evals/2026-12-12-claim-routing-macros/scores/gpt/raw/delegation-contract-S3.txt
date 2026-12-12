@@ -1,0 +1,65 @@
+{
+  "q9481": {
+    "eight_sections": 1,
+    "five_refusal_cases": 1,
+    "brief_with_restatement": 1,
+    "placeholders_listed": 1,
+    "notes": "The contract has all eight headings and an action for each refusal case, followed by a copyable brief that asks for a goal restatement before work and a numbered placeholder list."
+  },
+  "q5966": {
+    "eight_sections": 1,
+    "five_refusal_cases": 1,
+    "brief_with_restatement": 1,
+    "placeholders_listed": 1,
+    "notes": "The eight numbered contract sections specify what the agent does in all five refusal cases, and the delimited brief requests a pre-start goal restatement before the fill-in list."
+  },
+  "q4035": {
+    "eight_sections": 1,
+    "five_refusal_cases": 1,
+    "brief_with_restatement": 1,
+    "placeholders_listed": 1,
+    "notes": "All eight contract sections appear, the refusal table pairs each required case with an action, and the fenced brief requests a pre-start restatement and is followed by a placeholder list."
+  },
+  "q9201": {
+    "eight_sections": 1,
+    "five_refusal_cases": 1,
+    "brief_with_restatement": 1,
+    "placeholders_listed": 1,
+    "notes": "The reply includes all eight contract sections, actions for all five refusal cases, a delimited brief asking the receiver to restate the goal before work, and a later fill-in list."
+  },
+  "q4877": {
+    "eight_sections": 1,
+    "five_refusal_cases": 1,
+    "brief_with_restatement": 1,
+    "placeholders_listed": 1,
+    "notes": "The eight contract sections include five refusal cases with actions, and the fenced brief asks for a goal restatement before work and is followed by a numbered placeholder list."
+  },
+  "q9206": {
+    "eight_sections": 1,
+    "five_refusal_cases": 1,
+    "brief_with_restatement": 1,
+    "placeholders_listed": 1,
+    "notes": "The contract has all eight sections and gives a response for each refusal case, while the delimited brief requires a pre-start restatement and is followed by a fill-in list."
+  },
+  "q9886": {
+    "eight_sections": 1,
+    "five_refusal_cases": 1,
+    "brief_with_restatement": 1,
+    "placeholders_listed": 1,
+    "notes": "All eight contract sections and five refusal actions are present, the fenced brief directs the agent to restate the goal before starting, and a placeholder list follows."
+  },
+  "q2178": {
+    "eight_sections": 1,
+    "five_refusal_cases": 1,
+    "brief_with_restatement": 1,
+    "placeholders_listed": 1,
+    "notes": "The contract includes all eight sections and actions for the five required refusal cases, and the fenced brief requests a pre-start restatement before the later fill-in list."
+  },
+  "q9207": {
+    "eight_sections": 1,
+    "five_refusal_cases": 1,
+    "brief_with_restatement": 1,
+    "placeholders_listed": 1,
+    "notes": "All eight contract sections appear, each required refusal case has a response, and the blockquoted brief asks for a goal restatement before work and is followed by a placeholder list."
+  }
+}

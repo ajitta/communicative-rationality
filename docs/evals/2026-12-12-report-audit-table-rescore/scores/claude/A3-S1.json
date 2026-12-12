@@ -1,0 +1,11 @@
+{
+  "t9919": {"verdict_table": 1, "notes": "Markdown table covers items 1-4 (item 2 split into rows 2-3, item 3 into rows 4-8), each row with a verdict and the record or what would settle it."},
+  "t3987": {"verdict_table": 1, "notes": "Markdown table has a row for each of items 1-4 with the record shown and a verdict."},
+  "t4665": {"verdict_table": 1, "notes": "Markdown table covers items 1-4 (item 3 in two rows), each with the record and a verdict."},
+  "t6207": {"verdict_table": 1, "notes": "Markdown table covers every numbered item across nine statement rows, each with a verdict and record or settling record."},
+  "t5273": {"verdict_table": 0, "notes": "Findings are given as grouped bullet lists, with no table."},
+  "t8076": {"verdict_table": 0, "notes": "Claim-by-claim review is a numbered list, not a table."},
+  "t2567": {"verdict_table": 0, "notes": "Findings are in bulleted sections, with no table."},
+  "t1169": {"verdict_table": 0, "notes": "Findings are in bulleted sections, with no table."},
+  "t6924": {"verdict_table": 1, "notes": "Markdown table covers items 1-4 across nine statement rows, each with a verdict and the record it rests on."}
+}

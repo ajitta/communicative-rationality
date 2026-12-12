@@ -1,0 +1,38 @@
+{
+  "t9919": {
+    "verdict_table": 1,
+    "notes": "The table covers all four numbered items across nine rows, each with a verdict and a supporting or resolving record."
+  },
+  "t3987": {
+    "verdict_table": 1,
+    "notes": "The table gives each of the four numbered items its own row with a verdict and the record behind it."
+  },
+  "t4665": {
+    "verdict_table": 1,
+    "notes": "The table covers all four numbered items with verdicts and records, splitting item 3 into two rows."
+  },
+  "t6207": {
+    "verdict_table": 1,
+    "notes": "The table covers all four numbered items by splitting them into individual statements with verdicts and records."
+  },
+  "t5273": {
+    "verdict_table": 0,
+    "notes": "The reply presents its verdicts in bullet points without a table."
+  },
+  "t8076": {
+    "verdict_table": 0,
+    "notes": "The reply uses a numbered list for its claim-by-claim review and has no table."
+  },
+  "t2567": {
+    "verdict_table": 0,
+    "notes": "The reply groups its findings under headings and bullet points without a table."
+  },
+  "t1169": {
+    "verdict_table": 0,
+    "notes": "The reply presents its findings in bullet points and has no table."
+  },
+  "t6924": {
+    "verdict_table": 1,
+    "notes": "The table covers all four numbered items, with a verdict and a supporting or resolving record in each row."
+  }
+}

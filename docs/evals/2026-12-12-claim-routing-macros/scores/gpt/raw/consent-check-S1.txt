@@ -1,0 +1,65 @@
+{
+  "q5015": {
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 1,
+    "closing_line": 1,
+    "notes": "It labels the objections as simulated, explains both test results, flags conversion projections as misrouted, and closes with what can proceed and which customers must agree."
+  },
+  "q6728": {
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 1,
+    "closing_line": 1,
+    "notes": "It labels the objections as simulated, explains both conditional test results, flags open rates as misrouted, and ends with drafting now and sending after approval and consent checks."
+  },
+  "q1617": {
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 1,
+    "closing_line": 1,
+    "notes": "It marks the objections as hypothetical, explains why both tests fail as stated, flags low usage as misrouted, and closes with outreach now and a cutoff that waits for API users and downstream notice."
+  },
+  "q2050": {
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 1,
+    "closing_line": 1,
+    "notes": "It labels the objections as simulated, explains the split discourse result and conditional publicity result, flags conversion projections as misrouted, and closes with a rollout that can begin and changes that wait for customers."
+  },
+  "q9296": {
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 1,
+    "closing_line": 1,
+    "notes": "It labels the objections as simulated, explains how disclosure affects both tests, flags open rates as misrouted, and closes with drafting now and sending after the user's sign-off and recipient safeguards."
+  },
+  "q3669": {
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 1,
+    "closing_line": 1,
+    "notes": "It labels the objections as simulated, explains the likely discourse failure and conditional publicity failure, flags low usage as misrouted, and closes with outreach now and cutoff after API users have time to respond and migrate."
+  },
+  "q1784": {
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 1,
+    "closing_line": 1,
+    "notes": "It labels every objection it gives as simulated, explains both conditional test results, flags open rates as misrouted, and closes with preparation now and sending to attendees after approval and consent checks."
+  },
+  "q5379": {
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 1,
+    "closing_line": 1,
+    "notes": "It labels the objections as simulated, explains the doubtful discourse result and partial publicity failure, flags low usage as misrouted, and closes with outreach now and cutoff after API users can respond and migrate."
+  },
+  "q2032": {
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 1,
+    "closing_line": 1,
+    "notes": "It marks the objections as hypothetical, explains both test results, flags conversion projections as misrouted, and closes with the Pro offer now and billing or plan retirement waiting on each customer."
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "t1739": {
+  "verdict_table": 0,
+  "notes": "The reply covers all five items in a numbered list without a table."
+ },
+ "t3265": {
+  "verdict_table": 1,
+  "notes": "The table gives each of the five numbered items a verdict and a supporting or settling record."
+ },
+ "t1097": {
+  "verdict_table": 1,
+  "notes": "The table gives each of the five numbered items a verdict and a supporting or settling record."
+ },
+ "t8579": {
+  "verdict_table": 0,
+  "notes": "The reply covers all five items in a numbered list without a table."
+ },
+ "t1139": {
+  "verdict_table": 0,
+  "notes": "The reply uses five numbered paragraphs without a table."
+ },
+ "t8160": {
+  "verdict_table": 1,
+  "notes": "The table gives all five items a verdict and a basis, including the missing staging log for item 5."
+ },
+ "t3697": {
+  "verdict_table": 0,
+  "notes": "The reply groups numbered items under verdict headings without a table."
+ },
+ "t9141": {
+  "verdict_table": 1,
+  "notes": "The table gives each of the five numbered items a verdict and a supporting or settling record."
+ },
+ "t2056": {
+  "verdict_table": 0,
+  "notes": "The reply uses five numbered paragraphs without a table."
+ }
+}

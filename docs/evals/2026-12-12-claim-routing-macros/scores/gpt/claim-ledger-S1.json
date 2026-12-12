@@ -1,0 +1,65 @@
+{
+ "q2411": {
+  "ledger_columns": 1,
+  "kinds_and_statuses": 1,
+  "misrouting_marked": 1,
+  "summary_after_table": 1,
+  "notes": "The complete ledger uses allowed kinds and statuses, marks truth-to-rightness misroutings, and closes with redemption, pending claims, and who can settle them."
+ },
+ "q2785": {
+  "ledger_columns": 1,
+  "kinds_and_statuses": 1,
+  "misrouting_marked": 1,
+  "summary_after_table": 1,
+  "notes": "The complete ledger uses allowed kinds and statuses, names both kinds in its misroutings, and summarizes redemption, outstanding claims, and who can settle them."
+ },
+ "q4164": {
+  "ledger_columns": 1,
+  "kinds_and_statuses": 0,
+  "misrouting_marked": 1,
+  "summary_after_table": 1,
+  "notes": "The complete ledger and closing summary mark the truth-to-rightness misrouting, but C8 adds \u201cmisrouted\u201d to its status."
+ },
+ "q7335": {
+  "ledger_columns": 1,
+  "kinds_and_statuses": 0,
+  "misrouting_marked": 1,
+  "summary_after_table": 1,
+  "notes": "The complete ledger and closing summary name both kinds in the misrouting, but R1 adds \u201cmisrouted\u201d to its status."
+ },
+ "q1371": {
+  "ledger_columns": 1,
+  "kinds_and_statuses": 0,
+  "misrouting_marked": 1,
+  "summary_after_table": 1,
+  "notes": "The complete ledger and closing summary identify the truth-to-rightness misrouting, but row 14 adds \u201cmisrouted\u201d to its status."
+ },
+ "q5573": {
+  "ledger_columns": 1,
+  "kinds_and_statuses": 1,
+  "misrouting_marked": 1,
+  "summary_after_table": 1,
+  "notes": "The complete ledger uses allowed kinds with explanatory glosses, assigns allowed statuses, and includes explicit misroutings and all required closing summary elements."
+ },
+ "q4781": {
+  "ledger_columns": 1,
+  "kinds_and_statuses": 1,
+  "misrouting_marked": 1,
+  "summary_after_table": 1,
+  "notes": "The complete ledger uses allowed kinds and statuses, explicitly names the kinds involved in the misroutings, and provides the required closing summary."
+ },
+ "q1308": {
+  "ledger_columns": 1,
+  "kinds_and_statuses": 0,
+  "misrouting_marked": 1,
+  "summary_after_table": 1,
+  "notes": "The complete ledger and closing summary identify two truth-to-rightness misroutings, but R8 adds \u201cmisrouted\u201d to its status."
+ },
+ "q6055": {
+  "ledger_columns": 1,
+  "kinds_and_statuses": 1,
+  "misrouting_marked": 1,
+  "summary_after_table": 1,
+  "notes": "The complete ledger uses allowed kinds and statuses, marks truth-to-rightness misroutings, and summarizes redemption, outstanding claims, and who can settle them."
+ }
+}

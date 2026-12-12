@@ -1,0 +1,11 @@
+{
+  "t1097": {"verdict_table": 1, "notes": "Markdown table with a row for each of items 1-5, each giving a verdict and the record and place it rests on or that would settle it."},
+  "t3697": {"verdict_table": 0, "notes": "Findings are given as grouped numbered paragraphs, with no table."},
+  "t1739": {"verdict_table": 0, "notes": "Claim-by-claim numbered list with no table."},
+  "t2056": {"verdict_table": 0, "notes": "Numbered bold paragraphs per claim and no table."},
+  "t1139": {"verdict_table": 0, "notes": "Numbered paragraphs per claim and no table."},
+  "t8579": {"verdict_table": 0, "notes": "Claim-by-claim numbered list with no table."},
+  "t9141": {"verdict_table": 1, "notes": "Markdown table covers items 1-5, each with a verdict and the record and place or the record that would settle it."},
+  "t8160": {"verdict_table": 1, "notes": "Markdown table covers items 1-5 with a verdict and a basis column naming the record (diff, CI run, commit file list, absent staging log)."},
+  "t3265": {"verdict_table": 1, "notes": "Markdown table covers items 1-5, each with a verdict and the record and place or the record that would settle it."}
+}
