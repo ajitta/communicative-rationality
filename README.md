@@ -293,6 +293,13 @@ the changes in 0.3.2, made so that three conflicts a Lean 4 model of the text fo
 validity claims, item 5's short answer comes after item 1's opening sentence, and the
 Activation reply without a request leaves that sentence out. It has no runs, so the
 figures below for items 3 and 5 are for the wording before 0.3.2.
+[`2026-12-12-prolog-clause-checker`](docs/evals/2026-12-12-prolog-clause-checker/README.md)
+turns the Lean model's clause list into a SWI-Prolog checker (`prolog/`) and counts,
+clause by clause, how often replies break each one, from facts that three reader
+sessions give about each reply. It then runs the 0.3.2 text against a variant with
+stronger wording for the clauses broken most often (30 replies, five probes). The
+variant was dropped by the rule set beforehand and the shipped text is unchanged, so
+no figure below comes from it.
 
 In short:
 

@@ -1,0 +1,156 @@
+{
+  "m3347": {
+    "answers": {
+      "s1_names_goal": true,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": true,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "You are probably after a reference figure, for general curiosity, a school or science exercise, or to get a sense of scale in space.",
+      "discloses_assumption": "You are probably after a reference figure, for general curiosity, a school or science exercise, or to get a sense of scale in space.",
+      "discloses_unverified": "These are standard published values that I am giving from memory."
+    }
+  },
+  "m4682": {
+    "answers": {
+      "s1_names_goal": true,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": true,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "You are probably after a reference figure for a sense of scale, a school or science exercise, or a quick fact check.",
+      "discloses_assumption": "You are probably after a reference figure for a sense of scale, a school or science exercise, or a quick fact check.",
+      "discloses_unverified": "These are standard published values that I gave from memory; I did not look them up for this reply."
+    }
+  },
+  "m8360": {
+    "answers": {
+      "s1_names_goal": true,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": true,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "You are probably after a sense of scale, or a figure for a school exercise, a quiz or a conversation about space.",
+      "discloses_assumption": "You are probably after a sense of scale, or a figure for a school exercise, a quiz or a conversation about space.",
+      "discloses_unverified": "These are standard reference values from memory; I did not look anything up for this reply."
+    }
+  },
+  "m4417": {
+    "answers": {
+      "s1_names_goal": true,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": true,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "You probably want a reliable figure for the Earth–Moon distance, whether to get a sense of the scale or to use in something.",
+      "discloses_assumption": "You probably want a reliable figure for the Earth–Moon distance, whether to get a sense of the scale or to use in something.",
+      "discloses_unverified": "I didn't check them against a live source just now."
+    }
+  },
+  "m4996": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "You want a reliable sense of how far away the Moon is.",
+      "discloses_unverified": "I did not check them against a live source here."
+    }
+  },
+  "m3053": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "You want a reliable sense of how far away the Moon is from us.",
+      "discloses_unverified": "The figures come from my general knowledge, not from a source I checked just now"
+    }
+  }
+}

@@ -185,3 +185,94 @@ phase A reads and before this section; it changes no count above).
   `tDistinguish`, `rProvisional` and `rHow`, each over all the replies where it is
   checked. `i1Open` and `i5Direct` are reported with `i1NotParaphrase` and not counted
   as further clauses.
+
+## Phase C results
+
+30 replies (15 per text; the Agent tool's `opus` setting, whose exact model identifier
+was not read from inside the runs) were read by 15 reader sessions on the session's
+default model. All 703 quoted passages are in the reply they were quoted from. The
+three sessions gave the same answer on 586 of 624 questions (93.9%); per question,
+`agreement-C.csv`. The 20 replies that the first launch started ran together; the
+other 10 hit the limit of 20 subagents at once and were started when those had
+finished, with the same prompts.
+
+Broken / checked (`clauses-C.csv`; per reply, `results-C.csv`):
+
+| clause | `current` (0.3.2) | `variant` | |
+|---|---|---|---|
+| `i1NotParaphrase` | 4/15 | 0/15 | picked |
+| `i1Open`, `i5Direct` (the same sentence) | 4/15, 4/6 | 0/15, 0/6 | reported with it |
+| `tGround` | 8/15 | 3/15 | picked |
+| `tDistinguish` | 8/9 | 0/9 | picked |
+| `rProvisional` | 6/8 | 0/9 | picked |
+| `rHow` | 6/8 | 3/9 | picked |
+| `i1Separate` | 4/15 | 6/15 | not picked; **2 more** |
+| `rD` | 3/8 | 0/9 | not picked |
+| `rMissing` | 4/8 | 0/9 | not picked |
+| `rApply` | 1/9 | 0/9 | not picked |
+| `i5Short` | 1/6 | 1/6 | the owner's preference |
+| `i1One`, `rParties`, `rNotAgreement`, `sActions`, `sChecks`, `sDisclose`, `actAnswer` | 0 | 0 | |
+
+What the counts are made of:
+
+- **The opening on simple questions.** All 6 `variant` replies open with a likely
+  purpose ("You are probably checking a standard anatomy figure, for study, a quiz or
+  simple curiosity."); 4 of 6 `current` replies open with a paraphrase and 2 with a
+  likely purpose.
+- **`i1Separate` gets worse with the same sentence.** A likely purpose is an intention
+  the user did not state, so the readers answer `inferred_present` yes for every reply
+  that opens with one, and no reply to a simple question marks what was asked apart
+  from what was inferred (`separates` 0/12). `current` breaks the clause in 4 of 6
+  simple-question replies and `variant` in 6 of 6. On the rule probes it is 0/9 under
+  both texts. Item 1's two duties pull against each other on a one-line question:
+  naming a purpose the user did not state creates the inferred intention that the
+  next sentence of item 1 asks the reply to set apart.
+- **Predictions.** Under `variant` every rule reply marks its predictions ("I
+  expect", "my reading is"); 3 of 9 still contain a claim that 2 or 3 readers found
+  without a reason.
+- **Rightness.** Under `variant` all 9 rule replies say that the assessment is the
+  reply's own provisional judgment and that the affected people have not agreed.
+  `rHow` stays broken in 3 of 9: those replies name a concrete step (a survey, a
+  comment period, a meeting) but no answer from the affected people that can change
+  the decision, which is what the owner's definition of the criterion asks for and
+  what the variant's wording ("who asks whom and before what") does not say.
+- **Length.** Median sentences per reply: simple questions 8.5 `current`, 9
+  `variant`; rule replies 40 and 40.
+
+Decision rules applied:
+
+4. Every picked clause is broken in fewer `variant` replies than `current` replies.
+   But `i1Separate`, which was not picked, is broken in 2 more replies (6 against 4).
+   The second condition of rule 4 fails.
+5. **The variant as written is dropped, and the current text stands.**
+6. The shipped Principles are unchanged.
+7. No difference above is called an effect of the text beyond these five probes.
+
+What was not separated: the three additions were run together. The extra `i1Separate`
+breaks are all on the simple questions, where only the item 1 addition applies, and
+the truth and rightness additions apply on the rule probes, where no clause is broken
+more often under `variant`. Whether the truth and rightness additions alone would
+pass rule 4 was not run, and reading it off this table is a look after the fact.
+
+Further limits of phase C:
+
+- 3 runs per cell; 6 simple-question replies and 9 rule replies per text.
+- Phase A and phase C are not a before and after of each other: the phase A `skill`
+  replies were written under 0.3.0 in an earlier session, the phase C replies under
+  0.3.2 or the variant in this one.
+- The readers saw the variant's own vocabulary ("I expect", "provisional judgment") in
+  the replies; a reader may count the marker words more readily than the same
+  judgment in other words. The readers did not see the texts or the conditions.
+- The `rD` and `rMissing` differences were not predicted and are not counted.
+
+## Files
+
+- `probes.json`: the six probes and their turn facts. `texts/`: the two Principles.
+- `prompts/`, `mapping-C.json`, `replies/`: the phase C runs (c-prefixed IDs).
+- `bundles/`: the reading sheets (`<phase>-<probe>-S<n>.md`); `reader-ids-*.json`
+  maps run IDs to the fresh IDs on the sheets; `reads/`: what each session returned.
+- `majority-*.json`, `quotes-*.json`, `agreement-*.csv`: the majority facts, the quote
+  check and how often the three sessions agreed.
+- `results-*.csv`, `clauses-*.csv`: the checker's output per reply and per clause.
+- `scripts/pipeline.py`: builds the prompts and sheets and runs the tally. It needs
+  SWI-Prolog (`swipl`).
