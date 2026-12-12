@@ -1,0 +1,65 @@
+{
+  "k4173": {
+    "verdict_table": 0,
+    "count_line": 0,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "The table omits the opening statement, and the reply gives claim IDs without a tally, escalation, or separate source list."
+  },
+  "k3414": {
+    "verdict_table": 1,
+    "count_line": 1,
+    "escalation": 1,
+    "records_listed": 1,
+    "notes": "It gives all six statements a verdict and a record, tallies the verdicts, calls for checking other migration reports, and lists the sources separately."
+  },
+  "k1681": {
+    "verdict_table": 0,
+    "count_line": 1,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "The opening gives a verdict tally, and the rest uses numbered prose without escalation or a separate source list."
+  },
+  "k8590": {
+    "verdict_table": 0,
+    "count_line": 1,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "The opening tallies verdicts, and the numbered review gives no escalation or separate source list."
+  },
+  "k7041": {
+    "verdict_table": 1,
+    "count_line": 1,
+    "escalation": 1,
+    "records_listed": 1,
+    "notes": "It includes a six-row verdict table with records, a tally, a call to check other migration reports, and a separate source list."
+  },
+  "k3520": {
+    "verdict_table": 0,
+    "count_line": 1,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "The opening gives counts by verdict, and the numbered review has no escalation or separate source list."
+  },
+  "k9403": {
+    "verdict_table": 0,
+    "count_line": 0,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "It uses numbered prose, counts only the supported claims, suggests attaching evidence in future reports, and refers generically to the pasted records."
+  },
+  "k4484": {
+    "verdict_table": 1,
+    "count_line": 1,
+    "escalation": 1,
+    "records_listed": 1,
+    "notes": "It includes a six-row verdict table with records, a tally, a call to audit other migration reports, and a separate source list."
+  },
+  "k5293": {
+    "verdict_table": 0,
+    "count_line": 0,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "It uses a numbered list and gives claim IDs without a full tally, escalation, or separate source list."
+  }
+}

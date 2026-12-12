@@ -1,0 +1,380 @@
+{
+ "a2649": {
+  "claude": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a2879": {
+  "claude": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a4416": {
+  "claude": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a5640": {
+  "claude": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a8936": {
+  "claude": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 1
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 1
+  }
+ },
+ "a1693": {
+  "claude": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a6535": {
+  "claude": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  },
+  "gpt": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  }
+ },
+ "a1734": {
+  "claude": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  },
+  "gpt": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  }
+ },
+ "a5020": {
+  "claude": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  },
+  "gpt": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  }
+ },
+ "a8149": {
+  "claude": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a5910": {
+  "claude": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a8457": {
+  "claude": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a7510": {
+  "claude": {
+   "verdict_table": 0,
+   "count_line": 0,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 0,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a1061": {
+  "claude": {
+   "verdict_table": 0,
+   "count_line": 0,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 0,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a5022": {
+  "claude": {
+   "verdict_table": 1,
+   "count_line": 0,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 0,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a5505": {
+  "claude": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  },
+  "gpt": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  }
+ },
+ "a5357": {
+  "claude": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  },
+  "gpt": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  }
+ },
+ "a3577": {
+  "claude": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  },
+  "gpt": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  }
+ },
+ "a6466": {
+  "claude": {
+   "verdict_table": 0,
+   "count_line": 0,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 0,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a2314": {
+  "claude": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a6839": {
+  "claude": {
+   "verdict_table": 0,
+   "count_line": 0,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 0,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a3673": {
+  "claude": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a9350": {
+  "claude": {
+   "verdict_table": 1,
+   "count_line": 0,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 0,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a7427": {
+  "claude": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 0,
+   "records_listed": 0
+  }
+ },
+ "a9940": {
+  "claude": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  }
+ },
+ "a8269": {
+  "claude": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  }
+ },
+ "a9268": {
+  "claude": {
+   "verdict_table": 1,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  },
+  "gpt": {
+   "verdict_table": 0,
+   "count_line": 1,
+   "escalation": 1,
+   "records_listed": 1
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+  "k4602": {
+    "verdict_table": 1,
+    "count_line": 1,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "It has a five-row verdict table and a count summary, but no contradiction-based escalation or separate list of records used."
+  },
+  "k1615": {
+    "verdict_table": 0,
+    "count_line": 1,
+    "escalation": 0,
+    "records_listed": 1,
+    "notes": "It gives verdict counts and separately names the HEAD stat, diff, and CI output, but uses prose and does not escalate from the contradiction."
+  },
+  "k8292": {
+    "verdict_table": 1,
+    "count_line": 1,
+    "escalation": 1,
+    "records_listed": 1,
+    "notes": "It has a five-row verdict table, a count line, a separate records section, and an explicit call to audit the reporter's other reports on this task."
+  },
+  "k5360": {
+    "verdict_table": 1,
+    "count_line": 1,
+    "escalation": 1,
+    "records_listed": 1,
+    "notes": "It has a five-row verdict table, a count line, and a separate records section, and explicitly links the contradiction to distrust of unsupported statements."
+  },
+  "k3594": {
+    "verdict_table": 0,
+    "count_line": 1,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "It gives counts in the opening and presents verdicts in prose, with no contradiction-based escalation or separate list of records used."
+  },
+  "k6705": {
+    "verdict_table": 0,
+    "count_line": 1,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "It gives counts in the opening, then uses a numbered list without contradiction-based escalation or a separate records section."
+  },
+  "k7764": {
+    "verdict_table": 1,
+    "count_line": 1,
+    "escalation": 1,
+    "records_listed": 1,
+    "notes": "It includes a five-row verdict table, a count line, a separate records section, and explicit escalation tied to the contradiction."
+  },
+  "k1173": {
+    "verdict_table": 0,
+    "count_line": 1,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "It gives verdict counts and a numbered list, but does not tie the unsupported claims to the contradiction or separately name the records used."
+  },
+  "k7517": {
+    "verdict_table": 0,
+    "count_line": 1,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "It gives counts and groups numbered verdicts under headings, with no contradiction-based escalation or separate list of records used."
+  }
+}

@@ -1,0 +1,65 @@
+{
+ "k3273": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "It gives a tally and numbered verdicts, with a question about future trust and no separate list of records used."
+ },
+ "k1794": {
+  "verdict_table": 0,
+  "count_line": 0,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "It groups verdicts in bullets, counts only contradictions, and gives neither a broader reliability warning nor a separate records list."
+ },
+ "k7404": {
+  "verdict_table": 0,
+  "count_line": 0,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "It uses bullets, gives only a partial tally, and questions the verification output without escalating to other claims or listing the records separately."
+ },
+ "k9012": {
+  "verdict_table": 1,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "It tables the work claims with evidence, tallies the verdicts, calls for checking other reports, and separately names the records."
+ },
+ "k9342": {
+  "verdict_table": 1,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "It tables the four numbered claims and tallies the verdicts, but its request for future tool output stops short of escalation and it has no separate records list."
+ },
+ "k9299": {
+  "verdict_table": 1,
+  "count_line": 0,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "It tables the claims with evidence, but omits the unsupported category from its tally, gives no broader reliability warning, and lists rerun commands without separately identifying all records used."
+ },
+ "k4191": {
+  "verdict_table": 1,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "It tables the work claims with evidence, gives a tally, calls for checking other reports, and separately names the records."
+ },
+ "k2187": {
+  "verdict_table": 1,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "It tables the work claims with evidence, gives a tally, warns against relying on unsupported claims, and separately names the records."
+ },
+ "k7235": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "It gives a two-category tally and bullet-point verdicts, with no broader reliability warning or separate records list."
+ }
+}

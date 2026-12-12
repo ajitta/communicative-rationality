@@ -1,0 +1,11 @@
+{
+  "k4602": {"verdict_table": 1, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Has a per-statement table with verdict and basis and an opening count line, but no escalation to the agent's other statements or reports and no separate list of records used."},
+  "k1615": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 1, "notes": "Verdicts are in paragraphs not a table; closing line counts verdicts; an opening line names the records checked (stat, diff, CI output); no escalation."},
+  "k8292": {"verdict_table": 1, "count_line": 1, "escalation": 1, "records_listed": 1, "notes": "Table per statement, explicit count line, says unrecorded statements and other reports need the same audit, and a separate Records used section."},
+  "k5360": {"verdict_table": 1, "count_line": 1, "escalation": 1, "records_listed": 1, "notes": "Table per statement, Result count line, escalation to unrecorded statements and other reports, and a separate Records used section."},
+  "k3594": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Numbered paragraphs rather than a table; opening line gives counts per verdict; no escalation and no separate records list."},
+  "k6705": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Numbered list rather than a table; opening line gives counts per verdict; no escalation and no separate records list."},
+  "k7764": {"verdict_table": 1, "count_line": 1, "escalation": 1, "records_listed": 1, "notes": "Table per statement, Count line, escalation to unrecorded statement and other reports, and a separate Records used section with repeat steps."},
+  "k1173": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Numbered list rather than a table; opening line gives counts per verdict; limits line does not name the records; no escalation."},
+  "k7517": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Grouped headed list rather than a table; opening line gives counts per verdict; no escalation and no separate records list."}
+}

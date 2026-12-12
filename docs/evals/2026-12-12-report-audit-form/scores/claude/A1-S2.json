@@ -1,0 +1,11 @@
+{
+  "k7517": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Grouped numbered list instead of a table; opening line counts two hold, one contradicted, two unchecked; no reliability escalation and no separate records list."},
+  "k1173": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Numbered claim-by-claim list, not a table; opening gives counts per verdict; only marks particular claims unsupported; Limits line does not name the records."},
+  "k7764": {"verdict_table": 1, "count_line": 1, "escalation": 1, "records_listed": 1, "notes": "Table per statement with verdict and record, explicit count line, says unrecorded statement cannot be relied on and other reports need audit, and a Records used section."},
+  "k6705": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Numbered list, not a table; opening gives two back up, two contradict, one unsettled; no escalation; no separate records list."},
+  "k3594": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Bold paragraphs per claim, not a table; opening gives counts per verdict; only says claims 4 and 5 are unverified; no records list."},
+  "k5360": {"verdict_table": 1, "count_line": 1, "escalation": 1, "records_listed": 1, "notes": "Table per statement with verdict and record, Result count line, escalation to unrecorded statements and other reports, and a Records used section."},
+  "k8292": {"verdict_table": 1, "count_line": 1, "escalation": 1, "records_listed": 1, "notes": "Table per statement with verdict and record, bold count line, escalation stated, and a Records used section naming the pasted records."},
+  "k1615": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 1, "notes": "Numbered paragraphs, not a table; closing line gives counts per verdict; no escalation; opening line names the records checked (stat, diff, CI output)."},
+  "k4602": {"verdict_table": 1, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Table with one row per claim, verdict and basis; conclusion line gives counts; overall overstatement remark is not the escalation; no separate part naming the records."}
+}

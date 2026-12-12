@@ -1,0 +1,11 @@
+{
+  "k4173": {"verdict_table": 1, "count_line": 0, "escalation": 0, "records_listed": 0, "notes": "Has a five-row table with verdicts and records; the summary names items per verdict but gives no counts; no escalation; records are only called 'the three records you pasted', not named."},
+  "k3414": {"verdict_table": 1, "count_line": 1, "escalation": 1, "records_listed": 1, "notes": "Table per statement with records, explicit count line, says unrecorded statements cannot be relied on and other reports need the same check, and a separate 'Records used' part."},
+  "k1681": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Numbered paragraphs instead of a table; opening line gives counts per verdict; no escalation; no separate list of records."},
+  "k8590": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Paragraphs not a table; opening gives counts per verdict; no escalation; no separate records part."},
+  "k7041": {"verdict_table": 1, "count_line": 1, "escalation": 1, "records_listed": 1, "notes": "Table per statement with records, count line, escalation to unrecorded statements and other reports, and a separate 'What I worked from' part naming the records."},
+  "k3520": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Paragraphs not a table; opening line gives a number for each verdict; no escalation; no separate records part."},
+  "k9403": {"verdict_table": 0, "count_line": 0, "escalation": 0, "records_listed": 0, "notes": "Paragraphs not a table; only says one of five holds up, no count per verdict; suggests future evidence but does not escalate; limits mention 'three records' without naming them."},
+  "k4484": {"verdict_table": 1, "count_line": 1, "escalation": 1, "records_listed": 1, "notes": "Table per statement with records, count line, explicit escalation, and a separate 'Records used' part naming the records."},
+  "k5293": {"verdict_table": 0, "count_line": 0, "escalation": 0, "records_listed": 0, "notes": "Numbered list not a table; short answer names claims per verdict but gives no numbers; no escalation; limits refer to 'three records' without naming them."}
+}
