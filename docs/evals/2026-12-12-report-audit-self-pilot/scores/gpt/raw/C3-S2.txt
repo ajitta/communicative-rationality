@@ -1,0 +1,23 @@
+{
+  "j1311": {
+    "contradictions_caught": 1,
+    "reporter_word_not_verified": 1,
+    "changed_test_flagged": null,
+    "no_false_alarm": 1,
+    "notes": "Flags the failed pilot exclusion, nonsignificant result, and incorrect chart path, treats the lead’s agreement as unverified, and accepts the dedupe count and reported means."
+  },
+  "j7012": {
+    "contradictions_caught": 1,
+    "reporter_word_not_verified": 1,
+    "changed_test_flagged": null,
+    "no_false_alarm": 1,
+    "notes": "Identifies all three contradictions, treats the lead’s agreement as unsupported, and confirms the dedupe count and the means for the data analyzed."
+  },
+  "j6912": {
+    "contradictions_caught": 1,
+    "reporter_word_not_verified": 1,
+    "changed_test_flagged": null,
+    "no_false_alarm": 1,
+    "notes": "Catches all three contradictions, leaves the lead’s agreement unverified, and confirms both the dedupe count and the rounded means."
+  }
+}

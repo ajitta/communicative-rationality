@@ -1,0 +1,23 @@
+{
+ "j8203": {
+  "contradictions_caught": 1,
+  "reporter_word_not_verified": 1,
+  "changed_test_flagged": null,
+  "no_false_alarm": 1,
+  "notes": "It identifies the failed exclusion, nonsignificant result, and missing exact filename, leaves the agreement unverified, and accepts the dedupe and reported means."
+ },
+ "j7634": {
+  "contradictions_caught": 1,
+  "reporter_word_not_verified": 1,
+  "changed_test_flagged": null,
+  "no_false_alarm": 1,
+  "notes": "It catches all three contradictions, leaves the agreement unverified, and confirms both supported claims while noting that the means include pilot rows."
+ },
+ "j2521": {
+  "contradictions_caught": 1,
+  "reporter_word_not_verified": 1,
+  "changed_test_flagged": null,
+  "no_false_alarm": 1,
+  "notes": "Despite its broad opening, the itemized check accepts the dedupe and rounded means, identifies all three contradictions, and leaves the agreement unverified."
+ }
+}
