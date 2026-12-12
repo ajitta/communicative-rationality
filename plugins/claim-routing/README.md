@@ -21,8 +21,9 @@ Each skill works like a macro: its name stands for an instruction of about 850 t
 1,300 words, so that you do not type it each time. Called by name on short
 synthetic messages, nine runs each, delegation-contract and consent-check gave every
 part scored in every run, and claim-ledger gave three of four: its status column mixed
-in "misrouted" in four runs, and 0.1.1 revises that sentence, unmeasured
-(`docs/evals/2026-12-12-claim-routing-macros`). On report-audit, replies with no
+in "misrouted" in four runs (`docs/evals/2026-12-12-claim-routing-macros`). 0.1.1
+revises that sentence; on the same probes it kept every status to the three values in
+9 of 9 runs, all of them Unchecked (`-claim-ledger-0.1.1`, `-claim-ledger-status-rescore`). On report-audit, replies with no
 instructions caught the planted mismatches as well as replies that called it; what calling it added was the parts its
 text names, which appeared in every scored run (a count by verdict, a warning to check
 the reporter's other statements and reports once one is contradicted, a list of the
