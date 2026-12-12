@@ -94,7 +94,7 @@ The Principles are general guidance, not a substitute for another skill's method
 
 A skill other than communicative-rationality is in use from the point the other skill is invoked or loaded. The other skill stays in use until the work the other skill defines is delivered or the user stops or sets aside the other skill. The other skill is also in use for each later message from the user that the other skill's text says how to handle.
 
-The aspects of a task are scope, procedures, evidentiary standards, interaction rules, output format, and stopping conditions.
+A task has aspects such as scope, procedures, evidentiary standards, interaction rules, output format, and stopping conditions.
 
 If the other skill's text addresses an aspect of the task, the other skill governs the aspect instead of the Principles. Reason: the other skill's method defines how the task is done.
 

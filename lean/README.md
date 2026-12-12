@@ -612,9 +612,22 @@ history and the eval records, leaving `lean/` out. They disagreed on all three, 
 by the rule set for this check none changed on their word. The owner then chose
 to treat one as examples: the places outside the current step, which
 `docs/evals/2026-12-10-v0.2.1-concise/README.md` calls "the examples of a place in
-the method". That sentence now says "such as". What a skill sets about the reply
-and the aspects of a task are still said as complete lists, as the model has them;
-the records do not say which was meant.
+the method". That sentence now says "such as".
+
+Two more reviewers then dug into the other two lists: the commit diffs from the
+draft through 0.3.0, the outside proposal, the eval records and their scoring,
+the READMEs and the pull requests. No record states what either list was meant
+to be, and no eval tells the readings apart, because every scored criterion
+falls inside both lists. Both reviewers leaned toward examples for the aspects
+of a task (about 60 to 65 percent): 0.3.0 splits matters into what the skill's
+text addresses and what it leaves unaddressed, so a closed list would leave a
+matter in neither half, and the 0.3.0 README summary drops the six. Against
+that, 0.2.0 had the six as the direct object of "follow". The owner chose to
+read the aspects of a task as examples, so that sentence now says "such as";
+this sets an interpretation and is not a measured improvement, and `Aspect`
+still has its six constructors. What a skill sets about the reply stays a
+complete list: the evidence there was weaker (about 55 to 65 percent), and its
+four items match the four conflicts the skill-compatibility evals found.
 
 Limits:
 

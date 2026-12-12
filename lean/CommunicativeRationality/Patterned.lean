@@ -527,7 +527,12 @@ def pItem6 : List Block :=
     .para [.clause .i6InUseFrom, .clause .i6Until, .clause .i6Afterwards],
     .para
       [ .computed [``Aspect.all]
-          [w "The aspects of a task are", md (joinOxford "and" (Aspect.all.map Aspect.bare))] ],
+          -- The owner chose on 2026-12-12 to read this list as examples: the
+          -- 0.3.0 sentence splits matters into addressed and unaddressed, so a
+          -- closed list would leave a gap. No eval measured either reading.
+          -- `Aspect` itself still has these six constructors.
+          [ w "A task has aspects such as",
+            md (joinOxford "and" (Aspect.all.map Aspect.bare)) ] ],
     .group
       { conds := [.i6Addresses], inline := true,
         items :=

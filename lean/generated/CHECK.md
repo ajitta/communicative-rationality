@@ -33,5 +33,5 @@ How words are compared: function words are dropped and the rest cut to a crude s
 | new heading | Answering a challenge | Words no clause owns: "Answering a challenge". |
 | new heading | Scrutiny and disagreement | Words no clause owns: "Scrutiny and disagreement". |
 | new heading | Proportion | Words no clause owns: "Proportion". |
-| new sentence | The aspects of a task are scope, procedures, evidentiary standards, interaction rules, output format, and stopping conditions. | Words no clause owns: "The aspects of a task are". |
+| new sentence | A task has aspects such as scope, procedures, evidentiary standards, interaction rules, output format, and stopping conditions. | Words no clause owns: "A task has aspects such as". |
 | new sentence | A method can have places outside the current step, such as an open question, a later step, or a record. | Words no clause owns: "A method can have places outside the current step, such as". |
