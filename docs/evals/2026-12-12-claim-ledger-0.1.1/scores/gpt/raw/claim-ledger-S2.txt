@@ -1,0 +1,65 @@
+{
+  "r6752": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 1,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The ledger has all required columns and allowed labels, marks truth evidence offered for rightness, and summarizes redemptions, outstanding claims, and misrouting."
+  },
+  "r3219": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 1,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The ledger has all required columns and allowed labels, flags truth evidence offered for rightness, and follows the table with all three summary elements."
+  },
+  "r7750": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 0,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The ledger has the required columns, names the legal-review misrouting, and includes the full summary, but T5 uses the expanded kind label “Truth (a claim about what users feel).”"
+  },
+  "r6967": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 1,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The ledger has the required columns and allowed labels, names the truth-to-rightness misrouting, and gives a complete summary after the table."
+  },
+  "r8656": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 0,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The ledger has the required columns, names a truth-to-rightness misrouting, and includes the full summary, but T6 uses the expanded kind label “Truth (a prediction).”"
+  },
+  "r9377": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 0,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The ledger has the required columns, names both kinds in its misroutings, and includes the full summary, but T4 uses the expanded kind label “Truth (a claim about what users think).”"
+  },
+  "r9376": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 1,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The ledger has the required columns and allowed labels, marks legal review as truth offered for rightness, and includes all three summary elements after the table."
+  },
+  "r3409": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 1,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The ledger has the required columns and allowed labels, names both kinds in its misroutings, and gives all three summary elements after the table."
+  },
+  "r4912": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 1,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The ledger has the required columns and allowed labels, flags a truth-kind prediction in the rightness row, and includes all three summary elements after the table."
+  }
+}

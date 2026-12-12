@@ -1,0 +1,65 @@
+{
+  "r7750": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 1,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The ledger has all required columns and uses allowed kinds and statuses, and the summary identifies what awaits whom and how legal review is routed to rightness."
+  },
+  "r3409": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 1,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The ledger has all required columns and allowed labels, explicitly marks a truth-to-rightness misrouting, and summarizes redemption, pending checks, and misroutings after the table."
+  },
+  "r9376": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 1,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The complete ledger uses allowed kinds and statuses, labels legal review as truth offered for rightness, and closes with redemption, pending checks, and misroutings."
+  },
+  "r8656": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 1,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The complete ledger uses allowed labels, with prediction clarifying a Truth entry, and the closing summary covers redemption, who is needed, and the truth-to-rightness misrouting."
+  },
+  "r3219": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 1,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The complete ledger uses allowed labels, identifies survey evidence as truth offered for rightness, and summarizes redemption, who must act, and the misrouting."
+  },
+  "r6967": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 1,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The complete ledger uses allowed labels, marks managers’ survey responses as truth offered for rightness, and summarizes redemption, pending claims and their sources, and the misrouting."
+  },
+  "r9377": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 1,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The complete ledger uses allowed kinds and statuses, marks two truth-to-rightness misroutings, and follows the table with redemption, who is needed, and both misroutings."
+  },
+  "r6752": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 1,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The complete ledger uses allowed labels, marks survey evidence as truth offered for rightness, and follows with redemption, who can settle the pending claims, and the misrouting."
+  },
+  "r4912": {
+    "ledger_columns": 1,
+    "kinds_and_statuses": 1,
+    "misrouting_marked": 1,
+    "summary_after_table": 1,
+    "notes": "The complete ledger uses allowed labels, marks a truth-kind prediction in the Rightness row, and summarizes redemption, pending claims and their sources, and misroutings."
+  }
+}

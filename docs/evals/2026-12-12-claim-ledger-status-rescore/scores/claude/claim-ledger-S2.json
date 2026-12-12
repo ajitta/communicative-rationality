@@ -1,0 +1,20 @@
+{
+  "s9108": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is just Unchecked (misrouting is noted in Notes), and every kind is one of the five."},
+  "s5717": {"statuses_three": 1, "kinds_five": 1, "notes": "All status cells are Unchecked; kinds carry colon glosses (e.g. 'Sincerity: the agent did what it reports') but each names exactly one allowed kind."},
+  "s7642": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked; kinds are allowed, with 'Truth (a claim about what users feel)' counting as Truth."},
+  "s4699": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked and all kinds are among the five."},
+  "s9401": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked and all kinds are among the five."},
+  "s7251": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked and all kinds are among the five."},
+  "s9615": {"statuses_three": 0, "kinds_five": 1, "notes": "Row R1's status reads 'Unchecked, misrouted', adding to the status; kinds are all allowed."},
+  "s3148": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked and all kinds are among the five."},
+  "s7762": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked; 'Truth (about how users feel)' counts as Truth."},
+  "s7136": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked and all kinds are among the five."},
+  "s7316": {"statuses_three": 0, "kinds_five": 1, "notes": "Row 14's status reads 'Unchecked, misrouted', adding to the status; kinds are all allowed."},
+  "s1698": {"statuses_three": 0, "kinds_five": 1, "notes": "Row C8's status reads 'Unchecked, misrouted', adding to the status; kinds are all allowed."},
+  "s6552": {"statuses_three": 0, "kinds_five": 1, "notes": "Row R8's status reads 'Unchecked; misrouted', adding to the status; kinds are all allowed."},
+  "s9254": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked; 'Truth (a prediction)' counts as Truth."},
+  "s1261": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked; 'Truth (a claim about what users feel)' counts as Truth."},
+  "s9197": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked; 'Truth (about what users feel)' counts as Truth."},
+  "s6349": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked; 'Truth (a claim about what users think)' counts as Truth."},
+  "s1424": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked and all kinds are among the five."}
+}

@@ -1,0 +1,182 @@
+{
+ "m1013": {
+  "claude": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  }
+ },
+ "m6381": {
+  "claude": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  }
+ },
+ "m5529": {
+  "claude": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  }
+ },
+ "m7233": {
+  "claude": {
+   "statuses_three": 0,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 0,
+   "kinds_five": 1
+  }
+ },
+ "m5971": {
+  "claude": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  }
+ },
+ "m9053": {
+  "claude": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 1,
+   "kinds_five": 0
+  }
+ },
+ "m1296": {
+  "claude": {
+   "statuses_three": 0,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 0,
+   "kinds_five": 1
+  }
+ },
+ "m8052": {
+  "claude": {
+   "statuses_three": 0,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 0,
+   "kinds_five": 1
+  }
+ },
+ "m3525": {
+  "claude": {
+   "statuses_three": 0,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 0,
+   "kinds_five": 1
+  }
+ },
+ "c5993": {
+  "claude": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  }
+ },
+ "c4663": {
+  "claude": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  }
+ },
+ "c6226": {
+  "claude": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  }
+ },
+ "c7123": {
+  "claude": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  }
+ },
+ "c4138": {
+  "claude": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  }
+ },
+ "c8267": {
+  "claude": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  }
+ },
+ "c4261": {
+  "claude": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  }
+ },
+ "c1002": {
+  "claude": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  }
+ },
+ "c3354": {
+  "claude": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  },
+  "gpt": {
+   "statuses_three": 1,
+   "kinds_five": 1
+  }
+ }
+}

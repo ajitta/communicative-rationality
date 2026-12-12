@@ -235,8 +235,12 @@ Only report-audit was set beside a plain reply for preference, by the owner alon
   with reasons, misrouted reasons marked, and a closing line on what waits for whom in
   9/9. claim-ledger gave the ledger table, a marked misrouting and the summary in 9/9,
   but kept to its five kinds and three statuses in only 5/9: four runs wrote
-  "Unchecked, misrouted" as a status. In 0.1.1 the sentence on misrouting says to mark
-  it in the notes and keep the status one of the three; that revision is not measured.
+  "Unchecked, misrouted" as a status. 0.1.1 says to mark a misrouting in the notes and
+  keep the status one of the three. Rescored blind beside 0.1.0 on the same probes, it
+  kept every status to the three values in 9/9 runs, against 5/9, and still marked
+  misroutings in 9/9 ([`0.1.1`](docs/evals/2026-12-12-claim-ledger-0.1.1),
+  [`status-rescore`](docs/evals/2026-12-12-claim-ledger-status-rescore)). Every status
+  in those runs was Unchecked, so Redeemed and Contested rows were not exercised.
 - **The owner's preference** ([`owner-preference`](docs/evals/2026-12-12-report-audit-owner-preference)).
   Shown report-audit's reply and a reply with no instructions for each of the three
   probes, blind to which was which, the owner preferred report-audit's in all three and

@@ -213,7 +213,10 @@ Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에
   잘못 라우팅된 근거 표시, 무엇이 누구를 기다리는지 적은 마지막 줄이 9/9였습니다. claim-ledger는 원장 표, 잘못
   라우팅 표시, 요약이 9/9였지만, 다섯 유형과 세 상태만 쓴 것은 5/9였습니다. 네 실행이 상태 칸에 "Unchecked,
   misrouted"라고 썼습니다. 0.1.1에서는 잘못 라우팅을 비고에 적고 상태는 셋 중 하나로 두라고 문장을 고쳤습니다.
-  이 수정은 측정하지 않았습니다.
+  같은 질문으로 0.1.0과 섞어 블라인드로 다시 채점하니, 상태를 세 값으로만 쓴 실행이 0.1.0은 5/9, 0.1.1은
+  9/9였고 잘못 라우팅 표시는 여전히 9/9였습니다([`0.1.1`](docs/evals/2026-12-12-claim-ledger-0.1.1),
+  [`status-rescore`](docs/evals/2026-12-12-claim-ledger-status-rescore)). 이 실행들의 상태는 모두 Unchecked여서
+  Redeemed나 Contested 행은 시험되지 않았습니다.
 - **오너의 선호**([`owner-preference`](docs/evals/2026-12-12-report-audit-owner-preference)). 질문 세 개마다
   report-audit의 응답과 지시 없는 응답을 어느 쪽인지 모르게 보여 주었고, 오너는 세 쌍 모두 report-audit 쪽을
   골랐으며 그 형식이 스킬을 불러 쓸 만하다고 답했습니다. 판정자 한 명, 세 쌍이고, 형식을 보면 스킬 응답인지

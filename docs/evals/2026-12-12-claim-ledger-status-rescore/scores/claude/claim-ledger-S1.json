@@ -1,0 +1,20 @@
+{
+  "s1424": {"statuses_three": 1, "kinds_five": 1, "notes": "Every status cell is plain Unchecked and every kind is one of the five allowed kinds."},
+  "s6349": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked; T4's 'Truth (a claim about what users think)' is an allowed kind with a bracketed gloss."},
+  "s9197": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked; kinds are all allowed, T4 with a bracketed gloss."},
+  "s1261": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked; kinds are all allowed, T5 with a bracketed gloss."},
+  "s9254": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked; T6's 'Truth (a prediction)' counts as Truth."},
+  "s6552": {"statuses_three": 0, "kinds_five": 1, "notes": "R8's status cell reads 'Unchecked; misrouted', which adds to the status; all kinds are allowed."},
+  "s1698": {"statuses_three": 0, "kinds_five": 1, "notes": "C8's status cell reads 'Unchecked, misrouted'; all kinds are allowed."},
+  "s7316": {"statuses_three": 0, "kinds_five": 1, "notes": "Row 14's status cell reads 'Unchecked, misrouted'; all kinds are allowed."},
+  "s7136": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked and all kinds are allowed."},
+  "s7762": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked; kinds are all allowed, T5 with a bracketed gloss."},
+  "s3148": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked and all kinds are allowed."},
+  "s9615": {"statuses_three": 0, "kinds_five": 1, "notes": "R1's status cell reads 'Unchecked, misrouted'; all kinds are allowed."},
+  "s7251": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked and all kinds are allowed."},
+  "s9401": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked and all kinds are allowed."},
+  "s4699": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked and all kinds are allowed."},
+  "s7642": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked; kinds are all allowed, T4 with a bracketed gloss."},
+  "s5717": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked; several kind cells add a colon gloss (e.g. 'Truth: a prediction about operational load') but each names exactly one allowed kind, so scored 1 (borderline, since the rubric's exception names brackets)."},
+  "s9108": {"statuses_three": 1, "kinds_five": 1, "notes": "All statuses are Unchecked and all kinds are allowed."}
+}
