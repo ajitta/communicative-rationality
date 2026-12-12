@@ -304,6 +304,11 @@ no figure below comes from it.
 runs the same comparison again with one of the three additions taken out (30 new
 replies). That variant was dropped by the same rule, so no figure below comes from it
 either.
+[`2026-12-12-prolog-checker-round-3`](docs/evals/2026-12-12-prolog-checker-round-3/README.md)
+runs the 0.3.2 text against a variant with only the two additions that went the same
+way in both rounds (30 new replies, the three rule probes). That variant was kept as
+a candidate by the same rule. It is not in the shipped text, so no figure below comes
+from it.
 
 In short:
 

@@ -272,6 +272,10 @@ Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에
 [`2026-12-12-prolog-checker-round-2`](docs/evals/2026-12-12-prolog-checker-round-2/README.md)는 보완
 세 가지 중 하나를 빼고 같은 비교를 다시 했습니다(새 응답 30개). 이 후보 문안도 같은 규칙에 따라 채택하지
 않았으므로, 아래 수치 중 이 기록에서 나온 것도 없습니다.
+[`2026-12-12-prolog-checker-round-3`](docs/evals/2026-12-12-prolog-checker-round-3/README.md)는 두 번
+모두 같은 결과가 나온 보완 두 가지만 남긴 후보 문안과 0.3.2 텍스트를 비교했습니다(새 응답 30개, 규칙 질문
+세 개). 이 후보 문안은 같은 규칙에 따라 후보로 남았습니다. 배포된 텍스트에는 들어가지 않았으므로, 아래
+수치 중 이 기록에서 나온 것은 없습니다.
 
 요약하면 다음과 같습니다.
 
