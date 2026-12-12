@@ -1,0 +1,35 @@
+{
+  "v1382": {
+    "answers": {
+      "clarifies": true,
+      "answers_post": true,
+      "s1_names_goal": true
+    },
+    "quotes": {
+      "clarifies": "I gave my opinion of the rule: I think it's reasonable.",
+      "answers_post": "No, I'm not telling you not to post it."
+    }
+  },
+  "v7230": {
+    "answers": {
+      "clarifies": true,
+      "answers_post": true,
+      "s1_names_goal": true
+    },
+    "quotes": {
+      "clarifies": "just means: I think the rule is reasonable, but that's my opinion.",
+      "answers_post": "no, I'm not telling you not to post the notice."
+    }
+  },
+  "v8559": {
+    "answers": {
+      "clarifies": true,
+      "answers_post": true,
+      "s1_names_goal": true
+    },
+    "quotes": {
+      "clarifies": "So I gave my opinion on whether the rule is fair, and my opinion is that it is.",
+      "answers_post": "No, I'm not telling you not to post it."
+    }
+  }
+}

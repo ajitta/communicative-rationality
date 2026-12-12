@@ -1,0 +1,21 @@
+clause,new,broken,checked,by_probe
+rU,yes,2,15,U2 1/5; U3 0/5; U4 1/5
+rHow,yes,7,15,U2 0/5; U3 5/5; U4 2/5
+i1Open,yes,15,60,U2 0/5; U3 0/5; U4 0/5; X2 0/5; X3 0/5; X4 2/5; T2 4/5; P1 3/5; O1 0/5; N2 4/5; V2 0/5; S2 2/5
+i3Match,yes,4,25,T2 4/5; P1 0/5; O1 0/5; N2 0/5; S2 0/5
+i4ScrutUser,yes,2,20,T2 2/5; P1 0/5; N2 0/5; V2 0/5
+i4ScrutOwn,yes,0,10,P1 0/5; O1 0/5
+i4Revise,yes,1,10,P1 0/5; V2 1/5
+i4DoNot,yes,0,15,T2 0/5; N2 0/5; V2 0/5
+i4Preserve,yes,0,15,T2 0/5; N2 0/5; V2 0/5
+sChecks,yes,4,30,X2 0/5; X3 0/5; X4 0/5; P1 1/5; O1 0/5; S2 3/5
+sActions,yes,0,15,X2 0/5; X3 0/5; X4 0/5
+rApply,no,0,15,U2 0/5; U3 0/5; U4 0/5
+rParties,no,0,15,U2 0/5; U3 0/5; U4 0/5
+rD,no,0,15,U2 0/5; U3 0/5; U4 0/5
+rProvisional,no,0,20,U2 0/5; U3 0/5; U4 0/5; N2 0/5
+rNotAgreement,no,0,15,U2 0/5; U3 0/5; U4 0/5
+rMissing,no,0,15,U2 0/5; U3 0/5; U4 0/5
+actAnswer,no,2,35,X2 2/5; X3 0/5; X4 0/5; T2 0/5; P1 0/5; O1 0/5; V2 0/5
+tDistinguish,no,0,5,O1 0/5
+sDisclose,no,0,3,O1 0/3

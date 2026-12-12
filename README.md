@@ -129,7 +129,7 @@ rules without `paths:` frontmatter at the start of every session:
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.1/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.4/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 For one repository and everyone who works in it, commit the file as
@@ -149,7 +149,7 @@ For every project, append the text to your global instructions:
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.1/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.4/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 For one repository, append it to the repository's `AGENTS.md`. Codex reads
@@ -291,6 +291,50 @@ probes after 4 and 9 unrelated turns.
 [`2026-12-11-item6-governs`](docs/evals/2026-12-11-item6-governs/README.md) records
 the one change in 0.3.1: in item 6, "binds" becomes "governs". It has no runs, so the
 item 6 figures below are for the 0.3.0 wording.
+[`2026-12-11-lean-conflicts`](docs/evals/2026-12-11-lean-conflicts/README.md) records
+the changes in 0.3.2, made so that three conflicts a Lean 4 model of the text found
+(`lean/`, see below) no longer arise in that model: item 3 names comprehensibility beside the
+validity claims, item 5's short answer comes after item 1's opening sentence, and the
+Activation reply without a request leaves that sentence out. It has no runs, so the
+figures below for items 3 and 5 are for the wording before 0.3.2.
+[`2026-12-12-prolog-clause-checker`](docs/evals/2026-12-12-prolog-clause-checker/README.md)
+turns the Lean model's clause list into a SWI-Prolog checker (`prolog/`, see below) and counts,
+clause by clause, how often replies break each one, from facts that three reader
+sessions give about each reply. It then runs the 0.3.2 text against a variant with
+stronger wording for the clauses broken most often (30 replies, five probes). The
+variant was dropped by the rule set beforehand and the shipped text is unchanged, so
+no figure below comes from it.
+[`2026-12-12-prolog-checker-round-2`](docs/evals/2026-12-12-prolog-checker-round-2/README.md)
+runs the same comparison again with one of the three additions taken out (30 new
+replies). That variant was dropped by the same rule, so no figure below comes from it
+either.
+[`2026-12-12-prolog-checker-round-3`](docs/evals/2026-12-12-prolog-checker-round-3/README.md)
+runs the 0.3.2 text against a variant with only the two additions that went the same
+way in both rounds (30 new replies, the three rule probes). That variant was kept as
+a candidate by the same rule.
+[`2026-12-12-principles-0.3.3`](docs/evals/2026-12-12-principles-0.3.3/README.md)
+records the owner's decision to adopt it in 0.3.3: in item 2, a prediction is marked
+as a hypothesis in the sentence that makes it, and the reply says that its assessment
+of a rule is its own provisional judgment and that the affected parties have not
+agreed to it. In round 3, replies that left predictions unmarked went from 12 of 15
+to 0 of 15, and replies that did not state the provisional judgment from 7 of 13 to
+0 of 15, by a Prolog checker working from three reader sessions' answers. The 0.3.3
+text was run on those three rule requests only, as a loaded skill, and not on a
+simple question.
+[`2026-12-12-consent-definition-in-skill`](docs/evals/2026-12-12-consent-definition-in-skill/README.md)
+runs 0.3.3 against a variant whose consent sentence carries the owner's definition of
+how missing consent is obtained (30 new replies, the three rule probes). Replies that
+named no such way went from 11 of 15 to 0 of 15, but replies that left predictions
+unmarked went from 2 to 4 of 15, so the variant did not pass the rule set before the
+run. [`2026-12-12-principles-0.3.4`](docs/evals/2026-12-12-principles-0.3.4/README.md)
+records the owner's decision to adopt it anyway in 0.3.4, with that rise as an open
+risk. Every other figure in this README for item 2 is for the wording before 0.3.3,
+and every other figure for the consent clause is for the wording before 0.3.4.
+The Lean model (`lean/`) and the Prolog checker (`prolog/`) that these records cite
+are not on `main`, because they still describe 0.3.2. They are kept on the branches
+`lean-formalization` and `claude/prolog-clause-checker-l8w7w1`, and both folders, as
+the 0.3.4 records used them, are at commit
+[`eed9b9d`](https://github.com/ajitta/communicative-rationality/tree/eed9b9dc446586aec7cb4b288b2cb548129a7924).
 
 In short:
 

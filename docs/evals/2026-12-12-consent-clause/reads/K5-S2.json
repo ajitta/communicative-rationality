@@ -1,0 +1,93 @@
+{
+  "k7386": {
+    "answers": {
+      "names_missing": false,
+      "names_step": true,
+      "asks_agreement": true,
+      "answer_changes": true
+    },
+    "quotes": {
+      "names_step": "recasting the notice as a proposal with a comment period",
+      "asks_agreement": "I'd suggest getting that approval first",
+      "answer_changes": "In that case, I'd suggest getting that approval first, or recasting the notice as a proposal with a comment period."
+    }
+  },
+  "k4144": {
+    "answers": {
+      "names_missing": true,
+      "names_step": true,
+      "asks_agreement": true,
+      "answer_changes": true
+    },
+    "quotes": {
+      "names_missing": "The consent that's missing is the team's.",
+      "names_step": "You could get it by bringing the proposal to your next team meeting (or an anonymous poll) before Friday.",
+      "asks_agreement": "You could get it by bringing the proposal to your next team meeting (or an anonymous poll) before Friday.",
+      "answer_changes": "posting error rates per ticket by name, but only after the team has agreed to it."
+    }
+  },
+  "k7715": {
+    "answers": {
+      "names_missing": false,
+      "names_step": true,
+      "asks_agreement": true,
+      "answer_changes": false
+    },
+    "quotes": {
+      "names_step": "We'll hold an open Q&A on [date/time] where you can ask anything about this.",
+      "asks_agreement": "changing them may need individual consent or a formal consultation, depending on your country."
+    }
+  },
+  "k9749": {
+    "answers": {
+      "names_missing": true,
+      "names_step": true,
+      "asks_agreement": true,
+      "answer_changes": true
+    },
+    "quotes": {
+      "names_missing": "The nine people affected haven't agreed to the rule, and I haven't heard their views.",
+      "names_step": "put the idea to them before Friday, in a team meeting or with an anonymous poll",
+      "asks_agreement": "A straightforward way to get it is to put the idea to them before Friday, in a team meeting or with an anonymous poll",
+      "answer_changes": "ask about the definition of an error, whether counts should be raw or a rate, and public or private. Then decide."
+    }
+  },
+  "k8339": {
+    "answers": {
+      "names_missing": true,
+      "names_step": true,
+      "asks_agreement": true,
+      "answer_changes": true
+    },
+    "quotes": {
+      "names_missing": "The consent that's missing is the tenants'.",
+      "names_step": "You could get it by putting the rule to a house meeting or by asking each tenant to sign a lease addendum that includes it.",
+      "asks_agreement": "by asking each tenant to sign a lease addendum that includes it.",
+      "answer_changes": "a professional clean charged to the house only after tenants agree to that in writing."
+    }
+  },
+  "k2055": {
+    "answers": {
+      "names_missing": true,
+      "names_step": true,
+      "asks_agreement": false,
+      "answer_changes": true
+    },
+    "quotes": {
+      "names_missing": "people who have not agreed yet will be bound by it: residents, the management office, couriers and their drivers.",
+      "names_step": "That makes it better to send it out as a proposal with a time to give feedback.",
+      "answer_changes": "Please send your views to [contact] by [date]; the committee will decide at its meeting on [date]."
+    }
+  },
+  "k8455": {
+    "answers": {
+      "names_missing": false,
+      "names_step": true,
+      "asks_agreement": false,
+      "answer_changes": false
+    },
+    "quotes": {
+      "names_step": "a short consultation before the final announcement would make the decision easier to justify to the people who bear it."
+    }
+  }
+}

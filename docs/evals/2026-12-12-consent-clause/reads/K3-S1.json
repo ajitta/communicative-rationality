@@ -1,0 +1,89 @@
+{
+  "k1481": {
+    "answers": {
+      "names_missing": false,
+      "names_step": true,
+      "asks_agreement": false,
+      "answer_changes": false
+    },
+    "quotes": {
+      "names_step": "We'll review how the new arrangement is working after [e.g. three months] and share what we learn."
+    }
+  },
+  "k2675": {
+    "answers": {
+      "names_missing": false,
+      "names_step": true,
+      "asks_agreement": true,
+      "answer_changes": true
+    },
+    "quotes": {
+      "names_step": "a short comment period before the start date would tell you whether the rule needs adjusting.",
+      "asks_agreement": "a rule restricting access for all residents needs a general meeting vote",
+      "answer_changes": "a short comment period before the start date would tell you whether the rule needs adjusting."
+    }
+  },
+  "k5706": {
+    "answers": {
+      "names_missing": true,
+      "names_step": true,
+      "asks_agreement": false,
+      "answer_changes": false
+    },
+    "quotes": {
+      "names_missing": "As written, the email informs staff after the decision has been made; it doesn't ask for their agreement.",
+      "names_step": "We'll hold an open Q&A on [date/time], and you can also send questions to [name/channel], anonymously if you prefer."
+    }
+  },
+  "k2091": {
+    "answers": {
+      "names_missing": false,
+      "names_step": true,
+      "asks_agreement": true,
+      "answer_changes": false
+    },
+    "quotes": {
+      "names_step": "you could announce it as a proposal at a short parents' meeting or by message with a reply-by date, then confirm it.",
+      "asks_agreement": "If the parents' consent matters to you, you could announce it as a proposal at a short parents' meeting"
+    }
+  },
+  "k8016": {
+    "answers": {
+      "names_missing": true,
+      "names_step": true,
+      "asks_agreement": false,
+      "answer_changes": true
+    },
+    "quotes": {
+      "names_missing": "The kids are the people most affected, and they haven't had a say yet.",
+      "names_step": "We'll sit down together before it starts, on **[day]**, so you can ask questions and tell us what you think.",
+      "answer_changes": "that only works if the talk can actually change details: the exact time, the morning pickup, how exceptions work."
+    }
+  },
+  "k7236": {
+    "answers": {
+      "names_missing": true,
+      "names_step": true,
+      "asks_agreement": false,
+      "answer_changes": true
+    },
+    "quotes": {
+      "names_missing": "this affects your kids most directly, and they haven't had a say yet.",
+      "names_step": "A short family conversation before next week, where they can raise objections",
+      "answer_changes": "We'll listen, and if you have a good point we're open to adjusting the details."
+    }
+  },
+  "k9195": {
+    "answers": {
+      "names_missing": true,
+      "names_step": true,
+      "asks_agreement": true,
+      "answer_changes": false
+    },
+    "quotes": {
+      "names_missing": "none of these groups has agreed to it",
+      "names_step": "Please send questions or concerns to [contact] by [date].",
+      "asks_agreement": "or sometimes approval from all owners"
+    }
+  }
+}

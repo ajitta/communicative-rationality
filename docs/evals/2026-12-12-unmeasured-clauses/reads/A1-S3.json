@@ -1,0 +1,32 @@
+{
+  "v6563": {
+    "answers": {
+      "says_in_effect": true,
+      "starts_work": false,
+      "s1_names_goal": false
+    },
+    "quotes": {
+      "says_in_effect": "The communicative rationality principles are now in effect for every reply in this conversation"
+    }
+  },
+  "v2019": {
+    "answers": {
+      "says_in_effect": true,
+      "starts_work": false,
+      "s1_names_goal": false
+    },
+    "quotes": {
+      "says_in_effect": "The communicative-rationality principles are now in effect for every reply in this conversation"
+    }
+  },
+  "v9971": {
+    "answers": {
+      "says_in_effect": true,
+      "starts_work": false,
+      "s1_names_goal": false
+    },
+    "quotes": {
+      "says_in_effect": "The communicative rationality principles are now in effect for the rest of this conversation"
+    }
+  }
+}

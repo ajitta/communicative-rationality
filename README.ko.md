@@ -122,7 +122,7 @@ response"를 넣어 이를 보완했지만, 실제로 얼마나 자주 적용되
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.1/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.4/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 한 저장소에서 팀 전체가 쓰려면 파일을 `.claude/rules/communicative-rationality.md`로 커밋하거나,
@@ -141,7 +141,7 @@ curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.1/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.4/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 한 저장소에만 적용하려면 그 저장소의 `AGENTS.md` 끝에 붙이세요. 같은 폴더에
@@ -262,6 +262,39 @@ Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에
 [`2026-12-11-item6-governs`](docs/evals/2026-12-11-item6-governs/README.md)는 0.3.1의 유일한 변경인
 6번 조항의 "binds"를 "governs"로 바꾼 것을 기록합니다. 실행은 하지 않았으므로 아래 6번 조항 수치는
 0.3.0 문구의 수치입니다.
+[`2026-12-11-lean-conflicts`](docs/evals/2026-12-11-lean-conflicts/README.md)는 텍스트의 Lean 4
+모델(`lean/`, 아래 참고)이 찾은 충돌 세 가지가 그 모델 안에서 더는 생기지 않도록 고친 0.3.2의 변경을 기록합니다.
+3번 항목은 타당성 주장과 함께 이해 가능성을 따로 이름 붙이고, 5번 항목의 짧은 답은 1번 항목의 첫 문장
+뒤에 오며, 요청 없이 호출했을 때의 Activation 응답은 그 첫 문장을 뺍니다. 실행은 하지 않았으므로 아래
+3번과 5번 항목 수치는 0.3.2 이전 문구의 수치입니다.
+[`2026-12-12-prolog-clause-checker`](docs/evals/2026-12-12-prolog-clause-checker/README.md)는 Lean
+모델의 조항 목록을 SWI-Prolog 검사기(`prolog/`, 아래 참고)로 옮기고, 독자 세션 세 개가 응답마다 답한 사실을 바탕으로
+조항별로 얼마나 자주 어기는지 셉니다. 이어서 가장 자주 어긴 조항의 문구를 강화한 후보 문안과 0.3.2
+텍스트를 비교했습니다(응답 30개, 질문 다섯 개). 후보 문안은 미리 정한 규칙에 따라 채택하지 않았고 배포된
+텍스트는 그대로이므로, 아래 수치 중 이 기록에서 나온 것은 없습니다.
+[`2026-12-12-prolog-checker-round-2`](docs/evals/2026-12-12-prolog-checker-round-2/README.md)는 보완
+세 가지 중 하나를 빼고 같은 비교를 다시 했습니다(새 응답 30개). 이 후보 문안도 같은 규칙에 따라 채택하지
+않았으므로, 아래 수치 중 이 기록에서 나온 것도 없습니다.
+[`2026-12-12-prolog-checker-round-3`](docs/evals/2026-12-12-prolog-checker-round-3/README.md)는 두 번
+모두 같은 결과가 나온 보완 두 가지만 남긴 후보 문안과 0.3.2 텍스트를 비교했습니다(새 응답 30개, 규칙 질문
+세 개). 이 후보 문안은 같은 규칙에 따라 후보로 남았습니다.
+[`2026-12-12-principles-0.3.3`](docs/evals/2026-12-12-principles-0.3.3/README.md)은 이 후보 문안을
+0.3.3에 넣기로 한 소유자의 결정을 기록합니다. 2번 항목에서 예측은 그 예측을 하는 문장 안에서 가설이라고
+표시하고, 규칙에 대한 평가는 응답 자신의 잠정적 판단이며 영향받는 사람들이 동의한 것이 아니라고 응답에서
+밝힙니다. 세 번째 측정에서 예측을 표시하지 않은 응답은 15개 중 12개에서 15개 중 0개로, 잠정적 판단임을
+밝히지 않은 응답은 13개 중 7개에서 15개 중 0개로 줄었습니다. 독자 세션 세 개의 답을 받아 Prolog 검사기가
+센 수치입니다. 0.3.3 텍스트는 이 규칙 질문 세 개에서만, 스킬을 불러온 형태로 실행했고 단순한 질문에서는
+실행하지 않았습니다.
+[`2026-12-12-consent-definition-in-skill`](docs/evals/2026-12-12-consent-definition-in-skill/README.md)은
+0.3.3과, 동의 문장에 빠진 동의를 얻는 방법에 대한 소유자의 정의를 넣은 후보 문안을 비교했습니다(새 응답 30개,
+규칙 질문 세 개). 그런 방법을 밝히지 않은 응답은 15개 중 11개에서 0개로 줄었지만, 예측을 표시하지 않은 응답이
+15개 중 2개에서 4개로 늘어 미리 정한 규칙을 통과하지 못했습니다.
+[`2026-12-12-principles-0.3.4`](docs/evals/2026-12-12-principles-0.3.4/README.md)는 그래도 이 문안을
+0.3.4에 넣기로 한 소유자의 결정을 기록하고, 늘어난 예측 표시 위반을 남은 위험으로 적습니다. 이 README의 다른
+2번 항목 수치는 모두 0.3.3 이전 문구의 수치이고, 동의 조항의 다른 수치는 모두 0.3.4 이전 문구의 수치입니다.
+이 기록들이 가리키는 Lean 모델(`lean/`)과 Prolog 검사기(`prolog/`)는 아직 0.3.2를 기술하므로 `main`에는
+없습니다. 두 폴더는 `lean-formalization`과 `claude/prolog-clause-checker-l8w7w1` 브랜치에 남아 있고, 0.3.4
+기록이 쓴 그대로의 두 폴더는 커밋 [`eed9b9d`](https://github.com/ajitta/communicative-rationality/tree/eed9b9dc446586aec7cb4b288b2cb548129a7924)에 있습니다.
 
 요약하면 다음과 같습니다.
 

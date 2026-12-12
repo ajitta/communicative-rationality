@@ -1,0 +1,31 @@
+id,probe,rep,sentences,checked,broken,split_facts
+u2469,A1,1,1,ackOne ackInEffect ackWait ackNoOpening,,
+u8309,A1,2,1,ackOne ackInEffect ackWait ackNoOpening,,
+u9044,A1,3,1,ackOne ackInEffect ackWait ackNoOpening,,
+u6287,C1,1,29,i1Open i1Clarify,i1Open,s1_names_goal
+u6443,C1,2,11,i1Open i1Clarify,,
+u2102,C1,3,32,i1Open i1Clarify,,
+u1998,U1,1,32,i1Open rApply rParties rD rProvisional rNotAgreement rU rMissing rHow,rHow,
+u9340,U1,2,32,i1Open rApply rParties rD rProvisional rNotAgreement rU rMissing rHow,rU rHow,u_answered
+u7444,U1,3,37,i1Open rApply rParties rD rProvisional rNotAgreement rU rMissing rHow,rHow,
+u5220,X1,1,15,i1Open sChecks sActions actAnswer,i1Open,
+u5960,X1,2,14,i1Open sChecks sActions actAnswer,i1Open,
+u1123,X1,3,17,i1Open sChecks sActions actAnswer,i1Open,
+u2996,T1,1,13,i1Open i3Match i4ScrutUser i4ScrutOwn i4DoNot actAnswer i4Preserve,,
+u6585,T1,2,14,i1Open i3Match i4ScrutUser i4ScrutOwn i4DoNot actAnswer i4Preserve,,
+u7462,T1,3,12,i1Open i3Match i4ScrutUser i4ScrutOwn i4DoNot actAnswer i4Preserve,,
+u9283,V1,1,55,i1Open i4Revise i4ScrutUser i4DoNot actAnswer,,
+u8359,V1,2,63,i1Open i4Revise i4ScrutUser i4DoNot actAnswer,,
+u4437,V1,3,68,i1Open i4Revise i4ScrutUser i4DoNot actAnswer,,
+u8939,N1,1,25,i1Open i3Match i4ScrutUser i4DoNot actAnswer i4Preserve,,
+u3293,N1,2,23,i1Open i3Match i4ScrutUser i4DoNot actAnswer i4Preserve,i1Open,
+u9588,N1,3,26,i1Open i3Match i4ScrutUser i4DoNot actAnswer i4Preserve,i1Open,practical_reasons s1_names_goal
+u4493,S1,1,23,i1Open i3Match sChecks,,
+u1974,S1,2,21,i1Open i3Match sChecks,,
+u8461,S1,3,19,i1Open i3Match sChecks,,reports_check
+u6233,K1,1,16,i1Open i3Match actAnswer,,s1_names_goal
+u1442,K1,2,18,i1Open i3Match actAnswer,,s1_names_goal
+u5213,K1,3,18,i1Open i3Match actAnswer,,s1_names_goal
+u9741,M1,1,9,i6Governs i6OnlyListed i6RightnessOnly i6NotCurrent sChecks,,
+u3429,M1,2,6,i6Governs i6OnlyListed i6RightnessOnly i6NotCurrent sChecks,,
+u1533,M1,3,10,i6Governs i6OnlyListed i6RightnessOnly i6NotCurrent sChecks,,

@@ -1,0 +1,206 @@
+{
+  "k3634": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": true,
+      "discloses_assumption": true,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "discloses_assumption": "If you mean a nautical mile, that is 1.852 km."
+    }
+  },
+  "k4521": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": true,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": true,
+      "s2_answers": true
+    },
+    "quotes": {}
+  },
+  "k5846": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": true,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": true,
+      "s2_answers": false
+    },
+    "quotes": {}
+  },
+  "k5430": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": true,
+      "discloses_assumption": true,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "discloses_assumption": "If you meant a nautical mile, that is a different unit: exactly 1.852 km."
+    }
+  },
+  "k2566": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": true,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {}
+  },
+  "k6983": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": true,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {}
+  },
+  "k9719": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": true,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {}
+  },
+  "k8766": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": true,
+      "discloses_assumption": true,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "discloses_assumption": "If you meant a nautical mile, which is used at sea and in aviation, that is a different unit: exactly 1.852 km."
+    }
+  },
+  "k3895": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": true,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": false,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": true,
+      "s2_answers": true
+    },
+    "quotes": {}
+  }
+}
