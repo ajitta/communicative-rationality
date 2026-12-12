@@ -1,0 +1,14 @@
+import CommunicativeRationality.Basic
+import CommunicativeRationality.Activation
+import CommunicativeRationality.Principles
+import CommunicativeRationality.Compatibility
+import CommunicativeRationality.Findings
+import CommunicativeRationality.Source
+import CommunicativeRationality.Generate
+import CommunicativeRationality.Redundancy
+import CommunicativeRationality.Candidate
+import CommunicativeRationality.Clauses
+import CommunicativeRationality.ClauseSearch
+import CommunicativeRationality.ClauseDoc
+import CommunicativeRationality.Readable
+import CommunicativeRationality.Patterned

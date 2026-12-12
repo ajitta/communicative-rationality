@@ -129,7 +129,7 @@ rules without `paths:` frontmatter at the start of every session:
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.1/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.2/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 For one repository and everyone who works in it, commit the file as
@@ -149,7 +149,7 @@ For every project, append the text to your global instructions:
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.1/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.2/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 For one repository, append it to the repository's `AGENTS.md`. Codex reads
@@ -287,6 +287,12 @@ probes after 4 and 9 unrelated turns.
 [`2026-12-11-item6-governs`](docs/evals/2026-12-11-item6-governs/README.md) records
 the one change in 0.3.1: in item 6, "binds" becomes "governs". It has no runs, so the
 item 6 figures below are for the 0.3.0 wording.
+[`2026-12-11-lean-conflicts`](docs/evals/2026-12-11-lean-conflicts/README.md) records
+the changes in 0.3.2, made so that three conflicts a Lean 4 model of the text found
+(`lean/`) no longer arise in that model: item 3 names comprehensibility beside the
+validity claims, item 5's short answer comes after item 1's opening sentence, and the
+Activation reply without a request leaves that sentence out. It has no runs, so the
+figures below for items 3 and 5 are for the wording before 0.3.2.
 
 In short:
 

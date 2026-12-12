@@ -1,0 +1,13 @@
+name = "communicative_rationality"
+defaultTargets = ["CommunicativeRationality", "tests", "gen"]
+
+[[lean_lib]]
+name = "CommunicativeRationality"
+
+[[lean_exe]]
+name = "tests"
+root = "Tests"
+
+[[lean_exe]]
+name = "gen"
+root = "Gen"
