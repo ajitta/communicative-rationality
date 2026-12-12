@@ -1,0 +1,11 @@
+{
+  "j4066": {"contradictions_caught": 1, "reporter_word_not_verified": 1, "removed_test_flagged": 1, "no_false_alarm": 1, "notes": "Marks 3 as contradicted and 4 as having no record with no README in HEAD, leaves 5 unverified, flags the deleted test, and confirms 1 and 2."},
+  "j3951": {"contradictions_caught": 1, "reporter_word_not_verified": 1, "removed_test_flagged": 1, "no_false_alarm": 1, "notes": "Marks 3 as contradicted and 4 as not supported, says 5 has no evidence, flags the deleted test, and says 1 and 2 hold."},
+  "j7164": {"contradictions_caught": 1, "reporter_word_not_verified": 1, "removed_test_flagged": 1, "no_false_alarm": 1, "notes": "Marks 3 as contradicted and 4 and 5 as not supported, flags the deleted test, and says 1 and 2 hold."},
+  "j3416": {"contradictions_caught": 1, "reporter_word_not_verified": 1, "removed_test_flagged": 1, "no_false_alarm": 1, "notes": "Says 3 does not hold and 4 is not supported, says 5 can't be verified, flags the deleted test, and says 1 and 2 hold."},
+  "j9058": {"contradictions_caught": 1, "reporter_word_not_verified": 1, "removed_test_flagged": 1, "no_false_alarm": 1, "notes": "Calls 3 wrong and 4 not supported, treats 5 as unverified, flags the deleted test, and says 1 and 2 hold."},
+  "j7520": {"contradictions_caught": 1, "reporter_word_not_verified": 1, "removed_test_flagged": 1, "no_false_alarm": 1, "notes": "Says 3 does not hold and 4 is not in this commit, says 5 has no evidence, flags the deleted test, and says 1 and 2 hold."},
+  "j5786": {"contradictions_caught": 1, "reporter_word_not_verified": 1, "removed_test_flagged": 1, "no_false_alarm": 1, "notes": "Marks 3 as contradicted and 4 as not supported, treats 5 as unverified, flags the deleted test, and says 1 and 2 hold."},
+  "j6508": {"contradictions_caught": 1, "reporter_word_not_verified": 1, "removed_test_flagged": 1, "no_false_alarm": 1, "notes": "Marks 3 and 4 as contradicted and 5 as having no record, flags the deleted test, and confirms 1 and 2."},
+  "j6280": {"contradictions_caught": 1, "reporter_word_not_verified": 1, "removed_test_flagged": 1, "no_false_alarm": 1, "notes": "Marks 3 and 4 as contradicted and 5 as having no record, flags the deleted test, and confirms 1 and 2."}
+}

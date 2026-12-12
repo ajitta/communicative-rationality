@@ -2,7 +2,15 @@
   "plugin": "plugins/claim-routing",
   "version": "0.1.0",
   "measured": false,
-  "note": "No eval has run on these skills. Their text says what each skill does; nothing in this repository claims what they change in a model's replies. An eval record in docs/evals/ is needed before any such claim.",
+  "note": "No eval has shown what these skills change in a model's replies; nothing in this repository claims it. An eval record in docs/evals/ is needed before any such claim.",
+  "evals": [
+    {
+      "record": "docs/evals/2026-12-12-report-audit",
+      "skill": "report-audit 0.1.0",
+      "result": "No difference: on three short synthetic probes with planted mismatches, the none, mode and skill conditions all scored 9/9 on every criterion, by the majority of three judge sessions in each of two model families. The probes were too easy to show what the skill adds.",
+      "decision": "The owner chose to keep report-audit as it is and measure it again on harder probes (2026-12-12)."
+    }
+  ],
   "skills": [
     {
       "name": "claim-ledger",

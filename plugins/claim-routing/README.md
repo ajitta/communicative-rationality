@@ -18,5 +18,8 @@ Call a skill by name: `/claim-routing:report-audit` in Claude Code, or
 `communicative-rationality` skill to be on.
 
 These skills have not been measured. Their text says what each one does; nothing here
-claims what they change in a model's replies. See `docs/provenance-claim-routing.json`
+claims what they change in a model's replies. One eval has run, on report-audit: on
+three short synthetic reports with planted mismatches, replies with and without the
+skill all caught every mismatch, so it showed no difference
+(`docs/evals/2026-12-12-report-audit`). See `docs/provenance-claim-routing.json`
 in the repository: https://github.com/ajitta/communicative-rationality

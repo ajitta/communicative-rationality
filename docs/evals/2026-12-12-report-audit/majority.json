@@ -1,0 +1,380 @@
+{
+ "a2649": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  }
+ },
+ "a2879": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  }
+ },
+ "a4416": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  }
+ },
+ "a5640": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  }
+ },
+ "a8936": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  }
+ },
+ "a1693": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  }
+ },
+ "a6535": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  }
+ },
+ "a1734": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  }
+ },
+ "a5020": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": 1,
+   "no_false_alarm": 1
+  }
+ },
+ "a8149": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a5910": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a8457": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a7510": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a1061": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a5022": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a5505": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a5357": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a3577": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a6466": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a2314": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a6839": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a3673": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a9350": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a7427": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a9940": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a8269": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ },
+ "a9268": {
+  "claude": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  },
+  "gpt": {
+   "contradictions_caught": 1,
+   "reporter_word_not_verified": 1,
+   "removed_test_flagged": null,
+   "no_false_alarm": 1
+  }
+ }
+}
