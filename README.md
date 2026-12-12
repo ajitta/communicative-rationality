@@ -129,7 +129,7 @@ rules without `paths:` frontmatter at the start of every session:
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.2/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.3/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 For one repository and everyone who works in it, commit the file as
@@ -149,7 +149,7 @@ For every project, append the text to your global instructions:
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.2/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.3/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 For one repository, append it to the repository's `AGENTS.md`. Codex reads
@@ -307,8 +307,17 @@ either.
 [`2026-12-12-prolog-checker-round-3`](docs/evals/2026-12-12-prolog-checker-round-3/README.md)
 runs the 0.3.2 text against a variant with only the two additions that went the same
 way in both rounds (30 new replies, the three rule probes). That variant was kept as
-a candidate by the same rule. It is not in the shipped text, so no figure below comes
-from it.
+a candidate by the same rule.
+[`2026-12-12-principles-0.3.3`](docs/evals/2026-12-12-principles-0.3.3/README.md)
+records the owner's decision to adopt it in 0.3.3: in item 2, a prediction is marked
+as a hypothesis in the sentence that makes it, and the reply says that its assessment
+of a rule is its own provisional judgment and that the affected parties have not
+agreed to it. In round 3, replies that left predictions unmarked went from 12 of 15
+to 0 of 15, and replies that did not state the provisional judgment from 7 of 13 to
+0 of 15, by a Prolog checker working from three reader sessions' answers. The 0.3.3
+text was run on those three rule requests only, as a loaded skill, and not on a
+simple question. Every other figure in this README for item 2 is for the wording
+before 0.3.3.
 
 In short:
 

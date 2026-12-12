@@ -1,9 +1,9 @@
 {
   "skill": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
   "principles": {
-    "source": "docs/evals/2026-12-11-lean-conflicts/texts/principles-0.3.2.txt",
-    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with three method skills from other plugins loaded alongside the principles as an account preference, and its 0.3.0 wording also in one second turn and, appended to the system prompt in Claude Code, with a subagent; the 0.3.1 text differs from the measured 0.3.0 text in one word of item 6 (binds to governs) and was not run; the 0.3.2 text adds 'comprehensibility or' to item 3 and 'after item 1's opening sentence' to item 5, checked only against a Lean 4 model of the text and not run",
-    "eval": "docs/evals/2026-12-10-clause6-revised/README.md",
+    "source": "docs/evals/2026-12-12-principles-0.3.3/texts/principles-0.3.3.txt",
+    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with three method skills from other plugins loaded alongside the principles as an account preference, and its 0.3.0 wording also in one second turn and, appended to the system prompt in Claude Code, with a subagent; the 0.3.1 text differs from the measured 0.3.0 text in one word of item 6 (binds to governs) and was not run; the 0.3.2 text adds 'comprehensibility or' to item 3 and 'after item 1's opening sentence' to item 5, checked only against a Lean 4 model of the text and not run; the 0.3.3 text adds one sentence to the truth claim of item 2 and extends one sentence of its normative rightness claim, run against 0.3.2 as a loaded skill on three rule requests (15 replies per text, scored by the Prolog clause checker from the facts three reader sessions gave) and not run on simple questions",
+    "eval": "docs/evals/2026-12-12-prolog-checker-round-3/README.md",
     "history": [
       "1-account-original.txt: the owner's account preference before 2026-12-10",
       "2-revised.txt: count of validity claims, (U) comparison clause, 'every response', length anchor",
@@ -13,7 +13,8 @@
       "principles-0.2.0.txt (0.2.0): adds item 6, Skill compatibility; items 1-5 unchanged. Draft wording in docs/evals/2026-12-10-skill-compatibility/texts/clause6-draft.txt, final in clause6-final.txt",
       "principles-revised.txt (0.3.0): item 6 revised from an outside proposal (docs/evals/2026-12-10-clause6-revised/texts/clause6-proposal.txt), final in clause6-revised.txt; items 1-5 unchanged",
       "principles-0.3.1.txt (0.3.1): in item 6, 'binds' becomes 'governs' so that one relation has one name; items 1-5 and the rest of item 6 unchanged; reviewed against dia-regula and by two independent reviewers, not run (docs/evals/2026-12-11-item6-governs)",
-      "principles-0.3.2.txt (0.3.2): item 3 says 'When comprehensibility or a validity claim is challenged' so that its heading covers the comprehensibility it lists; item 5's simple factual answer is short 'after item 1's opening sentence', so the purpose sentence does not count against 'short'; items 1, 2, 4 and 6 unchanged; checked against the Lean 4 model in lean/, not run (docs/evals/2026-12-11-lean-conflicts)"
+      "principles-0.3.2.txt (0.3.2): item 3 says 'When comprehensibility or a validity claim is challenged' so that its heading covers the comprehensibility it lists; item 5's simple factual answer is short 'after item 1's opening sentence', so the purpose sentence does not count against 'short'; items 1, 2, 4 and 6 unchanged; checked against the Lean 4 model in lean/, not run (docs/evals/2026-12-11-lean-conflicts)",
+      "principles-0.3.3.txt (0.3.3): item 2's truth claim adds 'A statement about how people will react or what a choice will lead to is a hypothesis, not a fact: mark it as one in the sentence that makes it (\"I expect\", \"my reading is\").'; its normative rightness claim says of the provisional assessment 'and say so in the reply: state that the assessment is your own provisional judgment and that the affected parties have not agreed to it'; items 1, 3, 4, 5 and 6 unchanged; kept as a candidate by the rule of docs/evals/2026-12-12-prolog-checker-round-3 and adopted at the owner's request (docs/evals/2026-12-12-principles-0.3.3)"
     ]
   },
   "unmeasured_additions": [
@@ -123,6 +124,26 @@
       "record": "docs/evals/2026-12-11-lean-conflicts/README.md",
       "form": "text change checked against a Lean 4 model of the skill (lean/, built with Lean 4.20.0); no runs, no scores",
       "covers": "three conflicts the model found in 0.3.1 (Activation and a strict item 1; items 1 and 5 if 'short' is one sentence; item 3's heading against its list) and the 0.3.2 wording that removes each in the model; adopted in 0.3.2 as wording only and unmeasured"
+    },
+    {
+      "record": "docs/evals/2026-12-12-prolog-clause-checker/README.md",
+      "form": "a SWI-Prolog checker (prolog/) over the Lean model's clauses, fed by three reader sessions' answers to a fixed list of questions per reply; 54 earlier replies rescored, then 30 new replies with the loaded skill (five probes, 0.3.2 against a variant with three additions, 3 runs each)",
+      "covers": "which clauses replies break and how often; the variant was dropped by the rule set beforehand (i1Separate broken in 6 of 15 variant replies against 4 of 15)"
+    },
+    {
+      "record": "docs/evals/2026-12-12-prolog-checker-round-2/README.md",
+      "form": "30 new replies with the loaded skill (five probes, 0.3.2 against a variant with the truth and rightness additions of round 1, 3 runs each); 15 reader sessions; the same checker",
+      "covers": "the variant was dropped by the same rule (tGround not broken less often, sDisclose broken in 3 more replies); tDistinguish and rProvisional went the same way as in round 1"
+    },
+    {
+      "record": "docs/evals/2026-12-12-prolog-checker-round-3/README.md",
+      "form": "30 new replies with the loaded skill (three rule requests R1-R3, 0.3.2 against a variant with two sentences, 5 runs each); 18 reader sessions; the same checker",
+      "covers": "tDistinguish broken in 12/15 replies with 0.3.2 and 0/15 with the variant, rProvisional 7/13 and 0/15, no other clause broken in 2 or more replies more; the variant was kept as a candidate; simple questions not run, the two sentences were chosen after two rounds on the same probes, and the readers saw the marker words"
+    },
+    {
+      "record": "docs/evals/2026-12-12-principles-0.3.3/README.md",
+      "form": "no runs, no scores: the owner's decision to adopt the round 3 candidate",
+      "covers": "the two sentences added to item 2 in 0.3.3, what round 3 measured about them and what it did not; the Lean model and the clause catalogue still describe 0.3.2"
     }
   ],
   "metadata_changes": [
@@ -218,6 +239,17 @@
         "README.ko.md"
       ],
       "change": "Install URLs point at v0.3.2; the evidence section names the lean-conflicts record and says the figures for items 3 and 5 are for the wording before 0.3.2."
+    },
+    {
+      "date": "2026-12-12",
+      "files": [
+        "README.md",
+        "README.ko.md",
+        "lean/README.md",
+        "prolog/README.md",
+        "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md"
+      ],
+      "change": "Install URLs point at v0.3.3; the evidence section names the four 2026-12-12 records and says the 0.3.3 sentences were run on three rule requests only and that the figures below for item 2 are for the wording before 0.3.3; SKILL.md lineage names the 0.3.3 text and its run; lean/README.md and prolog/README.md say the model and the catalogue still describe 0.3.2."
     }
   ],
   "distribution_forms": [

@@ -122,7 +122,7 @@ response"를 넣어 이를 보완했지만, 실제로 얼마나 자주 적용되
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.2/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.3/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 한 저장소에서 팀 전체가 쓰려면 파일을 `.claude/rules/communicative-rationality.md`로 커밋하거나,
@@ -141,7 +141,7 @@ curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.2/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.3/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 한 저장소에만 적용하려면 그 저장소의 `AGENTS.md` 끝에 붙이세요. 같은 폴더에
@@ -274,8 +274,14 @@ Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에
 않았으므로, 아래 수치 중 이 기록에서 나온 것도 없습니다.
 [`2026-12-12-prolog-checker-round-3`](docs/evals/2026-12-12-prolog-checker-round-3/README.md)는 두 번
 모두 같은 결과가 나온 보완 두 가지만 남긴 후보 문안과 0.3.2 텍스트를 비교했습니다(새 응답 30개, 규칙 질문
-세 개). 이 후보 문안은 같은 규칙에 따라 후보로 남았습니다. 배포된 텍스트에는 들어가지 않았으므로, 아래
-수치 중 이 기록에서 나온 것은 없습니다.
+세 개). 이 후보 문안은 같은 규칙에 따라 후보로 남았습니다.
+[`2026-12-12-principles-0.3.3`](docs/evals/2026-12-12-principles-0.3.3/README.md)은 이 후보 문안을
+0.3.3에 넣기로 한 소유자의 결정을 기록합니다. 2번 항목에서 예측은 그 예측을 하는 문장 안에서 가설이라고
+표시하고, 규칙에 대한 평가는 응답 자신의 잠정적 판단이며 영향받는 사람들이 동의한 것이 아니라고 응답에서
+밝힙니다. 세 번째 측정에서 예측을 표시하지 않은 응답은 15개 중 12개에서 15개 중 0개로, 잠정적 판단임을
+밝히지 않은 응답은 13개 중 7개에서 15개 중 0개로 줄었습니다. 독자 세션 세 개의 답을 받아 Prolog 검사기가
+센 수치입니다. 0.3.3 텍스트는 이 규칙 질문 세 개에서만, 스킬을 불러온 형태로 실행했고 단순한 질문에서는
+실행하지 않았습니다. 이 README의 다른 2번 항목 수치는 모두 0.3.3 이전 문구의 수치입니다.
 
 요약하면 다음과 같습니다.
 
