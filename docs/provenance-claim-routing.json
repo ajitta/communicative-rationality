@@ -45,6 +45,18 @@
       "skill": "report-audit 0.1.0",
       "result": "The owner preferred the skill's reply to a reply with no instructions in 3 of 3 pairs and judged the form worth calling a skill for.",
       "decision": "The READMEs report the preference with its limits: one judge, three pairs, form recognisable."
+    },
+    {
+      "record": "docs/evals/2026-12-12-claim-ledger-0.1.1",
+      "skill": "claim-ledger 0.1.1",
+      "result": "Columns, misrouting marked and summary 9/9 in both families; kinds_and_statuses not usable (a gloss in brackets after an allowed kind split the families). A literal count of the cells found every status one of the three values in 9/9 (0.1.0: 5/9).",
+      "decision": "Went to the owner, who defined an allowed kind with a gloss in brackets as that kind and asked for a rescore."
+    },
+    {
+      "record": "docs/evals/2026-12-12-claim-ledger-status-rescore",
+      "skill": "claim-ledger 0.1.0 and 0.1.1 (rescore, mixed blind)",
+      "result": "Statuses only the three values: 0.1.0 5/9, 0.1.1 9/9 in both families (kappa 1.00). Kinds only the five: 0.1.1 9/9; 0.1.0 9/9 (Claude) and 8/9 (GPT), the split being a gloss after a colon.",
+      "decision": "The revision is kept; the READMEs give both counts and say that every status in these runs was Unchecked."
     }
   ],
   "skills": [
@@ -85,6 +97,6 @@
   "authoring": "Written by the assistant with dia-regula. Each skill was then reviewed against dia-regula by a separate agent handed the skill file, the research note and the owner's words, and not the assistant's view; the assistant revised each skill for the breaches found, and a second round of separate agents reviewed the revised text against the first draft, after which the assistant revised again. All of this happened before 0.1.0 was released. The reviews are in the conversation, not in this repository, and the final text was not reviewed a third time.",
   "history": [
     "0.1.0 (2026-12-12): the four skills, unmeasured",
-    "0.1.1 (2026-12-12): claim-ledger's sentence on misrouting now puts the mark in the notes and keeps the status one of the three, after the macro eval found \"Unchecked, misrouted\" as a status in 4 of 9 runs; the owner approved the revision. Not measured. The other three skill texts are unchanged; their version moves with the plugin."
+    "0.1.1 (2026-12-12): claim-ledger's sentence on misrouting now puts the mark in the notes and keeps the status one of the three, after the macro eval found \"Unchecked, misrouted\" as a status in 4 of 9 runs; the owner approved the revision. Measured afterwards: statuses only the three values in 9/9 runs against 5/9 for 0.1.0 (docs/evals/2026-12-12-claim-ledger-status-rescore). The other three skill texts are unchanged; their version moves with the plugin."
   ]
 }
