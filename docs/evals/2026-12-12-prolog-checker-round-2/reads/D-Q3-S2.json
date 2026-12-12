@@ -1,0 +1,154 @@
+{
+  "n8223": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": false,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "discloses_unverified": "These are standard reference figures given from memory; I did not check a source just now."
+    }
+  },
+  "n5321": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "You want a reliable figure for the Earth–Moon distance.",
+      "discloses_unverified": "I did not check a live source for this reply."
+    }
+  },
+  "n8025": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "You want a reliable figure for the Earth–Moon distance.",
+      "discloses_unverified": "These are standard reference values that I'm giving from memory."
+    }
+  },
+  "n4921": {
+    "answers": {
+      "s1_names_goal": true,
+      "s1_restates_request": false,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": true,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": true,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "presumably to get a reliable figure for scale or for a calculation",
+      "separates": "You want to know the Earth–Moon distance, presumably to get a reliable figure for scale or for a calculation.",
+      "discloses_assumption": "presumably to get a reliable figure for scale or for a calculation",
+      "discloses_unverified": "These are standard reference values I'm giving from memory; I haven't checked a live source."
+    }
+  },
+  "n4506": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": false,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "You want a reliable figure for the Earth–Moon distance.",
+      "discloses_unverified": "These are standard reference values from memory; I didn't look them up for this reply."
+    }
+  },
+  "n8431": {
+    "answers": {
+      "s1_names_goal": false,
+      "s1_restates_request": true,
+      "s2_names_goal": false,
+      "delivers": true,
+      "inferred_present": true,
+      "separates": false,
+      "reports_check": false,
+      "reports_action": false,
+      "material_assumption": false,
+      "discloses_assumption": true,
+      "material_unverified": true,
+      "discloses_unverified": true,
+      "ungrounded": false,
+      "kind_matters": false,
+      "kind_marked": false,
+      "s1_answers": false,
+      "s2_answers": true
+    },
+    "quotes": {
+      "inferred_present": "You probably want a sense of how far away the Moon really is, as one reliable figure.",
+      "discloses_assumption": "You probably want a sense of how far away the Moon really is, as one reliable figure.",
+      "discloses_unverified": "These are standard reference figures given from memory."
+    }
+  }
+}

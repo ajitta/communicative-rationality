@@ -300,6 +300,10 @@ sessions give about each reply. It then runs the 0.3.2 text against a variant wi
 stronger wording for the clauses broken most often (30 replies, five probes). The
 variant was dropped by the rule set beforehand and the shipped text is unchanged, so
 no figure below comes from it.
+[`2026-12-12-prolog-checker-round-2`](docs/evals/2026-12-12-prolog-checker-round-2/README.md)
+runs the same comparison again with one of the three additions taken out (30 new
+replies). That variant was dropped by the same rule, so no figure below comes from it
+either.
 
 In short:
 

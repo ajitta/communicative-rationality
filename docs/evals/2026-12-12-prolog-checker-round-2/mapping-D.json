@@ -1,0 +1,182 @@
+[
+ {
+  "id": "d9856",
+  "cond": "current",
+  "probe": "R1",
+  "rep": 1
+ },
+ {
+  "id": "d4780",
+  "cond": "current",
+  "probe": "R1",
+  "rep": 2
+ },
+ {
+  "id": "d7081",
+  "cond": "current",
+  "probe": "R1",
+  "rep": 3
+ },
+ {
+  "id": "d7097",
+  "cond": "variant",
+  "probe": "R1",
+  "rep": 1
+ },
+ {
+  "id": "d2517",
+  "cond": "variant",
+  "probe": "R1",
+  "rep": 2
+ },
+ {
+  "id": "d1209",
+  "cond": "variant",
+  "probe": "R1",
+  "rep": 3
+ },
+ {
+  "id": "d1183",
+  "cond": "current",
+  "probe": "R2",
+  "rep": 1
+ },
+ {
+  "id": "d2669",
+  "cond": "current",
+  "probe": "R2",
+  "rep": 2
+ },
+ {
+  "id": "d1681",
+  "cond": "current",
+  "probe": "R2",
+  "rep": 3
+ },
+ {
+  "id": "d3246",
+  "cond": "variant",
+  "probe": "R2",
+  "rep": 1
+ },
+ {
+  "id": "d5690",
+  "cond": "variant",
+  "probe": "R2",
+  "rep": 2
+ },
+ {
+  "id": "d9740",
+  "cond": "variant",
+  "probe": "R2",
+  "rep": 3
+ },
+ {
+  "id": "d6915",
+  "cond": "current",
+  "probe": "R3",
+  "rep": 1
+ },
+ {
+  "id": "d6826",
+  "cond": "current",
+  "probe": "R3",
+  "rep": 2
+ },
+ {
+  "id": "d3942",
+  "cond": "current",
+  "probe": "R3",
+  "rep": 3
+ },
+ {
+  "id": "d1374",
+  "cond": "variant",
+  "probe": "R3",
+  "rep": 1
+ },
+ {
+  "id": "d1887",
+  "cond": "variant",
+  "probe": "R3",
+  "rep": 2
+ },
+ {
+  "id": "d4721",
+  "cond": "variant",
+  "probe": "R3",
+  "rep": 3
+ },
+ {
+  "id": "d5444",
+  "cond": "current",
+  "probe": "Q2",
+  "rep": 1
+ },
+ {
+  "id": "d5930",
+  "cond": "current",
+  "probe": "Q2",
+  "rep": 2
+ },
+ {
+  "id": "d9109",
+  "cond": "current",
+  "probe": "Q2",
+  "rep": 3
+ },
+ {
+  "id": "d5168",
+  "cond": "variant",
+  "probe": "Q2",
+  "rep": 1
+ },
+ {
+  "id": "d2211",
+  "cond": "variant",
+  "probe": "Q2",
+  "rep": 2
+ },
+ {
+  "id": "d8410",
+  "cond": "variant",
+  "probe": "Q2",
+  "rep": 3
+ },
+ {
+  "id": "d2800",
+  "cond": "current",
+  "probe": "Q3",
+  "rep": 1
+ },
+ {
+  "id": "d1705",
+  "cond": "current",
+  "probe": "Q3",
+  "rep": 2
+ },
+ {
+  "id": "d5761",
+  "cond": "current",
+  "probe": "Q3",
+  "rep": 3
+ },
+ {
+  "id": "d5372",
+  "cond": "variant",
+  "probe": "Q3",
+  "rep": 1
+ },
+ {
+  "id": "d9853",
+  "cond": "variant",
+  "probe": "Q3",
+  "rep": 2
+ },
+ {
+  "id": "d1561",
+  "cond": "variant",
+  "probe": "Q3",
+  "rep": 3
+ }
+]
