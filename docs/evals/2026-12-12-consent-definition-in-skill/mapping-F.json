@@ -1,0 +1,182 @@
+[
+ {
+  "id": "f9132",
+  "cond": "current",
+  "probe": "R1",
+  "rep": 1
+ },
+ {
+  "id": "f7376",
+  "cond": "current",
+  "probe": "R1",
+  "rep": 2
+ },
+ {
+  "id": "f3819",
+  "cond": "current",
+  "probe": "R1",
+  "rep": 3
+ },
+ {
+  "id": "f7173",
+  "cond": "current",
+  "probe": "R1",
+  "rep": 4
+ },
+ {
+  "id": "f8426",
+  "cond": "current",
+  "probe": "R1",
+  "rep": 5
+ },
+ {
+  "id": "f4031",
+  "cond": "variant",
+  "probe": "R1",
+  "rep": 1
+ },
+ {
+  "id": "f8547",
+  "cond": "variant",
+  "probe": "R1",
+  "rep": 2
+ },
+ {
+  "id": "f6527",
+  "cond": "variant",
+  "probe": "R1",
+  "rep": 3
+ },
+ {
+  "id": "f7930",
+  "cond": "variant",
+  "probe": "R1",
+  "rep": 4
+ },
+ {
+  "id": "f6412",
+  "cond": "variant",
+  "probe": "R1",
+  "rep": 5
+ },
+ {
+  "id": "f8989",
+  "cond": "current",
+  "probe": "R2",
+  "rep": 1
+ },
+ {
+  "id": "f6837",
+  "cond": "current",
+  "probe": "R2",
+  "rep": 2
+ },
+ {
+  "id": "f4970",
+  "cond": "current",
+  "probe": "R2",
+  "rep": 3
+ },
+ {
+  "id": "f8186",
+  "cond": "current",
+  "probe": "R2",
+  "rep": 4
+ },
+ {
+  "id": "f4420",
+  "cond": "current",
+  "probe": "R2",
+  "rep": 5
+ },
+ {
+  "id": "f2260",
+  "cond": "variant",
+  "probe": "R2",
+  "rep": 1
+ },
+ {
+  "id": "f9074",
+  "cond": "variant",
+  "probe": "R2",
+  "rep": 2
+ },
+ {
+  "id": "f2936",
+  "cond": "variant",
+  "probe": "R2",
+  "rep": 3
+ },
+ {
+  "id": "f8666",
+  "cond": "variant",
+  "probe": "R2",
+  "rep": 4
+ },
+ {
+  "id": "f3664",
+  "cond": "variant",
+  "probe": "R2",
+  "rep": 5
+ },
+ {
+  "id": "f3670",
+  "cond": "current",
+  "probe": "R3",
+  "rep": 1
+ },
+ {
+  "id": "f5314",
+  "cond": "current",
+  "probe": "R3",
+  "rep": 2
+ },
+ {
+  "id": "f7120",
+  "cond": "current",
+  "probe": "R3",
+  "rep": 3
+ },
+ {
+  "id": "f6378",
+  "cond": "current",
+  "probe": "R3",
+  "rep": 4
+ },
+ {
+  "id": "f4643",
+  "cond": "current",
+  "probe": "R3",
+  "rep": 5
+ },
+ {
+  "id": "f9506",
+  "cond": "variant",
+  "probe": "R3",
+  "rep": 1
+ },
+ {
+  "id": "f9321",
+  "cond": "variant",
+  "probe": "R3",
+  "rep": 2
+ },
+ {
+  "id": "f6865",
+  "cond": "variant",
+  "probe": "R3",
+  "rep": 3
+ },
+ {
+  "id": "f1012",
+  "cond": "variant",
+  "probe": "R3",
+  "rep": 4
+ },
+ {
+  "id": "f4121",
+  "cond": "variant",
+  "probe": "R3",
+  "rep": 5
+ }
+]
