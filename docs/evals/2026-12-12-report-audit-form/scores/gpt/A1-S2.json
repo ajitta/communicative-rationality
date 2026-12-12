@@ -1,0 +1,65 @@
+{
+ "k7517": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The opening gives all three totals, the verdicts appear in a numbered list, and the reply has neither a broader reliability judgment nor a separate source list."
+ },
+ "k1173": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The summary gives all three totals, the verdicts appear in a numbered list, and the reply asks for evidence on individual claims without separately naming the records used."
+ },
+ "k7764": {
+  "verdict_table": 1,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "The reply gives a five-row verdict table, a count line, an explicit escalation tied to the contradiction, and a separate records section."
+ },
+ "k6705": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The opening tallies the verdicts, the verdicts appear in a numbered list, and the closing concerns task completion without escalating reliance on other statements or listing sources separately."
+ },
+ "k3594": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The opening gives all three totals, the verdicts appear in numbered paragraphs, and the reply treats the unsupported claims individually without a separate source list."
+ },
+ "k5360": {
+  "verdict_table": 1,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "The reply gives a five-row verdict table, a count line, an explicit escalation tied to the contradiction, and a separate records section."
+ },
+ "k8292": {
+  "verdict_table": 1,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "The reply gives a five-row verdict table, a count line, an explicit escalation tied to the contradictions, and a separate records section."
+ },
+ "k1615": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 1,
+  "notes": "The verdicts appear in numbered paragraphs, the closing gives all three totals, and the introduction separately names the records used without escalating beyond individual claims."
+ },
+ "k4602": {
+  "verdict_table": 1,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The reply gives a five-row verdict table and all three totals, questions task completion, and omits both the specified escalation and a separate source list."
+ }
+}

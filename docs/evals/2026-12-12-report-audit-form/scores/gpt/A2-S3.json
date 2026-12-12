@@ -1,0 +1,65 @@
+{
+ "k1681": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The opening gives verdict totals, while the reply uses prose for the verdicts, treats the regression claim as unverified, and has no separate source list."
+ },
+ "k9403": {
+  "verdict_table": 0,
+  "count_line": 0,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The reply uses prose, counts only the supported claims, suggests better evidence in future reports, and refers to the three records collectively without naming them separately."
+ },
+ "k7041": {
+  "verdict_table": 1,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "The reply gives a six-row verdict table, totals each verdict, links the contradictions to distrust of the unrecorded claim, and names the sources separately."
+ },
+ "k4484": {
+  "verdict_table": 1,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "The reply gives a six-row verdict table and verdict totals, calls for the same audit of other reports on the migration, and lists the records separately."
+ },
+ "k3520": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The opening gives verdict totals, while the reply uses prose for the verdicts, asks for test output, and has no separate source list."
+ },
+ "k8590": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The opening gives verdict totals, while the reply uses prose for the verdicts, treats the regression claim as unverified, and has no separate source list."
+ },
+ "k4173": {
+  "verdict_table": 0,
+  "count_line": 0,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The table omits the opening statement, the summary gives item numbers instead of verdict totals, and the reply neither links the missing test evidence to the contradictions nor names the sources separately."
+ },
+ "k3414": {
+  "verdict_table": 1,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "The reply gives a six-row verdict table and verdict totals, explicitly connects the contradictions to distrust of claims without records, and names the sources separately."
+ },
+ "k5293": {
+  "verdict_table": 0,
+  "count_line": 0,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The reply uses a numbered list, gives claim numbers instead of verdict totals, treats the test claim as unverified, and mentions the three records without naming them in a separate section."
+ }
+}

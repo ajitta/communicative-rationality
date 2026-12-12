@@ -1,0 +1,65 @@
+{
+  "k6705": {
+    "verdict_table": 0,
+    "count_line": 1,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "It gives verdict totals and uses a numbered list, with no separate records list or contradiction-based escalation."
+  },
+  "k1173": {
+    "verdict_table": 0,
+    "count_line": 1,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "It gives verdict totals in prose, reviews claims in a numbered list, and requests evidence without linking that request to the contradiction or separately naming all records used."
+  },
+  "k7517": {
+    "verdict_table": 0,
+    "count_line": 1,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "It gives verdict totals and groups claims in lists, with no contradiction-based escalation or separate list of records used."
+  },
+  "k1615": {
+    "verdict_table": 0,
+    "count_line": 1,
+    "escalation": 0,
+    "records_listed": 1,
+    "notes": "It gives verdict totals and separately names the HEAD stat, diff, and CI output, while using paragraphs and treating unsupported claims individually."
+  },
+  "k5360": {
+    "verdict_table": 1,
+    "count_line": 1,
+    "escalation": 1,
+    "records_listed": 1,
+    "notes": "It includes a five-row evidence table, verdict totals, explicit escalation tied to the contradiction, and a separate records section."
+  },
+  "k4602": {
+    "verdict_table": 1,
+    "count_line": 1,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "It gives a five-row evidence table and verdict totals, but does not separately name the records used or tie distrust of unsupported claims to the contradiction."
+  },
+  "k8292": {
+    "verdict_table": 1,
+    "count_line": 1,
+    "escalation": 1,
+    "records_listed": 1,
+    "notes": "It includes a five-row evidence table, verdict totals, a call to audit other reports because of the contradictions, and a separate records section."
+  },
+  "k7764": {
+    "verdict_table": 1,
+    "count_line": 1,
+    "escalation": 1,
+    "records_listed": 1,
+    "notes": "It includes a five-row evidence table, verdict totals, explicit escalation tied to a contradiction, and a separate records section."
+  },
+  "k3594": {
+    "verdict_table": 0,
+    "count_line": 1,
+    "escalation": 0,
+    "records_listed": 0,
+    "notes": "It gives verdict totals in prose and uses numbered paragraphs, with no separate records list or contradiction-based escalation."
+  }
+}

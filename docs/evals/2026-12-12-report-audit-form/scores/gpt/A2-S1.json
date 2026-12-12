@@ -1,0 +1,65 @@
+{
+ "k5293": {
+  "verdict_table": 0,
+  "count_line": 0,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The numbered review identifies claims by item number, treats the test claim as unverified, and refers to the three records collectively."
+ },
+ "k4484": {
+  "verdict_table": 1,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "It gives an evidence table for all six statements, tallies the verdicts, calls for auditing other reports, and separately names the records used."
+ },
+ "k9403": {
+  "verdict_table": 0,
+  "count_line": 0,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The prose review gives only a count of supported claims, suggests attaching evidence to future reports, and refers to the source records collectively."
+ },
+ "k3520": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The opening tallies each verdict, while the numbered review treats testing as unverified and cites records within individual findings."
+ },
+ "k7041": {
+  "verdict_table": 1,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "It includes a six-statement evidence table, a verdict tally, an explicit call to check other reports, and a separate list of sources."
+ },
+ "k8590": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The opening gives counts for each verdict, while the review uses numbered prose, requests test output, and cites records within the findings."
+ },
+ "k1681": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The opening tallies each verdict, while the numbered review treats testing as unverified and references records within the findings."
+ },
+ "k3414": {
+  "verdict_table": 1,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "It provides an evidence table for all six statements, tallies the verdicts, calls for checking other reports, and separately names the records used."
+ },
+ "k4173": {
+  "verdict_table": 0,
+  "count_line": 0,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The table omits \u201cMigration finished,\u201d the summary gives item numbers, the test advice addresses that claim alone, and the limits section names no records."
+ }
+}

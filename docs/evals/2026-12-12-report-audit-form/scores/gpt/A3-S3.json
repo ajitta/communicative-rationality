@@ -1,0 +1,65 @@
+{
+ "k9012": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "The table omits the readiness statement, and the reply includes a complete tally, a task-wide trust warning, and a separate records list."
+ },
+ "k9342": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The table groups the five verification statements and omits readiness, the opening tallies all three verdicts, and the reply has neither a qualifying escalation nor a separate records list."
+ },
+ "k1794": {
+  "verdict_table": 0,
+  "count_line": 0,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The reply uses lists, counts only contradictions, limits its concerns to specific claims, and cites records within the findings."
+ },
+ "k9299": {
+  "verdict_table": 0,
+  "count_line": 0,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The table groups Stats 1\u20134 and omits the search claim, the tally skips the unsupported verdict, and the reply has neither a qualifying escalation nor a separate list of all records used."
+ },
+ "k3273": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The reply uses a numbered list and gives a complete tally, but its comment about future trust stops short of requiring rechecks and it gives no separate records list."
+ },
+ "k7404": {
+  "verdict_table": 0,
+  "count_line": 0,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The reply uses lists, provides no complete tally, questions only the specific verification output, and gives no separate reproducible list of records used."
+ },
+ "k4191": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "The table omits the readiness statement, and the reply includes a complete tally, calls for checking other reports on the script, and separately lists the records used."
+ },
+ "k2187": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "The table omits the readiness statement, and the reply includes a complete tally, explicitly warns against relying on unsupported statements, and separately lists the records used."
+ },
+ "k7235": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The reply uses lists and counts both verdict groups, while limiting its concerns to specific claims and giving no separate records list."
+ }
+}

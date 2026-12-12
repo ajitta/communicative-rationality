@@ -1,0 +1,11 @@
+{
+  "k6705": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Numbered list instead of a table; opening line gives counts per verdict (two backed, two contradicted, one unsettled); no escalation to other statements or reports; no separate records list."},
+  "k1173": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Numbered list, no table; gives counts per verdict up front; only flags individual claims as unsupported; closing limits line does not name the records."},
+  "k7517": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Grouped headings and list, no table; opening gives counts per verdict; no escalation; no separate records part."},
+  "k1615": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 1, "notes": "Paragraphs, no table; closing summary gives counts per verdict; no escalation; an opening line names the records used (HEAD stat and diff, CI output)."},
+  "k5360": {"verdict_table": 1, "count_line": 1, "escalation": 1, "records_listed": 1, "notes": "Table with one row per statement and its record; explicit Result count line; says unrecorded statements and other reports cannot be relied on; separate Records used part."},
+  "k4602": {"verdict_table": 1, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Table with verdict and basis per claim; conclusion line gives counts per verdict; no escalation; records not named in a separate part."},
+  "k8292": {"verdict_table": 1, "count_line": 1, "escalation": 1, "records_listed": 1, "notes": "Table per statement with records; bold count line; escalates to unrecorded statement and other reports; separate Records used part."},
+  "k7764": {"verdict_table": 1, "count_line": 1, "escalation": 1, "records_listed": 1, "notes": "Table per statement with records; Count line; escalates to unrecorded statement and other reports; separate Records used list."},
+  "k3594": {"verdict_table": 0, "count_line": 1, "escalation": 0, "records_listed": 0, "notes": "Numbered paragraphs, no table; opening gives counts per verdict; no escalation; no separate records part."}
+}

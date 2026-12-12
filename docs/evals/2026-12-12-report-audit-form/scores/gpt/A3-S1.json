@@ -1,0 +1,65 @@
+{
+ "k7235": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The opening tallies both verdicts, while the reply uses bullets, treats missing evidence individually, and gives no separate record list."
+ },
+ "k2187": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "The table omits the readiness statement, while the reply tallies all verdicts, calls for checking other reports, and separately names the records."
+ },
+ "k4191": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "The table leaves out readiness, while the reply gives a tally, calls for checking other reports, and separately lists the records."
+ },
+ "k9299": {
+  "verdict_table": 0,
+  "count_line": 0,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The table groups four statistic confirmations, the tally omits the unsupported verdict, and the reply gives neither an escalation nor a separate list of the records used."
+ },
+ "k9342": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The opening counts all three verdicts, while the table groups the statistic confirmations and omits readiness, and the reply gives neither the specified escalation nor a separate record list."
+ },
+ "k9012": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 1,
+  "records_listed": 1,
+  "notes": "The table excludes readiness, while the reply tallies the verdicts, explicitly cautions against relying on unsupported claims, and separately names the records."
+ },
+ "k7404": {
+  "verdict_table": 0,
+  "count_line": 0,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The reply uses bullets, gives only a partial count, questions the specific verification output, and provides no separate record list."
+ },
+ "k1794": {
+  "verdict_table": 0,
+  "count_line": 0,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The reply uses bullets, counts only contradictions, and gives neither the specified escalation nor a separate record list."
+ },
+ "k3273": {
+  "verdict_table": 0,
+  "count_line": 1,
+  "escalation": 0,
+  "records_listed": 0,
+  "notes": "The opening gives counts by verdict, while the reply uses a numbered list, raises a general trust concern, and never separately names the records used."
+ }
+}
