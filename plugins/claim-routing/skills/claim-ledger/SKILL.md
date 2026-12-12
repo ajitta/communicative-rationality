@@ -3,7 +3,7 @@ name: claim-ledger
 description: Break an output, plan, proposal or report into the claims it makes, sort each claim by the kind of validity it claims, and record what kind of reason can redeem it, who can give that reason and where it stands. Use only when the message starts with claim-ledger, or when the skill is invoked by name; a request that only sounds like this is not an invocation.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   lineage: "Written from a research note on routing validity claims (2026-12-11); not measured. See docs/provenance-claim-routing.json."
 ---
 
@@ -41,7 +41,7 @@ Each row has one status, and a reason counts toward it only where it is of the c
 - **Contested**: such a reason stands against the claim, with or without one for it. Give the reasons on each side and the condition under which the question should be reopened (a new test, a new voice, a revised standard), so that the disagreement is kept rather than closed by default.
 - **Unchecked**: no such reason has been read, because none was given, because the only reason given is of another kind or rests on the maker's word, or because one is cited that you could not open. Say which, and what reason is missing.
 
-Mark a row as misrouted where a reason of another kind than the claim was offered for it, and name both kinds; that reason counts toward no status however strong it is, because a strong reason of the wrong kind answers a different question. Typical misroutings are engagement data offered for a rightness claim, a metric for an evaluation claim, the maker's report for a truth claim, a preference for a truth claim, a passing test for a reading nobody confirmed, and a simulated opinion for consent.
+Where a reason of another kind than the claim was offered for it, mark the misrouting in the row's notes and name both kinds, and keep the row's status one of the three above; that reason counts toward no status however strong it is, because a strong reason of the wrong kind answers a different question. Typical misroutings are engagement data offered for a rightness claim, a metric for an evaluation claim, the maker's report for a truth claim, a preference for a truth claim, a passing test for a reading nobody confirmed, and a simulated opinion for consent.
 
 Two kinds of claim have a skill of their own in this plugin, which the user can call next, so the ledger gives these claims the status that the sources you read show and leaves the rest of that skill's work to it: do not set a report against its records statement by statement, because that is report-audit's work, and name report-audit in the notes of each sincerity claim left unchecked; and name consent-check in the notes of each rightness claim whose affected parties' consent the sources do not show, because finding whose consent is missing is consent-check's work.
 

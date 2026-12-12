@@ -15,7 +15,7 @@
       "name": "claim-routing",
       "source": "./plugins/claim-routing",
       "description": "Four skills you call by name, each for a moment when a claim needs its own kind of reason: a ledger of the claims an output makes, a contract before delegating work, an audit of a work report against its records, and a consent check before a decision that affects other people. Not yet measured.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }

@@ -203,9 +203,10 @@ In Codex, `codex plugin add claim-routing@communicative-rationality`, then
 does not need the `communicative-rationality` skill to be on.
 
 Each skill works like a macro: its name stands for an instruction of about 850 to
-1,300 words, which calling it loads, so that you do not type it each time. Only
-report-audit has been measured, and only on short synthetic reports with planted
-mismatches; the other three are not measured.
+1,300 words, which calling it loads, so that you do not type it each time. All four
+were measured on short synthetic messages, nine runs each, for whether calling them
+gives the parts their text names; report-audit was also measured for what it catches.
+Only report-audit was set beside a plain reply for preference, by the owner alone.
 
 - **What it catches: no difference.** Replies with no instructions, with the mode skill
   and with report-audit all caught every planted mismatch (9/9 in each condition, by
@@ -223,8 +224,24 @@ mismatches; the other three are not measured.
   that, once a statement is contradicted, the reporter's unrecorded statements and other
   reports need checking 0/9 / 0/9 / 9/9; a list of the records the check used 0/9 / 1/9
   / 9/9. The replies without the skill were not asked for these parts, so this shows
-  that the macro expands as written, not that its replies are better. Whether the
-  table of verdicts appears could not be scored alike by the two judge families.
+  that the macro expands as written, not that its replies are better. With the
+  definition settled, a table of verdicts appeared 0/9 / 3/9 / 9/9
+  ([`table-rescore`](docs/evals/2026-12-12-report-audit-table-rescore)).
+- **The other three: the parts their text names**
+  ([`macros`](docs/evals/2026-12-12-claim-routing-macros), skill called by name only).
+  delegation-contract gave all eight contract sections, all five refusal cases, a brief
+  that asks the receiver to restate the goal, and the list of placeholders in 9/9 runs.
+  consent-check gave objections marked as simulated, the discourse and publicity tests
+  with reasons, misrouted reasons marked, and a closing line on what waits for whom in
+  9/9. claim-ledger gave the ledger table, a marked misrouting and the summary in 9/9,
+  but kept to its five kinds and three statuses in only 5/9: four runs wrote
+  "Unchecked, misrouted" as a status. In 0.1.1 the sentence on misrouting says to mark
+  it in the notes and keep the status one of the three; that revision is not measured.
+- **The owner's preference** ([`owner-preference`](docs/evals/2026-12-12-report-audit-owner-preference)).
+  Shown report-audit's reply and a reply with no instructions for each of the three
+  probes, blind to which was which, the owner preferred report-audit's in all three and
+  judged its form worth calling a skill for. One judge, three pairs, and the form gives
+  the skill's reply away.
 
 Where the skills come from is in
 [`docs/provenance-claim-routing.json`](docs/provenance-claim-routing.json).
