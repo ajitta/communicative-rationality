@@ -18,12 +18,17 @@ Call a skill by name: `/claim-routing:report-audit` in Claude Code, or
 `communicative-rationality` skill to be on.
 
 Each skill works like a macro: its name stands for an instruction of about 850 to
-1,300 words, so that you do not type it each time. Only report-audit has been
-measured, on short synthetic reports. Replies with no instructions caught the planted
-mismatches as well as replies that called it; what calling it added was the parts its
+1,300 words, so that you do not type it each time. Called by name on short
+synthetic messages, nine runs each, delegation-contract and consent-check gave every
+part scored in every run, and claim-ledger gave three of four: its status column mixed
+in "misrouted" in four runs, and 0.1.1 revises that sentence, unmeasured
+(`docs/evals/2026-12-12-claim-routing-macros`). On report-audit, replies with no
+instructions caught the planted mismatches as well as replies that called it; what calling it added was the parts its
 text names, which appeared in every scored run (a count by verdict, a warning to check
 the reporter's other statements and reports once one is contradicted, a list of the
-records used), while replies without it gave the last two in at most 1 of 9 runs
-(`docs/evals/2026-12-12-report-audit`, `-hard-pilot`, `-self-pilot`, `-form`). The
-other three skills are not measured. See `docs/provenance-claim-routing.json`
+records used, a table of verdicts), while replies without it gave the second and
+third in at most 1 of 9 runs (`docs/evals/2026-12-12-report-audit`, `-hard-pilot`,
+`-self-pilot`, `-form`, `-table-rescore`). Blind to which was which, the owner
+preferred report-audit's reply to a plain one in three of three pairs
+(`-owner-preference`); no other reader has judged it. See `docs/provenance-claim-routing.json`
 in the repository: https://github.com/ajitta/communicative-rationality

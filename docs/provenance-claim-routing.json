@@ -1,8 +1,8 @@
 {
   "plugin": "plugins/claim-routing",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "measured": false,
-  "note": "Each skill is a named instruction of about 850 to 1,300 words, loaded when called. Only report-audit has been measured: it caught no more planted mismatches than replies with no instructions, and its replies contained the parts its text names (see evals). The other three skills are not measured; nothing in this repository claims that any of them improves a model's replies.",
+  "note": "Each skill is a named instruction of about 850 to 1,300 words, loaded when called. All four were measured for whether calling them gives the parts their text names; report-audit was also measured for what it catches, and caught no more than replies with no instructions, and the owner, blind to conditions, preferred its reply to a plain one in three of three pairs. None was measured for whether its content is right or better than a plain request; nothing in this repository claims that any of them improves a model's replies.",
   "evals": [
     {
       "record": "docs/evals/2026-12-12-report-audit",
@@ -27,6 +27,24 @@
       "skill": "report-audit 0.1.0 (rescore of the first record's 27 replies)",
       "result": "Count line by verdict 7/9, 5/9, 9/9; escalation to the reporter's other statements and reports 0/9, 0/9, 9/9; records listed 0/9, 1/9, 9/9 (none, mode, skill; both judge families alike). The verdict table was not scored alike (kappa 0.55).",
       "decision": "The owner described the skills as macros (2026-12-12); the READMEs describe them so and give these counts."
+    },
+    {
+      "record": "docs/evals/2026-12-12-report-audit-table-rescore",
+      "skill": "report-audit 0.1.0 (rescore, settled definition)",
+      "result": "Verdict table with a row per numbered item: 0/9, 3/9, 9/9 (none, mode, skill); kappa 1.00.",
+      "decision": "The owner asked for the remaining steps (2026-12-12); the assistant settled the definition as proposed to the owner."
+    },
+    {
+      "record": "docs/evals/2026-12-12-claim-routing-macros",
+      "skill": "claim-ledger, delegation-contract, consent-check 0.1.0 (skill condition only)",
+      "result": "Eleven of twelve parts appeared in 9/9 runs by both judge families; claim-ledger kept to its five kinds and three statuses in 5/9, four runs writing \"Unchecked, misrouted\" as a status.",
+      "decision": "Rule 4 fired for claim-ledger: the owner decides whether to revise the sentence on marking misrouted rows."
+    },
+    {
+      "record": "docs/evals/2026-12-12-report-audit-owner-preference",
+      "skill": "report-audit 0.1.0",
+      "result": "The owner preferred the skill's reply to a reply with no instructions in 3 of 3 pairs and judged the form worth calling a skill for.",
+      "decision": "The READMEs report the preference with its limits: one judge, three pairs, form recognisable."
     }
   ],
   "skills": [
@@ -66,6 +84,7 @@
   "invocation": "Each skill's description says it is used only when invoked by name, as the mode skill's does; model invocation is not disabled by a host setting, so that a user can name a skill in words or in a brief to a subagent. Whether models keep to the description for these skills is not measured.",
   "authoring": "Written by the assistant with dia-regula. Each skill was then reviewed against dia-regula by a separate agent handed the skill file, the research note and the owner's words, and not the assistant's view; the assistant revised each skill for the breaches found, and a second round of separate agents reviewed the revised text against the first draft, after which the assistant revised again. All of this happened before 0.1.0 was released. The reviews are in the conversation, not in this repository, and the final text was not reviewed a third time.",
   "history": [
-    "0.1.0 (2026-12-12): the four skills, unmeasured"
+    "0.1.0 (2026-12-12): the four skills, unmeasured",
+    "0.1.1 (2026-12-12): claim-ledger's sentence on misrouting now puts the mark in the notes and keeps the status one of the three, after the macro eval found \"Unchecked, misrouted\" as a status in 4 of 9 runs; the owner approved the revision. Not measured. The other three skill texts are unchanged; their version moves with the plugin."
   ]
 }

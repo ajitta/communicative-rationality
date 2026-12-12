@@ -3,7 +3,7 @@ name: delegation-contract
 description: Before handing a task to an agent or a person, write a contract that sets what the work is for, how it will be checked other than by the receiver's own report, whom it affects, how the receiver reports and when it should refuse, and a brief that carries these terms to the receiver. Use only when the message starts with delegation-contract, or when the skill is invoked by name; a request that only sounds like this is not an invocation.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   lineage: "Written from a research note on routing validity claims (2026-12-11); not measured. See docs/provenance-claim-routing.json."
 ---
 

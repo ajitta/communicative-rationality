@@ -3,7 +3,7 @@ name: report-audit
 description: Check a report of work done against the records of that work (diffs, logs, test output, traces), statement by statement, so that what was reported is not taken for what was verified. Use only when the message starts with report-audit, or when the skill is invoked by name; a request that only sounds like this is not an invocation.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   lineage: "Written from a research note on routing validity claims (2026-12-11); not measured. See docs/provenance-claim-routing.json."
 ---
 
