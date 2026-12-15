@@ -57,9 +57,11 @@ to every reply until you tell it to stop.
 
 ### ChatGPT account upload
 
-From the repository root, run `python scripts/package_plugins.py` to build two
-ZIPs in `dist/`. The versioned filenames begin with `communicative-rationality-`
-and `claim-routing-`, respectively.
+- [Download Communicative Rationality 0.3.4](https://github.com/ajitta/communicative-rationality/raw/main/dist/communicative-rationality-0.3.4.zip)
+- [Download Claim Routing 0.1.1](https://github.com/ajitta/communicative-rationality/raw/main/dist/claim-routing-0.1.1.zip)
+
+To rebuild the ZIPs in `dist/`, run `python scripts/package_plugins.py`
+from the repository root.
 
 Open [ChatGPT Plugins](https://chatgpt.com/plugins) in the account or workspace
 where you want to use the plugin. If ZIP upload is available there, upload each
