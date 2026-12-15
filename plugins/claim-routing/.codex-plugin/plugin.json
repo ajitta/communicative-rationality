@@ -10,7 +10,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Claim Routing",
-    "shortDescription": "Route each claim to the reason that can settle it",
+    "shortDescription": "Match claims to reasons",
     "longDescription": "claim-ledger sorts the claims of an output, plan or report into comprehensibility, truth, rightness, sincerity and evaluation, and records what kind of reason can redeem each and who can give it. delegation-contract writes the terms and the brief before work is handed to an agent or a person. report-audit sets each statement of a work report against diffs, logs and test output. consent-check names whom a decision affects, tests it provisionally against (D) and (U), and says whose consent is missing. No eval has measured these skills yet.",
     "developerName": "ajitta",
     "category": "Productivity",

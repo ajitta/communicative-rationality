@@ -1,7 +1,11 @@
 import json
 import re
+import subprocess
+import sys
+import tempfile
 import unittest
 from pathlib import Path
+from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 PLUGIN = ROOT / 'plugins/communicative-rationality'
@@ -128,6 +132,46 @@ class ClaimRoutingTests(unittest.TestCase):
         self.assertEqual(set(listed), set(ROUTING_SKILLS))
         for name, path in listed.items():
             self.assertTrue((ROOT / path).is_file(), path)
+
+
+class ChatGPTArchiveTests(unittest.TestCase):
+    def test_archives_contain_one_portable_manifest_and_its_skills(self):
+        plugins = {
+            PLUGIN: ('communicative-rationality',),
+            ROUTING: ROUTING_SKILLS,
+        }
+        with tempfile.TemporaryDirectory() as temp_dir:
+            subprocess.run(
+                [sys.executable, str(ROOT / 'scripts/package_plugins.py'),
+                 '--output-dir', temp_dir],
+                check=True, capture_output=True,
+            )
+            output = Path(temp_dir)
+            expected_archives = set()
+            for plugin, skill_names in plugins.items():
+                with self.subTest(plugin=plugin.name):
+                    manifest = load(plugin / 'plugin.json')
+                    self.assertEqual(
+                        manifest['$schema'],
+                        'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json',
+                    )
+                    interface = manifest['extensions']['com.openai']['interface']
+                    self.assertTrue(1 <= len(interface['shortDescription']) <= 30)
+                    self.assertEqual(interface, load(plugin / '.codex-plugin/plugin.json')['interface'])
+
+                    filename = f"{manifest['name']}-{manifest['version']}.zip"
+                    expected_archives.add(filename)
+                    with ZipFile(output / filename) as archive:
+                        expected_files = ['plugin.json', 'LICENSE']
+                        for name in skill_names:
+                            expected_files.extend([
+                                f'skills/{name}/SKILL.md',
+                                f'skills/{name}/agents/openai.yaml',
+                            ])
+                        self.assertCountEqual(archive.namelist(), expected_files)
+                        for path in expected_files:
+                            self.assertEqual(archive.read(path), (plugin / path).read_bytes(), path)
+            self.assertCountEqual([path.name for path in output.iterdir()], expected_archives)
 
 
 if __name__ == '__main__':

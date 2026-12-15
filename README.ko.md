@@ -2,9 +2,8 @@
 
 [English](README.md)
 
-위르겐 하버마스의 의사소통적 합리성을 Claude와 Codex가 따르는 작업 지침으로 만든 것입니다. 같은
-텍스트를 세 가지 형태로 제공합니다. 이름으로 부르는 스킬, claude.ai·`CLAUDE.md`·규칙 파일·`AGENTS.md`에
-넣는 상시 지침, 그리고 Cursor 규칙입니다.
+위르겐 하버마스의 의사소통적 합리성을 Claude, ChatGPT, Codex의 작업 지침으로 만든 것입니다. 이름으로
+부르는 스킬, 상시 지침, Cursor 규칙으로 사용할 수 있습니다.
 
 ## 무엇이 문제인가
 
@@ -49,6 +48,19 @@
 이 스킬은 이름으로 불렀을 때만 작동합니다. 부른 뒤로는 그만하라고 할 때까지 모든 응답에 원칙을
 적용합니다.
 
+### ChatGPT 계정에 업로드하기
+
+저장소 루트에서 `python scripts/package_plugins.py`를 실행하면 `dist/`에 `communicative-rationality-`와
+`claim-routing-`으로 시작하는 버전별 ZIP 파일이 각각 만들어집니다.
+
+사용할 계정이나 워크스페이스에서 [ChatGPT 플러그인](https://chatgpt.com/plugins)을 엽니다. ZIP 업로드
+메뉴가 보이면 파일을 하나씩 올린 뒤 저장된 플러그인을 설치합니다. 새 대화에서 `@`를 입력해 쓸 스킬을
+이름으로 선택합니다. 워크스페이스에서 이 기능을 사용하려면
+[Upload plugins 권한](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors#choose-what-members-can-do-with-plugins)이 필요합니다.
+
+ChatGPT 데스크톱 앱에서 로컬로 설치하려면 이 저장소를 프로젝트로 연 뒤 앱을 재시작합니다.
+플러그인 디렉터리에서 **Communicative Rationality** 마켓플레이스를 선택하면 두 플러그인이 표시됩니다.
+
 ### Claude Code
 
 ```text
@@ -68,6 +80,9 @@
 codex plugin marketplace add ajitta/communicative-rationality
 codex plugin add communicative-rationality@communicative-rationality
 ```
+
+이미 복제한 저장소에서 설치하려면 GitHub 마켓플레이스를 추가하는 명령 대신 저장소 루트에서
+`codex plugin marketplace add .`을 실행합니다.
 
 새 세션에서는 이렇게 부릅니다.
 

@@ -2,9 +2,9 @@
 
 [Korean](README.ko.md)
 
-Jürgen Habermas's communicative rationality as working instructions for Claude and
-Codex. It comes in three forms with the same text: a skill you call by name, standing
-instructions for claude.ai, `CLAUDE.md`, rules or `AGENTS.md`, and a Cursor rule.
+Jürgen Habermas's communicative rationality as working instructions for Claude,
+ChatGPT and Codex. Install it as a skill you call by name, add it to your standing
+instructions, or use it as a Cursor rule.
 
 ## The problem
 
@@ -55,6 +55,22 @@ for every count.
 The skill runs only when you call it by name. After that, it applies the principles
 to every reply until you tell it to stop.
 
+### ChatGPT account upload
+
+From the repository root, run `python scripts/package_plugins.py` to build two
+ZIPs in `dist/`. The versioned filenames begin with `communicative-rationality-`
+and `claim-routing-`, respectively.
+
+Open [ChatGPT Plugins](https://chatgpt.com/plugins) in the account or workspace
+where you want to use the plugin. If ZIP upload is available there, upload each
+ZIP individually, then install the saved plugin. In a new chat, type `@` and
+select the skill by name. Workspace access is controlled by the
+[Upload plugins permission](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors#choose-what-members-can-do-with-plugins).
+
+For a local install in the ChatGPT desktop app, open this checkout as a project,
+restart the app, and select **Communicative Rationality** as the source in the
+Plugins Directory. Both plugins appear in that marketplace.
+
 ### Claude Code
 
 ```text
@@ -76,6 +92,9 @@ Start a new session, then call the skill:
 codex plugin marketplace add ajitta/communicative-rationality
 codex plugin add communicative-rationality@communicative-rationality
 ```
+
+To install from an existing checkout, run `codex plugin marketplace add .` from
+the repository root in place of the GitHub marketplace command.
 
 In a new session:
 
