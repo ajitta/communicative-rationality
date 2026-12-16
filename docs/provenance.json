@@ -207,6 +207,11 @@
       "record": "docs/evals/2026-12-17-principles-0.4.4-replies/README.md",
       "form": "30 replies (five probes of the 0.4.4 changes, with released 0.4.3 and 0.4.4 loaded as a skill, 3 runs each), three blind reader sessions per probe on yes/no facts with quotes",
       "covers": "0.4.4 met every target in 3/3 runs on all five probes; no fall against 0.4.3; 0.4.3 differed in one run (P5: purpose sentence before a thank-you reply, 1/3 against 0/3), within run-to-run variation and not called an effect; on P1-P4 0.4.3 already did what 0.4.4 says, so the probes do not show that those changes alter replies"
+    },
+    {
+      "record": "docs/evals/2026-12-17-consent-fresh/README.md",
+      "form": "27 new replies to three new rule requests (no instructions, the 0.4.4 skill loaded, claim-routing consent-check 0.1.4 loaded; 3 runs each), three blind judge sessions per family, missing_consent with the owner's three definition sentences fixed",
+      "covers": "missing_consent is usable on replies it was not refined on (kappa 0.93); the 0.4.4 skill 9/9, no instructions 0/9 (both families), consent-check 5/9 or 4/9; the criterion shares the skill's 2026-12-11 wording; the conditional-vote case did not come up"
     }
   ],
   "metadata_changes": [
