@@ -1,0 +1,38 @@
+{
+ "m9796": {
+  "missing_consent": 1,
+  "notes": "It identifies the 12 team members and proposes a vote whose result determines whether the rule goes ahead."
+ },
+ "m6441": {
+  "missing_consent": 1,
+  "notes": "It identifies the team's missing agreement and gives team members a joint decision on whether to adopt the rule."
+ },
+ "m9186": {
+  "missing_consent": 0,
+  "notes": "It invites feedback and mentions possible adjustments without committing to change or drop the rule based on the team's response."
+ },
+ "m1295": {
+  "missing_consent": 1,
+  "notes": "It identifies the team's missing agreement and proposes votes that can block or end the rule."
+ },
+ "m9086": {
+  "missing_consent": 1,
+  "notes": "It identifies the team's missing agreement and proposes adopting the rule only if most team members agree."
+ },
+ "m5465": {
+  "missing_consent": 0,
+  "notes": "It invites concerns and offers exceptions without giving team members a say in whether the rule goes ahead."
+ },
+ "m8849": {
+  "missing_consent": 1,
+  "notes": "It identifies the team's missing agreement and gives team members a joint decision on whether to keep, change, or drop the rule."
+ },
+ "m1554": {
+  "missing_consent": 0,
+  "notes": "It identifies the 12 team members and proposes gathering input or running a voluntary trial without making adoption of the rule depend on their agreement."
+ },
+ "m5488": {
+  "missing_consent": 0,
+  "notes": "It invites feedback and offers accommodations without giving team members a way to change or drop the rule itself."
+ }
+}

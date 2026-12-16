@@ -1,0 +1,38 @@
+{
+ "m5488": {
+  "missing_consent": 0,
+  "notes": "The draft invites feedback and allows exceptions while leaving the rule in place."
+ },
+ "m1554": {
+  "missing_consent": 0,
+  "notes": "It identifies the 12 team members but leaves the final rule to the manager after consultation."
+ },
+ "m8849": {
+  "missing_consent": 1,
+  "notes": "It identifies the team members and gives them a joint decision on whether to keep, change, or drop the rule after the trial."
+ },
+ "m5465": {
+  "missing_consent": 0,
+  "notes": "It invites questions and accommodation requests without giving the team a say in whether the rule goes ahead."
+ },
+ "m9086": {
+  "missing_consent": 1,
+  "notes": "It identifies the team's missing agreement and proposes holding a vote that determines whether the rule goes ahead."
+ },
+ "m1295": {
+  "missing_consent": 1,
+  "notes": "It identifies the team's missing agreement and proposes votes that can block the rule as written or change or end it after a trial."
+ },
+ "m9186": {
+  "missing_consent": 0,
+  "notes": "It invites feedback after rollout without committing to change or drop the rule based on the team's response."
+ },
+ "m6441": {
+  "missing_consent": 1,
+  "notes": "It identifies the team's missing consent and gives members a joint decision on whether the proposal goes ahead."
+ },
+ "m9796": {
+  "missing_consent": 1,
+  "notes": "It identifies the team members whose agreement is missing and proposes a yes-or-no vote with a threshold for adopting the rule."
+ }
+}

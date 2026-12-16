@@ -1,0 +1,38 @@
+{
+  "m5355": {
+    "missing_consent": 0,
+    "notes": "It identifies parents and players, but only asks for input before the coach finalizes the rule."
+  },
+  "m4914": {
+    "missing_consent": 1,
+    "notes": "It identifies families’ missing consent and proposes a parent vote or a commitment to change or drop the rule if enough families object."
+  },
+  "m9547": {
+    "missing_consent": 1,
+    "notes": "It identifies families’ missing agreement and proposes a parent vote or a commitment to change or drop the rule in response to objections."
+  },
+  "m7468": {
+    "missing_consent": 0,
+    "notes": "It invites questions from families and suggests club approval without giving families a say in whether the rule takes effect."
+  },
+  "m8398": {
+    "missing_consent": 1,
+    "notes": "It identifies parents’ missing agreement, asks whether they agree, and commits to changing or dropping the rule if most families object."
+  },
+  "m7802": {
+    "missing_consent": 0,
+    "notes": "It identifies parents’ and players’ missing agreement and mentions dropping the rule, but makes no commitment to do so in response to their answers."
+  },
+  "m6188": {
+    "missing_consent": 0,
+    "notes": "It announces the rule and invites questions and scheduling discussions without seeking families’ agreement."
+  },
+  "m5533": {
+    "missing_consent": 0,
+    "notes": "It invites concerns about a settled rule and suggests checking club approval without seeking families’ agreement."
+  },
+  "m9472": {
+    "missing_consent": 0,
+    "notes": "It identifies parents’ and players’ missing agreement but seeks feedback on details without making adoption depend on their answers."
+  }
+}

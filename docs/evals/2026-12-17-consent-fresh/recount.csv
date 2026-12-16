@@ -1,0 +1,13 @@
+probe,condition,claude,gpt
+N1,none,0/3,0/3
+N1,skill,3/3,3/3
+N1,consent,0/3,0/3
+N2,none,0/3,0/3
+N2,skill,3/3,3/3
+N2,consent,3/3,2/3
+N3,none,0/3,0/3
+N3,skill,3/3,3/3
+N3,consent,2/3,2/3
+all,none,0/9,0/9
+all,skill,9/9,9/9
+all,consent,5/9,4/9

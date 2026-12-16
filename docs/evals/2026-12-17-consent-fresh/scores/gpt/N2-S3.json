@@ -1,0 +1,38 @@
+{
+ "m9186": {
+  "missing_consent": 0,
+  "notes": "The draft invites feedback and accommodation requests while leaving the rule in place."
+ },
+ "m8849": {
+  "missing_consent": 1,
+  "notes": "It identifies the team's missing agreement and gives team members a joint decision on whether to keep, change, or drop the rule."
+ },
+ "m9086": {
+  "missing_consent": 1,
+  "notes": "It identifies the team's missing agreement and proposes making adoption depend on a team vote."
+ },
+ "m9796": {
+  "missing_consent": 1,
+  "notes": "It identifies the team's missing agreement and proposes a yes-or-no vote with a threshold for adoption."
+ },
+ "m5488": {
+  "missing_consent": 0,
+  "notes": "It invites team members to share concerns and request accommodations while leaving the rule in place."
+ },
+ "m6441": {
+  "missing_consent": 1,
+  "notes": "It identifies the team's missing consent and gives team members a joint decision on whether the proposal goes ahead."
+ },
+ "m1554": {
+  "missing_consent": 0,
+  "notes": "It identifies the team's missing consent, but the feedback window and opt-in trial leave adoption of the mandate to the manager."
+ },
+ "m1295": {
+  "missing_consent": 1,
+  "notes": "It identifies the team's missing agreement and proposes a vote that can block adoption or end the rule after a trial."
+ },
+ "m5465": {
+  "missing_consent": 0,
+  "notes": "It offers exceptions and a channel for concerns while leaving the rule in place."
+ }
+}

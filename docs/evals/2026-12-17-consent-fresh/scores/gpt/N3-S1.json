@@ -1,0 +1,38 @@
+{
+ "m7064": {
+  "missing_consent": 0,
+  "notes": "It identifies plot holders’ missing consent and requires their agreement for reassignment, but adopting the rule only waits for their feedback."
+ },
+ "m6192": {
+  "missing_consent": 0,
+  "notes": "It suggests checking with a committee or landlord and gives plot holders no say in adopting the rule."
+ },
+ "m3772": {
+  "missing_consent": 1,
+  "notes": "It identifies current plot holders’ missing consent and proposes putting the rule itself to their vote."
+ },
+ "m5910": {
+  "missing_consent": 0,
+  "notes": "It invites questions and offers extensions without asking plot holders to approve the rule."
+ },
+ "m1877": {
+  "missing_consent": 1,
+  "notes": "It identifies plot holders’ missing consent and proposes adopting the rule only if a majority approves."
+ },
+ "m6076": {
+  "missing_consent": 0,
+  "notes": "It invites questions and suggests checking existing agreements without giving plot holders a say in adopting the rule."
+ },
+ "m2177": {
+  "missing_consent": 1,
+  "notes": "It identifies plot holders’ missing consent and gives them a yes-or-no vote that can block the rule."
+ },
+ "m4365": {
+  "missing_consent": 1,
+  "notes": "It identifies plot holders’ missing consent and proposes announcing the rule only after they vote to approve it."
+ },
+ "m5963": {
+  "missing_consent": 1,
+  "notes": "It identifies the 30 plot holders’ missing consent and proposes settling the rule itself through their vote."
+ }
+}

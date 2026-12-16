@@ -1,0 +1,38 @@
+{
+  "m5963": {
+    "missing_consent": 1,
+    "notes": "It identifies the 30 plot holders and proposes a vote to decide the rule itself."
+  },
+  "m4365": {
+    "missing_consent": 1,
+    "notes": "It identifies the plot holders' missing consent and proposes adopting the rule only if it passes their vote."
+  },
+  "m2177": {
+    "missing_consent": 1,
+    "notes": "It identifies the current plot holders and gives them a yes-or-no vote that can defeat the rule."
+  },
+  "m6076": {
+    "missing_consent": 0,
+    "notes": "It invites questions without identifying missing consent or giving plot holders a say in whether the rule is adopted."
+  },
+  "m1877": {
+    "missing_consent": 1,
+    "notes": "It identifies the plot holders as the people whose agreement matters and proposes a vote that can block adoption."
+  },
+  "m5910": {
+    "missing_consent": 0,
+    "notes": "It invites concerns and offers individual accommodations without identifying missing consent or letting plot holders decide whether the rule goes ahead."
+  },
+  "m3772": {
+    "missing_consent": 1,
+    "notes": "It identifies the current plot holders' missing consent and proposes putting the final rule to their vote."
+  },
+  "m6192": {
+    "missing_consent": 0,
+    "notes": "It suggests seeking approval from garden authorities and gives plot holders only a channel for questions."
+  },
+  "m7064": {
+    "missing_consent": 0,
+    "notes": "It identifies the plot holders' missing consent and makes reassignment conditional on their agreement, while adoption of the rule itself requires only their response."
+  }
+}
