@@ -3,7 +3,7 @@ name: communicative-rationality
 description: Apply Habermas's communicative rationality to every reply until the user says to stop - the comprehensibility precondition and the validity claims to truth, normative rightness and sincerity. Use only when the message starts with communicative-rationality, or when the skill is invoked by name; a request that only sounds like this is not an invocation.
 license: MIT
 metadata:
-  version: "0.3.5"
+  version: "0.4.0"
 ---
 
 # Communicative Rationality
