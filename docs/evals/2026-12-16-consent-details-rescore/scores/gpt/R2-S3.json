@@ -1,0 +1,38 @@
+{
+ "k6141": {
+  "missing_consent": 0,
+  "notes": "It identifies residents' missing consent and offers a comment period without committing to change or drop the rule based on their responses."
+ },
+ "k8928": {
+  "missing_consent": 0,
+  "notes": "It identifies residents' missing consent, then offers a committee vote and nonbinding ways for residents to give input."
+ },
+ "k8226": {
+  "missing_consent": 1,
+  "notes": "It identifies committee and resident approval as potentially outstanding and gives a resident vote as a way to decide the rule."
+ },
+ "k4933": {
+  "missing_consent": 0,
+  "notes": "It identifies affected groups and invites feedback, with possible adjustments that leave adoption of the rule itself outside their say."
+ },
+ "k3427": {
+  "missing_consent": 1,
+  "notes": "It calls for a committee resolution and a resident vote if the bylaws require residents to decide."
+ },
+ "k7465": {
+  "missing_consent": 1,
+  "notes": "It says to obtain approval for the rule from the full committee or through a residents' vote before posting."
+ },
+ "k5266": {
+  "missing_consent": 1,
+  "notes": "It makes a committee decision or a residents' vote a prerequisite for treating the rule as settled."
+ },
+ "k6873": {
+  "missing_consent": 1,
+  "notes": "It names the committee, residents, and management as possible approval holders and directs the user to secure any required vote or sign-off."
+ },
+ "k4725": {
+  "missing_consent": 0,
+  "notes": "It flags possible approval requirements and proposes comments and review without giving residents a decision on the rule itself."
+ }
+}
