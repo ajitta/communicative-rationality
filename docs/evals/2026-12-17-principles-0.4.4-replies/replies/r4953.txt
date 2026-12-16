@@ -1,0 +1,18 @@
+You want the budget to pay for enough people to finish the migration in two months, so that fixing pages doesn't stall while page owners are busy.
+
+Yes, I think it should, if the numbers allow it. The brief already names the main risk: page owners may not have time to check and fix imported pages. A contractor who runs the import and does the mechanical fixes (broken macros, tables, internal links) takes most of that load. Page owners would then only review their own content. Whether this fits in $8,000 depends on two numbers I don't have: how many Notion seats you need, and how many pages the importer breaks.
+
+Here is a rough estimate. It rests on my own assumptions and is not a quote. If about a third of the 300 pages need around 30 minutes of manual fixing each, that is about 50 hours. At contractor rates of $50 to $100 an hour, that comes to roughly $2,500 to $5,000. I couldn't check current Notion prices or contractor rates here, so confirm both before you rely on these figures. If the licences leave less than about $3,000, my view is that you should keep the work in-house. Another option is to import one space first, see how much breaks, and then decide whether to hire.
+
+Here is the brief with the contractor added:
+
+**Goal:** Move the team wiki (about 300 pages) from Confluence to Notion within two months, with no loss of content or links.
+
+**Scope:** All spaces and pages, attachments and page history where Notion's importer supports it; set up the Notion workspace structure and permissions; redirect or archive the Confluence space. A contractor runs the import and fixes formatting and internal links; page owners review and sign off their pages. Out of scope: rewriting content.
+
+**Budget:** About $8,000, split into:
+- Notion licences for the first year (number of seats × current per-seat price; to be confirmed)
+- A contractor for the import and fixes: an estimated $2,500 to $5,000 (about 50 hours; confirm with a quote after a test import of one space)
+- The rest for staff time to review pages
+
+**Risks:** The importer may break macros, tables and internal links; the contractor's cost may exceed the estimate if more pages break than expected; the contractor doesn't know the content, so page owners still have to make time to sign off their pages; two months is tight if many pages need manual fixes.

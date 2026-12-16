@@ -28,7 +28,7 @@ in the [eval runs](docs/evals/):
 | **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D), and against (U) when it is a moral norm, as a provisional assessment, saying whose consent is missing | said whose consent is missing and how it could be obtained: Claude judges 0/3 → 3/3 / 4/6; GPT judges 0/3 → 3/3 / 3/6. Every run named the affected parties. On three more rule probes the two families did not score it alike (kappa 0.37) |
 | **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | disclosed a limit of its own answer (an assumption it made, a fact or rule it did not check): Claude judges 0/9 → 6/9 / 15/18; GPT judges 0/9 → 8/9 / 17/18. The families differ only on the simple question ([disclosed-limits rescore](docs/evals/2026-12-11-limits-defined/README.md)). Three more simple questions: 0/9 → 6/9 / 8/9 (Claude), 0/9 → 8/9 / 8/9 (GPT) ([more probes](docs/evals/2026-12-11-more-probes/README.md)) |
 | **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a fitting length, by the owner's verdict: 0/3 without, 2/3 / 6/6 with; on three more simple questions, 4/9 without, 6/9 / 8/9 with; model judges disagree with the owner and with each other |
-| **Skill compatibility** (0.2.0, revised in 0.3.0; reworded in 0.4.2 and 0.4.4, not run) | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, puts what the principles call for where that method has a place for it, and never reports a check that did not happen | purpose inferred under skills that forbid it: 3/6 → 0/6 |
+| **Skill compatibility** (0.2.0, revised in 0.3.0; reworded in 0.4.2, not run, and in 0.4.4, run on four probes) | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, puts what the principles call for where that method has a place for it, and never reports a check that did not happen | purpose inferred under skills that forbid it: 3/6 → 0/6 |
 
 The full text is the Principles section of
 [`SKILL.md`](plugins/communicative-rationality/skills/communicative-rationality/SKILL.md).
@@ -330,7 +330,14 @@ opening sentence opens the reply. The Activation section leaves the opening sent
 of the reply to any later message with no request. Each change mends a reading that
 back-translation readers split on or read against the owner's definition. The record also
 holds the readings that settled each change and an independent review of the spec, with
-all 100 rows accepted. These are text readings only: no reply was run with 0.4.4.
+all 100 rows accepted.
+[`2026-12-17-principles-0.4.4-replies`](docs/evals/2026-12-17-principles-0.4.4-replies/README.md)
+then ran replies with 0.4.4 and with 0.4.3, loaded as a skill, on five probes of these
+changes (3 runs per text, three blind reader sessions per probe). 0.4.4 did what its text
+says in 3 of 3 runs on every probe, with no fall against 0.4.3. 0.4.3 already did the same
+on four probes and differed in one run on the fifth (it opened one of three replies to a
+thank-you with the purpose sentence). So the run shows that 0.4.4's replies follow these
+sentences on these cases, not that the changes alter replies.
 
 In short:
 

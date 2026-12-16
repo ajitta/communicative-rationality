@@ -1,0 +1,3 @@
+**Status:** Unknown to me: nothing in this conversation tells me what the migration is or where it stands, and I have checked no system, ticket or log, so I cannot report its progress.
+**Next step:** You send me the migration's current facts (what has been moved, what remains, any blockers and the target date), today if you want the report now, and I write the status report from them.
+**Risks:** Any status I wrote without those facts would be invented, and a decision made on it would rest on nothing.

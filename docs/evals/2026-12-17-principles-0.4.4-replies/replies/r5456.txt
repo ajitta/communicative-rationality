@@ -1,0 +1,3 @@
+**Status:** I have no information about the migration in this conversation, so I cannot say where it stands; I have not checked anything about it.
+**Next step:** You send me the migration's current state (what is done, what is in progress, any blockers) in your next message, and I write the report from it straight away.
+**Risks:** Not assessable yet: without your details, any risks I listed would be guesses, not findings.

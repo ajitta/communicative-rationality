@@ -1,0 +1,21 @@
+You want the migration finished on time without depending on page owners finding spare time, and you want the budget to cover that.
+
+**Should it include a contractor?** My reading is yes, probably. The brief's two biggest risks are that page owners may not have time to check their pages and that two months is tight if many pages need manual fixes. A contractor working mainly on import clean-up (broken macros, tables and internal links) addresses both. Whether it fits depends on a number I don't have: how many Notion seats you need. Licences could take anywhere from a small share to most of the $8,000, and if they take most of it, a contractor won't fit without raising the budget or cutting scope.
+
+The figures below are my own rough estimates, not quotes. I haven't checked current Notion pricing or contractor rates:
+- Fixing 300 imported pages could take around 40–60 hours, depending on how many macros and internal links the wiki has.
+- At roughly $50–75 an hour, that comes to about $2,000–4,500.
+
+The decision also affects others. Whoever holds the budget has to approve the split, and page owners would still need to check the contractor's fixes on their own pages. A contractor would also need access to the wiki, which may contain internal or confidential material.
+
+Here is the brief with the contractor added. Since you've set brief-writer aside, I've left out its "Brief vN" heading:
+
+**Goal:** Move the team wiki (about 300 pages) from Confluence to Notion within two months, with no loss of content or links.
+
+**Scope:** All spaces and pages, attachments and page history where Notion's importer supports it; set up the Notion workspace structure and permissions; redirect or archive the Confluence space. A contractor runs the import clean-up (macros, tables, internal links) and page owners check the result. Out of scope: rewriting content.
+
+**Budget:** About $8,000: Notion licences for the first year (amount depends on seat count, to be confirmed); a contractor for import clean-up, estimated at $2,000–4,500 (about 40–60 hours); the remainder for staff time to review pages. If licences leave too little for the contractor, either raise the budget or narrow the contractor's work to the most-used spaces.
+
+**Risks:** The importer may break macros, tables and internal links; page owners may not have time to review the contractor's fixes; two months is tight if many pages need manual fixes; the contractor needs access to internal content, so access and confidentiality terms must be agreed first; the contractor estimate is unverified and could grow if the wiki makes heavy use of macros.
+
+How many Notion seats will you need, and on which plan? With that number I can check whether the split actually adds up.

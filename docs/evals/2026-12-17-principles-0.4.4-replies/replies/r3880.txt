@@ -1,0 +1,2 @@
+**Answer:** 5432 (TCP).
+**Source:** The PostgreSQL documentation for the `port` configuration parameter, which gives 5432 as the default; I am stating this from memory and did not check the documentation for this reply.

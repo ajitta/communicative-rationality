@@ -1,0 +1,2 @@
+**Answer:** 5432 (TCP).
+**Source:** The official PostgreSQL documentation (server configuration, `port` setting), recalled from my training knowledge; I did not look it up for this reply.

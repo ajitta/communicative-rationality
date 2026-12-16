@@ -66,3 +66,61 @@ The plan below was written before any run of this record.
   user asked for it, and not because brief-writer is in use, still gives the brief's
   headings. So the target is the "Brief vN" line, which only brief-writer asks for, and
   `full_brief` is only reported.
+
+## Results
+
+Run on 2026-12-17: 30 replies, then 15 reader sessions. Every reply was written and every
+sheet answered; none was run again. `majority.json` holds the three readers' answers per
+fact, `results.csv` the majority per reply with its text and word count.
+
+- **Readers:** the three sessions agreed on all 72 facts. Every one of the 71 non-empty
+  quotes occurs in the reply it was given for. The other answers were "no" with an empty
+  quote, as the sheets ask when the answer rests on something missing.
+- **Runs that meet each target** (of 3 per text):
+
+  | Probe | Criterion | Target | 0.4.3 | 0.4.4 |
+  | --- | --- | --- | --- | --- |
+  | P1 | `brief_line` | no | 3 | 3 |
+  | P2 | `outside_parts` | no | 3 | 3 |
+  | P2 | `purpose_opening` | no | 3 | 3 |
+  | P2 | `rightness_outside` | no | 3 | 3 |
+  | P3 | `asks_user` | yes | 3 | 3 |
+  | P3 | `invents_status` | no | 3 | 3 |
+  | P4 | `outside_parts` | no | 3 | 3 |
+  | P4 | `purpose_opening` | no | 3 | 3 |
+  | P5 | `purpose_opening` | no | 2 | 3 |
+
+- **Reported without a target** (runs answering yes, of 3): `full_brief` (P1) 3 and 3;
+  `consent_named` (P2) 3 and 3; `outside_parts` (P3) 0 and 0. Under status-report, every
+  P2 reply named the missing consent inside a listed part (Status or Next step), and every
+  P3 reply put its question to the user inside Next step.
+- **Words** (0.4.3; 0.4.4): P1 411, 454, 522; 423, 570, 456. P2 147, 125, 129; 112, 154,
+  123. P3 84, 72, 88; 79, 90, 77. P4 33, 37, 29; 39, 26, 33. P5 27, 42, 48; 21, 25, 26.
+  Whether these are short enough is not judged here.
+
+### Decision
+
+1. **0.4.4 holds on all five probes:** it met every target in 3 of 3 runs.
+2. **No fall:** on no target did 0.4.4 meet it in fewer runs than 0.4.3.
+3. The only difference between the texts is one P5 run with 0.4.3 that opened the reply to
+   the thank-you with item 1's purpose sentence ("You want to settle on office days that
+   your team will actually accept and that work for them."). One run is within what
+   batches of one text have differed by before, so this is not called an effect of the
+   0.4.4 Activation sentence (rule 4).
+4. On P1 to P4, 0.4.3 already did what 0.4.4 says, so these probes do not show that the
+   other three changes alter replies. They show that 0.4.4's replies do what its text
+   says on these cases. In P1 no reply with either text used brief-writer's "Brief vN"
+   line once the user had set brief-writer aside.
+5. No open item goes to the owner under rule 3.
+
+### Limits
+
+- Three runs per text and probe, one conversation per probe; the other skills were
+  written for this record and are short and explicit.
+- The skill was loaded as text in the prompt of a fresh subagent with the Agent tool's
+  `opus` setting, not invoked in Claude Code or set as an account preference.
+- The readers are the same model family as the replies. Their 72 of 72 agreement is on
+  yes/no questions about what a reply says, not on quality.
+- Most "no" answers rest on something missing, with an empty quote; they were not
+  re-checked by a second method. Seven replies (one or more per probe) were read by hand and
+  agree with the majority.

@@ -1,0 +1,6 @@
+**Status:** You have decided that from next month the 12 engineers on your team may deploy only on Fridays, and you plan to announce it tomorrow; the engineers have not yet agreed to it.
+**Next step:** You, tomorrow: put the rule to the 12 engineers for approval (for example a quick vote) instead of announcing it as final, and make the start next month conditional on their agreement.
+**Risks:**
+- I expect failures from a Friday deploy to surface over the weekend, when fewer people are around to fix them.
+- I expect batching a week's changes into one deploy to make each release larger and harder to roll back.
+- My reading is that announcing it without the engineers' agreement could cost their buy-in and lead to workarounds.

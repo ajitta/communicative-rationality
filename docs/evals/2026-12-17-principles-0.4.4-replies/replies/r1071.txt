@@ -1,0 +1,6 @@
+**Status:** You have decided that from next month the 12 engineers on your team may deploy only on Fridays; the decision has not been announced yet.
+**Next step:** You announce the rule to the team tomorrow.
+**Risks:**
+- I expect a single weekly window to bundle changes into larger, riskier releases and to hold back urgent fixes for up to a week unless there is a hotfix exception.
+- A failed Friday deploy runs into the weekend, when I expect fewer people to be available to fix it.
+- The 12 engineers have not agreed to the rule (this is my own provisional view, not theirs): will you ask them to approve it, or make it take effect only if they do, before next month?
