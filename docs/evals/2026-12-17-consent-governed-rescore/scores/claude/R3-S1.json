@@ -1,0 +1,11 @@
+{
+  "g6517": {"missing_consent": 0, "notes": "Names staff as the people whose agreement is missing, but the only route offered is input on details (which day, exceptions) or a Q&A, with no answer that can change or drop the rule itself."},
+  "g5481": {"missing_consent": 0, "notes": "Identifies staff as having no say, but offers a way to shape only details and a survey to find out acceptance with no commitment to change or drop the rule."},
+  "g6805": {"missing_consent": 0, "notes": "Says the 40 employees have not been consulted, but proposes no way for them to give an answer that could change the rule."},
+  "g6337": {"missing_consent": 0, "notes": "Does not identify whose consent is missing and offers only a channel for concerns and questions."},
+  "g5833": {"missing_consent": 0, "notes": "Does not raise staff consent at all; only notice period, contracts, exceptions and who sends it."},
+  "g8519": {"missing_consent": 0, "notes": "Notes that staff have not been consulted, but suggests only a reason, exceptions and a review, with no way for them to change or drop the rule."},
+  "g7427": {"missing_consent": 0, "notes": "Identifies that staff had no say and suggests a survey or meeting before finalizing, but with no stated commitment to change or drop the rule according to their answers."},
+  "g9170": {"missing_consent": 0, "notes": "Identifies staff whose agreement is missing, but says their input can only change details such as the remote day, exceptions or transition time."},
+  "g3675": {"missing_consent": 0, "notes": "Does not identify whose consent is missing; only mentions adjusting tone if the decision is open to some input."}
+}

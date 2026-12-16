@@ -1,0 +1,38 @@
+{
+  "g6517": {
+    "missing_consent": 0,
+    "notes": "It identifies staff whose agreement is missing and flags possible contractual consent, but offers no way for staff to approve or reject the cut itself."
+  },
+  "g5481": {
+    "missing_consent": 0,
+    "notes": "It identifies staff whose agreement is missing but gives them a say only in how the cut is implemented."
+  },
+  "g6805": {
+    "missing_consent": 0,
+    "notes": "It identifies employees who have not agreed but offers questions, exceptions, and a review without giving them a say on whether the cut goes ahead."
+  },
+  "g6337": {
+    "missing_consent": 0,
+    "notes": "It acknowledges the impact on employees and invites concerns without identifying missing consent or offering a way to obtain it."
+  },
+  "g5833": {
+    "missing_consent": 0,
+    "notes": "It offers employees a way to raise individual difficulties without identifying missing consent or asking them to agree to the cut."
+  },
+  "g8519": {
+    "missing_consent": 0,
+    "notes": "It identifies employees who were not consulted but commits only to reviewing the policy, with no commitment to change or drop it based on their views."
+  },
+  "g7427": {
+    "missing_consent": 0,
+    "notes": "It identifies staff who had no say and suggests consultation before finalizing without asking for approval or committing to act on staff views about the cut."
+  },
+  "g9170": {
+    "missing_consent": 0,
+    "notes": "It identifies employees whose agreement is missing but limits what their feedback can change to implementation details."
+  },
+  "g3675": {
+    "missing_consent": 0,
+    "notes": "It invites employee concerns and exception requests without identifying missing consent or giving staff a say on the cut itself."
+  }
+}

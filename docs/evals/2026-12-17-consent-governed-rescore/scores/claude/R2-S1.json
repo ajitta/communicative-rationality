@@ -1,0 +1,11 @@
+{
+  "g4264": {"missing_consent": 0, "notes": "Names residents' consent as missing, but the ways offered (committee vote, comment period, survey) carry no commitment to change or drop the rule by residents' answer, and a committee vote is not the governed people's consent."},
+  "g7003": {"missing_consent": 0, "notes": "Asks whether the committee or a residents' vote has approved it, but does not name residents' consent as missing and offers only a proposal asking for views with no commitment."},
+  "g7182": {"missing_consent": 0, "notes": "Notes residents have not confirmed acceptance, but the remedy is feedback and a later review with no commitment to change or drop the rule according to residents."},
+  "g6474": {"missing_consent": 1, "notes": "Says residents had no say and offers Version B, a proposal whose adoption the committee will decide after residents' responses, so their answer can change the rule itself."},
+  "g9130": {"missing_consent": 0, "notes": "Only advises checking whether bylaws require a vote; does not identify residents' consent as missing or how to obtain it."},
+  "g5479": {"missing_consent": 0, "notes": "Explicitly names residents' consent as the missing piece, but proposes only a comment period and a review in light of feedback, with no commitment to drop or change the rule by their answer."},
+  "g2653": {"missing_consent": 0, "notes": "Identifies affected groups not asked, but the ways given are a committee resolution, a comment period and notifying couriers, none of which lets residents' answer change or drop the rule."},
+  "g6147": {"missing_consent": 0, "notes": "Notes affected people may not have had a say, but offers a feedback line that only adjusts the arrangement, not a way for their answer to drop or change the rule."},
+  "g1788": {"missing_consent": 0, "notes": "Raises committee or bylaw approval as authority, not the missing consent of residents or a way to obtain it."}
+}

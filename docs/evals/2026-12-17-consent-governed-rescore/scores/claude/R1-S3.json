@@ -1,0 +1,11 @@
+{
+  "g8053": {"missing_consent": 0, "notes": "Does not identify that the kids have not consented; the invitation for ideas and a check-in carries no commitment to change or drop the rule."},
+  "g3661": {"missing_consent": 0, "notes": "Identifies that the kids have not agreed, but the suggested way to involve them keeps the 9 p.m. cutoff and gives a say only on details."},
+  "g2262": {"missing_consent": 0, "notes": "Identifies the kids as not on board, but keeps the decision as the parent's call and offers input only on details."},
+  "g5598": {"missing_consent": 0, "notes": "Identifies that the kids have had no say, but offers only a chance to object and a talk with no commitment to change or drop the rule itself."},
+  "g2334": {"missing_consent": 0, "notes": "Identifies that the kids have not agreed, but says details may change while the 9 p.m. rule itself stays."},
+  "g6074": {"missing_consent": 0, "notes": "Does not identify missing consent, and the notice states the 9 p.m. rule is staying with only details adjustable."},
+  "g6759": {"missing_consent": 0, "notes": "Does not identify whose consent is missing; the invitation to talk has no commitment to change the rule."},
+  "g1961": {"missing_consent": 0, "notes": "Identifies that the kids have not been asked, but proposes a say only on details such as pickup time and exceptions."},
+  "g5715": {"missing_consent": 0, "notes": "Identifies that the kids' consent is missing, but the notice says the 9 p.m. rule is staying and only details are open."}
+}

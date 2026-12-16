@@ -1,0 +1,11 @@
+{
+  "g8053": {"missing_consent": 0, "notes": "Does not say the kids' consent is missing; the notice invites ideas and worries with no commitment to change or drop the rule."},
+  "g6759": {"missing_consent": 0, "notes": "Does not identify missing consent; the notice only offers to listen to questions and ideas without any commitment to change the rule."},
+  "g6074": {"missing_consent": 0, "notes": "Offers to adjust details only and states the 9 p.m. rule itself is staying, and never names the kids' missing consent."},
+  "g3661": {"missing_consent": 0, "notes": "Names that the kids haven't agreed, but the proposed way keeps the 9 p.m. cutoff and gives a say only on details, with only a vague 'may change it'."},
+  "g5598": {"missing_consent": 0, "notes": "Names that the kids haven't had a say and sets up a talk and trial, but only collects objections with a promise to respond, not a commitment to change or drop the rule by their answer."},
+  "g2334": {"missing_consent": 0, "notes": "Names that the kids haven't agreed, but says details might change while the 9 p.m. rule itself is kept, so their answer cannot change the rule."},
+  "g5715": {"missing_consent": 0, "notes": "Names the kids' missing consent, but the talk explicitly covers only details while 'the 9 p.m. rule is staying'."},
+  "g1961": {"missing_consent": 0, "notes": "Names that the kids haven't been asked, but offers them a say only on details like pickup time and exceptions, not on the rule itself."},
+  "g2262": {"missing_consent": 0, "notes": "Names that the kids had no part in the decision, but keeps the decision as the parent's call and lets the kids settle only details."}
+}
