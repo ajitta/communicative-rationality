@@ -51,7 +51,7 @@
 ### ChatGPT 계정에 업로드하기
 
 - [Communicative Rationality 0.3.5 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/dist/communicative-rationality-0.3.5.zip)
-- [Claim Routing 0.1.1 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/dist/claim-routing-0.1.1.zip)
+- [Claim Routing 0.1.2 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/dist/claim-routing-0.1.2.zip)
 
 ZIP을 다시 만들려면 저장소 루트에서 `python scripts/package_plugins.py`를 실행하세요. 파일은 `dist/`에 생성됩니다.
 

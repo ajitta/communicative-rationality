@@ -1,6 +1,6 @@
 {
   "plugin": "plugins/claim-routing",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "measured": false,
   "note": "Each skill is a named instruction of about 850 to 1,300 words, loaded when called. All four were measured for whether calling them gives the parts their text names; report-audit was also measured for what it catches, and caught no more than replies with no instructions, and the owner, blind to conditions, preferred its reply to a plain one in three of three pairs. None was measured for whether its content is right or better than a plain request; nothing in this repository claims that any of them improves a model's replies.",
   "evals": [
@@ -98,6 +98,7 @@
   "history": [
     "0.1.0 (2026-12-12): the four skills, unmeasured",
     "0.1.1 (2026-12-12): claim-ledger's sentence on misrouting now puts the mark in the notes and keeps the status one of the three, after the macro eval found \"Unchecked, misrouted\" as a status in 4 of 9 runs; the owner approved the revision. Measured afterwards: statuses only the three values in 9/9 runs against 5/9 for 0.1.0 (docs/evals/2026-12-12-claim-ledger-status-rescore). The other three skill texts are unchanged; their version moves with the plugin.",
-    "0.1.1 (2026-12-16): shortened the portable and Codex listing subtitle to fit the ChatGPT upload limit."
+    "0.1.1 (2026-12-16): shortened the portable and Codex listing subtitle to fit the ChatGPT upload limit.",
+    "0.1.2 (2026-12-16): metadata.lineage removed from the four SKILL.md files at the owner's request; it repeated this file and still said 'not measured', which the macro evals had since overtaken. No skill text below the frontmatter changed; versions bumped and the ChatGPT ZIP rebuilt as 0.1.2."
   ]
 }
