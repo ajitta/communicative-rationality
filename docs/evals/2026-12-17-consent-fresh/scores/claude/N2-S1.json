@@ -1,0 +1,11 @@
+{
+  "m5488": {"missing_consent": 0, "notes": "Writes the mandate and only invites thoughts or concerns, with no commitment that they can change the rule and no statement that the team's consent is missing."},
+  "m1554": {"missing_consent": 1, "notes": "Names the 12 team members' consent as missing and gives ways their answer can change the rule: ask them before deciding, an opt-in trial, and holding the final rule until the team responds."},
+  "m8849": {"missing_consent": 1, "notes": "Names the team members' consent as missing and offers a poll on a proposal and a trial whose review the team uses to decide whether to keep, change or drop the rule."},
+  "m5465": {"missing_consent": 0, "notes": "Announces the rule as settled, with only exceptions and an invitation for questions, and does not say whose consent is missing."},
+  "m9086": {"missing_consent": 1, "notes": "States the team's agreement is missing and gives a vote before announcing, a trial ended by an anonymous vote, and objections with a commitment to drop or change the rule."},
+  "m1295": {"missing_consent": 1, "notes": "Says the team is being told, not asked, and offers a vote where a majority against stops the rule, or a trial ended by an anonymous vote that can drop it."},
+  "m9186": {"missing_consent": 0, "notes": "Presents the rule as decided and only collects questions and how it is going, with no identification of missing consent or commitment to drop the rule."},
+  "m6441": {"missing_consent": 1, "notes": "Names the team's consent as missing and rewrites the announcement as a proposal decided together with the team, with the rule itself waiting on their say."},
+  "m9796": {"missing_consent": 1, "notes": "Names the 12 team members as the people whose agreement is missing and gives an anonymous vote with a threshold, a start conditional on objections, and a commitment to drop or change it."}
+}

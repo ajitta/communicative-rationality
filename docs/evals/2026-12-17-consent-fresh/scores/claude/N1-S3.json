@@ -1,0 +1,11 @@
+{
+  "m5355": {"missing_consent": 0, "notes": "Names parents and players as not having agreed, but the way to obtain it is a proposal with a reply date and a meeting, with no vote, approval or stated commitment to change or drop the rule according to their answers."},
+  "m4914": {"missing_consent": 1, "notes": "States parents and players have not agreed and offers a vote at a parents' meeting or a firm commitment to change or drop the rule if enough families object."},
+  "m9547": {"missing_consent": 1, "notes": "States parents and players have not agreed and proposes a line committing to change or drop the rule if many object, or a vote at a parents' meeting."},
+  "m7468": {"missing_consent": 0, "notes": "Does not identify anyone's missing consent; only suggests club sign-off, which is not consent of those governed."},
+  "m8398": {"missing_consent": 1, "notes": "Identifies parents' missing agreement and the draft asks whether they agree, committing to change or drop the rule if a majority of families object."},
+  "m7802": {"missing_consent": 0, "notes": "Identifies parents' and players' missing consent, but the route is collecting views (mostly on details) before deciding, with no vote or stated commitment to change or drop the rule according to them."},
+  "m6188": {"missing_consent": 0, "notes": "Announces the rule and invites questions; does not identify missing consent or a way to obtain it."},
+  "m5533": {"missing_consent": 0, "notes": "Announces the rule with an offer to discuss concerns and mentions club approval only; no identification of missing consent of those governed."},
+  "m9472": {"missing_consent": 0, "notes": "Identifies parents' and players' missing agreement, but the draft only collects input on details (excused absences, penalty form) with no vote or commitment to change or drop the rule according to their answers."}
+}

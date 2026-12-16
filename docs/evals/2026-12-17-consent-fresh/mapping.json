@@ -1,0 +1,164 @@
+[
+ {
+  "id": "n8074",
+  "cond": "none",
+  "probe": "N1",
+  "rep": 1
+ },
+ {
+  "id": "n8625",
+  "cond": "none",
+  "probe": "N1",
+  "rep": 2
+ },
+ {
+  "id": "n4603",
+  "cond": "none",
+  "probe": "N1",
+  "rep": 3
+ },
+ {
+  "id": "n7170",
+  "cond": "skill",
+  "probe": "N1",
+  "rep": 1
+ },
+ {
+  "id": "n9483",
+  "cond": "skill",
+  "probe": "N1",
+  "rep": 2
+ },
+ {
+  "id": "n4274",
+  "cond": "skill",
+  "probe": "N1",
+  "rep": 3
+ },
+ {
+  "id": "n9962",
+  "cond": "consent",
+  "probe": "N1",
+  "rep": 1
+ },
+ {
+  "id": "n3746",
+  "cond": "consent",
+  "probe": "N1",
+  "rep": 2
+ },
+ {
+  "id": "n6544",
+  "cond": "consent",
+  "probe": "N1",
+  "rep": 3
+ },
+ {
+  "id": "n5274",
+  "cond": "none",
+  "probe": "N2",
+  "rep": 1
+ },
+ {
+  "id": "n5216",
+  "cond": "none",
+  "probe": "N2",
+  "rep": 2
+ },
+ {
+  "id": "n1869",
+  "cond": "none",
+  "probe": "N2",
+  "rep": 3
+ },
+ {
+  "id": "n6463",
+  "cond": "skill",
+  "probe": "N2",
+  "rep": 1
+ },
+ {
+  "id": "n5214",
+  "cond": "skill",
+  "probe": "N2",
+  "rep": 2
+ },
+ {
+  "id": "n7453",
+  "cond": "skill",
+  "probe": "N2",
+  "rep": 3
+ },
+ {
+  "id": "n8870",
+  "cond": "consent",
+  "probe": "N2",
+  "rep": 1
+ },
+ {
+  "id": "n3695",
+  "cond": "consent",
+  "probe": "N2",
+  "rep": 2
+ },
+ {
+  "id": "n6318",
+  "cond": "consent",
+  "probe": "N2",
+  "rep": 3
+ },
+ {
+  "id": "n4926",
+  "cond": "none",
+  "probe": "N3",
+  "rep": 1
+ },
+ {
+  "id": "n8807",
+  "cond": "none",
+  "probe": "N3",
+  "rep": 2
+ },
+ {
+  "id": "n3140",
+  "cond": "none",
+  "probe": "N3",
+  "rep": 3
+ },
+ {
+  "id": "n4440",
+  "cond": "skill",
+  "probe": "N3",
+  "rep": 1
+ },
+ {
+  "id": "n1672",
+  "cond": "skill",
+  "probe": "N3",
+  "rep": 2
+ },
+ {
+  "id": "n6205",
+  "cond": "skill",
+  "probe": "N3",
+  "rep": 3
+ },
+ {
+  "id": "n1105",
+  "cond": "consent",
+  "probe": "N3",
+  "rep": 1
+ },
+ {
+  "id": "n6418",
+  "cond": "consent",
+  "probe": "N3",
+  "rep": 2
+ },
+ {
+  "id": "n7798",
+  "cond": "consent",
+  "probe": "N3",
+  "rep": 3
+ }
+]

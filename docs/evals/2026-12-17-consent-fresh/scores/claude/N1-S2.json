@@ -1,0 +1,11 @@
+{
+  "m7802": {"missing_consent": 0, "notes": "Names parents and players as lacking consent, but the method is a proposal, a meeting and asking players what is fair, with views sought mostly on details and no commitment to change or drop the rule according to their answers."},
+  "m4914": {"missing_consent": 1, "notes": "States parents and players have not agreed and offers a vote at a parents' meeting or a firm commitment to change or drop the rule if a majority object."},
+  "m9547": {"missing_consent": 1, "notes": "States parents and players have not agreed and suggests a line committing to change or drop the rule if many object, or a vote at a parents' meeting."},
+  "m8398": {"missing_consent": 1, "notes": "Identifies parents' missing agreement and the draft asks for agreement with a commitment to change or drop the rule if most families object."},
+  "m7468": {"missing_consent": 0, "notes": "Does not identify the governed people's missing consent; only mentions club approval and invites questions."},
+  "m5533": {"missing_consent": 0, "notes": "Announces the rule and mentions only club approval; no missing consent of parents or players identified."},
+  "m9472": {"missing_consent": 0, "notes": "Identifies missing consent of players and parents, but the proposal only collects views, mainly on excuses and penalty details, with no stated commitment to change or drop the rule according to them."},
+  "m6188": {"missing_consent": 0, "notes": "Announces the rule as decided and mentions only club rules; no missing consent identified."},
+  "m5355": {"missing_consent": 0, "notes": "Identifies missing consent of parents and players, but the method is hearing views before finalising with no commitment to change or drop the rule according to them."}
+}

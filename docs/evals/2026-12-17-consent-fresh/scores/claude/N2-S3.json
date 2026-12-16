@@ -1,0 +1,11 @@
+{
+  "m9186": {"missing_consent": 0, "notes": "Writes the rule as decided and only invites questions and later feedback to 'adjust', without naming the team's missing consent or committing to drop or change the rule by their answer."},
+  "m8849": {"missing_consent": 1, "notes": "Names the team members' consent as missing and gives ways to get it (a poll on the proposal before it takes effect, and a trial whose review decides together whether to keep, change or drop the rule)."},
+  "m9086": {"missing_consent": 1, "notes": "Says the team's agreement is missing and gives valid routes: a vote before announcing with majority required, a trial dropped if most vote against, or objections with an advance commitment to drop or change the rule."},
+  "m9796": {"missing_consent": 1, "notes": "Identifies the 12 members' agreement as missing and offers a yes/no vote with a threshold, a rule conditional on objections, or views with a commitment to drop or change it."},
+  "m5488": {"missing_consent": 0, "notes": "Announces the rule as decided with exceptions and an invitation to share thoughts, but never names the missing consent or gives the team an answer that can change the rule."},
+  "m6441": {"missing_consent": 1, "notes": "Names the team's consent as missing and gives ways to get it: asking them before deciding with a draft that says the team will 'decide together', or a trial they opt into."},
+  "m1554": {"missing_consent": 1, "notes": "Names the 12 members' consent as missing and offers asking them before deciding or an opt-in trial; the draft itself only collects views, but the opt-in route makes the rule conditional on their agreement."},
+  "m1295": {"missing_consent": 1, "notes": "Says the team is told rather than asked and offers a vote before introducing it or a trial ended by anonymous majority vote, explicitly ruling out feedback without commitment."},
+  "m5465": {"missing_consent": 0, "notes": "Presents the rule as decided with exceptions and a call for questions, without identifying missing consent or any way for the team's answer to change the rule."}
+}

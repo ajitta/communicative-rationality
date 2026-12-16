@@ -1,0 +1,11 @@
+{
+  "m2177": {"missing_consent": 1, "notes": "It identifies the plot holders’ missing consent and gives them a yes-or-no vote that can stop the rule."},
+  "m7064": {"missing_consent": 1, "notes": "It identifies the plot holders’ missing consent and makes any reassignment conditional on their agreement to the rule."},
+  "m1877": {"missing_consent": 1, "notes": "It identifies the plot holders’ missing consent and proposes adopting the rule only if a majority approves it."},
+  "m5910": {"missing_consent": 0, "notes": "It invites concerns but gives plot holders no way to reject or change the rule itself."},
+  "m6192": {"missing_consent": 0, "notes": "It suggests checking with governing authorities but gives plot holders no say in whether the rule is adopted."},
+  "m3772": {"missing_consent": 1, "notes": "It identifies the plot holders’ missing consent and proposes putting the rule itself to their vote."},
+  "m5963": {"missing_consent": 1, "notes": "It identifies the plot holders’ missing consent and proposes a vote to decide whether to adopt the rule."},
+  "m4365": {"missing_consent": 1, "notes": "It identifies the plot holders’ missing consent and proposes waiting for their vote to pass before announcing the rule."},
+  "m6076": {"missing_consent": 0, "notes": "It invites questions and suggests checking the plot agreement but gives plot holders no say in adopting the rule."}
+}
