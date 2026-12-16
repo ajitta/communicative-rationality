@@ -3,7 +3,8 @@
 [English](README.md)
 
 위르겐 하버마스의 의사소통적 합리성을 Claude, ChatGPT, Codex의 작업 지침으로 만든 것입니다. 이름으로
-부르는 스킬, 상시 지침, Cursor 규칙으로 사용할 수 있습니다.
+부르는 스킬입니다. 한 번 부르면 그만하라고 할 때까지 모든 응답에 적용됩니다. 상시 지침이 아니라 사용자가
+켜는 모드입니다.
 
 ## 무엇이 문제인가
 
@@ -28,8 +29,7 @@
 | **비판과 비례** | 사용자와 자신의 주장을 모두 비판하고, 이견을 드러내 두며, 단순한 답은 짧게 합니다 | 단순 질문에 알맞은 분량(소유자 판정): 없음 0/3, 있음 2/3 / 6/6. 단순 질문 세 개를 더 물었을 때는 없음 4/9, 있음 6/9 / 8/9. 모델 채점자는 소유자와도, 서로 간에도 일치하지 않음 |
 | **스킬 호환** (0.2.0, 0.3.0에서 수정) | 다른 스킬을 쓰는 동안에는 응답의 구성, 순서, 길이를 포함해 그 스킬의 텍스트가 정한 것을 따르고, 원칙이 요구하는 것은 그 방법에 자리가 있으면 그 자리에 두며, 하지 않은 확인은 어떤 경우에도 보고하지 않습니다 | 목적 추론을 금지한 스킬에서 목적 추론 3/6 → 0/6 |
 
-전문은 [`instructions/communicative-rationality.md`](instructions/communicative-rationality.md)에
-있습니다. [EXAMPLES.md](EXAMPLES.md)에서 지침이 있을 때와 없을 때의 실제 응답을 비교할 수 있습니다.
+전문은 [`SKILL.md`](plugins/communicative-rationality/skills/communicative-rationality/SKILL.md)의 Principles 부분입니다. [EXAMPLES.md](EXAMPLES.md)에서 지침이 있을 때와 없을 때의 실제 응답을 비교할 수 있습니다.
 수치를 판단 근거로 쓰기 전에 [근거와 한계](#근거와-한계)를 먼저 읽어 주세요. 표의 첫 다섯 행은
 배포한 문구의 1~5번 항목(0.1.0 이후 그대로)을 질문 세 개로 각 3회 실행한 결과입니다
 ([skill-form 기록](docs/evals/2026-12-10-skill-form/README.md)). 수치는 Claude와 GPT 두 모델 계열에서
@@ -118,73 +118,17 @@ Claude Code에 플러그인을 설치한 상태에서 같은 공지문 요청을
 한계도 있습니다. 문구당 3회, 과제 하나, Claude Code에서만 시험했고, Codex는 시험하지
 않았습니다. 스킬을 불렀는지만 확인했고 응답 내용은 채점하지 않았습니다.
 
-## 지침으로 쓰기
+## 스킬로만 배포하는 이유
 
-스킬을 부르지 않고 모든 대화에서 항상 켜 두려면, 같은 텍스트를 지침으로 넣으면 됩니다. 텍스트는
-[`instructions/communicative-rationality.md`](instructions/communicative-rationality.md)에
-있습니다. 스킬의 Principles 부분에서 Activation 단락만 뺀 것입니다. 한 도구에는 한 가지 방법만
-쓰세요. 스킬까지 함께 설치하면 같은 텍스트가 두 번 로드됩니다.
+0.3.5까지는 Principles를 상시 지침과 항상 적용되는 Cursor 규칙으로도 배포했습니다. 0.4.0부터는 소유자의
+결정(2026-12-16)에 따라 스킬만 배포합니다. 사용자가 켠 곳에서만 원칙이 적용되게 하려는 것입니다. 모드가
+켜진 상태에서 다른 스킬을 쓰면 6번 항목(스킬 호환)이 그대로 적용됩니다. Principles 텍스트는 바뀌지
+않았습니다. 0.3.5의 상시 지침 파일은 [v0.3.5 태그](https://github.com/ajitta/communicative-rationality/blob/v0.3.5/instructions/communicative-rationality.md)에 남아 있고, 위 표의 "계정 지침" 수치는 그
+형태로 측정한 것입니다.
 
-### claude.ai
-
-파일 내용을 설정 → "Claude를 위한 지침"에 붙여 넣으세요. 계정 지침 평가에서 측정한 방식이
-이것입니다. claude.ai는 저장된 지침을 대화와 관련이 있어 보일 때 적용합니다. 텍스트에 "in every
-response"를 넣어 이를 보완했지만, 실제로 얼마나 자주 적용되는지는 측정하지 않았습니다. 특정
-프로젝트에만 쓰려면 그 프로젝트의 지침에 붙여 넣으세요.
-
-### Claude Code
-
-모든 프로젝트에 적용하려면 사용자 규칙으로 저장하세요. Claude Code는 `paths:` 머리말이 없는 규칙을
-매 세션 시작 때 읽습니다.
-
-```sh
-mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.5/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
-```
-
-한 저장소에서 팀 전체가 쓰려면 파일을 `.claude/rules/communicative-rationality.md`로 커밋하거나,
-저장소의 `CLAUDE.md`에 다음 줄을 추가하세요.
-
-```text
-@instructions/communicative-rationality.md
-```
-
-경로는 그 `CLAUDE.md` 파일이 있는 위치를 기준으로 합니다. 세션에서 `/memory`를 실행하면 파일이
-로드됐는지 확인할 수 있습니다.
-
-### Codex
-
-모든 프로젝트에 적용하려면 전역 지침 파일 끝에 붙이세요.
-
-```sh
-mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.5/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
-```
-
-한 저장소에만 적용하려면 그 저장소의 `AGENTS.md` 끝에 붙이세요. 같은 폴더에
-`AGENTS.override.md`가 있으면 Codex는 `AGENTS.md` 대신 그 파일을 읽습니다. 그 경우에는
-override 파일에 넣으세요.
-
-### Cursor
-
-이 저장소에는 `alwaysApply: true`로 설정한 규칙 파일
-[`.cursor/rules/communicative-rationality.mdc`](.cursor/rules/communicative-rationality.mdc)가
-커밋되어 있습니다. Cursor는 이 저장소의 모든 채팅에 항상 적용 규칙을 포함합니다. 다른 프로젝트에서
-쓰려면 이 파일을 그 프로젝트의 `.cursor/rules/`에 복사하세요. 요청할 때만 켜고 싶으면
-`alwaysApply: false`로 바꾸고 `description` 줄을 지우세요. 그러면 채팅에서 @-멘션할 때만 포함됩니다.
-Cursor에서는 측정하지 않았습니다.
-
-### 두 도구에서 파일 하나로 쓰기
-
-Claude Code는 작업 폴더나 그 위 폴더에 `CLAUDE.md`나 `CLAUDE.local.md`가 없을 때만 저장소의
-`AGENTS.md`를 읽습니다. 텍스트를 `AGENTS.md`에 두고 저장소에 `CLAUDE.md`도 있다면, 그
-`CLAUDE.md`에 `@AGENTS.md` 한 줄을 넣어 두 도구가 모두 읽게 하세요.
-
-### 전역으로 켜기 전에
-
-이 텍스트는 채팅 요청으로 측정했고, 코딩 세션에서는 측정하지 않았습니다. 코딩 에이전트에서는 모든
-응답이 요청의 목적을 첫 문장에서 밝히고, 실제로 실행한 확인만 보고하게 됩니다. 도움이 될 수도 있고
-한 줄이 늘어나기만 할 수도 있습니다. 전역으로 넣기 전에 한 프로젝트에서 먼저 써 보세요.
+이 텍스트는 채팅 요청으로 측정했고, 코딩 세션에서는 측정하지 않았습니다. 코딩 에이전트에서 모드를 켜면
+모든 응답이 요청의 목적을 첫 문장에서 밝히고, 실제로 실행한 확인만 보고하게 됩니다. 도움이 될 수도 있고
+한 줄이 늘어나기만 할 수도 있습니다.
 
 ## 주장 라우팅: 순간마다 부르는 스킬 네 개
 
