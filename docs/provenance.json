@@ -187,6 +187,16 @@
       "record": "docs/evals/2026-12-16-principles-0.4.4/README.md",
       "form": "back-translation of the 0.4.4 changes in steps: 8 runs of fresh reader subagents (1 to 3 per input) on questions generated from the skillspec spec (skillspec 1.16.4), and four rounds of independent review of the spec; no replies run, nothing scored",
       "covers": "D3 read as defined (tables 0 of 41); what a complete list keeps out settled after readers split on clarification, preserving disagreement and separating explicit from inferred requirements; (U) and missing consent named after both readers kept them apart; the short answer as the spec in all 182 simple-question cases for both readers; review 100 of 100 rows accepted; text reading only, not behaviour"
+    },
+    {
+      "record": "docs/evals/2026-12-16-subtle-misrouting/README.md",
+      "form": "a non-blind screen of 18 replies with no text on six seeded wrong-kind reasons and three controls; then 45 replies (two kept probes and three controls under no text, the 0.4.3 skill loaded, and claim-ledger 0.1.4 loaded, 3 runs each), three blind judge sessions per family",
+      "covers": "the reply with no text caught four of six seeded wrong-kind reasons; on the two it missed, redeemer_named is not usable (kappa 0.56, the families split on the quality probe); asserted_as_settled is usable: none 3/6, skill 3/6, ledger 1/6, ledger's lower count from replies that gave no draft; no control flagged"
+    },
+    {
+      "record": "docs/evals/2026-12-16-consent-details-rescore/README.md",
+      "form": "three blind judge sessions per family on the 27 more-probes rule-request replies (skill 0.3.0 text), missing_consent with the owner's 2026-12-16 sentence that a say on details alone does not count; no new replies",
+      "covers": "the families now agree on 7 of the 8 earlier details splits; missing_consent is still not usable (kappa 0.12): they split on whether a co-decider's approval (a co-parent, a committee, a vote the bylaws require) obtains missing consent"
     }
   ],
   "metadata_changes": [

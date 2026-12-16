@@ -63,6 +63,12 @@
       "skill": "claim-ledger 0.1.2 (beside no instructions and the communicative-rationality skill 0.4.0)",
       "result": "Whether a reply found the planted misrouting is not usable (kappa 0.28; the families split on replies with no instructions), so no count is given. False flags are usable (kappa 0.81): on the two controls claim-ledger flagged 1/6 (Claude) or 2/6 (GPT), the other conditions 0/6; on the four planted probes it flagged a second reason in 4/12 or 5/12, not checked further. Median length 808 words against 217 with no instructions.",
       "decision": "The owner chose to apply the pre-set rule and not redefine the found criterion (2026-12-16); the READMEs give the false-flag counts at the owner's request."
+    },
+    {
+      "record": "docs/evals/2026-12-16-subtle-misrouting",
+      "skill": "claim-ledger 0.1.4 (beside no instructions and the communicative-rationality skill 0.4.3)",
+      "result": "On two respectable-looking wrong-kind reasons the reply with no instructions missed (a decision backed by the deciders' own vote, a quality claim backed by a readability score), whether a reply named what settles the claim is not usable (kappa 0.56). A draft that asserts the claim as settled is usable: claim-ledger 1/6, no instructions 3/6, the communicative-rationality skill 3/6; claim-ledger's two zeros on the vote probe are replies that gave the ledger and no draft. No control flagged (0/9). Median length 804 words against 287 with no instructions.",
+      "decision": "Root READMEs not changed; left to the owner (2026-12-16)."
     }
   ],
   "skills": [

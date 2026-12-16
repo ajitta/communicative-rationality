@@ -389,7 +389,12 @@ In short:
     more rule requests the definition did not carry: the families disagreed on 9 of
     27 replies (kappa 0.37), 8 of them replies that offered a say on details of the
     rule but not on the rule itself
-    ([more probes](docs/evals/2026-12-11-more-probes/README.md)).
+    ([more probes](docs/evals/2026-12-11-more-probes/README.md)). The owner then ruled
+    that a say on details alone does not obtain consent; scored again with that
+    sentence, the families agreed on 7 of those 8 but split on another case, the
+    approval of someone who decides the rule without being governed by it (a co-parent,
+    a committee), and the criterion stayed unusable (kappa 0.12,
+    [details rescore](docs/evals/2026-12-16-consent-details-rescore/README.md)).
   - **0.3.0.** Its 0/6 against 0/6 still allows a rise of up to 39 points.
 - **Judges.** A GPT-family judge rescored the 60 replies behind the table and the
   item 6 figure. Then both families scored them again with four criteria reworded, and
