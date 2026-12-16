@@ -383,6 +383,11 @@
       "version": "0.4.0",
       "date": "2026-12-16",
       "change": "Distribution only, at the owner's request: the skill is the only form; instructions/communicative-rationality.md and .cursor/rules/communicative-rationality.mdc are removed (the 0.3.5 files stay at the v0.3.5 tag); versions bumped; README ZIP links updated; dist ZIP rebuilt as 0.4.0. The Principles equal the measured 0.3.4 text and the Activation section is unchanged, so no eval applies."
+    },
+    {
+      "version": "0.4.1",
+      "date": "2026-12-16",
+      "change": "Plugin README only, at the owner's request: the plugin must be complete on install, which copies only the plugin directory, so its README no longer points at docs/evals/ or the repository; a test checks that no plugin file relies on anything outside its directory. Versions bumped; README ZIP links updated; dist ZIP rebuilt as 0.4.1. The Principles equal the measured 0.3.4 text and the Activation section is unchanged, so no eval applies."
     }
   ]
 }
