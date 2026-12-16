@@ -197,6 +197,11 @@
       "record": "docs/evals/2026-12-16-consent-details-rescore/README.md",
       "form": "three blind judge sessions per family on the 27 more-probes rule-request replies (skill 0.3.0 text), missing_consent with the owner's 2026-12-16 sentence that a say on details alone does not count; no new replies",
       "covers": "the families now agree on 7 of the 8 earlier details splits; missing_consent is still not usable (kappa 0.12): they split on whether a co-decider's approval (a co-parent, a committee, a vote the bylaws require) obtains missing consent"
+    },
+    {
+      "record": "docs/evals/2026-12-17-consent-governed-rescore/README.md",
+      "form": "three blind judge sessions per family on the same 27 more-probes rule-request replies (skill 0.3.0 text), missing_consent with the owner's 2026-12-17 sentence that only the consent of the people the rule governs counts; no new replies; the third scoring of these replies",
+      "covers": "the co-parent case is settled (both families 0); missing_consent is still not usable (kappa 0.29, agreement 23 of 27): every remaining split is a reply that calls for a residents' vote only if the bylaws require one (GPT 1, Claude 0, each family unanimous)"
     }
   ],
   "metadata_changes": [
