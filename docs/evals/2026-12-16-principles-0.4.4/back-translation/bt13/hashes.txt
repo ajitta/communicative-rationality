@@ -1,0 +1,4 @@
+105370f43834d7c2 *./answers/answers_1_TC.txt
+361a563d77a3a116 *./expected.txt
+35b6b6b4472280f6 *./expected_TC.txt
+4d01cd7a97e61711 *./in/input-TC.md

@@ -1,0 +1,5 @@
+7409ef10fd506b0f *./answers/answers_1_S.txt
+ce76d7896fd77e94 *./answers/answers_2_S.txt
+8a4217aaf897f5a8 *./expected.txt
+df4155efd6650f5f *./expected_S.txt
+412348f67fb3464b *./in/input-F.md

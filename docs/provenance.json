@@ -1,9 +1,9 @@
 {
   "skill": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
   "principles": {
-    "source": "docs/evals/2026-12-16-principles-0.4.2/texts/principles-0.4.2.txt",
-    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with three method skills from other plugins loaded alongside the principles as an account preference, and its 0.3.0 wording also in one second turn and, appended to the system prompt in Claude Code, with a subagent; the 0.3.1 text differs from the measured 0.3.0 text in one word of item 6 (binds to governs) and was not run; the 0.3.2 text adds 'comprehensibility or' to item 3 and 'after item 1's opening sentence' to item 5, checked only against a Lean 4 model of the text and not run; the 0.3.3 text adds one sentence to the truth claim of item 2 and extends one sentence of its normative rightness claim, run against 0.3.2 as a loaded skill on three rule requests (15 replies per text, scored by the Prolog clause checker from the facts three reader sessions gave) and not run on simple questions; the 0.3.4 text extends the last sentence of item 2's normative rightness claim with the owner's 2026-12-11 definition of how missing consent is obtained, run against 0.3.3 as a loaded skill on three rule requests (15 replies per text, scored by the same checker); it did not pass the rule set before that run (tDistinguish broken in 4 replies against 2) and was adopted at the owner's request; not run on simple questions; the 0.4.2 text adds \"item 1's opening sentence among them\" to item 6 at the owner's request, checked only by back-translation (two readers per section on 741 questions generated from the skillspec spec) and not run",
-    "eval": "docs/evals/2026-12-16-principles-0.4.2/README.md",
+    "source": "docs/evals/2026-12-16-principles-0.4.4/texts/principles-0.4.4.txt",
+    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with three method skills from other plugins loaded alongside the principles as an account preference, and its 0.3.0 wording also in one second turn and, appended to the system prompt in Claude Code, with a subagent; the 0.3.1 text differs from the measured 0.3.0 text in one word of item 6 (binds to governs) and was not run; the 0.3.2 text adds 'comprehensibility or' to item 3 and 'after item 1's opening sentence' to item 5, checked only against a Lean 4 model of the text and not run; the 0.3.3 text adds one sentence to the truth claim of item 2 and extends one sentence of its normative rightness claim, run against 0.3.2 as a loaded skill on three rule requests (15 replies per text, scored by the Prolog clause checker from the facts three reader sessions gave) and not run on simple questions; the 0.3.4 text extends the last sentence of item 2's normative rightness claim with the owner's 2026-12-11 definition of how missing consent is obtained, run against 0.3.3 as a loaded skill on three rule requests (15 replies per text, scored by the same checker); it did not pass the rule set before that run (tDistinguish broken in 4 replies against 2) and was adopted at the owner's request; not run on simple questions; the 0.4.2 text adds \"item 1's opening sentence among them\" to item 6 at the owner's request, checked only by back-translation (two readers per section on 741 questions generated from the skillspec spec) and not run; the 0.4.4 text changes three sentences of items 5 and 6 at the owner's request (when a skill is in use again, what a complete list of parts keeps out, where the short answer applies), checked only by back-translation and an independent review of the spec, and not run",
+    "eval": "docs/evals/2026-12-16-principles-0.4.4/README.md",
     "history": [
       "1-account-original.txt: the owner's account preference before 2026-12-10",
       "2-revised.txt: count of validity claims, (U) comparison clause, 'every response', length anchor",
@@ -16,7 +16,8 @@
       "principles-0.3.2.txt (0.3.2): item 3 says 'When comprehensibility or a validity claim is challenged' so that its heading covers the comprehensibility it lists; item 5's simple factual answer is short 'after item 1's opening sentence', so the purpose sentence does not count against 'short'; items 1, 2, 4 and 6 unchanged; checked against the Lean 4 model in lean/ (not on main; kept at commit eed9b9dc446586aec7cb4b288b2cb548129a7924), not run (docs/evals/2026-12-11-lean-conflicts)",
       "principles-0.3.3.txt (0.3.3): item 2's truth claim adds 'A statement about how people will react or what a choice will lead to is a hypothesis, not a fact: mark it as one in the sentence that makes it (\"I expect\", \"my reading is\").'; its normative rightness claim says of the provisional assessment 'and say so in the reply: state that the assessment is your own provisional judgment and that the affected parties have not agreed to it'; items 1, 3, 4, 5 and 6 unchanged; kept as a candidate by the rule of docs/evals/2026-12-12-prolog-checker-round-3 and adopted at the owner's request (docs/evals/2026-12-12-principles-0.3.3)",
       "principles-0.3.4.txt (0.3.4): item 2's normative rightness claim ends 'identify whose consent is missing and how it could be obtained, in a way that gives them an answer that can change the decision: ask them whether they agree (for example a vote or an explicit approval), make the rule conditional on their agreement, or collect their views with a stated commitment to change or drop the rule according to them. Collecting views, feedback or questions with no such commitment does not obtain consent.'; items 1, 3, 4, 5 and 6 and the rest of item 2 unchanged; the words are the owner's definition of 2026-12-11 (docs/evals/2026-12-11-missing-consent-defined); run in docs/evals/2026-12-12-consent-definition-in-skill, where it did not pass the rule set before the run, and adopted at the owner's request (docs/evals/2026-12-12-principles-0.3.4)",
-      "principles-0.4.2.txt (0.4.2): item 6 says 'so a demand of these principles, item 1's opening sentence among them, enters the reply only through a listed part that fits it'; items 1 to 5 and the rest of item 6 unchanged; at the owner's request (2026-12-16), to mend a text gap that back-translation found (readers split on whether the purpose sentence opens a reply whose parts another skill lists); back-translated, not run (docs/evals/2026-12-16-principles-0.4.2)"
+      "principles-0.4.2.txt (0.4.2): item 6 says 'so a demand of these principles, item 1's opening sentence among them, enters the reply only through a listed part that fits it'; items 1 to 5 and the rest of item 6 unchanged; at the owner's request (2026-12-16), to mend a text gap that back-translation found (readers split on whether the purpose sentence opens a reply whose parts another skill lists); back-translated, not run (docs/evals/2026-12-16-principles-0.4.2)",
+      "principles-0.4.4.txt (0.4.4): item 6 says a skill is in use again 'after its work is delivered ... unless the user has stopped it or set it aside' (the owner's definition D3), and names what a complete list of parts keeps out: 'what these principles add to the reply as content of its own (item 1's opening sentence, the normative rightness assessment of item 2 with its (U) question and the missing consent, and the disclosure)'; item 5 says 'where item 1's opening sentence opens the reply, a simple factual question gets a short, direct answer after that sentence'; items 1 to 4 unchanged; at the owner's request (2026-12-16); back-translated, not run (docs/evals/2026-12-16-principles-0.4.4)"
     ]
   },
   "unmeasured_additions": [
@@ -29,6 +30,11 @@
       "version": "0.3.2",
       "section": "Activation",
       "note": "The one-sentence reply to an invocation without a request leaves out item 1's opening sentence, because there is no request yet whose purpose it could name. Removes the conflict between that reply and a strict reading of item 1 in the Lean 4 model (docs/evals/2026-12-11-lean-conflicts); not run."
+    },
+    {
+      "version": "0.4.4",
+      "section": "Activation",
+      "note": "Adds 'Leave it out, too, of the reply to any later message that carries no request, such as a thank-you.' after the bare-invocation sentence, binding the owner's definition D2 in the text. Back-translated with the Principles changes (docs/evals/2026-12-16-principles-0.4.4); not run."
     }
   ],
   "evals": [
@@ -176,6 +182,11 @@
       "record": "docs/evals/2026-12-16-principles-0.4.2/README.md",
       "form": "back-translation of SKILL.md 0.4.2: two reader sessions per section on 741 questions generated from the skillspec spec (skillspec 1.16.4); no replies run, nothing scored",
       "covers": "where another skill lists its parts, both readers left the purpose sentence out (0 of 103 parts questions, against 72 of 120 for one reader with the 0.4.0 text); the short answer for a simple factual question then dropped by both readers in 11 of 32 questions, left open; text reading only, not behaviour"
+    },
+    {
+      "record": "docs/evals/2026-12-16-principles-0.4.4/README.md",
+      "form": "back-translation of the 0.4.4 changes in steps: 8 runs of fresh reader subagents (1 to 3 per input) on questions generated from the skillspec spec (skillspec 1.16.4), and four rounds of independent review of the spec; no replies run, nothing scored",
+      "covers": "D3 read as defined (tables 0 of 41); what a complete list keeps out settled after readers split on clarification, preserving disagreement and separating explicit from inferred requirements; (U) and missing consent named after both readers kept them apart; the short answer as the spec in all 182 simple-question cases for both readers; review 100 of 100 rows accepted; text reading only, not behaviour"
     }
   ],
   "metadata_changes": [
@@ -416,6 +427,11 @@
       "version": "0.4.3",
       "date": "2026-12-16",
       "change": "Development notes taken out of the plugin, at the owner's request: the Activation section's reason no longer says the text was measured, and the longDescription and plugin README drop the measurement sentence (see metadata_changes). The upload ZIPs move from dist/ to release/. Versions bumped; README ZIP links updated; release ZIP rebuilt as 0.4.3. The Principles equal the 0.4.2 text; the Activation change was not run."
+    },
+    {
+      "version": "0.4.4",
+      "date": "2026-12-16",
+      "change": "Principles items 5 and 6 and the Activation section, at the owner's request: D3 and D2 bound in the text, what a complete list of parts keeps out named, the short answer tied to item 1's opening sentence (back-translated and reviewed, not run; docs/evals/2026-12-16-principles-0.4.4). Versions bumped; README ZIP links updated; release ZIP rebuilt as 0.4.4."
     }
   ]
 }

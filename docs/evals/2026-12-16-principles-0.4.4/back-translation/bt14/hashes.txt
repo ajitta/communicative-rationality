@@ -1,0 +1,8 @@
+f3e80f96dda07e40 *./answers/answers_1_R.txt
+f7feadd23000e98a *./answers/answers_1_S.txt
+7603c8b9f985640f *./answers/answers_2_R.txt
+03e234eabc03c702 *./answers/answers_2_S.txt
+8a4217aaf897f5a8 *./expected.txt
+156adc1a10558b3b *./expected_R.txt
+841283297a86cac0 *./expected_S.txt
+1134f7fa66c26277 *./in/input-R.md

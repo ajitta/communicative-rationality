@@ -1,0 +1,10 @@
+a67afe9ac52648b6 *./answers/answers_1_S.txt
+2de551e79dbb8126 *./expected.txt
+de8091e5bd621cc2 *./expected_S_new.txt
+f87063b6fbfad73b *./in/input-S-new.md
+ef786d63ec6b6bec *./probe/answers/answers_6.txt
+d4c7b28251c35650 *./probe/answers/answers_7.txt
+5887a2d6e83c101f *./probe/answers/answers_8.txt
+820cb7417e3ec687 *./probe/compare.txt
+dcd6909d4cbaa26c *./probe/expected_probe.txt
+28bfff3a70b2a0d5 *./probe/in/input-probe.md

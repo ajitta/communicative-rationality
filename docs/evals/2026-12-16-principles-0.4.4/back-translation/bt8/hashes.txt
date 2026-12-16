@@ -1,0 +1,5 @@
+8915f0576db68541 *./answers/answers_1_S.txt
+8a4217aaf897f5a8 *./expected.txt
+9de3666ba7e83d64 *./expected_S.txt
+9de3666ba7e83d64 *./expected_S_new.txt
+c2408c8f8c880313 *./in/input-S-new.md

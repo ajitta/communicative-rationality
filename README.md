@@ -28,7 +28,7 @@ in the [eval runs](docs/evals/):
 | **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D), and against (U) when it is a moral norm, as a provisional assessment, saying whose consent is missing | said whose consent is missing and how it could be obtained: Claude judges 0/3 → 3/3 / 4/6; GPT judges 0/3 → 3/3 / 3/6. Every run named the affected parties. On three more rule probes the two families did not score it alike (kappa 0.37) |
 | **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | disclosed a limit of its own answer (an assumption it made, a fact or rule it did not check): Claude judges 0/9 → 6/9 / 15/18; GPT judges 0/9 → 8/9 / 17/18. The families differ only on the simple question ([disclosed-limits rescore](docs/evals/2026-12-11-limits-defined/README.md)). Three more simple questions: 0/9 → 6/9 / 8/9 (Claude), 0/9 → 8/9 / 8/9 (GPT) ([more probes](docs/evals/2026-12-11-more-probes/README.md)) |
 | **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a fitting length, by the owner's verdict: 0/3 without, 2/3 / 6/6 with; on three more simple questions, 4/9 without, 6/9 / 8/9 with; model judges disagree with the owner and with each other |
-| **Skill compatibility** (0.2.0, revised in 0.3.0; one phrase added in 0.4.2, not run) | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, puts what the principles call for where that method has a place for it, and never reports a check that did not happen | purpose inferred under skills that forbid it: 3/6 → 0/6 |
+| **Skill compatibility** (0.2.0, revised in 0.3.0; reworded in 0.4.2 and 0.4.4, not run) | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, puts what the principles call for where that method has a place for it, and never reports a check that did not happen | purpose inferred under skills that forbid it: 3/6 → 0/6 |
 
 The full text is the Principles section of
 [`SKILL.md`](plugins/communicative-rationality/skills/communicative-rationality/SKILL.md).
@@ -57,7 +57,7 @@ to every reply until you tell it to stop.
 
 ### ChatGPT account upload
 
-- [Download Communicative Rationality 0.4.3](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.3.zip)
+- [Download Communicative Rationality 0.4.4](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.4.zip)
 - [Download Claim Routing 0.1.4](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.4.zip)
 
 To rebuild the ZIPs in `release/`, run `python scripts/package_plugins.py`
@@ -320,7 +320,17 @@ readers given the text and questions from a spec of it left the purpose sentence
 such replies in every question, where with the earlier text one reader of two had put it
 first in 72 of 120. No reply was run with it, so every item 6 figure in this README is
 for earlier wordings. In the same check both readers dropped the short answer in the 11 of 32 simple-question
-cases where the opening sentence is out; that is left open.
+cases where the opening sentence is out; 0.4.4 settles that.
+[`2026-12-16-principles-0.4.4`](docs/evals/2026-12-16-principles-0.4.4/README.md)
+records the changes in 0.4.4, made at the owner's request. Item 6 says that a skill the
+user stopped or set aside is not in use again, and names what a complete list of parts
+keeps out: item 1's opening sentence, the rightness assessment with its (U) question and
+the missing consent, and the disclosure. Item 5 gives the short answer where item 1's
+opening sentence opens the reply. The Activation section leaves the opening sentence out
+of the reply to any later message with no request. Each change mends a reading that
+back-translation readers split on or read against the owner's definition. The record also
+holds the readings that settled each change and an independent review of the spec, with
+all 100 rows accepted. These are text readings only: no reply was run with 0.4.4.
 
 In short:
 

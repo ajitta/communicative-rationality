@@ -1,0 +1,9 @@
+c6c7146829420b48 *./answers/answers_1_P.txt
+c6c7146829420b48 *./answers/answers_2_P.txt
+7ce2ce11a42396d9 *./answers/answers_3_SC.txt
+e24502849db6e469 *./answers/answers_4_SC.txt
+8a4217aaf897f5a8 *./expected.txt
+6b3a4471571ea81c *./expected_P.txt
+8aa139301cfec762 *./expected_SC.txt
+55c214d957c56909 *./in/input-P.md
+bc7d15cb3e0d698b *./in/input-SC.md
