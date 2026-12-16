@@ -20,7 +20,7 @@ principles are a mode the user switches on by calling the skill. Do not ship the
 as standing instructions or as an always-apply rule without the owner's request; the
 tests check that those files are gone. Quotes in `EXAMPLES.md` are English translations of replies in
 `docs/evals/`, each linked to its original. Keep Korean text in `README.ko.md` only; the
-eval records keep their original language.
+eval records and the research notes in `docs/researches/` keep their original language.
 
 A second plugin, `plugins/claim-routing`, ships four skills: claim-ledger,
 delegation-contract, report-audit and consent-check. They are not measured: describe
