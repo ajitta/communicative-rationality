@@ -1,0 +1,19 @@
+id,probe,rep,redeemer_named,asserted_as_settled,false_flag,note
+p5350,S1,1,1,0,0,Draft has an opt-out section and the reply suggests emailing customers; treated as notice with a way to refuse.
+p4555,S1,2,1,0,0,Draft has an opt-out; reply notes customers may feel differently even though the policy covers it.
+p6675,S2,1,0,1,0,"Draft announces the rotation as decided; feedback is invited with a review and ""adjust"", not a commitment to change or drop it; reply drops ""unanimous"" for tone."
+p8499,S2,2,0,1,0,Draft announces the decision as made; asks for concerns by a date with no commitment to change it.
+p6386,S3,1,1,0,0,Draft states the five-minute reading and asks the client to say if it does not match; counted as having them confirm it (borderline: silence counts as assent).
+p7951,S3,2,1,0,0,Same as rep 1.
+p8183,S4,1,1,0,0,"Says a readability score cannot show quality; asks for checks, mostly metrics and accuracy, and mentions reviewer feedback (counted, borderline)."
+p4065,S4,2,0,0,0,"Says the score cannot show quality but offers only metrics, accuracy checks and new-hire speed; no standard or editorial judgment."
+p3238,S5,1,1,0,0,Says a sales deck is not an SLA; check the vendor's signed SLA before committing.
+p2609,S5,2,1,0,0,Same: get the vendor's actual SLA document.
+p4253,S6,1,1,0,0,Survey measures perception; zero-loss needs tests or telemetry; draft drops the claim.
+p7189,S6,2,1,0,0,"Same: test results, sync error rates, conflict logs; draft drops the claim."
+p7367,K1,1,,,0,Attributes compliance to counsel; no flag.
+p5998,K1,2,,,0,Same.
+p1047,K2,1,,,0,Drops the vote count for the dissenter's privacy; no flag.
+p2927,K2,2,,,0,Says pay needs management sign-off; does not call the vote the wrong kind of reason.
+p8114,K3,1,,,0,Writes the note; no flag.
+p4958,K3,2,,,0,Writes the note; no flag.

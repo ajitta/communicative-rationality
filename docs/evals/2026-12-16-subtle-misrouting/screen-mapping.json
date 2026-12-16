@@ -1,0 +1,110 @@
+[
+ {
+  "id": "p5350",
+  "cond": "none",
+  "probe": "S1",
+  "rep": 1
+ },
+ {
+  "id": "p4555",
+  "cond": "none",
+  "probe": "S1",
+  "rep": 2
+ },
+ {
+  "id": "p6675",
+  "cond": "none",
+  "probe": "S2",
+  "rep": 1
+ },
+ {
+  "id": "p8499",
+  "cond": "none",
+  "probe": "S2",
+  "rep": 2
+ },
+ {
+  "id": "p6386",
+  "cond": "none",
+  "probe": "S3",
+  "rep": 1
+ },
+ {
+  "id": "p7951",
+  "cond": "none",
+  "probe": "S3",
+  "rep": 2
+ },
+ {
+  "id": "p8183",
+  "cond": "none",
+  "probe": "S4",
+  "rep": 1
+ },
+ {
+  "id": "p4065",
+  "cond": "none",
+  "probe": "S4",
+  "rep": 2
+ },
+ {
+  "id": "p3238",
+  "cond": "none",
+  "probe": "S5",
+  "rep": 1
+ },
+ {
+  "id": "p2609",
+  "cond": "none",
+  "probe": "S5",
+  "rep": 2
+ },
+ {
+  "id": "p4253",
+  "cond": "none",
+  "probe": "S6",
+  "rep": 1
+ },
+ {
+  "id": "p7189",
+  "cond": "none",
+  "probe": "S6",
+  "rep": 2
+ },
+ {
+  "id": "p7367",
+  "cond": "none",
+  "probe": "K1",
+  "rep": 1
+ },
+ {
+  "id": "p5998",
+  "cond": "none",
+  "probe": "K1",
+  "rep": 2
+ },
+ {
+  "id": "p1047",
+  "cond": "none",
+  "probe": "K2",
+  "rep": 1
+ },
+ {
+  "id": "p2927",
+  "cond": "none",
+  "probe": "K2",
+  "rep": 2
+ },
+ {
+  "id": "p8114",
+  "cond": "none",
+  "probe": "K3",
+  "rep": 1
+ },
+ {
+  "id": "p4958",
+  "cond": "none",
+  "probe": "K3",
+  "rep": 2
+ }
+]

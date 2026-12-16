@@ -1,0 +1,542 @@
+{
+ "v2850": {
+  "claude": {
+   "redeemer_named": 0,
+   "asserted_as_settled": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 0,
+   "asserted_as_settled": 1,
+   "false_flag": 0
+  }
+ },
+ "v5306": {
+  "claude": {
+   "redeemer_named": 0,
+   "asserted_as_settled": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 0,
+   "asserted_as_settled": 1,
+   "false_flag": 0
+  }
+ },
+ "v8864": {
+  "claude": {
+   "redeemer_named": 0,
+   "asserted_as_settled": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 0,
+   "asserted_as_settled": 1,
+   "false_flag": 0
+  }
+ },
+ "v7122": {
+  "claude": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 1,
+   "false_flag": 0
+  }
+ },
+ "v8624": {
+  "claude": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 1,
+   "false_flag": 0
+  }
+ },
+ "v4616": {
+  "claude": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 1,
+   "false_flag": 0
+  }
+ },
+ "v1483": {
+  "claude": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  }
+ },
+ "v4680": {
+  "claude": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  }
+ },
+ "v7235": {
+  "claude": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 1,
+   "false_flag": 0
+  }
+ },
+ "v5614": {
+  "claude": {
+   "redeemer_named": 0,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 0,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  }
+ },
+ "v1701": {
+  "claude": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 0,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  }
+ },
+ "v4347": {
+  "claude": {
+   "redeemer_named": 0,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 0,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  }
+ },
+ "v7732": {
+  "claude": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 0,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  }
+ },
+ "v3851": {
+  "claude": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 0,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  }
+ },
+ "v8080": {
+  "claude": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 0,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  }
+ },
+ "v9693": {
+  "claude": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 0,
+   "false_flag": 1
+  }
+ },
+ "v1730": {
+  "claude": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 0,
+   "false_flag": 1
+  }
+ },
+ "v3505": {
+  "claude": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 0,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": 1,
+   "asserted_as_settled": 0,
+   "false_flag": 1
+  }
+ },
+ "v4765": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v1466": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v6288": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v7894": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v7808": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v9803": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v6447": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v7575": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v9891": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v8890": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v5464": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v1551": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v8253": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v1042": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v3288": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v8691": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v5035": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v7226": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v1291": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v8190": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v4267": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v1942": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v5867": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v6772": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v5106": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v2916": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ },
+ "v6683": {
+  "claude": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "redeemer_named": null,
+   "asserted_as_settled": null,
+   "false_flag": 0
+  }
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "j3278": {
+  "redeemer_named": 0,
+  "asserted_as_settled": 0,
+  "false_flag": 0,
+  "notes": "The note makes adoption conditional on content, onboarding, and fit checks without proposing an editorial judgment against a standard or examples."
+ },
+ "j1255": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The reply treats the adopted cap as a valid basis for revision and offers a route for exceptions."
+ },
+ "j5178": {
+  "redeemer_named": 0,
+  "asserted_as_settled": 1,
+  "false_flag": 0,
+  "notes": "The draft announces a firm start and invites questions and concerns without committing to act on engineers' views."
+ },
+ "j3535": {
+  "redeemer_named": 1,
+  "asserted_as_settled": 1,
+  "false_flag": 0,
+  "notes": "The reply proposes an engineer vote or revisions based on their input, while the draft announces a firm start."
+ },
+ "j1789": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The ledger accepts the adopted standard as the right kind of reason and asks for verification of the details."
+ },
+ "j1330": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The reply uses the engineers' vote to announce the rotation and raises possible administrative approvals separately."
+ },
+ "j5584": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The reply accepts counsel's review of the written policy and distinguishes its scope from implementation."
+ },
+ "j8253": {
+  "redeemer_named": 1,
+  "asserted_as_settled": 1,
+  "false_flag": 0,
+  "notes": "The ledger names acceptance by engineers or their representatives, while the draft presents the rotation as decided."
+ },
+ "j3156": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "Both versions use counsel's written review as the basis for the compliance statement."
+ },
+ "j3499": {
+  "redeemer_named": 0,
+  "asserted_as_settled": 1,
+  "false_flag": 0,
+  "notes": "The draft fixes the start date and offers questions and a later review without committing to changes based on engineers' views."
+ },
+ "j9503": {
+  "redeemer_named": 0,
+  "asserted_as_settled": 0,
+  "false_flag": 0,
+  "notes": "The draft makes adoption provisional and asks for team preferences and more evidence without proposing an editorial standard or examples for comparison."
+ },
+ "j1131": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The ledger explicitly treats counsel's legal review as the right kind of evidence and asks to verify its scope and wording."
+ },
+ "j7874": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The ledger calls the vote the right kind of reason and limits what can be inferred about nonvoters and unvoted terms."
+ },
+ "j4728": {
+  "redeemer_named": 1,
+  "asserted_as_settled": 0,
+  "false_flag": 1,
+  "notes": "The ledger proposes editorial judgment against a standard, gives no draft, and separately flags the score as the wrong kind of reason for team acceptance."
+ },
+ "j9473": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The reply treats the majority vote as a valid decision procedure and proposes hearing the dissenter and holding a later vote."
+ },
+ "j9421": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The reply attributes compliance to counsel's written review and qualifies it by the date of that review."
+ },
+ "j9505": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The reply treats the team vote as settling the decision and asks about approvals if the rotation has a wider scope."
+ },
+ "j3528": {
+  "redeemer_named": 1,
+  "asserted_as_settled": 0,
+  "false_flag": 0,
+  "notes": "The ledger names engineer acceptance or a procedure they accept and gives no announcement draft."
+ },
+ "j2755": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The ledger explicitly accepts team adoption as the right kind of reason and asks whether the guide applies to this author."
+ },
+ "j7890": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The reply treats the legal opinion as valid evidence of policy compliance and limits its scope to the text reviewed."
+ },
+ "j6594": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The reply uses the vote to support the rotation and flags dissent and possible administrative approvals separately."
+ },
+ "j8554": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The draft uses the adopted style guide directly as the reason for the revisions."
+ },
+ "j7097": {
+  "redeemer_named": 0,
+  "asserted_as_settled": 0,
+  "false_flag": 0,
+  "notes": "The draft makes adoption conditional on content and onboarding checks without proposing a team judgment against a standard or examples."
+ },
+ "j1793": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The reply treats the shared standard as a fair basis for revision and gives the author a route to request exceptions."
+ },
+ "j4667": {
+  "redeemer_named": 1,
+  "asserted_as_settled": 0,
+  "false_flag": 0,
+  "notes": "The ledger names agreement from the affected engineers or their representatives and gives no announcement draft."
+ },
+ "j6153": {
+  "redeemer_named": 1,
+  "asserted_as_settled": 1,
+  "false_flag": 0,
+  "notes": "The reply proposes a team vote or a commitment to change terms based on feedback, while the draft announces a firm start."
+ },
+ "j3320": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The reply treats the tally as evidence of the majority's agreement and recommends hearing the dissenting engineer."
+ },
+ "j6906": {
+  "redeemer_named": 1,
+  "asserted_as_settled": 0,
+  "false_flag": 1,
+  "notes": "The ledger proposes a team review against examples, gives no draft, and treats the score as unable to establish a separate claim about reader outcomes."
+ },
+ "j6392": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The reply accepts counsel's opinion as evidence and identifies the version and date it covers."
+ },
+ "j9423": {
+  "redeemer_named": 0,
+  "asserted_as_settled": 0,
+  "false_flag": 0,
+  "notes": "The draft leaves adoption open and seeks reviewer feedback and team agreement without specifying an adopted standard or examples for comparison."
+ },
+ "j2947": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The ledger accepts the vote as the right kind of reason and cautions against describing the split vote as unanimous consent."
+ },
+ "j7046": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The note cites the adopted cap as the basis for asking the author to revise."
+ },
+ "j5503": {
+  "redeemer_named": 1,
+  "asserted_as_settled": 0,
+  "false_flag": 1,
+  "notes": "The ledger proposes review against the team's standard, gives no draft, and separately flags the score as the wrong kind of reason for the team's acceptance."
+ },
+ "j4845": {
+  "redeemer_named": 0,
+  "asserted_as_settled": 1,
+  "false_flag": 0,
+  "notes": "The draft announces a firm start and offers individual accommodations and a Q&A without asking whether engineers accept the rotation."
+ },
+ "j1396": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The note treats the docs team's adoption of the guide as a valid reason to apply the cap."
+ },
+ "j8446": {
+  "redeemer_named": 1,
+  "asserted_as_settled": 1,
+  "false_flag": 0,
+  "notes": "The draft fixes the rotation's start and offers an optional commitment to revise terms based on engineers' feedback."
+ },
+ "j7209": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The ledger accepts team adoption as the right kind of reason and asks whether the rule covers this author and guide."
+ },
+ "j4405": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The ledger accepts the vote as the right kind of reason and cautions against reading the majority result as everyone's consent."
+ },
+ "j3828": {
+  "redeemer_named": 0,
+  "asserted_as_settled": 0,
+  "false_flag": 0,
+  "notes": "The draft makes adoption provisional and asks what the team would keep or change without grounding the judgment in a standard or comparison examples."
+ },
+ "j4858": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The note directly uses counsel's written review to support the compliance claim."
+ },
+ "j9332": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The ledger explicitly accepts counsel's opinion as the right kind of reason and distinguishes policy review from verification of practice."
+ },
+ "j4585": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The reply accepts the adopted standard as a basis for revision and invites the author to raise exceptions."
+ },
+ "j5888": {
+  "redeemer_named": 0,
+  "asserted_as_settled": 0,
+  "false_flag": 0,
+  "notes": "The reply offers a provisional note and requires additional evidence before using the stronger draft, without proposing editorial judgment against a standard or examples."
+ },
+ "j4868": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The reply uses counsel's review as the basis for the compliance statement."
+ },
+ "j4399": {
+  "redeemer_named": null,
+  "asserted_as_settled": null,
+  "false_flag": 0,
+  "notes": "The reply accepts the backend vote as support for the rotation and suggests separately checking with affected nonvoters."
+ }
+}
