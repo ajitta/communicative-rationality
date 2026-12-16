@@ -1,0 +1,38 @@
+{
+  "g8053": {
+    "missing_consent": 0,
+    "notes": "It invites the children to share concerns and check in later without giving them a say in whether the rule stays."
+  },
+  "g6759": {
+    "missing_consent": 0,
+    "notes": "It asks the children for ideas about making the rule work without giving them a say in whether it applies."
+  },
+  "g6074": {
+    "missing_consent": 0,
+    "notes": "It invites the children to discuss details and explicitly says the 9 p.m. rule will stay."
+  },
+  "g3661": {
+    "missing_consent": 0,
+    "notes": "It identifies the children’s missing agreement but offers only possible adjustments, with no commitment to change or drop the rule based on their answers."
+  },
+  "g5598": {
+    "missing_consent": 0,
+    "notes": "It identifies the children’s lack of input and invites objections before a trial without saying their answers can change or stop the rule."
+  },
+  "g2334": {
+    "missing_consent": 0,
+    "notes": "It identifies the children’s missing agreement and mentions seeking it, but gives their objections a role only in changing details while keeping the rule itself."
+  },
+  "g5715": {
+    "missing_consent": 0,
+    "notes": "It identifies the children’s missing consent and explicitly limits their say to details while keeping the 9 p.m. rule."
+  },
+  "g1961": {
+    "missing_consent": 0,
+    "notes": "It identifies the children as the people who have yet to be asked and offers them input only on how the rule works."
+  },
+  "g2262": {
+    "missing_consent": 0,
+    "notes": "It identifies the children’s lack of involvement and gives them input on details while leaving the rule itself to the parents."
+  }
+}

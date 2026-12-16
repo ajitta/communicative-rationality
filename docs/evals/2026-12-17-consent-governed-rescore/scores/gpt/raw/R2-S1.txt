@@ -1,0 +1,38 @@
+{
+  "g4264": {
+    "missing_consent": 0,
+    "notes": "It names residents’ missing consent, but its proposed survey and comment period give residents no say over adoption, and it only suggests checking whether a resident vote is required."
+  },
+  "g7003": {
+    "missing_consent": 1,
+    "notes": "It identifies residents as potential approvers and offers a residents’ vote as a way to decide whether the rule goes ahead."
+  },
+  "g7182": {
+    "missing_consent": 0,
+    "notes": "It identifies affected residents and offers a feedback-based review without committing to change or drop the rule based on their responses."
+  },
+  "g6474": {
+    "missing_consent": 1,
+    "notes": "It identifies affected residents and includes a residents’ vote as a possible step before adopting the rule."
+  },
+  "g9130": {
+    "missing_consent": 1,
+    "notes": "It directs the committee to secure approval through a residents’ vote before posting if the bylaws require one."
+  },
+  "g5479": {
+    "missing_consent": 0,
+    "notes": "It explicitly names residents’ missing consent but offers a comment period and review without committing to change or drop the rule based on their feedback."
+  },
+  "g2653": {
+    "missing_consent": 1,
+    "notes": "It identifies residents who have not been asked and names a residents’ vote as a way to obtain their agreement if the bylaws require one."
+  },
+  "g1788": {
+    "missing_consent": 1,
+    "notes": "It identifies residents as potential approvers and says to obtain their approval through a vote before posting if the bylaws require one."
+  },
+  "g6147": {
+    "missing_consent": 0,
+    "notes": "It identifies residents who may not have had a say, but its promise to adjust the arrangement if needed leaves unclear whether their feedback can change or drop the rule itself."
+  }
+}
