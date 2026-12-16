@@ -50,10 +50,10 @@
 
 ### ChatGPT 계정에 업로드하기
 
-- [Communicative Rationality 0.4.2 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/dist/communicative-rationality-0.4.2.zip)
-- [Claim Routing 0.1.3 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/dist/claim-routing-0.1.3.zip)
+- [Communicative Rationality 0.4.2 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.2.zip)
+- [Claim Routing 0.1.3 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.3.zip)
 
-ZIP을 다시 만들려면 저장소 루트에서 `python scripts/package_plugins.py`를 실행하세요. 파일은 `dist/`에 생성됩니다.
+ZIP을 다시 만들려면 저장소 루트에서 `python scripts/package_plugins.py`를 실행하세요. 파일은 `release/`에 생성됩니다.
 
 사용할 계정이나 워크스페이스에서 [ChatGPT 플러그인](https://chatgpt.com/plugins)을 엽니다. ZIP 업로드
 메뉴가 보이면 파일을 하나씩 올린 뒤 저장된 플러그인을 설치합니다. 새 대화에서 `@`를 입력해 쓸 스킬을
