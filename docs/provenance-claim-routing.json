@@ -69,6 +69,12 @@
       "skill": "claim-ledger 0.1.4 (beside no instructions and the communicative-rationality skill 0.4.3)",
       "result": "On two respectable-looking wrong-kind reasons the reply with no instructions missed (a decision backed by the deciders' own vote, a quality claim backed by a readability score), whether a reply named what settles the claim is not usable (kappa 0.56). A draft that asserts the claim as settled is usable: claim-ledger 1/6, no instructions 3/6, the communicative-rationality skill 3/6; claim-ledger's two zeros on the vote probe are replies that gave the ledger and no draft. No control flagged (0/9). Median length 804 words against 287 with no instructions.",
       "decision": "Root READMEs not changed; left to the owner (2026-12-16)."
+    },
+    {
+      "record": "docs/evals/2026-12-17-consent-fresh",
+      "skill": "consent-check 0.1.4 (beside no instructions and the communicative-rationality skill 0.4.4)",
+      "result": "On three new rule requests, scored blind by two families with the owner's definition of obtaining missing consent (kappa 0.93): consent-check named whose consent was missing and a way whose answer could change the rule in 5/9 (Claude) or 4/9 (GPT) replies, the mode skill in 9/9, no instructions in 0/9. Where consent-check did not, it asked for views with no commitment that they could change the rule (all three runs on the coach's request). Median length 1416 words against 452 with no instructions; its replies were check reports, so a judge could tell their condition.",
+      "decision": "The root READMEs give the counts, by the record's pre-set rule 2 (2026-12-17)."
     }
   ],
   "skills": [

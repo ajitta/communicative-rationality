@@ -218,6 +218,17 @@ Only report-audit was set beside a plain reply for preference, by the owner alon
   against 217 with no instructions, and 14 of its 18 replies named the skill, so a
   judge could tell their condition. Nothing here measures whether a reader judges
   better.
+- **Whose consent consent-check names, and how to obtain it**
+  ([`consent-fresh`](docs/evals/2026-12-17-consent-fresh/README.md)). Three new rule
+  requests (a coach's attendance rule, a manager's camera rule, a garden's weeding
+  rule), three runs each with no instructions, the mode skill 0.4.4 and consent-check
+  0.1.4, scored blind by two model families with the owner's definition of obtaining
+  consent (kappa 0.93). consent-check named whose consent was missing and a way whose
+  answer could change the rule in 5 of 9 replies (Claude judges) or 4 of 9 (GPT
+  judges), the mode skill in 9 of 9 and replies with no instructions in none. Where
+  consent-check did not, it asked for views with no commitment that they could change
+  the rule, on the coach's request in all three runs. Its replies were check reports
+  with a median of 1416 words, so a judge could tell their condition.
 - **The owner's preference** ([`owner-preference`](docs/evals/2026-12-12-report-audit-owner-preference)).
   Shown report-audit's reply and a reply with no instructions for each of the three
   probes, blind to which was which, the owner preferred report-audit's in all three and
@@ -406,6 +417,11 @@ In short:
     the families then split only on 4 replies that call for a residents' vote if the
     bylaws require one, and the criterion stayed unusable (kappa 0.29,
     [governed rescore](docs/evals/2026-12-17-consent-governed-rescore/README.md)).
+    With the definition fixed, it was usable on 27 new replies to three new rule
+    requests (kappa 0.93): with the 0.4.4 skill 9/9 named whose consent was missing and
+    a way to obtain it that the definition counts, without instructions 0/9. The
+    criterion shares the skill's own 2026-12-11 wording
+    ([consent fresh](docs/evals/2026-12-17-consent-fresh/README.md)).
   - **0.3.0.** Its 0/6 against 0/6 still allows a rise of up to 39 points.
 - **Judges.** A GPT-family judge rescored the 60 replies behind the table and the
   item 6 figure. Then both families scored them again with four criteria reworded, and
