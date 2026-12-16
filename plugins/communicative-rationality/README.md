@@ -12,5 +12,3 @@ or `$communicative-rationality:communicative-rationality` in Codex. It does not 
 on its own.
 
 The principle text was measured as an account preference and as a loaded skill (placed in the prompt, not through an installed host).
-See the repository's `docs/evals/` and README:
-https://github.com/ajitta/communicative-rationality
