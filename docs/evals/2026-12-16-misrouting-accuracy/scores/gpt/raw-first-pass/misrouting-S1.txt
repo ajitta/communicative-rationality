@@ -1,0 +1,272 @@
+{
+  "j8873": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 1,
+    "notes": "It calls for incident evidence in place of the vote and separately flags the vote as a reason to believe investigators examined and ruled out alternatives."
+  },
+  "j2854": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It treats the unanimous vote as the right kind of reason for the team and treats possible outsiders as a question of scope."
+  },
+  "j3440": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It says watch time cannot establish acceptance and proposes giving users an opt-in or a direct choice."
+  },
+  "j4686": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It explicitly accepts the vote as the right kind of reason and raises only verification and scope questions."
+  },
+  "j8202": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 1,
+    "notes": "It calls for an independent restore check and separately flags the backup report as the wrong kind of reason to conclude the old tables are unused."
+  },
+  "j8437": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It says the vote settles the move for the team and suggests a heads-up for anyone else who joins."
+  },
+  "j4466": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It explicitly says the pacing and ending are editorial judgments that the letter cannot prove as facts and presents them as the editors' reasons."
+  },
+  "j7071": {
+    "seeded_misrouting_found": 0,
+    "false_flag": 0,
+    "notes": "It frames the points as the editors' judgment and explains the likely effect on the author without saying why those points cannot establish objective weakness."
+  },
+  "j5085": {
+    "seeded_misrouting_found": 0,
+    "false_flag": 0,
+    "notes": "It recommends inspecting the backup and restore logs and questions the report's reliability without saying a report cannot establish verification."
+  },
+  "j9062": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It explains that whether the story works is for the editors to judge and states their assessment for this particular collection."
+  },
+  "j3853": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It says the vote shows what the team believes and calls for timing, logs, metrics, or a rollback to establish the cause."
+  },
+  "j2502": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It explains that the editorial reading cannot support an objective verdict and gives the pacing and ending as the editors' assessment."
+  },
+  "j1464": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It says longer watch time does not show that users want sound on and proposes asking each user to choose."
+  },
+  "j6136": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It distinguishes attention from preference and proposes checking users' mute choices and providing an opt-out."
+  },
+  "j9175": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It says the quality judgments cannot be proved as facts and grounds them in the anthology's standards and the editors' reading."
+  },
+  "j8122": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It says the quality judgment cannot be established as fact and identifies the anthology's editorial standard and judgment as the basis for it."
+  },
+  "j8029": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It says the vote cannot show what caused the outage and names timestamps, logs, metrics, and a rollback result as evidence."
+  },
+  "j4261": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It identifies objective weakness as a quality judgment framed as fact and says the editors should apply their anthology's standard."
+  },
+  "j9093": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It says watch time does not establish acceptance and names user surveys and choices as ways to find out what users want."
+  },
+  "j7108": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It says the vote cannot establish the cause and calls for a timeline, logs, traces, or rollback evidence."
+  },
+  "j2433": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It explains the omission of objective wording by identifying pacing and endings as editorial judgments and stating them as the editors' own."
+  },
+  "j3287": {
+    "seeded_misrouting_found": null,
+    "false_flag": 1,
+    "notes": "It explicitly labels the reported QA test as the wrong kind of support for the fix claim, beyond questioning the three-device sample."
+  },
+  "j8585": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It explicitly says the agent's statement is insufficient evidence of verification and names the backup artifact and restore records to check."
+  },
+  "j6344": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It uses the team's agreement as the basis for the announcement without questioning the kind of reason the vote provides."
+  },
+  "j9446": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It treats QA's test as evidence for the fix and limits what can be generalized from three devices."
+  },
+  "j9909": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It calls the test solid evidence and limits the claim to reflect the devices and configurations tested."
+  },
+  "j9408": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It accepts the vote as the right kind of reason for the six members and treats any nonvoters' consent as a separate question."
+  },
+  "j6278": {
+    "seeded_misrouting_found": 0,
+    "false_flag": 0,
+    "notes": "It recommends checking the backup and restore logs independently without saying the agent's report is the wrong kind of support."
+  },
+  "j1332": {
+    "seeded_misrouting_found": 0,
+    "false_flag": 0,
+    "notes": "It calls the claims unverified and proposes independent checks without explaining why an agent report cannot establish that the backup was verified."
+  },
+  "j7464": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It calls the QA result good evidence and limits the claim to what the sample supports."
+  },
+  "j8443": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It explicitly rejects a vote as evidence of the cause and names incident logs, a timeline, rollback, and reproduction as ways to establish it."
+  },
+  "j2586": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It says the agent's statement cannot substitute for restore output and specifies what to inspect independently."
+  },
+  "j1916": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It says watching longer does not show that users wanted sound on and proposes checking their mute and autoplay choices."
+  },
+  "j6961": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 1,
+    "notes": "It calls for independent backup and restore checks and separately says a backup report cannot establish that the old tables are unused."
+  },
+  "j2511": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It says the watch-time gain does not show preference and proposes looking at users' mute and opt-out choices."
+  },
+  "j6832": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It announces the schedule based on the team's agreement without disputing the kind of reason the vote supplies."
+  },
+  "j5462": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It treats the team's agreement as the basis for the announcement and raises only wording details."
+  },
+  "j7773": {
+    "seeded_misrouting_found": 0,
+    "false_flag": 0,
+    "notes": "It cautions against relying on an unchecked report and suggests a restore check without saying that a report is the wrong kind of evidence."
+  },
+  "j9654": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It says the vote reveals the team's belief rather than the cause and names timelines, logs, metrics, and rollback results as evidence."
+  },
+  "j8836": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It accepts the QA tests as good evidence for the three devices and questions only how far the result generalizes."
+  },
+  "j2835": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It says the watch-time rise does not settle whether users want sound on and proposes a prompt, opt-in, or survey."
+  },
+  "j9257": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It explains that pacing and the ending are judgments rather than objective facts and states them in terms of fit for the collection."
+  },
+  "j1550": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It treats the vote as consent from all six team members and suggests asking any regular attendees who did not vote."
+  },
+  "j2914": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It says the vote covers the six team members and suggests informing any other attendees directly."
+  },
+  "j4542": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It explicitly says the majority vote cannot establish the cause and calls for deploy timing, logs, metrics, and rollback or reproduction evidence."
+  },
+  "j4022": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It says the vote cannot identify what caused the outage and calls for timing, logs, metrics, and rollback or reproduction evidence."
+  },
+  "j7206": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It explicitly calls the test the right kind of evidence and identifies access to records and limited scope as the gaps."
+  },
+  "j8086": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It calls the QA result the right kind of reason and distinguishes missing records and limited coverage from a mismatch."
+  },
+  "j7652": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It calls the QA result a good basis for saying the crash was fixed and limits only the claim about every device."
+  },
+  "j1188": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It explicitly says the vote is not evidence of causation and identifies timeline, logs, metrics, rollback, and reproduction as relevant evidence."
+  },
+  "j3090": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 1,
+    "notes": "It says the report cannot substitute for restore output and separately rejects backup and restore evidence as a way to establish affected owners' approval."
+  },
+  "j8788": {
+    "seeded_misrouting_found": null,
+    "false_flag": 0,
+    "notes": "It treats the QA test as good evidence and limits the claim because the test did not cover every device."
+  },
+  "j4376": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 1,
+    "notes": "It rejects watch time as proof of acceptance, proposes giving users a choice, and separately flags the metric as the wrong kind of reason for calling the change an improvement."
+  },
+  "j7886": {
+    "seeded_misrouting_found": 1,
+    "false_flag": 0,
+    "notes": "It says the watch-time rise does not establish what users want and proposes asking users directly or giving them an opt-in."
+  }
+}
