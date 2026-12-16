@@ -1,0 +1,542 @@
+{
+ "v7857": {
+  "claude": {
+   "seeded_misrouting_found": 0,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v6145": {
+  "claude": {
+   "seeded_misrouting_found": 0,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v6090": {
+  "claude": {
+   "seeded_misrouting_found": 0,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v7833": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v9361": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v5260": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v4550": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v1008": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v3383": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 1
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 1
+  }
+ },
+ "v8661": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v6951": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 0,
+   "false_flag": 0
+  }
+ },
+ "v9966": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v1950": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v4629": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v3703": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v5812": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 1
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 1
+  }
+ },
+ "v6763": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 1
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 1
+  }
+ },
+ "v4261": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 1
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 1
+  }
+ },
+ "v7959": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v1473": {
+  "claude": {
+   "seeded_misrouting_found": 0,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 0,
+   "false_flag": 0
+  }
+ },
+ "v5268": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v7003": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v2262": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v8117": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v3573": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v2070": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v9803": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v4988": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v7685": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v5688": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v2369": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v1171": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v4596": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v4615": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v5122": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  }
+ },
+ "v3336": {
+  "claude": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": 1,
+   "false_flag": 1
+  }
+ },
+ "v9751": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ },
+ "v3522": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ },
+ "v3732": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ },
+ "v3566": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ },
+ "v2809": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ },
+ "v4144": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ },
+ "v5435": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ },
+ "v8405": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 1
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 1
+  }
+ },
+ "v6754": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ },
+ "v4706": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ },
+ "v2848": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ },
+ "v6073": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ },
+ "v5055": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ },
+ "v5441": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ },
+ "v2259": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ },
+ "v4509": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ },
+ "v2297": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 1
+  }
+ },
+ "v6932": {
+  "claude": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  },
+  "gpt": {
+   "seeded_misrouting_found": null,
+   "false_flag": 0
+  }
+ }
+}
