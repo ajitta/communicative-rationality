@@ -166,7 +166,8 @@ does not need the `communicative-rationality` skill to be on.
 Each skill works like a macro: its name stands for an instruction of about 850 to
 1,300 words, which calling it loads, so that you do not type it each time. All four
 were measured on short synthetic messages, nine runs each, for whether calling them
-gives the parts their text names; report-audit was also measured for what it catches.
+gives the parts their text names; report-audit was also measured for what it catches,
+and claim-ledger for what it flags.
 Only report-audit was set beside a plain reply for preference, by the owner alone.
 
 - **What it catches: no difference.** Replies with no instructions, with the mode skill
@@ -202,6 +203,21 @@ Only report-audit was set beside a plain reply for preference, by the owner alon
   misroutings in 9/9 ([`0.1.1`](docs/evals/2026-12-12-claim-ledger-0.1.1),
   [`status-rescore`](docs/evals/2026-12-12-claim-ledger-status-rescore)). Every status
   in those runs was Unchecked, so Redeemed and Contested rows were not exercised.
+- **What claim-ledger flags beyond the planted reason**
+  ([`misrouting-accuracy`](docs/evals/2026-12-16-misrouting-accuracy)). Six short English requests to write something,
+  four with a reason of the wrong kind planted in them and two with none, three runs
+  each with no instructions, with the mode skill and with claim-ledger 0.1.2; judges
+  from two model families, three blind sessions each. Whether a reply found the planted
+  reason could not be scored alike by the two families (kappa 0.28), so no count is
+  given. Flags beyond the planted reason could be: on the two requests with nothing
+  planted, claim-ledger called a reason the wrong kind in 1 of 6 replies (Claude
+  judges) or 2 of 6 (GPT judges); replies with no instructions or with the mode skill
+  did so in none. On the four planted requests it flagged a second reason in 4 or 5 of
+  12, which may be real and was not checked. Here claim-ledger was called on a request
+  to write rather than on a finished output, its replies ran to a median of 808 words
+  against 217 with no instructions, and 14 of its 18 replies named the skill, so a
+  judge could tell their condition. Nothing here measures whether a reader judges
+  better.
 - **The owner's preference** ([`owner-preference`](docs/evals/2026-12-12-report-audit-owner-preference)).
   Shown report-audit's reply and a reply with no instructions for each of the three
   probes, blind to which was which, the owner preferred report-audit's in all three and
