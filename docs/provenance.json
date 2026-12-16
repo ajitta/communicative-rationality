@@ -411,6 +411,11 @@
       "version": "0.4.2",
       "date": "2026-12-16",
       "change": "Principles item 6, at the owner's request: names item 1's opening sentence among the demands that enter a reply whose parts another skill lists only through a fitting listed part (back-translated, not run; docs/evals/2026-12-16-principles-0.4.2). Versions bumped; README ZIP links updated; dist ZIP rebuilt as 0.4.2."
+    },
+    {
+      "version": "0.4.3",
+      "date": "2026-12-16",
+      "change": "Development notes taken out of the plugin, at the owner's request: the Activation section's reason no longer says the text was measured, and the longDescription and plugin README drop the measurement sentence (see metadata_changes). The upload ZIPs move from dist/ to release/. Versions bumped; README ZIP links updated; release ZIP rebuilt as 0.4.3. The Principles equal the 0.4.2 text; the Activation change was not run."
     }
   ]
 }

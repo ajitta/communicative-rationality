@@ -1,6 +1,6 @@
 {
   "plugin": "plugins/claim-routing",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "measured": false,
   "note": "Each skill is a named instruction of about 850 to 1,300 words, loaded when called. All four were measured for whether calling them gives the parts their text names; report-audit was also measured for what it catches, and caught no more than replies with no instructions; claim-ledger was measured for what it flags beyond a planted misrouting, and flagged a reason on 1 or 2 of 6 control replies where replies with no instructions flagged none; and the owner, blind to conditions, preferred its reply to a plain one in three of three pairs. None was measured for whether its content is right or better than a plain request; nothing in this repository claims that any of them improves a model's replies.",
   "evals": [
@@ -106,6 +106,7 @@
     "0.1.1 (2026-12-12): claim-ledger's sentence on misrouting now puts the mark in the notes and keeps the status one of the three, after the macro eval found \"Unchecked, misrouted\" as a status in 4 of 9 runs; the owner approved the revision. Measured afterwards: statuses only the three values in 9/9 runs against 5/9 for 0.1.0 (docs/evals/2026-12-12-claim-ledger-status-rescore). The other three skill texts are unchanged; their version moves with the plugin.",
     "0.1.1 (2026-12-16): shortened the portable and Codex listing subtitle to fit the ChatGPT upload limit.",
     "0.1.2 (2026-12-16): metadata.lineage removed from the four SKILL.md files at the owner's request; it repeated this file and still said 'not measured', which the macro evals had since overtaken. No skill text below the frontmatter changed; versions bumped and the ChatGPT ZIP rebuilt as 0.1.2.",
-    "0.1.3 (2026-12-16): plugin README only, at the owner's request: the plugin must be complete on install, which copies only the plugin directory, so its README drops the paragraph of eval figures with docs/ paths and the repository link, and says instead that whether a skill improves a reply has not been established; the figures stay in the root READMEs. No skill text changed; versions bumped and the ChatGPT ZIP rebuilt as 0.1.3."
+    "0.1.3 (2026-12-16): plugin README only, at the owner's request: the plugin must be complete on install, which copies only the plugin directory, so its README drops the paragraph of eval figures with docs/ paths and the repository link, and says instead that whether a skill improves a reply has not been established; the figures stay in the root READMEs. No skill text changed; versions bumped and the ChatGPT ZIP rebuilt as 0.1.3.",
+    "0.1.4 (2026-12-16): development notes taken out of the plugin, at the owner's request: the manifests and the marketplace entry drop 'Not yet measured.' and 'No eval has measured these skills yet.', and the README drops the sentence that whether a skill improves a reply has not been established; measurement status stays in this file and the root READMEs. The upload ZIP moves from dist/ to release/. No skill text changed; versions bumped and the ChatGPT ZIP rebuilt as 0.1.4."
   ]
 }
