@@ -30,6 +30,13 @@ measures it. Keep its three manifests, its marketplace entry and each skill's
 pointed at its directory. Record each change to a skill's text in
 `docs/provenance-claim-routing.json`.
 
+Each plugin must be complete on install, which copies only the plugin's own directory.
+Nothing under `plugins/` may rely on a file, path or page outside its plugin's
+directory, and the plugin's files (manifests, README, skills) say only what a user
+needs to use it. Development notes, such as measurement status, eval figures, record
+paths and version history, belong in the root READMEs and `docs/`. The tests check
+paths, URLs and development terms; read new plugin text for the rest.
+
 Eval records in `docs/evals/` are append-only. Do not edit a past record. Add a new
 dated directory instead.
 
