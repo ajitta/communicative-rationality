@@ -23,7 +23,10 @@ synthetic messages, nine runs each, delegation-contract and consent-check gave e
 part scored in every run, and claim-ledger gave three of four: its status column mixed
 in "misrouted" in four runs (`docs/evals/2026-12-12-claim-routing-macros`). 0.1.1
 revises that sentence; on the same probes it kept every status to the three values in
-9 of 9 runs, all of them Unchecked (`-claim-ledger-0.1.1`, `-claim-ledger-status-rescore`). On report-audit, replies with no
+9 of 9 runs, all of them Unchecked (`-claim-ledger-0.1.1`, `-claim-ledger-status-rescore`). Called on
+short requests to write something, claim-ledger called a reason the wrong kind in 1 or 2 of 6 replies to the two
+requests with none planted, where replies with no instructions did so in none; whether it found the planted ones
+could not be scored alike (`docs/evals/2026-12-16-misrouting-accuracy`). On report-audit, replies with no
 instructions caught the planted mismatches as well as replies that called it; what calling it added was the parts its
 text names, which appeared in every scored run (a count by verdict, a warning to check
 the reporter's other statements and reports once one is contradicted, a list of the

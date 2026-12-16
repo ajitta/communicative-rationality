@@ -152,7 +152,7 @@ Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에
 
 각 스킬은 매크로처럼 동작합니다. 이름 하나가 850~1,300단어쯤 되는 지시를 대신하고, 부르면 그 지시가
 로드되므로 매번 칠 필요가 없습니다. 네 스킬 모두 짧은 합성 메시지로 스킬마다 9회씩, 부르면 본문이 정한 부분이
-나오는지를 쟀고, report-audit은 무엇을 잡는지도 쟀습니다. 평범한 응답과 나란히 놓고 선호를 잰 것은 report-audit
+나오는지를 쟀고, report-audit은 무엇을 잡는지, claim-ledger는 무엇을 지적하는지도 쟀습니다. 평범한 응답과 나란히 놓고 선호를 잰 것은 report-audit
 하나이고, 오너 혼자 판정했습니다.
 
 - **무엇을 잡는가: 차이 없음.** 지시 없는 응답, 모드 스킬을 켠 응답, report-audit을 쓴 응답이 모두 불일치를
@@ -178,6 +178,16 @@ Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에
   9/9였고 잘못 라우팅 표시는 여전히 9/9였습니다([`0.1.1`](docs/evals/2026-12-12-claim-ledger-0.1.1),
   [`status-rescore`](docs/evals/2026-12-12-claim-ledger-status-rescore)). 이 실행들의 상태는 모두 Unchecked여서
   Redeemed나 Contested 행은 시험되지 않았습니다.
+- **claim-ledger가 심어 둔 것 밖에서 지적한 것**([`misrouting-accuracy`](docs/evals/2026-12-16-misrouting-accuracy)). 무언가를 써 달라는
+  짧은 영어 요청 여섯 개 가운데 넷에는 유형이 맞지 않는 근거를 심어 두고 둘에는 심지 않았습니다. 지시 없음,
+  모드 스킬, claim-ledger 0.1.2 조건에서 각 3회 실행했고, 두 모델 계열 채점자가 각각 블라인드 세션 세 번으로
+  채점했습니다. 심어 둔 근거를 찾았는지는 두 계열이 같게 채점하지 못해(kappa 0.28) 수치를 내지 않습니다.
+  심어 둔 것 밖의 지적은 같게 채점됐습니다. 아무것도 심지 않은 두 요청에서 claim-ledger는 응답 6개 중
+  1개(Claude 채점자) 또는 2개(GPT 채점자)에서 어떤 근거를 유형이 맞지 않는다고 했고, 지시 없음과 모드 스킬
+  응답은 하나도 그러지 않았습니다. 심어 둔 네 요청에서는 12개 중 4개 또는 5개에서 두 번째 근거를 지적했는데,
+  실제로 맞는 지적일 수 있고 따로 확인하지 않았습니다. 여기서 claim-ledger는 완성된 산출물이 아니라 무언가를
+  써 달라는 요청에 쓰였고, 응답 길이 중앙값은 808단어로 지시 없음의 217단어보다 길었으며, 응답 18개 중 14개가
+  스킬 이름을 적어 채점자가 조건을 알 수 있었습니다. 독자가 더 잘 판단하게 되는지는 측정하지 않았습니다.
 - **오너의 선호**([`owner-preference`](docs/evals/2026-12-12-report-audit-owner-preference)). 질문 세 개마다
   report-audit의 응답과 지시 없는 응답을 어느 쪽인지 모르게 보여 주었고, 오너는 세 쌍 모두 report-audit 쪽을
   골랐으며 그 형식이 스킬을 불러 쓸 만하다고 답했습니다. 판정자 한 명, 세 쌍이고, 형식을 보면 스킬 응답인지

@@ -2,7 +2,7 @@
   "plugin": "plugins/claim-routing",
   "version": "0.1.2",
   "measured": false,
-  "note": "Each skill is a named instruction of about 850 to 1,300 words, loaded when called. All four were measured for whether calling them gives the parts their text names; report-audit was also measured for what it catches, and caught no more than replies with no instructions, and the owner, blind to conditions, preferred its reply to a plain one in three of three pairs. None was measured for whether its content is right or better than a plain request; nothing in this repository claims that any of them improves a model's replies.",
+  "note": "Each skill is a named instruction of about 850 to 1,300 words, loaded when called. All four were measured for whether calling them gives the parts their text names; report-audit was also measured for what it catches, and caught no more than replies with no instructions; claim-ledger was measured for what it flags beyond a planted misrouting, and flagged a reason on 1 or 2 of 6 control replies where replies with no instructions flagged none; and the owner, blind to conditions, preferred its reply to a plain one in three of three pairs. None was measured for whether its content is right or better than a plain request; nothing in this repository claims that any of them improves a model's replies.",
   "evals": [
     {
       "record": "docs/evals/2026-12-12-report-audit",
@@ -57,6 +57,12 @@
       "skill": "claim-ledger 0.1.0 and 0.1.1 (rescore, mixed blind)",
       "result": "Statuses only the three values: 0.1.0 5/9, 0.1.1 9/9 in both families (kappa 1.00). Kinds only the five: 0.1.1 9/9; 0.1.0 9/9 (Claude) and 8/9 (GPT), the split being a gloss after a colon.",
       "decision": "The revision is kept; the READMEs give both counts and say that every status in these runs was Unchecked."
+    },
+    {
+      "record": "docs/evals/2026-12-16-misrouting-accuracy",
+      "skill": "claim-ledger 0.1.2 (beside no instructions and the communicative-rationality skill 0.4.0)",
+      "result": "Whether a reply found the planted misrouting is not usable (kappa 0.28; the families split on replies with no instructions), so no count is given. False flags are usable (kappa 0.81): on the two controls claim-ledger flagged 1/6 (Claude) or 2/6 (GPT), the other conditions 0/6; on the four planted probes it flagged a second reason in 4/12 or 5/12, not checked further. Median length 808 words against 217 with no instructions.",
+      "decision": "The owner chose to apply the pre-set rule and not redefine the found criterion (2026-12-16); the READMEs give the false-flag counts at the owner's request."
     }
   ],
   "skills": [
