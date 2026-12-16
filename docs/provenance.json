@@ -296,6 +296,33 @@
         "docs/provenance.json"
       ],
       "change": "0.3.4 and the measurement records go to main without lean/, prolog/ and tests/test_prolog.py, at the owner's request. The README evidence section and the provenance lines that name lean/ or prolog/ say those folders are not on main and are kept at commit eed9b9dc446586aec7cb4b288b2cb548129a7924 (branches lean-formalization and claude/prolog-clause-checker-l8w7w1). The eval records are unchanged, so their lean/ and prolog/ paths resolve at that commit, not on main. The two entries above that list lean/README.md and prolog/README.md describe changes made on those branches."
+    },
+    {
+      "date": "2026-12-16",
+      "files": [
+        ".claude-plugin/marketplace.json",
+        "plugins/communicative-rationality/plugin.json",
+        "plugins/communicative-rationality/.claude-plugin/plugin.json",
+        "plugins/communicative-rationality/.codex-plugin/plugin.json",
+        ".cursor/rules/communicative-rationality.mdc",
+        "README.md",
+        "README.ko.md"
+      ],
+      "change": "Descriptions and the README principles table say rules that affect others are tested against (D), and against (U) when they are moral norms, as item 2 of the Principles says; they had said (D) and (U) for every such rule. Found by a spec check of the skill (skillspec, kept outside the repository); decided by the owner (2026-12-16). Wording only; nothing was run."
+    },
+    {
+      "date": "2026-12-16",
+      "files": [
+        "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md"
+      ],
+      "change": "The frontmatter description says the skill applies to every reply 'until the user says to stop', as the Activation section does, instead of 'for the rest of the conversation'. What counts as a stop stays undefined. Found by the same spec check; decided by the owner (2026-12-16). Not run."
+    },
+    {
+      "date": "2026-12-16",
+      "files": [
+        "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md"
+      ],
+      "change": "The metadata.lineage field is removed from SKILL.md at the owner's request (2026-12-16): it repeated what docs/provenance.json records (principles.source, measured_as, history, releases). The Principles and the Activation section are unchanged."
     }
   ],
   "distribution_forms": [
@@ -342,6 +369,11 @@
       "version": "0.3.4",
       "date": "2026-12-12",
       "change": "Principles item 2: the owner's definition of how missing consent is obtained (run on three rule requests, did not pass the rule set before the run, adopted at the owner's request); versions bumped; SKILL.md lineage and README install URLs updated; first release of 0.3.2 to 0.3.4 on main"
+    },
+    {
+      "version": "0.3.5",
+      "date": "2026-12-16",
+      "change": "Metadata only, at the owner's request: the SKILL.md description says 'until the user says to stop'; descriptions say (U) applies to moral norms; metadata.lineage removed from SKILL.md; versions bumped; README install URLs and ChatGPT ZIP link updated; dist ZIP rebuilt as 0.3.5. The Principles equal the measured 0.3.4 text and the Activation section is unchanged, so no eval applies."
     }
   ]
 }

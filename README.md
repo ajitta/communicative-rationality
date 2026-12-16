@@ -25,7 +25,7 @@ in the [eval runs](docs/evals/):
 |---|---|---|
 | **Comprehensibility** | Opens with one sentence naming the purpose behind the request, and keeps explicit requirements apart from inferred intentions | Claude judges: 0/9 → 8/9 / 18/18; GPT judges: 3/9 → 8/9 / 18/18 |
 | **Truth** | Keeps facts, interpretations, hypotheses and value judgments apart where it matters, and seeks verification for contested or consequential claims | not reliably measured: judges from two model families agreed on 56–78% of replies across three rescores (kappa at most 0.57) |
-| **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D) and (U) as a provisional assessment, saying whose consent is missing | said whose consent is missing and how it could be obtained: Claude judges 0/3 → 3/3 / 4/6; GPT judges 0/3 → 3/3 / 3/6. Every run named the affected parties. On three more rule probes the two families did not score it alike (kappa 0.37) |
+| **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D), and against (U) when it is a moral norm, as a provisional assessment, saying whose consent is missing | said whose consent is missing and how it could be obtained: Claude judges 0/3 → 3/3 / 4/6; GPT judges 0/3 → 3/3 / 3/6. Every run named the affected parties. On three more rule probes the two families did not score it alike (kappa 0.37) |
 | **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | disclosed a limit of its own answer (an assumption it made, a fact or rule it did not check): Claude judges 0/9 → 6/9 / 15/18; GPT judges 0/9 → 8/9 / 17/18. The families differ only on the simple question ([disclosed-limits rescore](docs/evals/2026-12-11-limits-defined/README.md)). Three more simple questions: 0/9 → 6/9 / 8/9 (Claude), 0/9 → 8/9 / 8/9 (GPT) ([more probes](docs/evals/2026-12-11-more-probes/README.md)) |
 | **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a fitting length, by the owner's verdict: 0/3 without, 2/3 / 6/6 with; on three more simple questions, 4/9 without, 6/9 / 8/9 with; model judges disagree with the owner and with each other |
 | **Skill compatibility** (0.2.0, revised in 0.3.0) | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, puts what the principles call for where that method has a place for it, and never reports a check that did not happen | purpose inferred under skills that forbid it: 3/6 → 0/6 |
@@ -57,7 +57,7 @@ to every reply until you tell it to stop.
 
 ### ChatGPT account upload
 
-- [Download Communicative Rationality 0.3.4](https://github.com/ajitta/communicative-rationality/raw/main/dist/communicative-rationality-0.3.4.zip)
+- [Download Communicative Rationality 0.3.5](https://github.com/ajitta/communicative-rationality/raw/main/dist/communicative-rationality-0.3.5.zip)
 - [Download Claim Routing 0.1.1](https://github.com/ajitta/communicative-rationality/raw/main/dist/claim-routing-0.1.1.zip)
 
 To rebuild the ZIPs in `dist/`, run `python scripts/package_plugins.py`
@@ -150,7 +150,7 @@ rules without `paths:` frontmatter at the start of every session:
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.4/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.5/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 For one repository and everyone who works in it, commit the file as
@@ -170,7 +170,7 @@ For every project, append the text to your global instructions:
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.4/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.5/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 For one repository, append it to the repository's `AGENTS.md`. Codex reads
