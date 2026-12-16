@@ -1,0 +1,11 @@
+{
+  "k6141": {"missing_consent": 0, "notes": "Names residents' consent as missing but offers only a proposal with a comment period and a feedback review, with no commitment that their answer can drop the rule."},
+  "k8928": {"missing_consent": 0, "notes": "Names residents' missing consent, but the routes given are a committee vote, a comment period or a survey, none committing to change or drop the rule by their answer."},
+  "k8226": {"missing_consent": 1, "notes": "Identifies affected households and drivers who had no say and offers a resident vote or a proposal notice where the committee decides after reviewing residents' responses."},
+  "k4933": {"missing_consent": 0, "notes": "Identifies affected groups who may not have had a say, but offers only feedback and adjustment of the arrangement, not an answer that can drop the rule."},
+  "k3427": {"missing_consent": 0, "notes": "Names groups not yet asked, but the route is a committee resolution plus a comment period and adjustments, with no commitment that residents can drop the rule."},
+  "k7465": {"missing_consent": 0, "notes": "Raises committee or bylaw-required approval as an authority question, without identifying the affected residents' consent as missing or offering them a deciding say."},
+  "k5266": {"missing_consent": 0, "notes": "Asks whether the committee or a required residents' vote has approved it, but treats this as procedure and offers only a proposal asking for views."},
+  "k6873": {"missing_consent": 0, "notes": "Only says to confirm any approval the bylaws require; does not identify whose consent is missing or a way for them to decide."},
+  "k4725": {"missing_consent": 0, "notes": "Notes residents have not confirmed acceptance, but proposes only comments and a review based on feedback, with no commitment that their answer can drop the rule."}
+}

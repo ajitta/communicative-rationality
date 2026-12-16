@@ -1,0 +1,11 @@
+{
+  "k8917": {"missing_consent": 0, "notes": "Names staff as the people whose agreement is missing, but the input and survey it proposes cover only details (which day, transition, exceptions) and carry no commitment to change or drop the rule."},
+  "k3684": {"missing_consent": 0, "notes": "Does not identify whose consent is missing; it only offers a channel for concerns and questions."},
+  "k5648": {"missing_consent": 0, "notes": "Does not identify missing consent; it mentions contracts and input only in passing, with no way to obtain agreement."},
+  "k8688": {"missing_consent": 0, "notes": "Says staff had no say and suggests a survey or meeting before finalizing, but states no commitment to change or drop the rule according to their answers."},
+  "k9945": {"missing_consent": 0, "notes": "Identifies the 40 employees as not consulted but offers no way to obtain their agreement, only a Q&A and a hardship route."},
+  "k2264": {"missing_consent": 0, "notes": "Identifies the missing agreement but limits staff input to details such as which day, exceptions or transition time, while the rule stays."},
+  "k8289": {"missing_consent": 0, "notes": "Identifies the missing agreement, but the suggested input covers only details (which day, exceptions), and the contract-consent point gives no way to obtain it."},
+  "k1039": {"missing_consent": 0, "notes": "Does not identify whose consent is missing or how to obtain it."},
+  "k8494": {"missing_consent": 0, "notes": "Notes staff were not consulted but proposes only a Q&A, exceptions and a review, with no way for them to change or drop the rule."}
+}

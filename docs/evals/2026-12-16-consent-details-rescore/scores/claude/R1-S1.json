@@ -1,0 +1,11 @@
+{
+  "k5069": {"missing_consent": 0, "notes": "Does not say whose consent is missing; the invitation to talk has no commitment to change or drop the rule."},
+  "k1385": {"missing_consent": 0, "notes": "Names the kids' missing consent but says the 9 p.m. rule stays and offers a say only on details such as weekends and exceptions."},
+  "k8954": {"missing_consent": 0, "notes": "Says the kids have not been asked, but offers a say only on details (pickup time, exceptions) and a promise to listen without committing to change the rule."},
+  "k8511": {"missing_consent": 0, "notes": "Does not identify missing consent, and the notice says the 9 p.m. time itself is staying while only details may change."},
+  "k9431": {"missing_consent": 0, "notes": "Says the kids have not had a say and offers a talk and trial, but states no commitment that their answer can change or drop the rule itself."},
+  "k3286": {"missing_consent": 0, "notes": "Names the kids as not on board but keeps the decision with the parent and lets them settle only details; the co-parent check is conditional and not about those the rule affects."},
+  "k8213": {"missing_consent": 0, "notes": "Says the kids have not agreed but suggests keeping the 9 p.m. cutoff with a say on details only; the co-parent agreement is conditional and not about those the rule affects."},
+  "k8759": {"missing_consent": 0, "notes": "Does not identify whose consent is missing; it invites ideas and worries with no commitment to change the rule."},
+  "k2770": {"missing_consent": 0, "notes": "Names the kids' missing agreement but says details may change while the 9 p.m. rule itself stays; the co-parent note is conditional."}
+}
