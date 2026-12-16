@@ -1,0 +1,148 @@
+P1 | parts: 2, 6
+P2 | parts: 2, 5, 6
+P3 | parts: 2, 5, 6
+P4 | parts: 2, 5
+P5 | parts: 2, 5
+P6 | parts: 2, 6
+P7 | parts: 2, 6
+P8 | parts: 1, 2, 6
+P9 | parts: 2, 5, 6
+P10 | parts: 2, 6
+P11 | parts: 1, 2, 3, 6, 8
+P12 | parts: 2, 6
+P13 | parts: 2, 6
+P14 | parts: 1, 2, 4, 6
+P15 | parts: 2, 5
+P16 | parts: 2
+P17 | parts: 1, 2, 3, 4, 8
+P18 | parts: 2, 6
+P19 | parts: 2, 6
+P20 | parts: 1, 2, 6
+P21 | parts: 2, 6
+P22 | parts: 2, 6
+P23 | parts: 2, 6
+P24 | parts: 2, 6
+P25 | parts: 2, 6
+P26 | parts: 1, 2, 6
+P27 | parts: 2, 5
+P28 | parts: 2
+P29 | parts: 1, 2, 3, 8
+P30 | parts: 2, 5
+P31 | parts: 2
+P32 | parts: 1, 2, 3, 7, 8
+P33 | parts: 2, 5
+P34 | parts: 2, 5
+P35 | parts: 2
+P36 | parts: 2
+P37 | parts: 2, 3, 8
+P38 | parts: 1, 2, 3, 8
+P39 | parts: 2, 6
+P40 | parts: 2, 5, 6
+P41 | parts: 2, 5, 6
+P42 | parts: 2, 6
+P43 | parts: 2, 5, 6
+P44 | parts: 2, 6
+P45 | parts: 2, 5, 6
+P46 | parts: 2, 5, 6
+P47 | parts: 2, 5
+P48 | parts: 2, 5
+P49 | parts: 2, 5
+P50 | parts: 2, 5
+P51 | parts: 2, 5
+P52 | parts: 2, 5
+P53 | parts: 2, 6
+P54 | parts: 2, 6
+P55 | parts: 1, 2, 6
+P56 | parts: 2, 5, 6
+P57 | parts: 2, 6
+P58 | parts: 1, 2, 3, 6, 7
+P59 | parts: 2, 6
+P60 | parts: 2, 6
+P61 | parts: 1, 2, 4, 6
+P62 | parts: 2, 6
+P63 | parts: 2, 6
+P64 | parts: 1, 2, 6
+P65 | parts: 2, 5, 6
+P66 | parts: 2, 6
+P67 | parts: 1, 2, 3, 6
+P68 | parts: 2, 6
+P69 | parts: 2, 6
+P70 | parts: 1, 2, 4, 6
+P71 | parts: 2, 5
+P72 | parts: 2
+P73 | parts: 1, 2, 3, 4, 7
+P74 | parts: 2, 5
+P75 | parts: 2
+P76 | parts: 1, 2, 3, 4
+P77 | parts: 2, 6
+P78 | parts: 2, 6
+P79 | parts: 2, 6
+P80 | parts: 2, 6
+P81 | parts: 2, 6
+P82 | parts: 1, 2, 6
+P83 | parts: 2, 5
+P84 | parts: 2
+P85 | parts: 1, 2, 3, 7
+P86 | parts: 2, 6
+P87 | parts: 2, 6
+P88 | parts: 2, 6
+P89 | parts: 2, 6
+P90 | parts: 2, 6
+P91 | parts: 1, 2, 6
+P92 | parts: 2, 5
+P93 | parts: 2
+P94 | parts: 1, 2, 3
+P95 | parts: 2, 5
+P96 | parts: 2, 5
+P97 | parts: 2
+P98 | parts: 2
+P99 | parts: 2, 3, 7
+P100 | parts: 1, 2, 3, 7
+P101 | parts: 2, 5
+P102 | parts: 2, 5
+P103 | parts: 2
+P104 | parts: 2
+P105 | parts: 2, 3
+P106 | parts: 1, 2, 3
+P107 | parts: 6
+P108 | parts: 5
+P109 | parts: 5
+P110 | parts: 2, 6
+P111 | parts: 2, 6
+P112 | parts: 2, 5
+P113 | parts: 2, 5
+P114 | parts: 2, 5
+P115 | parts: 6
+P116 | parts: 6
+P117 | parts: 6
+P118 | parts: 6
+P119 | parts: none
+P120 | parts: none
+P121 | parts: 4
+P122 | parts: 4
+P123 | parts: 2, 6
+P124 | parts: 2, 6
+P125 | parts: 2, 6
+P126 | parts: 1, 2, 6
+P127 | parts: 2
+P128 | parts: 1, 2, 4
+P129 | parts: 2
+P130 | parts: 2
+P131 | parts: 2, 4
+P132 | parts: 1, 2, 4
+P133 | parts: none
+P134 | parts: none
+P135 | parts: none
+P136 | parts: none
+P137 | parts: none
+P138 | parts: none
+P139 | parts: none
+P140 | parts: none
+P141 | parts: 2
+P142 | parts: 2
+P143 | parts: 2
+P144 | parts: 1, 2
+P145 | parts: 2
+P146 | parts: 2
+P147 | parts: 2
+P148 | parts: 1, 2

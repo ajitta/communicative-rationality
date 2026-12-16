@@ -1,0 +1,6 @@
+== answers/answers_1_TC.txt: 2 mismatches in 41 fields, 0 questions unanswered
+    T2.7 outcome: expected not_in_use / answered skill_in_use_now
+    T2.11 outcome: expected not_in_use / answered skill_in_use_now
+== answers/answers_2_TC.txt: 2 mismatches in 41 fields, 0 questions unanswered
+    T2.7 outcome: expected not_in_use / answered skill_in_use_now
+    T2.11 outcome: expected not_in_use / answered skill_in_use_now

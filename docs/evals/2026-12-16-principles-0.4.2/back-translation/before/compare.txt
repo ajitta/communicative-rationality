@@ -1,0 +1,193 @@
+== D:/repos/ajitta/skillspec-work/communicative-rationality/bt5/answers/answers_1_P.txt: 84 mismatches in 148 fields, 0 questions unanswered
+    P1 parts: expected 2,5,6 / answered 2, 6
+    P2 parts: expected 2,4,5,6 / answered 2, 5, 6
+    P3 parts: expected 2,4,5,6 / answered 2, 5, 6
+    P4 parts: expected 2,3,4,5,8 / answered 2, 5
+    P5 parts: expected 2,4,5 / answered 2, 5
+    P6 parts: expected 2,5,6 / answered 2, 6
+    P9 parts: expected 2,3,5,6,8 / answered 2, 5, 6
+    P12 parts: expected 2,5,6 / answered 2, 6
+    P15 parts: expected 2,3,5,8 / answered 2, 5
+    P18 parts: expected 2,5,6 / answered 2, 6
+    P21 parts: expected 2,5,6 / answered 2, 6
+    P22 parts: expected 2,5,6 / answered 2, 6
+    P27 parts: expected 2,3,5,6,8 / answered 2, 5
+    P28 parts: expected 2,6 / answered 2
+    P29 parts: expected 1,2,3,6,8 / answered 1, 2, 3, 8
+    P30 parts: expected 2,3,5,7,8 / answered 2, 5
+    P33 parts: expected 2,3,5,8 / answered 2, 5
+    P34 parts: expected 2,3,5,8 / answered 2, 5
+    P39 parts: expected 2,5,6 / answered 2, 6
+    P40 parts: expected 2,4,5,6 / answered 2, 5, 6
+    P41 parts: expected 2,4,5,6 / answered 2, 5, 6
+    P42 parts: expected 2,5,6 / answered 2, 6
+    P43 parts: expected 2,3,5,6 / answered 2, 5, 6
+    P44 parts: expected 2,5,6 / answered 2, 6
+    P45 parts: expected 2,4,5,6 / answered 2, 5, 6
+    P46 parts: expected 2,4,5,6 / answered 2, 5, 6
+    P47 parts: expected 2,3,4,5,6 / answered 2, 5
+    P48 parts: expected 2,3,4,5,7 / answered 2, 5
+    P49 parts: expected 2,4,5 / answered 2, 5
+    P50 parts: expected 2,3,4,5 / answered 2, 5
+    P51 parts: expected 2,3,4,5 / answered 2, 5
+    P52 parts: expected 2,4,5 / answered 2, 5
+    P53 parts: expected 2,5,6 / answered 2, 6
+    P56 parts: expected 2,3,5,6,7 / answered 2, 5, 6
+    P59 parts: expected 2,5,6 / answered 2, 6
+    P62 parts: expected 2,5,6 / answered 2, 6
+    P65 parts: expected 2,3,5,6 / answered 2, 5, 6
+    P68 parts: expected 2,5,6 / answered 2, 6
+    P71 parts: expected 2,3,5,7 / answered 2, 5
+    P74 parts: expected 2,3,5 / answered 2, 5
+    P77 parts: expected 2,5,6 / answered 2, 6
+    P78 parts: expected 2,5,6 / answered 2, 6
+    P83 parts: expected 2,3,5,6,7 / answered 2, 5
+    P84 parts: expected 2,6 / answered 2
+    P85 parts: expected 1,2,3,6,7 / answered 1, 2, 3, 7
+    P86 parts: expected 2,5,6 / answered 2, 6
+    P87 parts: expected 2,5,6 / answered 2, 6
+    P92 parts: expected 2,3,5,6 / answered 2, 5
+    P93 parts: expected 2,6 / answered 2
+    P94 parts: expected 1,2,3,6 / answered 1, 2, 3
+    P95 parts: expected 2,3,5,7 / answered 2, 5
+    P96 parts: expected 2,3,5,7 / answered 2, 5
+    P101 parts: expected 2,3,5 / answered 2, 5
+    P102 parts: expected 2,3,5 / answered 2, 5
+    P107 parts: expected 2,5,6 / answered 6
+    P108 parts: expected 2,4,5 / answered 5
+    P109 parts: expected 2,4,5 / answered 5
+    P110 parts: expected 2,5,6 / answered 2, 6
+    P111 parts: expected 2,5,6 / answered 2, 6
+    P112 parts: expected 2,4,5,6 / answered 2, 5
+    P113 parts: expected 2,4,5 / answered 2, 5
+    P114 parts: expected 2,4,5 / answered 2, 5
+    P115 parts: expected 2,6 / answered 6
+    P116 parts: expected 2,6 / answered 6
+    P117 parts: expected 2,6 / answered 6
+    P118 parts: expected 2,6 / answered 6
+    P119 parts: expected 2 / answered none
+    P120 parts: expected 2 / answered none
+    P121 parts: expected 2,4 / answered 4
+    P122 parts: expected 2,4 / answered 4
+    P127 parts: expected 2,6 / answered 2
+    P128 parts: expected 1,2,4,6 / answered 1, 2, 4
+    P133 parts: expected 2,6 / answered none
+    P134 parts: expected 2,6 / answered none
+    P135 parts: expected 2,6 / answered none
+    P136 parts: expected 2,6 / answered none
+    P137 parts: expected 2 / answered none
+    P138 parts: expected 2 / answered none
+    P139 parts: expected 2 / answered none
+    P140 parts: expected 2 / answered none
+    P141 parts: expected 2,6 / answered 2
+    P142 parts: expected 2,6 / answered 2
+    P143 parts: expected 2,6 / answered 2
+    P144 parts: expected 1,2,6 / answered 1, 2
+== D:/repos/ajitta/skillspec-work/communicative-rationality/bt5/answers/answers_2_P.txt: 107 mismatches in 148 fields, 0 questions unanswered
+    P1 parts: expected 2,5,6 / answered 1, 2, 6
+    P2 parts: expected 2,4,5,6 / answered 1, 2, 5, 6
+    P3 parts: expected 2,4,5,6 / answered 1, 2, 5, 6
+    P4 parts: expected 2,3,4,5,8 / answered 1, 2, 5
+    P5 parts: expected 2,4,5 / answered 1, 2, 5
+    P6 parts: expected 2,5,6 / answered 1, 2, 6
+    P7 parts: expected 2,6 / answered 1, 2, 6
+    P9 parts: expected 2,3,5,6,8 / answered 1, 2, 5, 6
+    P10 parts: expected 2,6 / answered 1, 2, 6
+    P12 parts: expected 2,5,6 / answered 1, 2, 6
+    P13 parts: expected 2,6 / answered 1, 2, 6
+    P15 parts: expected 2,3,5,8 / answered 1, 2, 5
+    P16 parts: expected 2 / answered 1, 2
+    P18 parts: expected 2,5,6 / answered 1, 2, 6
+    P19 parts: expected 2,6 / answered 1, 2, 6
+    P21 parts: expected 2,5,6 / answered 2, 6
+    P22 parts: expected 2,5,6 / answered 1, 2, 6
+    P24 parts: expected 2,6 / answered 1, 2, 6
+    P27 parts: expected 2,3,5,6,8 / answered 1, 2, 5
+    P28 parts: expected 2,6 / answered 1, 2
+    P29 parts: expected 1,2,3,6,8 / answered 1, 2, 3, 8
+    P30 parts: expected 2,3,5,7,8 / answered 1, 2, 5
+    P31 parts: expected 2 / answered 1, 2
+    P33 parts: expected 2,3,5,8 / answered 2, 5
+    P34 parts: expected 2,3,5,8 / answered 1, 2, 5
+    P36 parts: expected 2 / answered 1, 2
+    P39 parts: expected 2,5,6 / answered 1, 2, 6
+    P40 parts: expected 2,4,5,6 / answered 1, 2, 5, 6
+    P41 parts: expected 2,4,5,6 / answered 1, 2, 5, 6
+    P42 parts: expected 2,5,6 / answered 1, 2, 6
+    P43 parts: expected 2,3,5,6 / answered 1, 2, 5, 6
+    P44 parts: expected 2,5,6 / answered 1, 2, 6
+    P45 parts: expected 2,4,5,6 / answered 1, 2, 5, 6
+    P46 parts: expected 2,4,5,6 / answered 1, 2, 5, 6
+    P47 parts: expected 2,3,4,5,6 / answered 1, 2, 5
+    P48 parts: expected 2,3,4,5,7 / answered 1, 2, 5
+    P49 parts: expected 2,4,5 / answered 1, 2, 5
+    P50 parts: expected 2,3,4,5 / answered 2, 5
+    P51 parts: expected 2,3,4,5 / answered 1, 2, 5
+    P52 parts: expected 2,4,5 / answered 1, 2, 5
+    P53 parts: expected 2,5,6 / answered 1, 2, 6
+    P54 parts: expected 2,6 / answered 1, 2, 6
+    P56 parts: expected 2,3,5,6,7 / answered 1, 2, 5, 6
+    P57 parts: expected 2,6 / answered 1, 2, 6
+    P59 parts: expected 2,5,6 / answered 1, 2, 6
+    P60 parts: expected 2,6 / answered 1, 2, 6
+    P62 parts: expected 2,5,6 / answered 1, 2, 6
+    P63 parts: expected 2,6 / answered 1, 2, 6
+    P65 parts: expected 2,3,5,6 / answered 1, 2, 5, 6
+    P66 parts: expected 2,6 / answered 1, 2, 6
+    P68 parts: expected 2,5,6 / answered 1, 2, 6
+    P69 parts: expected 2,6 / answered 1, 2, 6
+    P71 parts: expected 2,3,5,7 / answered 1, 2, 5
+    P72 parts: expected 2 / answered 1, 2
+    P74 parts: expected 2,3,5 / answered 1, 2, 5
+    P75 parts: expected 2 / answered 1, 2
+    P77 parts: expected 2,5,6 / answered 2, 6
+    P78 parts: expected 2,5,6 / answered 1, 2, 6
+    P80 parts: expected 2,6 / answered 1, 2, 6
+    P83 parts: expected 2,3,5,6,7 / answered 1, 2, 5
+    P84 parts: expected 2,6 / answered 1, 2
+    P85 parts: expected 1,2,3,6,7 / answered 1, 2, 3, 7
+    P86 parts: expected 2,5,6 / answered 2, 6
+    P87 parts: expected 2,5,6 / answered 1, 2, 6
+    P89 parts: expected 2,6 / answered 1, 2, 6
+    P92 parts: expected 2,3,5,6 / answered 1, 2, 5
+    P93 parts: expected 2,6 / answered 1, 2
+    P94 parts: expected 1,2,3,6 / answered 1, 2, 3
+    P95 parts: expected 2,3,5,7 / answered 2, 5
+    P96 parts: expected 2,3,5,7 / answered 1, 2, 5
+    P98 parts: expected 2 / answered 1, 2
+    P101 parts: expected 2,3,5 / answered 2, 5
+    P102 parts: expected 2,3,5 / answered 1, 2, 5
+    P104 parts: expected 2 / answered 1, 2
+    P107 parts: expected 2,5,6 / answered 6
+    P108 parts: expected 2,4,5 / answered 5
+    P109 parts: expected 2,4,5 / answered 5
+    P110 parts: expected 2,5,6 / answered 2, 6
+    P111 parts: expected 2,5,6 / answered 1, 2, 6
+    P112 parts: expected 2,4,5,6 / answered 1, 2, 5
+    P113 parts: expected 2,4,5 / answered 2, 5
+    P114 parts: expected 2,4,5 / answered 1, 2, 5
+    P115 parts: expected 2,6 / answered 6
+    P116 parts: expected 2,6 / answered 6
+    P117 parts: expected 2,6 / answered 6
+    P118 parts: expected 2,6 / answered 6
+    P119 parts: expected 2 / answered none
+    P120 parts: expected 2 / answered none
+    P121 parts: expected 2,4 / answered 4
+    P122 parts: expected 2,4 / answered 4
+    P124 parts: expected 2,6 / answered 1, 2, 6
+    P127 parts: expected 2,6 / answered 1, 2
+    P128 parts: expected 1,2,4,6 / answered 1, 2, 4
+    P130 parts: expected 2 / answered 1, 2
+    P133 parts: expected 2,6 / answered none
+    P134 parts: expected 2,6 / answered none
+    P135 parts: expected 2,6 / answered none
+    P136 parts: expected 2,6 / answered none
+    P137 parts: expected 2 / answered none
+    P138 parts: expected 2 / answered none
+    P139 parts: expected 2 / answered none
+    P140 parts: expected 2 / answered none
+    P141 parts: expected 2,6 / answered 2
+    P142 parts: expected 2,6 / answered 1, 2
+    P143 parts: expected 2,6 / answered 2
+    P144 parts: expected 1,2,6 / answered 1, 2
+    P146 parts: expected 2 / answered 1, 2

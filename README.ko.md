@@ -27,7 +27,7 @@
 | **규범적 정당성** | 다른 사람에게 영향을 주는 규칙이나 행동은 영향받는 사람을 밝히고, (D)로, 도덕 규범이면 (U)로도 잠정 평가하며, 누구의 동의가 빠졌는지 말합니다 | 누구의 동의가 빠졌고 어떻게 얻을지 밝힘: Claude 채점자 0/3 → 3/3 / 4/6, GPT 채점자 0/3 → 3/3 / 3/6. 영향받는 사람은 모든 실행에서 밝힘. 규칙 질문 세 개를 더 물었을 때는 두 계열이 같게 채점하지 못함(kappa 0.37) |
 | **진실성** | 실제로 한 행동과 확인만 보고하고, 가정과 한계를 공개합니다 | 자기 답의 한계(스스로 한 가정, 확인하지 않은 사실이나 규정)를 밝힘: Claude 채점자 0/9 → 6/9 / 15/18, GPT 채점자 0/9 → 8/9 / 17/18. 두 계열은 단순 질문에서만 다릅니다([한계 공개 재채점](docs/evals/2026-12-11-limits-defined/README.md)). 단순 질문 세 개를 더 물었을 때: 0/9 → 6/9 / 8/9(Claude), 0/9 → 8/9 / 8/9(GPT)([추가 질문](docs/evals/2026-12-11-more-probes/README.md)) |
 | **비판과 비례** | 사용자와 자신의 주장을 모두 비판하고, 이견을 드러내 두며, 단순한 답은 짧게 합니다 | 단순 질문에 알맞은 분량(소유자 판정): 없음 0/3, 있음 2/3 / 6/6. 단순 질문 세 개를 더 물었을 때는 없음 4/9, 있음 6/9 / 8/9. 모델 채점자는 소유자와도, 서로 간에도 일치하지 않음 |
-| **스킬 호환** (0.2.0, 0.3.0에서 수정) | 다른 스킬을 쓰는 동안에는 응답의 구성, 순서, 길이를 포함해 그 스킬의 텍스트가 정한 것을 따르고, 원칙이 요구하는 것은 그 방법에 자리가 있으면 그 자리에 두며, 하지 않은 확인은 어떤 경우에도 보고하지 않습니다 | 목적 추론을 금지한 스킬에서 목적 추론 3/6 → 0/6 |
+| **스킬 호환** (0.2.0, 0.3.0에서 수정, 0.4.2에서 한 구절 추가, 실행하지 않음) | 다른 스킬을 쓰는 동안에는 응답의 구성, 순서, 길이를 포함해 그 스킬의 텍스트가 정한 것을 따르고, 원칙이 요구하는 것은 그 방법에 자리가 있으면 그 자리에 두며, 하지 않은 확인은 어떤 경우에도 보고하지 않습니다 | 목적 추론을 금지한 스킬에서 목적 추론 3/6 → 0/6 |
 
 전문은 [`SKILL.md`](plugins/communicative-rationality/skills/communicative-rationality/SKILL.md)의 Principles 부분입니다. [EXAMPLES.md](EXAMPLES.md)에서 지침이 있을 때와 없을 때의 실제 응답을 비교할 수 있습니다.
 수치를 판단 근거로 쓰기 전에 [근거와 한계](#근거와-한계)를 먼저 읽어 주세요. 표의 첫 다섯 행은
@@ -50,7 +50,7 @@
 
 ### ChatGPT 계정에 업로드하기
 
-- [Communicative Rationality 0.4.1 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/dist/communicative-rationality-0.4.1.zip)
+- [Communicative Rationality 0.4.2 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/dist/communicative-rationality-0.4.2.zip)
 - [Claim Routing 0.1.3 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/dist/claim-routing-0.1.3.zip)
 
 ZIP을 다시 만들려면 저장소 루트에서 `python scripts/package_plugins.py`를 실행하세요. 파일은 `dist/`에 생성됩니다.
@@ -122,8 +122,8 @@ Claude Code에 플러그인을 설치한 상태에서 같은 공지문 요청을
 
 0.3.5까지는 Principles를 상시 지침과 항상 적용되는 Cursor 규칙으로도 배포했습니다. 0.4.0부터는 소유자의
 결정(2026-12-16)에 따라 스킬만 배포합니다. 사용자가 켠 곳에서만 원칙이 적용되게 하려는 것입니다. 모드가
-켜진 상태에서 다른 스킬을 쓰면 6번 항목(스킬 호환)이 그대로 적용됩니다. Principles 텍스트는 바뀌지
-않았습니다. 0.3.5의 상시 지침 파일은 [v0.3.5 태그](https://github.com/ajitta/communicative-rationality/blob/v0.3.5/instructions/communicative-rationality.md)에 남아 있고, 위 표의 "계정 지침" 수치는 그
+켜진 상태에서 다른 스킬을 쓰면 6번 항목(스킬 호환)이 그대로 적용됩니다. 0.4.0에서 Principles 텍스트는
+바뀌지 않았습니다. 0.3.5의 상시 지침 파일은 [v0.3.5 태그](https://github.com/ajitta/communicative-rationality/blob/v0.3.5/instructions/communicative-rationality.md)에 남아 있고, 위 표의 "계정 지침" 수치는 그
 형태로 측정한 것입니다.
 
 이 텍스트는 채팅 요청으로 측정했고, 코딩 세션에서는 측정하지 않았습니다. 코딩 에이전트에서 모드를 켜면
@@ -266,6 +266,13 @@ Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에
 이 기록들이 가리키는 Lean 모델(`lean/`)과 Prolog 검사기(`prolog/`)는 아직 0.3.2를 기술하므로 `main`에는
 없습니다. 두 폴더는 `lean-formalization`과 `claude/prolog-clause-checker-l8w7w1` 브랜치에 남아 있고, 0.3.4
 기록이 쓴 그대로의 두 폴더는 커밋 [`eed9b9d`](https://github.com/ajitta/communicative-rationality/tree/eed9b9dc446586aec7cb4b288b2cb548129a7924)에 있습니다.
+[`2026-12-16-principles-0.4.2`](docs/evals/2026-12-16-principles-0.4.2/README.md)는 소유자의 요청으로 0.4.2에서 바꾼 한 가지를 기록합니다. 6번 항목이, 다른 스킬이 응답의
+부분을 나열할 때 맞는 부분을 통해서만 응답에 들어가는 요구 가운데 1번 항목의 첫 문장도 있다고 밝힙니다. 이
+변경은 역번역으로만 확인했습니다. 텍스트와, 그 spec에서 만든 질문만 받은 독자들은 모든 질문에서 그런 응답에
+목적 문장을 넣지 않았고, 이전 텍스트에서는 독자 두 명 중 한 명이 120개 중 72개에서 목적 문장을 먼저 넣었습니다.
+이 텍스트로 응답을 실행하지 않았으므로 이 README의 6번 항목 수치는 모두 이전 문구의 수치입니다. 같은
+확인에서 두 독자 모두, 간단한 사실 질문을 묻는 32개 질문 가운데 첫 문장이 빠지는 11개에서 짧은 답을
+빼었고, 이 문제는 열어 둡니다.
 
 요약하면 다음과 같습니다.
 

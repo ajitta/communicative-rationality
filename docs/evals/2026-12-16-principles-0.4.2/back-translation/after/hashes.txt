@@ -1,0 +1,10 @@
+51620bd507874025 *in/input-P.md
+7e68ad9e3a604c17 *in/input-S.md
+aa0f43254f691a32 *in/input-TC.md
+49d40ca6bbb333e0 *expected.txt
+c6c7146829420b48 *answers/answers_1_P.txt
+be69be6021b7963d *answers/answers_1_S.txt
+f471adf4b4f7a624 *answers/answers_1_TC.txt
+c6c7146829420b48 *answers/answers_2_P.txt
+a11eaef1ccd9e3a7 *answers/answers_2_S.txt
+f471adf4b4f7a624 *answers/answers_2_TC.txt

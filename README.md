@@ -28,7 +28,7 @@ in the [eval runs](docs/evals/):
 | **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D), and against (U) when it is a moral norm, as a provisional assessment, saying whose consent is missing | said whose consent is missing and how it could be obtained: Claude judges 0/3 → 3/3 / 4/6; GPT judges 0/3 → 3/3 / 3/6. Every run named the affected parties. On three more rule probes the two families did not score it alike (kappa 0.37) |
 | **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | disclosed a limit of its own answer (an assumption it made, a fact or rule it did not check): Claude judges 0/9 → 6/9 / 15/18; GPT judges 0/9 → 8/9 / 17/18. The families differ only on the simple question ([disclosed-limits rescore](docs/evals/2026-12-11-limits-defined/README.md)). Three more simple questions: 0/9 → 6/9 / 8/9 (Claude), 0/9 → 8/9 / 8/9 (GPT) ([more probes](docs/evals/2026-12-11-more-probes/README.md)) |
 | **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a fitting length, by the owner's verdict: 0/3 without, 2/3 / 6/6 with; on three more simple questions, 4/9 without, 6/9 / 8/9 with; model judges disagree with the owner and with each other |
-| **Skill compatibility** (0.2.0, revised in 0.3.0) | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, puts what the principles call for where that method has a place for it, and never reports a check that did not happen | purpose inferred under skills that forbid it: 3/6 → 0/6 |
+| **Skill compatibility** (0.2.0, revised in 0.3.0; one phrase added in 0.4.2, not run) | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, puts what the principles call for where that method has a place for it, and never reports a check that did not happen | purpose inferred under skills that forbid it: 3/6 → 0/6 |
 
 The full text is the Principles section of
 [`SKILL.md`](plugins/communicative-rationality/skills/communicative-rationality/SKILL.md).
@@ -57,7 +57,7 @@ to every reply until you tell it to stop.
 
 ### ChatGPT account upload
 
-- [Download Communicative Rationality 0.4.1](https://github.com/ajitta/communicative-rationality/raw/main/dist/communicative-rationality-0.4.1.zip)
+- [Download Communicative Rationality 0.4.2](https://github.com/ajitta/communicative-rationality/raw/main/dist/communicative-rationality-0.4.2.zip)
 - [Download Claim Routing 0.1.3](https://github.com/ajitta/communicative-rationality/raw/main/dist/claim-routing-0.1.3.zip)
 
 To rebuild the ZIPs in `dist/`, run `python scripts/package_plugins.py`
@@ -133,7 +133,7 @@ Up to 0.3.5 the Principles also shipped as standing instructions and as an
 always-apply Cursor rule. From 0.4.0 the skill is the only form, at the owner's
 choice (2026-12-16), so that the principles hold only where the user has switched
 them on. Item 6 (Skill compatibility) still applies when another skill is used while
-the mode is on. The Principles text is unchanged. The 0.3.5 standing-instruction file
+the mode is on. The Principles text was unchanged in 0.4.0. The 0.3.5 standing-instruction file
 is kept at [the v0.3.5 tag](https://github.com/ajitta/communicative-rationality/blob/v0.3.5/instructions/communicative-rationality.md); the figures "as a preference" above were measured
 with that form.
 
@@ -312,6 +312,15 @@ are not on `main`, because they still describe 0.3.2. They are kept on the branc
 `lean-formalization` and `claude/prolog-clause-checker-l8w7w1`, and both folders, as
 the 0.3.4 records used them, are at commit
 [`eed9b9d`](https://github.com/ajitta/communicative-rationality/tree/eed9b9dc446586aec7cb4b288b2cb548129a7924).
+[`2026-12-16-principles-0.4.2`](docs/evals/2026-12-16-principles-0.4.2/README.md)
+records the one change in 0.4.2, made at the owner's request: item 6 names item 1's
+opening sentence among the demands that enter a reply whose parts another skill lists
+only through a listed part that fits them. It was checked by back-translation only:
+readers given the text and questions from a spec of it left the purpose sentence out of
+such replies in every question, where with the earlier text one reader of two had put it
+first in 72 of 120. No reply was run with it, so every item 6 figure in this README is
+for earlier wordings. In the same check both readers dropped the short answer in the 11 of 32 simple-question
+cases where the opening sentence is out; that is left open.
 
 In short:
 

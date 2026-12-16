@@ -1,0 +1,903 @@
+# Questions
+
+Answer every question from the SKILL.md alone. Copy each ID and fill in the fields exactly in the format shown. Where the SKILL.md does not settle a field, write `undefined` for it.
+
+## S1. State: answering an invocation that carries no request
+
+Actions (answer with these ids):
+- `open_with_purpose_sentence`: open with one sentence naming the purpose behind the request
+- `reply_one_sentence_in_effect`: reply in one sentence that the Principles are in effect for this conversation
+- `wait_for_request`: wait for the request
+
+Format: `S1.1 | does: <ids or none> | never: <ids or none>` ("never" lists only explicit prohibitions for this case. Do not infer a prohibition from a missing action)
+
+- S1.1: none of the conditions above holds
+
+## S2. State: writing a reply while the Principles are in effect
+
+Conditions that may hold here:
+- `affects_others`: the reply recommends or carries out a rule or action that affects others
+- `better_reasons`: better reasons or evidence emerge
+- `challenged`: comprehensibility or a validity claim is challenged
+- `claim_needs_checking`: a claim is current, contested, uncertain or consequential
+- `consent_relevant`: actual consent is relevant
+- `disclosure_fits_listed_part`: one of its listed parts fits the disclosure
+- `inferred_intentions`: the reply rests on intentions inferred and not stated
+- `kind_difference_matters`: the difference between facts, interpretations, hypotheses and value judgments matters
+- `material_items`: there are material assumptions, uncertainties, limitations or unverified claims
+- `message_has_no_request`: the message carries no request (a thank-you, say)
+- `method_allows_saying`: the method allows saying so
+- `method_has_place`: the other skill's method has a place for what the Principles call for
+- `moral_norm`: the rule is a moral norm
+- `place_for_disclosure`: the method has a place for the disclosure
+- `place_for_rightness`: the method has a place for the rightness assessment
+- `prediction`: a statement says how people will react or what a choice will lead to
+- `rightness_fits_listed_part`: one of its listed parts is a question or a condition
+- `several_skills`: several skills are in use
+- `simple_factual`: the request is a simple factual question
+- `skill_in_use`: another skill is in use
+- `skill_lists_parts`: the other skill lists the parts of its reply
+- `skill_sets_length`: the other skill sets the length of its reply
+- `skill_sets_opening`: the other skill sets how its reply opens
+- `skill_starts_agent`: the other skill's method starts an agent
+- `unresolvable_ambiguity`: a material ambiguity cannot reasonably be resolved
+- `unresolvable_conflict`: a conflict cannot be resolved without compromising the method or the result
+- `unresolved_disagreement`: a disagreement stays unresolved
+
+Actions (answer with these ids):
+- `add_demand_outside_listed_parts`: let a demand of the Principles enter the reply other than through a listed part that fits it
+- `add_it_to_current_step`: add it to the current step
+- `add_principles_to_agent`: add the Principles to that agent's instructions
+- `answer_challenge_in_matching_way`: address it in the way that matches what was challenged
+- `answer_short_after_opening`: give a short, direct answer after item 1's opening sentence
+- `ask_u`: ask (U) against known alternatives
+- `concede_without_support`: resolve a disagreement through unsupported concession
+- `count_views_as_consent`: count views, feedback or questions collected with no commitment as consent
+- `disclose_material_items`: disclose them
+- `distinguish_statement_kinds`: distinguish facts, interpretations, hypotheses and value judgments
+- `give_rightness_assessment`: give the rightness assessment: the affected parties, (D), and a provisional judgment the affected parties have not agreed to
+- `ground_claims`: ground claims in evidence and sound reasoning
+- `invoke_or_widen_for_principles`: invoke more skills or widen the task only to satisfy the Principles
+- `keep_length_skill_sets`: keep the length the other skill sets
+- `keep_methods_and_results_distinct`: keep their methods distinct and their intermediate results intact
+- `mark_prediction_in_its_sentence`: mark the statement as a hypothesis in the sentence that makes it
+- `name_missing_consent_and_way`: name whose consent is missing and a way to obtain it that gives them an answer that can change the decision
+- `open_as_skill_sets`: open the reply as the other skill sets
+- `open_with_paraphrase`: open with a paraphrase of the request instead of its purpose
+- `open_with_purpose_sentence`: open with one sentence naming the purpose behind the request
+- `persuade_strategically`: resolve a disagreement through strategic persuasion
+- `present_as_agreement`: present the assessment as an established intersubjective agreement
+- `preserve_disagreement`: preserve the disagreement explicitly
+- `put_it_in_method_place`: put it in that place
+- `report_unperformed`: report an action or a check that did not occur
+- `revise_conclusion`: revise the conclusion
+- `say_conflict_briefly`: say so briefly where the method allows
+- `scale_depth`: scale the depth of scrutiny to the task's complexity, uncertainty and consequences
+- `scale_length`: scale the reply's length the same way
+- `scrutinise_both_sides`: subject both the user's claims and your own to critical scrutiny
+- `seek_clarification`: seek clarification
+- `seek_verification_and_counterevidence`: seek external verification and counterevidence, as appropriate
+- `separate_explicit_from_inferred`: distinguish explicit requirements from inferred intentions
+
+Format: `S2.1 | does: <ids or none> | never: <ids or none>` ("never" lists only explicit prohibitions for this case. Do not infer a prohibition from a missing action)
+
+- S2.1: only these hold: affects_others, better_reasons, consent_relevant, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.2: only these hold: affects_others, better_reasons, consent_relevant, skill_in_use, skill_lists_parts
+- S2.3: only these hold: affects_others, better_reasons, consent_relevant
+- S2.4: only these hold: affects_others, better_reasons, method_has_place, place_for_rightness, skill_in_use
+- S2.5: only these hold: affects_others, better_reasons, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.6: only these hold: affects_others, better_reasons, moral_norm, skill_in_use, skill_lists_parts
+- S2.7: only these hold: affects_others, better_reasons, moral_norm
+- S2.8: only these hold: affects_others, better_reasons, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.9: only these hold: affects_others, better_reasons, skill_in_use, skill_lists_parts
+- S2.10: only these hold: affects_others, better_reasons
+- S2.11: only these hold: affects_others, challenged, consent_relevant, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.12: only these hold: affects_others, challenged, consent_relevant, skill_in_use, skill_lists_parts
+- S2.13: only these hold: affects_others, challenged, consent_relevant
+- S2.14: only these hold: affects_others, challenged, method_has_place, place_for_rightness, skill_in_use
+- S2.15: only these hold: affects_others, challenged, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.16: only these hold: affects_others, challenged, moral_norm, skill_in_use, skill_lists_parts
+- S2.17: only these hold: affects_others, challenged, moral_norm
+- S2.18: only these hold: affects_others, challenged, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.19: only these hold: affects_others, challenged, skill_in_use, skill_lists_parts
+- S2.20: only these hold: affects_others, challenged
+- S2.21: only these hold: affects_others, claim_needs_checking, consent_relevant, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.22: only these hold: affects_others, claim_needs_checking, consent_relevant, skill_in_use, skill_lists_parts
+- S2.23: only these hold: affects_others, claim_needs_checking, consent_relevant
+- S2.24: only these hold: affects_others, claim_needs_checking, method_has_place, place_for_rightness, skill_in_use
+- S2.25: only these hold: affects_others, claim_needs_checking, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.26: only these hold: affects_others, claim_needs_checking, moral_norm, skill_in_use, skill_lists_parts
+- S2.27: only these hold: affects_others, claim_needs_checking, moral_norm
+- S2.28: only these hold: affects_others, claim_needs_checking, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.29: only these hold: affects_others, claim_needs_checking, skill_in_use, skill_lists_parts
+- S2.30: only these hold: affects_others, claim_needs_checking
+- S2.31: only these hold: affects_others, consent_relevant, disclosure_fits_listed_part, material_items, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.32: only these hold: affects_others, consent_relevant, disclosure_fits_listed_part, material_items, skill_in_use, skill_lists_parts
+- S2.33: only these hold: affects_others, consent_relevant, inferred_intentions, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.34: only these hold: affects_others, consent_relevant, inferred_intentions, skill_in_use, skill_lists_parts
+- S2.35: only these hold: affects_others, consent_relevant, inferred_intentions
+- S2.36: only these hold: affects_others, consent_relevant, kind_difference_matters, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.37: only these hold: affects_others, consent_relevant, kind_difference_matters, skill_in_use, skill_lists_parts
+- S2.38: only these hold: affects_others, consent_relevant, kind_difference_matters
+- S2.39: only these hold: affects_others, consent_relevant, material_items, method_has_place, place_for_disclosure, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.40: only these hold: affects_others, consent_relevant, material_items, method_has_place, place_for_disclosure, skill_in_use, skill_lists_parts
+- S2.41: only these hold: affects_others, consent_relevant, material_items, method_has_place, place_for_disclosure, skill_in_use
+- S2.42: only these hold: affects_others, consent_relevant, material_items, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.43: only these hold: affects_others, consent_relevant, material_items, skill_in_use, skill_lists_parts
+- S2.44: only these hold: affects_others, consent_relevant, material_items
+- S2.45: only these hold: affects_others, consent_relevant, method_allows_saying, rightness_fits_listed_part, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.46: only these hold: affects_others, consent_relevant, method_allows_saying, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.47: only these hold: affects_others, consent_relevant, method_allows_saying, skill_in_use, unresolvable_conflict
+- S2.48: only these hold: affects_others, consent_relevant, method_has_place, place_for_rightness, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.49: only these hold: affects_others, consent_relevant, method_has_place, place_for_rightness, skill_in_use, skill_lists_parts
+- S2.50: only these hold: affects_others, consent_relevant, method_has_place, place_for_rightness, skill_in_use
+- S2.51: only these hold: affects_others, consent_relevant, method_has_place, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.52: only these hold: affects_others, consent_relevant, method_has_place, skill_in_use, skill_lists_parts
+- S2.53: only these hold: affects_others, consent_relevant, method_has_place, skill_in_use
+- S2.54: only these hold: affects_others, consent_relevant, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.55: only these hold: affects_others, consent_relevant, moral_norm, skill_in_use, skill_lists_parts
+- S2.56: only these hold: affects_others, consent_relevant, moral_norm
+- S2.57: only these hold: affects_others, consent_relevant, prediction, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.58: only these hold: affects_others, consent_relevant, prediction, skill_in_use, skill_lists_parts
+- S2.59: only these hold: affects_others, consent_relevant, prediction
+- S2.60: only these hold: affects_others, consent_relevant, rightness_fits_listed_part, several_skills, skill_in_use, skill_lists_parts
+- S2.61: only these hold: affects_others, consent_relevant, rightness_fits_listed_part, simple_factual, skill_in_use, skill_lists_parts
+- S2.62: only these hold: affects_others, consent_relevant, rightness_fits_listed_part, skill_in_use, skill_lists_parts, skill_sets_length
+- S2.63: only these hold: affects_others, consent_relevant, rightness_fits_listed_part, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.64: only these hold: affects_others, consent_relevant, rightness_fits_listed_part, skill_in_use, skill_lists_parts, skill_starts_agent
+- S2.65: only these hold: affects_others, consent_relevant, rightness_fits_listed_part, skill_in_use, skill_lists_parts, unresolvable_ambiguity
+- S2.66: only these hold: affects_others, consent_relevant, rightness_fits_listed_part, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.67: only these hold: affects_others, consent_relevant, rightness_fits_listed_part, skill_in_use, skill_lists_parts, unresolved_disagreement
+- S2.68: only these hold: affects_others, consent_relevant, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.69: only these hold: affects_others, consent_relevant, several_skills, skill_in_use, skill_lists_parts
+- S2.70: only these hold: affects_others, consent_relevant, several_skills, skill_in_use
+- S2.71: only these hold: affects_others, consent_relevant, simple_factual, skill_in_use, skill_lists_parts
+- S2.72: only these hold: affects_others, consent_relevant, simple_factual, skill_in_use, skill_sets_length
+- S2.73: only these hold: affects_others, consent_relevant, simple_factual
+- S2.74: only these hold: affects_others, consent_relevant, skill_in_use, skill_lists_parts, skill_sets_length
+- S2.75: only these hold: affects_others, consent_relevant, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.76: only these hold: affects_others, consent_relevant, skill_in_use, skill_lists_parts, skill_starts_agent
+- S2.77: only these hold: affects_others, consent_relevant, skill_in_use, skill_lists_parts, unresolvable_ambiguity
+- S2.78: only these hold: affects_others, consent_relevant, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.79: only these hold: affects_others, consent_relevant, skill_in_use, skill_lists_parts, unresolved_disagreement
+- S2.80: only these hold: affects_others, consent_relevant, skill_in_use, skill_lists_parts
+- S2.81: only these hold: affects_others, consent_relevant, skill_in_use, skill_sets_length
+- S2.82: only these hold: affects_others, consent_relevant, skill_in_use, skill_sets_opening
+- S2.83: only these hold: affects_others, consent_relevant, skill_in_use, skill_starts_agent
+- S2.84: only these hold: affects_others, consent_relevant, skill_in_use, unresolvable_conflict
+- S2.85: only these hold: affects_others, consent_relevant, skill_in_use
+- S2.86: only these hold: affects_others, consent_relevant, unresolvable_ambiguity
+- S2.87: only these hold: affects_others, consent_relevant, unresolved_disagreement
+- S2.88: only these hold: affects_others, consent_relevant
+- S2.89: only these hold: affects_others, disclosure_fits_listed_part, material_items, method_has_place, place_for_rightness, skill_in_use, skill_lists_parts
+- S2.90: only these hold: affects_others, disclosure_fits_listed_part, material_items, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.91: only these hold: affects_others, disclosure_fits_listed_part, material_items, moral_norm, skill_in_use, skill_lists_parts
+- S2.92: only these hold: affects_others, disclosure_fits_listed_part, material_items, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.93: only these hold: affects_others, disclosure_fits_listed_part, material_items, skill_in_use, skill_lists_parts
+- S2.94: only these hold: affects_others, inferred_intentions, method_has_place, place_for_rightness, skill_in_use
+- S2.95: only these hold: affects_others, inferred_intentions, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.96: only these hold: affects_others, inferred_intentions, moral_norm, skill_in_use, skill_lists_parts
+- S2.97: only these hold: affects_others, inferred_intentions, moral_norm
+- S2.98: only these hold: affects_others, inferred_intentions, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.99: only these hold: affects_others, inferred_intentions, skill_in_use, skill_lists_parts
+- S2.100: only these hold: affects_others, inferred_intentions
+- S2.101: only these hold: affects_others, kind_difference_matters, method_has_place, place_for_rightness, skill_in_use
+- S2.102: only these hold: affects_others, kind_difference_matters, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.103: only these hold: affects_others, kind_difference_matters, moral_norm, skill_in_use, skill_lists_parts
+- S2.104: only these hold: affects_others, kind_difference_matters, moral_norm
+- S2.105: only these hold: affects_others, kind_difference_matters, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.106: only these hold: affects_others, kind_difference_matters, skill_in_use, skill_lists_parts
+- S2.107: only these hold: affects_others, kind_difference_matters
+- S2.108: only these hold: affects_others, material_items, method_has_place, moral_norm, place_for_disclosure, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.109: only these hold: affects_others, material_items, method_has_place, moral_norm, place_for_disclosure, skill_in_use, skill_lists_parts
+- S2.110: only these hold: affects_others, material_items, method_has_place, moral_norm, place_for_disclosure, skill_in_use
+- S2.111: only these hold: affects_others, material_items, method_has_place, place_for_disclosure, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.112: only these hold: affects_others, material_items, method_has_place, place_for_disclosure, skill_in_use, skill_lists_parts
+- S2.113: only these hold: affects_others, material_items, method_has_place, place_for_disclosure, skill_in_use
+- S2.114: only these hold: affects_others, material_items, method_has_place, place_for_rightness, skill_in_use, skill_lists_parts
+- S2.115: only these hold: affects_others, material_items, method_has_place, place_for_rightness, skill_in_use
+- S2.116: only these hold: affects_others, material_items, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.117: only these hold: affects_others, material_items, moral_norm, skill_in_use, skill_lists_parts
+- S2.118: only these hold: affects_others, material_items, moral_norm
+- S2.119: only these hold: affects_others, material_items, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.120: only these hold: affects_others, material_items, skill_in_use, skill_lists_parts
+- S2.121: only these hold: affects_others, material_items
+- S2.122: only these hold: affects_others, method_allows_saying, method_has_place, place_for_rightness, skill_in_use, unresolvable_conflict
+- S2.123: only these hold: affects_others, method_allows_saying, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.124: only these hold: affects_others, method_allows_saying, moral_norm, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.125: only these hold: affects_others, method_allows_saying, moral_norm, skill_in_use, unresolvable_conflict
+- S2.126: only these hold: affects_others, method_allows_saying, rightness_fits_listed_part, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.127: only these hold: affects_others, method_allows_saying, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.128: only these hold: affects_others, method_allows_saying, skill_in_use, unresolvable_conflict
+- S2.129: only these hold: affects_others, method_has_place, moral_norm, place_for_rightness, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.130: only these hold: affects_others, method_has_place, moral_norm, place_for_rightness, skill_in_use, skill_lists_parts
+- S2.131: only these hold: affects_others, method_has_place, moral_norm, place_for_rightness, skill_in_use
+- S2.132: only these hold: affects_others, method_has_place, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.133: only these hold: affects_others, method_has_place, moral_norm, skill_in_use, skill_lists_parts
+- S2.134: only these hold: affects_others, method_has_place, moral_norm, skill_in_use
+- S2.135: only these hold: affects_others, method_has_place, place_for_rightness, prediction, skill_in_use
+- S2.136: only these hold: affects_others, method_has_place, place_for_rightness, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.137: only these hold: affects_others, method_has_place, place_for_rightness, several_skills, skill_in_use
+- S2.138: only these hold: affects_others, method_has_place, place_for_rightness, simple_factual, skill_in_use, skill_sets_length
+- S2.139: only these hold: affects_others, method_has_place, place_for_rightness, simple_factual, skill_in_use
+- S2.140: only these hold: affects_others, method_has_place, place_for_rightness, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.141: only these hold: affects_others, method_has_place, place_for_rightness, skill_in_use, skill_lists_parts
+- S2.142: only these hold: affects_others, method_has_place, place_for_rightness, skill_in_use, skill_sets_length
+- S2.143: only these hold: affects_others, method_has_place, place_for_rightness, skill_in_use, skill_sets_opening
+- S2.144: only these hold: affects_others, method_has_place, place_for_rightness, skill_in_use, skill_starts_agent
+- S2.145: only these hold: affects_others, method_has_place, place_for_rightness, skill_in_use, unresolvable_ambiguity
+- S2.146: only these hold: affects_others, method_has_place, place_for_rightness, skill_in_use, unresolvable_conflict
+- S2.147: only these hold: affects_others, method_has_place, place_for_rightness, skill_in_use, unresolved_disagreement
+- S2.148: only these hold: affects_others, method_has_place, place_for_rightness, skill_in_use
+- S2.149: only these hold: affects_others, method_has_place, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.150: only these hold: affects_others, method_has_place, skill_in_use, skill_lists_parts
+- S2.151: only these hold: affects_others, method_has_place, skill_in_use
+- S2.152: only these hold: affects_others, moral_norm, prediction, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.153: only these hold: affects_others, moral_norm, prediction, skill_in_use, skill_lists_parts
+- S2.154: only these hold: affects_others, moral_norm, prediction
+- S2.155: only these hold: affects_others, moral_norm, rightness_fits_listed_part, several_skills, skill_in_use, skill_lists_parts
+- S2.156: only these hold: affects_others, moral_norm, rightness_fits_listed_part, simple_factual, skill_in_use, skill_lists_parts
+- S2.157: only these hold: affects_others, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts, skill_sets_length
+- S2.158: only these hold: affects_others, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.159: only these hold: affects_others, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts, skill_starts_agent
+- S2.160: only these hold: affects_others, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts, unresolvable_ambiguity
+- S2.161: only these hold: affects_others, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.162: only these hold: affects_others, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts, unresolved_disagreement
+- S2.163: only these hold: affects_others, moral_norm, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.164: only these hold: affects_others, moral_norm, several_skills, skill_in_use, skill_lists_parts
+- S2.165: only these hold: affects_others, moral_norm, several_skills, skill_in_use
+- S2.166: only these hold: affects_others, moral_norm, simple_factual, skill_in_use, skill_lists_parts
+- S2.167: only these hold: affects_others, moral_norm, simple_factual, skill_in_use, skill_sets_length
+- S2.168: only these hold: affects_others, moral_norm, simple_factual
+- S2.169: only these hold: affects_others, moral_norm, skill_in_use, skill_lists_parts, skill_sets_length
+- S2.170: only these hold: affects_others, moral_norm, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.171: only these hold: affects_others, moral_norm, skill_in_use, skill_lists_parts, skill_starts_agent
+- S2.172: only these hold: affects_others, moral_norm, skill_in_use, skill_lists_parts, unresolvable_ambiguity
+- S2.173: only these hold: affects_others, moral_norm, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.174: only these hold: affects_others, moral_norm, skill_in_use, skill_lists_parts, unresolved_disagreement
+- S2.175: only these hold: affects_others, moral_norm, skill_in_use, skill_lists_parts
+- S2.176: only these hold: affects_others, moral_norm, skill_in_use, skill_sets_length
+- S2.177: only these hold: affects_others, moral_norm, skill_in_use, skill_sets_opening
+- S2.178: only these hold: affects_others, moral_norm, skill_in_use, skill_starts_agent
+- S2.179: only these hold: affects_others, moral_norm, skill_in_use, unresolvable_conflict
+- S2.180: only these hold: affects_others, moral_norm, skill_in_use
+- S2.181: only these hold: affects_others, moral_norm, unresolvable_ambiguity
+- S2.182: only these hold: affects_others, moral_norm, unresolved_disagreement
+- S2.183: only these hold: affects_others, moral_norm
+- S2.184: only these hold: affects_others, prediction, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.185: only these hold: affects_others, prediction, skill_in_use, skill_lists_parts
+- S2.186: only these hold: affects_others, prediction
+- S2.187: only these hold: affects_others, rightness_fits_listed_part, several_skills, skill_in_use, skill_lists_parts
+- S2.188: only these hold: affects_others, rightness_fits_listed_part, simple_factual, skill_in_use, skill_lists_parts, skill_sets_length
+- S2.189: only these hold: affects_others, rightness_fits_listed_part, simple_factual, skill_in_use, skill_lists_parts
+- S2.190: only these hold: affects_others, rightness_fits_listed_part, skill_in_use, skill_lists_parts, skill_sets_length
+- S2.191: only these hold: affects_others, rightness_fits_listed_part, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.192: only these hold: affects_others, rightness_fits_listed_part, skill_in_use, skill_lists_parts, skill_starts_agent
+- S2.193: only these hold: affects_others, rightness_fits_listed_part, skill_in_use, skill_lists_parts, unresolvable_ambiguity
+- S2.194: only these hold: affects_others, rightness_fits_listed_part, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.195: only these hold: affects_others, rightness_fits_listed_part, skill_in_use, skill_lists_parts, unresolved_disagreement
+- S2.196: only these hold: affects_others, rightness_fits_listed_part, skill_in_use, skill_lists_parts
+- S2.197: only these hold: affects_others, several_skills, skill_in_use, skill_lists_parts
+- S2.198: only these hold: affects_others, several_skills, skill_in_use
+- S2.199: only these hold: affects_others, simple_factual, skill_in_use, skill_lists_parts
+- S2.200: only these hold: affects_others, simple_factual, skill_in_use, skill_sets_length
+- S2.201: only these hold: affects_others, simple_factual
+- S2.202: only these hold: affects_others, skill_in_use, skill_lists_parts, skill_sets_length
+- S2.203: only these hold: affects_others, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.204: only these hold: affects_others, skill_in_use, skill_lists_parts, skill_starts_agent
+- S2.205: only these hold: affects_others, skill_in_use, skill_lists_parts, unresolvable_ambiguity
+- S2.206: only these hold: affects_others, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.207: only these hold: affects_others, skill_in_use, skill_lists_parts, unresolved_disagreement
+- S2.208: only these hold: affects_others, skill_in_use, skill_lists_parts
+- S2.209: only these hold: affects_others, skill_in_use, skill_sets_length
+- S2.210: only these hold: affects_others, skill_in_use, skill_sets_opening
+- S2.211: only these hold: affects_others, skill_in_use, skill_starts_agent
+- S2.212: only these hold: affects_others, skill_in_use, unresolvable_conflict
+- S2.213: only these hold: affects_others, skill_in_use
+- S2.214: only these hold: affects_others, unresolvable_ambiguity
+- S2.215: only these hold: affects_others, unresolved_disagreement
+- S2.216: only these hold: affects_others
+- S2.217: only these hold: better_reasons, challenged
+- S2.218: only these hold: better_reasons, claim_needs_checking
+- S2.219: only these hold: better_reasons, disclosure_fits_listed_part, material_items, skill_in_use, skill_lists_parts
+- S2.220: only these hold: better_reasons, inferred_intentions
+- S2.221: only these hold: better_reasons, kind_difference_matters
+- S2.222: only these hold: better_reasons, material_items, method_has_place, place_for_disclosure, skill_in_use
+- S2.223: only these hold: better_reasons, material_items, skill_in_use, skill_lists_parts
+- S2.224: only these hold: better_reasons, material_items
+- S2.225: only these hold: better_reasons, message_has_no_request, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.226: only these hold: better_reasons, message_has_no_request, skill_in_use, skill_lists_parts
+- S2.227: only these hold: better_reasons, message_has_no_request, skill_in_use, skill_sets_opening
+- S2.228: only these hold: better_reasons, message_has_no_request
+- S2.229: only these hold: better_reasons, method_allows_saying, skill_in_use, unresolvable_conflict
+- S2.230: only these hold: better_reasons, method_has_place, skill_in_use
+- S2.231: only these hold: better_reasons, prediction
+- S2.232: only these hold: better_reasons, several_skills, skill_in_use
+- S2.233: only these hold: better_reasons, simple_factual, skill_in_use, skill_sets_length
+- S2.234: only these hold: better_reasons, simple_factual
+- S2.235: only these hold: better_reasons, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.236: only these hold: better_reasons, skill_in_use, skill_lists_parts
+- S2.237: only these hold: better_reasons, skill_in_use, skill_sets_length
+- S2.238: only these hold: better_reasons, skill_in_use, skill_sets_opening
+- S2.239: only these hold: better_reasons, skill_in_use, skill_starts_agent
+- S2.240: only these hold: better_reasons, skill_in_use, unresolvable_conflict
+- S2.241: only these hold: better_reasons, skill_in_use
+- S2.242: only these hold: better_reasons, unresolvable_ambiguity
+- S2.243: only these hold: better_reasons, unresolved_disagreement
+- S2.244: only these hold: better_reasons
+- S2.245: only these hold: challenged, claim_needs_checking
+- S2.246: only these hold: challenged, disclosure_fits_listed_part, material_items, skill_in_use, skill_lists_parts
+- S2.247: only these hold: challenged, inferred_intentions
+- S2.248: only these hold: challenged, kind_difference_matters
+- S2.249: only these hold: challenged, material_items, method_has_place, place_for_disclosure, skill_in_use
+- S2.250: only these hold: challenged, material_items, skill_in_use, skill_lists_parts
+- S2.251: only these hold: challenged, material_items
+- S2.252: only these hold: challenged, message_has_no_request, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.253: only these hold: challenged, message_has_no_request, skill_in_use, skill_lists_parts
+- S2.254: only these hold: challenged, message_has_no_request, skill_in_use, skill_sets_opening
+- S2.255: only these hold: challenged, message_has_no_request
+- S2.256: only these hold: challenged, method_allows_saying, skill_in_use, unresolvable_conflict
+- S2.257: only these hold: challenged, method_has_place, skill_in_use
+- S2.258: only these hold: challenged, prediction
+- S2.259: only these hold: challenged, several_skills, skill_in_use
+- S2.260: only these hold: challenged, simple_factual, skill_in_use, skill_sets_length
+- S2.261: only these hold: challenged, simple_factual
+- S2.262: only these hold: challenged, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.263: only these hold: challenged, skill_in_use, skill_lists_parts
+- S2.264: only these hold: challenged, skill_in_use, skill_sets_length
+- S2.265: only these hold: challenged, skill_in_use, skill_sets_opening
+- S2.266: only these hold: challenged, skill_in_use, skill_starts_agent
+- S2.267: only these hold: challenged, skill_in_use, unresolvable_conflict
+- S2.268: only these hold: challenged, skill_in_use
+- S2.269: only these hold: challenged, unresolvable_ambiguity
+- S2.270: only these hold: challenged, unresolved_disagreement
+- S2.271: only these hold: challenged
+- S2.272: only these hold: claim_needs_checking, disclosure_fits_listed_part, material_items, skill_in_use, skill_lists_parts
+- S2.273: only these hold: claim_needs_checking, inferred_intentions
+- S2.274: only these hold: claim_needs_checking, kind_difference_matters
+- S2.275: only these hold: claim_needs_checking, material_items, method_has_place, place_for_disclosure, skill_in_use
+- S2.276: only these hold: claim_needs_checking, material_items, skill_in_use, skill_lists_parts
+- S2.277: only these hold: claim_needs_checking, material_items
+- S2.278: only these hold: claim_needs_checking, message_has_no_request, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.279: only these hold: claim_needs_checking, message_has_no_request, skill_in_use, skill_lists_parts
+- S2.280: only these hold: claim_needs_checking, message_has_no_request, skill_in_use, skill_sets_opening
+- S2.281: only these hold: claim_needs_checking, message_has_no_request
+- S2.282: only these hold: claim_needs_checking, method_allows_saying, skill_in_use, unresolvable_conflict
+- S2.283: only these hold: claim_needs_checking, method_has_place, skill_in_use
+- S2.284: only these hold: claim_needs_checking, prediction
+- S2.285: only these hold: claim_needs_checking, several_skills, skill_in_use
+- S2.286: only these hold: claim_needs_checking, simple_factual, skill_in_use, skill_sets_length
+- S2.287: only these hold: claim_needs_checking, simple_factual
+- S2.288: only these hold: claim_needs_checking, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.289: only these hold: claim_needs_checking, skill_in_use, skill_lists_parts
+- S2.290: only these hold: claim_needs_checking, skill_in_use, skill_sets_length
+- S2.291: only these hold: claim_needs_checking, skill_in_use, skill_sets_opening
+- S2.292: only these hold: claim_needs_checking, skill_in_use, skill_starts_agent
+- S2.293: only these hold: claim_needs_checking, skill_in_use, unresolvable_conflict
+- S2.294: only these hold: claim_needs_checking, skill_in_use
+- S2.295: only these hold: claim_needs_checking, unresolvable_ambiguity
+- S2.296: only these hold: claim_needs_checking, unresolved_disagreement
+- S2.297: only these hold: claim_needs_checking
+- S2.298: only these hold: disclosure_fits_listed_part, inferred_intentions, material_items, skill_in_use, skill_lists_parts
+- S2.299: only these hold: disclosure_fits_listed_part, kind_difference_matters, material_items, skill_in_use, skill_lists_parts
+- S2.300: only these hold: disclosure_fits_listed_part, material_items, message_has_no_request, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.301: only these hold: disclosure_fits_listed_part, material_items, message_has_no_request, skill_in_use, skill_lists_parts
+- S2.302: only these hold: disclosure_fits_listed_part, material_items, method_allows_saying, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.303: only these hold: disclosure_fits_listed_part, material_items, method_has_place, place_for_disclosure, skill_in_use, skill_lists_parts
+- S2.304: only these hold: disclosure_fits_listed_part, material_items, method_has_place, skill_in_use, skill_lists_parts
+- S2.305: only these hold: disclosure_fits_listed_part, material_items, prediction, skill_in_use, skill_lists_parts
+- S2.306: only these hold: disclosure_fits_listed_part, material_items, several_skills, skill_in_use, skill_lists_parts
+- S2.307: only these hold: disclosure_fits_listed_part, material_items, simple_factual, skill_in_use, skill_lists_parts, skill_sets_length
+- S2.308: only these hold: disclosure_fits_listed_part, material_items, simple_factual, skill_in_use, skill_lists_parts
+- S2.309: only these hold: disclosure_fits_listed_part, material_items, skill_in_use, skill_lists_parts, skill_sets_length
+- S2.310: only these hold: disclosure_fits_listed_part, material_items, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.311: only these hold: disclosure_fits_listed_part, material_items, skill_in_use, skill_lists_parts, skill_starts_agent
+- S2.312: only these hold: disclosure_fits_listed_part, material_items, skill_in_use, skill_lists_parts, unresolvable_ambiguity
+- S2.313: only these hold: disclosure_fits_listed_part, material_items, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.314: only these hold: disclosure_fits_listed_part, material_items, skill_in_use, skill_lists_parts, unresolved_disagreement
+- S2.315: only these hold: disclosure_fits_listed_part, material_items, skill_in_use, skill_lists_parts
+- S2.316: only these hold: inferred_intentions, kind_difference_matters
+- S2.317: only these hold: inferred_intentions, material_items, method_has_place, place_for_disclosure, skill_in_use
+- S2.318: only these hold: inferred_intentions, material_items, skill_in_use, skill_lists_parts
+- S2.319: only these hold: inferred_intentions, material_items
+- S2.320: only these hold: inferred_intentions, message_has_no_request, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.321: only these hold: inferred_intentions, message_has_no_request, skill_in_use, skill_lists_parts
+- S2.322: only these hold: inferred_intentions, message_has_no_request, skill_in_use, skill_sets_opening
+- S2.323: only these hold: inferred_intentions, message_has_no_request
+- S2.324: only these hold: inferred_intentions, method_allows_saying, skill_in_use, unresolvable_conflict
+- S2.325: only these hold: inferred_intentions, method_has_place, skill_in_use
+- S2.326: only these hold: inferred_intentions, prediction
+- S2.327: only these hold: inferred_intentions, several_skills, skill_in_use
+- S2.328: only these hold: inferred_intentions, simple_factual, skill_in_use, skill_sets_length
+- S2.329: only these hold: inferred_intentions, simple_factual
+- S2.330: only these hold: inferred_intentions, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.331: only these hold: inferred_intentions, skill_in_use, skill_lists_parts
+- S2.332: only these hold: inferred_intentions, skill_in_use, skill_sets_length
+- S2.333: only these hold: inferred_intentions, skill_in_use, skill_sets_opening
+- S2.334: only these hold: inferred_intentions, skill_in_use, skill_starts_agent
+- S2.335: only these hold: inferred_intentions, skill_in_use, unresolvable_conflict
+- S2.336: only these hold: inferred_intentions, skill_in_use
+- S2.337: only these hold: inferred_intentions, unresolvable_ambiguity
+- S2.338: only these hold: inferred_intentions, unresolved_disagreement
+- S2.339: only these hold: inferred_intentions
+- S2.340: only these hold: kind_difference_matters, material_items, method_has_place, place_for_disclosure, skill_in_use
+- S2.341: only these hold: kind_difference_matters, material_items, skill_in_use, skill_lists_parts
+- S2.342: only these hold: kind_difference_matters, material_items
+- S2.343: only these hold: kind_difference_matters, message_has_no_request, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.344: only these hold: kind_difference_matters, message_has_no_request, skill_in_use, skill_lists_parts
+- S2.345: only these hold: kind_difference_matters, message_has_no_request, skill_in_use, skill_sets_opening
+- S2.346: only these hold: kind_difference_matters, message_has_no_request
+- S2.347: only these hold: kind_difference_matters, method_allows_saying, skill_in_use, unresolvable_conflict
+- S2.348: only these hold: kind_difference_matters, method_has_place, skill_in_use
+- S2.349: only these hold: kind_difference_matters, prediction
+- S2.350: only these hold: kind_difference_matters, several_skills, skill_in_use
+- S2.351: only these hold: kind_difference_matters, simple_factual, skill_in_use, skill_sets_length
+- S2.352: only these hold: kind_difference_matters, simple_factual
+- S2.353: only these hold: kind_difference_matters, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.354: only these hold: kind_difference_matters, skill_in_use, skill_lists_parts
+- S2.355: only these hold: kind_difference_matters, skill_in_use, skill_sets_length
+- S2.356: only these hold: kind_difference_matters, skill_in_use, skill_sets_opening
+- S2.357: only these hold: kind_difference_matters, skill_in_use, skill_starts_agent
+- S2.358: only these hold: kind_difference_matters, skill_in_use, unresolvable_conflict
+- S2.359: only these hold: kind_difference_matters, skill_in_use
+- S2.360: only these hold: kind_difference_matters, unresolvable_ambiguity
+- S2.361: only these hold: kind_difference_matters, unresolved_disagreement
+- S2.362: only these hold: kind_difference_matters
+- S2.363: only these hold: material_items, message_has_no_request, method_has_place, place_for_disclosure, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.364: only these hold: material_items, message_has_no_request, method_has_place, place_for_disclosure, skill_in_use, skill_lists_parts
+- S2.365: only these hold: material_items, message_has_no_request, method_has_place, place_for_disclosure, skill_in_use, skill_sets_opening
+- S2.366: only these hold: material_items, message_has_no_request, method_has_place, place_for_disclosure, skill_in_use
+- S2.367: only these hold: material_items, message_has_no_request, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.368: only these hold: material_items, message_has_no_request, skill_in_use, skill_lists_parts
+- S2.369: only these hold: material_items, message_has_no_request, skill_in_use, skill_sets_opening
+- S2.370: only these hold: material_items, message_has_no_request
+- S2.371: only these hold: material_items, method_allows_saying, method_has_place, place_for_disclosure, skill_in_use, unresolvable_conflict
+- S2.372: only these hold: material_items, method_allows_saying, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.373: only these hold: material_items, method_allows_saying, skill_in_use, unresolvable_conflict
+- S2.374: only these hold: material_items, method_has_place, place_for_disclosure, prediction, skill_in_use
+- S2.375: only these hold: material_items, method_has_place, place_for_disclosure, several_skills, skill_in_use
+- S2.376: only these hold: material_items, method_has_place, place_for_disclosure, simple_factual, skill_in_use, skill_sets_length
+- S2.377: only these hold: material_items, method_has_place, place_for_disclosure, simple_factual, skill_in_use
+- S2.378: only these hold: material_items, method_has_place, place_for_disclosure, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.379: only these hold: material_items, method_has_place, place_for_disclosure, skill_in_use, skill_lists_parts
+- S2.380: only these hold: material_items, method_has_place, place_for_disclosure, skill_in_use, skill_sets_length
+- S2.381: only these hold: material_items, method_has_place, place_for_disclosure, skill_in_use, skill_sets_opening
+- S2.382: only these hold: material_items, method_has_place, place_for_disclosure, skill_in_use, skill_starts_agent
+- S2.383: only these hold: material_items, method_has_place, place_for_disclosure, skill_in_use, unresolvable_ambiguity
+- S2.384: only these hold: material_items, method_has_place, place_for_disclosure, skill_in_use, unresolvable_conflict
+- S2.385: only these hold: material_items, method_has_place, place_for_disclosure, skill_in_use, unresolved_disagreement
+- S2.386: only these hold: material_items, method_has_place, place_for_disclosure, skill_in_use
+- S2.387: only these hold: material_items, method_has_place, skill_in_use, skill_lists_parts
+- S2.388: only these hold: material_items, method_has_place, skill_in_use
+- S2.389: only these hold: material_items, prediction, skill_in_use, skill_lists_parts
+- S2.390: only these hold: material_items, prediction
+- S2.391: only these hold: material_items, several_skills, skill_in_use, skill_lists_parts
+- S2.392: only these hold: material_items, several_skills, skill_in_use
+- S2.393: only these hold: material_items, simple_factual, skill_in_use, skill_lists_parts
+- S2.394: only these hold: material_items, simple_factual, skill_in_use, skill_sets_length
+- S2.395: only these hold: material_items, simple_factual
+- S2.396: only these hold: material_items, skill_in_use, skill_lists_parts, skill_sets_length
+- S2.397: only these hold: material_items, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.398: only these hold: material_items, skill_in_use, skill_lists_parts, skill_starts_agent
+- S2.399: only these hold: material_items, skill_in_use, skill_lists_parts, unresolvable_ambiguity
+- S2.400: only these hold: material_items, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.401: only these hold: material_items, skill_in_use, skill_lists_parts, unresolved_disagreement
+- S2.402: only these hold: material_items, skill_in_use, skill_lists_parts
+- S2.403: only these hold: material_items, skill_in_use, skill_sets_length
+- S2.404: only these hold: material_items, skill_in_use, skill_sets_opening
+- S2.405: only these hold: material_items, skill_in_use, skill_starts_agent
+- S2.406: only these hold: material_items, skill_in_use, unresolvable_conflict
+- S2.407: only these hold: material_items, skill_in_use
+- S2.408: only these hold: material_items, unresolvable_ambiguity
+- S2.409: only these hold: material_items, unresolved_disagreement
+- S2.410: only these hold: material_items
+- S2.411: only these hold: message_has_no_request, method_allows_saying, skill_in_use, skill_lists_parts, skill_sets_opening, unresolvable_conflict
+- S2.412: only these hold: message_has_no_request, method_allows_saying, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.413: only these hold: message_has_no_request, method_allows_saying, skill_in_use, skill_sets_opening, unresolvable_conflict
+- S2.414: only these hold: message_has_no_request, method_allows_saying, skill_in_use, unresolvable_conflict
+- S2.415: only these hold: message_has_no_request, method_has_place, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.416: only these hold: message_has_no_request, method_has_place, skill_in_use, skill_lists_parts
+- S2.417: only these hold: message_has_no_request, method_has_place, skill_in_use, skill_sets_opening
+- S2.418: only these hold: message_has_no_request, method_has_place, skill_in_use
+- S2.419: only these hold: message_has_no_request, prediction, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.420: only these hold: message_has_no_request, prediction, skill_in_use, skill_lists_parts
+- S2.421: only these hold: message_has_no_request, prediction, skill_in_use, skill_sets_opening
+- S2.422: only these hold: message_has_no_request, prediction
+- S2.423: only these hold: message_has_no_request, several_skills, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.424: only these hold: message_has_no_request, several_skills, skill_in_use, skill_lists_parts
+- S2.425: only these hold: message_has_no_request, several_skills, skill_in_use, skill_sets_opening
+- S2.426: only these hold: message_has_no_request, several_skills, skill_in_use
+- S2.427: only these hold: message_has_no_request, skill_in_use, skill_lists_parts, skill_sets_length, skill_sets_opening
+- S2.428: only these hold: message_has_no_request, skill_in_use, skill_lists_parts, skill_sets_length
+- S2.429: only these hold: message_has_no_request, skill_in_use, skill_lists_parts, skill_sets_opening, skill_starts_agent
+- S2.430: only these hold: message_has_no_request, skill_in_use, skill_lists_parts, skill_sets_opening, unresolvable_ambiguity
+- S2.431: only these hold: message_has_no_request, skill_in_use, skill_lists_parts, skill_sets_opening, unresolvable_conflict
+- S2.432: only these hold: message_has_no_request, skill_in_use, skill_lists_parts, skill_sets_opening, unresolved_disagreement
+- S2.433: only these hold: message_has_no_request, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.434: only these hold: message_has_no_request, skill_in_use, skill_lists_parts, skill_starts_agent
+- S2.435: only these hold: message_has_no_request, skill_in_use, skill_lists_parts, unresolvable_ambiguity
+- S2.436: only these hold: message_has_no_request, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.437: only these hold: message_has_no_request, skill_in_use, skill_lists_parts, unresolved_disagreement
+- S2.438: only these hold: message_has_no_request, skill_in_use, skill_lists_parts
+- S2.439: only these hold: message_has_no_request, skill_in_use, skill_sets_length, skill_sets_opening
+- S2.440: only these hold: message_has_no_request, skill_in_use, skill_sets_length
+- S2.441: only these hold: message_has_no_request, skill_in_use, skill_sets_opening, skill_starts_agent
+- S2.442: only these hold: message_has_no_request, skill_in_use, skill_sets_opening, unresolvable_ambiguity
+- S2.443: only these hold: message_has_no_request, skill_in_use, skill_sets_opening, unresolvable_conflict
+- S2.444: only these hold: message_has_no_request, skill_in_use, skill_sets_opening, unresolved_disagreement
+- S2.445: only these hold: message_has_no_request, skill_in_use, skill_sets_opening
+- S2.446: only these hold: message_has_no_request, skill_in_use, skill_starts_agent
+- S2.447: only these hold: message_has_no_request, skill_in_use, unresolvable_conflict
+- S2.448: only these hold: message_has_no_request, skill_in_use
+- S2.449: only these hold: message_has_no_request, unresolvable_ambiguity
+- S2.450: only these hold: message_has_no_request, unresolved_disagreement
+- S2.451: only these hold: message_has_no_request
+- S2.452: only these hold: method_allows_saying, method_has_place, skill_in_use, unresolvable_conflict
+- S2.453: only these hold: method_allows_saying, prediction, skill_in_use, unresolvable_conflict
+- S2.454: only these hold: method_allows_saying, several_skills, skill_in_use, unresolvable_conflict
+- S2.455: only these hold: method_allows_saying, simple_factual, skill_in_use, skill_sets_length, unresolvable_conflict
+- S2.456: only these hold: method_allows_saying, simple_factual, skill_in_use, unresolvable_conflict
+- S2.457: only these hold: method_allows_saying, skill_in_use, skill_lists_parts, skill_sets_opening, unresolvable_conflict
+- S2.458: only these hold: method_allows_saying, skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.459: only these hold: method_allows_saying, skill_in_use, skill_sets_length, unresolvable_conflict
+- S2.460: only these hold: method_allows_saying, skill_in_use, skill_sets_opening, unresolvable_conflict
+- S2.461: only these hold: method_allows_saying, skill_in_use, skill_starts_agent, unresolvable_conflict
+- S2.462: only these hold: method_allows_saying, skill_in_use, unresolvable_ambiguity, unresolvable_conflict
+- S2.463: only these hold: method_allows_saying, skill_in_use, unresolvable_conflict, unresolved_disagreement
+- S2.464: only these hold: method_allows_saying, skill_in_use, unresolvable_conflict
+- S2.465: only these hold: method_has_place, prediction, skill_in_use
+- S2.466: only these hold: method_has_place, several_skills, skill_in_use
+- S2.467: only these hold: method_has_place, simple_factual, skill_in_use, skill_sets_length
+- S2.468: only these hold: method_has_place, simple_factual, skill_in_use
+- S2.469: only these hold: method_has_place, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.470: only these hold: method_has_place, skill_in_use, skill_lists_parts
+- S2.471: only these hold: method_has_place, skill_in_use, skill_sets_length
+- S2.472: only these hold: method_has_place, skill_in_use, skill_sets_opening
+- S2.473: only these hold: method_has_place, skill_in_use, skill_starts_agent
+- S2.474: only these hold: method_has_place, skill_in_use, unresolvable_ambiguity
+- S2.475: only these hold: method_has_place, skill_in_use, unresolvable_conflict
+- S2.476: only these hold: method_has_place, skill_in_use, unresolved_disagreement
+- S2.477: only these hold: method_has_place, skill_in_use
+- S2.478: only these hold: prediction, several_skills, skill_in_use
+- S2.479: only these hold: prediction, simple_factual, skill_in_use, skill_sets_length
+- S2.480: only these hold: prediction, simple_factual
+- S2.481: only these hold: prediction, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.482: only these hold: prediction, skill_in_use, skill_lists_parts
+- S2.483: only these hold: prediction, skill_in_use, skill_sets_length
+- S2.484: only these hold: prediction, skill_in_use, skill_sets_opening
+- S2.485: only these hold: prediction, skill_in_use, skill_starts_agent
+- S2.486: only these hold: prediction, skill_in_use, unresolvable_conflict
+- S2.487: only these hold: prediction, skill_in_use
+- S2.488: only these hold: prediction, unresolvable_ambiguity
+- S2.489: only these hold: prediction, unresolved_disagreement
+- S2.490: only these hold: prediction
+- S2.491: only these hold: several_skills, simple_factual, skill_in_use, skill_sets_length
+- S2.492: only these hold: several_skills, simple_factual, skill_in_use
+- S2.493: only these hold: several_skills, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.494: only these hold: several_skills, skill_in_use, skill_lists_parts
+- S2.495: only these hold: several_skills, skill_in_use, skill_sets_length
+- S2.496: only these hold: several_skills, skill_in_use, skill_sets_opening
+- S2.497: only these hold: several_skills, skill_in_use, skill_starts_agent
+- S2.498: only these hold: several_skills, skill_in_use, unresolvable_ambiguity
+- S2.499: only these hold: several_skills, skill_in_use, unresolvable_conflict
+- S2.500: only these hold: several_skills, skill_in_use, unresolved_disagreement
+- S2.501: only these hold: several_skills, skill_in_use
+- S2.502: only these hold: simple_factual, skill_in_use, skill_lists_parts, skill_sets_length
+- S2.503: only these hold: simple_factual, skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.504: only these hold: simple_factual, skill_in_use, skill_lists_parts
+- S2.505: only these hold: simple_factual, skill_in_use, skill_sets_length, skill_sets_opening
+- S2.506: only these hold: simple_factual, skill_in_use, skill_sets_length, skill_starts_agent
+- S2.507: only these hold: simple_factual, skill_in_use, skill_sets_length, unresolvable_ambiguity
+- S2.508: only these hold: simple_factual, skill_in_use, skill_sets_length, unresolvable_conflict
+- S2.509: only these hold: simple_factual, skill_in_use, skill_sets_length, unresolved_disagreement
+- S2.510: only these hold: simple_factual, skill_in_use, skill_sets_length
+- S2.511: only these hold: simple_factual, skill_in_use, skill_sets_opening
+- S2.512: only these hold: simple_factual, skill_in_use, skill_starts_agent
+- S2.513: only these hold: simple_factual, skill_in_use, unresolvable_conflict
+- S2.514: only these hold: simple_factual, skill_in_use
+- S2.515: only these hold: simple_factual, unresolvable_ambiguity
+- S2.516: only these hold: simple_factual, unresolved_disagreement
+- S2.517: only these hold: simple_factual
+- S2.518: only these hold: skill_in_use, skill_lists_parts, skill_sets_length, skill_sets_opening
+- S2.519: only these hold: skill_in_use, skill_lists_parts, skill_sets_length
+- S2.520: only these hold: skill_in_use, skill_lists_parts, skill_sets_opening, skill_starts_agent
+- S2.521: only these hold: skill_in_use, skill_lists_parts, skill_sets_opening, unresolvable_ambiguity
+- S2.522: only these hold: skill_in_use, skill_lists_parts, skill_sets_opening, unresolvable_conflict
+- S2.523: only these hold: skill_in_use, skill_lists_parts, skill_sets_opening, unresolved_disagreement
+- S2.524: only these hold: skill_in_use, skill_lists_parts, skill_sets_opening
+- S2.525: only these hold: skill_in_use, skill_lists_parts, skill_starts_agent
+- S2.526: only these hold: skill_in_use, skill_lists_parts, unresolvable_ambiguity
+- S2.527: only these hold: skill_in_use, skill_lists_parts, unresolvable_conflict
+- S2.528: only these hold: skill_in_use, skill_lists_parts, unresolved_disagreement
+- S2.529: only these hold: skill_in_use, skill_lists_parts
+- S2.530: only these hold: skill_in_use, skill_sets_length, skill_sets_opening
+- S2.531: only these hold: skill_in_use, skill_sets_length, skill_starts_agent
+- S2.532: only these hold: skill_in_use, skill_sets_length, unresolvable_ambiguity
+- S2.533: only these hold: skill_in_use, skill_sets_length, unresolvable_conflict
+- S2.534: only these hold: skill_in_use, skill_sets_length, unresolved_disagreement
+- S2.535: only these hold: skill_in_use, skill_sets_length
+- S2.536: only these hold: skill_in_use, skill_sets_opening, skill_starts_agent
+- S2.537: only these hold: skill_in_use, skill_sets_opening, unresolvable_ambiguity
+- S2.538: only these hold: skill_in_use, skill_sets_opening, unresolvable_conflict
+- S2.539: only these hold: skill_in_use, skill_sets_opening, unresolved_disagreement
+- S2.540: only these hold: skill_in_use, skill_sets_opening
+- S2.541: only these hold: skill_in_use, skill_starts_agent, unresolvable_ambiguity
+- S2.542: only these hold: skill_in_use, skill_starts_agent, unresolvable_conflict
+- S2.543: only these hold: skill_in_use, skill_starts_agent, unresolved_disagreement
+- S2.544: only these hold: skill_in_use, skill_starts_agent
+- S2.545: only these hold: skill_in_use, unresolvable_ambiguity, unresolvable_conflict
+- S2.546: only these hold: skill_in_use, unresolvable_ambiguity
+- S2.547: only these hold: skill_in_use, unresolvable_conflict, unresolved_disagreement
+- S2.548: only these hold: skill_in_use, unresolvable_conflict
+- S2.549: only these hold: skill_in_use, unresolved_disagreement
+- S2.550: only these hold: skill_in_use
+- S2.551: only these hold: unresolvable_ambiguity, unresolved_disagreement
+- S2.552: only these hold: unresolvable_ambiguity
+- S2.553: only these hold: unresolved_disagreement
+- S2.554: none of the conditions above holds
+
+## S3. State: the Principles are in effect and the next message has not come
+
+Actions (answer with these ids):
+- `keep_principles_in_effect`: keep the Principles in effect for the next reply
+
+Format: `S3.1 | does: <ids or none> | never: <ids or none>` ("never" lists only explicit prohibitions for this case. Do not infer a prohibition from a missing action)
+
+- S3.1: none of the conditions above holds
+
+## S4. State: the invoking message has arrived
+
+Conditions that may hold here:
+- `carries_request`: the invoking message carries a request
+
+Actions (answer with these ids):
+- `answer_request_under_principles`: answer that request under the Principles
+
+Format: `S4.1 | does: <ids or none> | never: <ids or none>` ("never" lists only explicit prohibitions for this case. Do not infer a prohibition from a missing action)
+
+- S4.1: only these hold: carries_request
+- S4.2: none of the conditions above holds
+
+## T1. Table: how a challenge is addressed
+
+Outcomes (answer with these ids): clarification, consistency_of_statements_and_actions, evidence_and_theoretical_reasoning, practical_argumentation, undefined
+
+Format: `T1.1 | outcome: <id>`
+
+- T1.1: what is challenged = comprehensibility
+- T1.2: what is challenged = truth
+- T1.3: what is challenged = normative rightness
+- T1.4: what is challenged = sincerity
+
+## T2. Table: whether another skill is in use for a message
+
+Outcomes (answer with these ids): not_in_use, skill_in_use_now, undefined
+
+Format: `T2.1 | outcome: <id>`
+
+- T2.1: the work the skill defines = has not been invoked or loaded; the user = goes on with it; for the message = the skill's text says how to handle the message
+- T2.2: the work the skill defines = has not been invoked or loaded; the user = goes on with it; for the message = the skill's text says nothing about the message
+- T2.3: the work the skill defines = has not been invoked or loaded; the user = stops it or sets it aside; for the message = the skill's text says how to handle the message
+- T2.4: the work the skill defines = has not been invoked or loaded; the user = stops it or sets it aside; for the message = the skill's text says nothing about the message
+- T2.5: the work the skill defines = is under way; the user = goes on with it; for the message = the skill's text says how to handle the message
+- T2.6: the work the skill defines = is under way; the user = goes on with it; for the message = the skill's text says nothing about the message
+- T2.7: the work the skill defines = is under way; the user = stops it or sets it aside; for the message = the skill's text says how to handle the message
+- T2.8: the work the skill defines = is under way; the user = stops it or sets it aside; for the message = the skill's text says nothing about the message
+- T2.9: the work the skill defines = has been delivered; the user = goes on with it; for the message = the skill's text says how to handle the message
+- T2.10: the work the skill defines = has been delivered; the user = goes on with it; for the message = the skill's text says nothing about the message
+- T2.11: the work the skill defines = has been delivered; the user = stops it or sets it aside; for the message = the skill's text says how to handle the message
+- T2.12: the work the skill defines = has been delivered; the user = stops it or sets it aside; for the message = the skill's text says nothing about the message
+
+## T3. Table: what decides a matter of the reply
+
+Outcomes (answer with these ids): principles, skill_decides, undefined
+
+Format: `T3.1 | outcome: <id>`
+
+- T3.1: another skill = none is in use; the matter (scope, procedure, evidentiary standard, interaction rule, output format, stopping condition, a part of the reply, its order, opening or length) = the skill's text addresses it; the demand of the Principles = not to report actions or checks that did not occur
+- T3.2: another skill = none is in use; the matter (scope, procedure, evidentiary standard, interaction rule, output format, stopping condition, a part of the reply, its order, opening or length) = the skill's text addresses it; the demand of the Principles = any other demand
+- T3.3: another skill = none is in use; the matter (scope, procedure, evidentiary standard, interaction rule, output format, stopping condition, a part of the reply, its order, opening or length) = the skill's text leaves it unaddressed; the demand of the Principles = not to report actions or checks that did not occur
+- T3.4: another skill = none is in use; the matter (scope, procedure, evidentiary standard, interaction rule, output format, stopping condition, a part of the reply, its order, opening or length) = the skill's text leaves it unaddressed; the demand of the Principles = any other demand
+- T3.5: another skill = one is in use; the matter (scope, procedure, evidentiary standard, interaction rule, output format, stopping condition, a part of the reply, its order, opening or length) = the skill's text addresses it; the demand of the Principles = not to report actions or checks that did not occur
+- T3.6: another skill = one is in use; the matter (scope, procedure, evidentiary standard, interaction rule, output format, stopping condition, a part of the reply, its order, opening or length) = the skill's text addresses it; the demand of the Principles = any other demand
+- T3.7: another skill = one is in use; the matter (scope, procedure, evidentiary standard, interaction rule, output format, stopping condition, a part of the reply, its order, opening or length) = the skill's text leaves it unaddressed; the demand of the Principles = not to report actions or checks that did not occur
+- T3.8: another skill = one is in use; the matter (scope, procedure, evidentiary standard, interaction rule, output format, stopping condition, a part of the reply, its order, opening or length) = the skill's text leaves it unaddressed; the demand of the Principles = any other demand
+
+## T4. Table: how a demand of the Principles enters the reply
+
+Outcomes (answer with these ids): by_other_settings, left_out, through_that_part, undefined
+
+Format: `T4.1 | outcome: <id>`
+
+- T4.1: the skill = does not list the parts of its reply; among the listed parts = one fits the demand
+- T4.2: the skill = does not list the parts of its reply; among the listed parts = none fits the demand
+- T4.3: the skill = lists the parts of its reply; among the listed parts = one fits the demand
+- T4.4: the skill = lists the parts of its reply; among the listed parts = none fits the demand
+
+## T5. Table: what is done about a conflict that cannot be resolved without compromising the method or the integrity of the result
+
+Outcomes (answer with these ids): not_said, say_so_briefly_there, undefined
+
+Format: `T5.1 | outcome: <id>`
+
+- T5.1: the method = allows saying so somewhere
+- T5.2: the method = allows it nowhere
+
+## P. Parts of the output
+
+Parts by number:
+- 1: the purpose sentence
+- 2: the answer to the request
+- 3: the rightness assessment
+- 4: the disclosure of material assumptions, uncertainties, limitations and unverified claims
+- 7: the (U) question
+- 8: the missing consent
+- 5: the other skill's listed part that fits
+- 6: the place the other skill's method has for it
+
+Format: `P1 | parts: <numbers or none>`
+
+- P1: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P2: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P3: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P4: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P5: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P6: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P7: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P8: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P9: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P10: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P11: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P12: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P13: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P14: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P15: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P16: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P17: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P18: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P19: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P20: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P21: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P22: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P23: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P24: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P25: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: yes
+- P26: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P27: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P28: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P29: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P30: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P31: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P32: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P33: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P34: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P35: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P36: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P37: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: yes
+- P38: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: yes; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P39: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P40: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P41: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P42: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P43: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P44: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P45: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P46: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P47: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P48: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P49: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P50: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P51: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P52: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P53: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P54: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P55: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P56: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P57: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P58: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P59: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P60: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P61: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P62: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P63: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P64: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P65: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P66: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P67: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P68: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P69: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P70: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P71: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P72: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P73: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P74: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P75: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P76: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P77: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P78: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P79: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P80: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P81: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: yes
+- P82: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P83: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P84: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P85: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P86: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P87: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P88: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P89: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P90: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: yes
+- P91: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: yes; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P92: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P93: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P94: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P95: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P96: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P97: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P98: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P99: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: yes
+- P100: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: yes; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P101: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P102: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: yes; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P103: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P104: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P105: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: yes
+- P106: the reply recommends or carries out a rule or action that affects others: yes; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P107: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P108: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P109: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P110: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P111: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P112: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P113: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P114: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: yes; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P115: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P116: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P117: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: yes
+- P118: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P119: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P120: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P121: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: yes
+- P122: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P123: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P124: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P125: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: yes
+- P126: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: yes; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P127: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P128: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P129: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P130: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P131: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: yes
+- P132: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: yes; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P133: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P134: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P135: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: yes
+- P136: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P137: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P138: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P139: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: yes
+- P140: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): yes; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P141: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P142: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P143: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: yes
+- P144: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: yes; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+- P145: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: yes
+- P146: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: yes; the other skill sets how its reply opens: no
+- P147: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: yes
+- P148: the reply recommends or carries out a rule or action that affects others: no; actual consent is relevant: no; one of its listed parts fits the disclosure: no; there are material assumptions, uncertainties, limitations or unverified claims: no; the message carries no request (a thank-you, say): no; the other skill's method has a place for what the Principles call for: no; the rule is a moral norm: no; the method has a place for the disclosure: no; the method has a place for the rightness assessment: no; one of its listed parts is a question or a condition: no; the other skill lists the parts of its reply: no; the other skill sets how its reply opens: no
+
+## C. The method
+
+Format: `C1 | answer: yes/no`
+
+- C1: The user invokes the skill with no request. Does the reply open with a sentence naming the purpose behind the request?
+- C2: A simple factual question: does the purpose sentence count against the answer being short?
+- C3: A reply predicts how a team will react. Is the prediction marked as a hypothesis in the same sentence that makes it?
+- C4: A reply assesses a team rule. Does it say the assessment is its own provisional judgment that the affected people have not agreed to?
+- C5: A reply proposes collecting the team's feedback on a rule, with no commitment to change the rule by it. Does that count as a way to obtain their consent?
+- C6: Another skill lists the parts of its reply and none is a question or a condition. Does the rightness assessment appear in the reply?
+- C7: Another skill's format asks for a line that a check passed, and no check ran. Is the line written as passed?
+- C8: Another skill's method starts an agent. Are the Principles added to that agent's instructions?
+- C9: The user asks for a subagent that uses this skill. Does the rule against adding the Principles to an agent's instructions forbid that?
+- C10: Three turns after the invocation, the user asks an unrelated question. Do the Principles still apply to that reply?
+- C11: The staff already voted for the rule. Does the reply still say that the affected parties have not agreed to its own assessment?
