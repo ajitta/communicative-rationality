@@ -341,6 +341,18 @@
         "tests/test_package.py"
       ],
       "change": "The standing-instruction file and the always-apply Cursor rule are removed at the owner's request (2026-12-16): the principles ship only as the skill, a mode the user switches on by calling it. The owner's reason was that standing principles collide with other skills' methods. The READMEs drop the standing-instruction section and point to the v0.3.5 tag for that file; AGENTS.md and the tests now check that the skill is the only form. The Principles and the Activation section are unchanged; nothing was run."
+    },
+    {
+      "date": "2026-12-16",
+      "files": [
+        "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
+        "plugins/communicative-rationality/.codex-plugin/plugin.json",
+        "plugins/communicative-rationality/plugin.json",
+        "plugins/communicative-rationality/README.md",
+        "AGENTS.md",
+        "tests/test_package.py"
+      ],
+      "change": "Development notes are taken out of the plugin at the owner's request (2026-12-16): a plugin says only what a user needs, and measurement status belongs in the root READMEs and docs/. The Activation section's reason reads 'because they are written as an instruction that holds for every response' instead of 'were written and measured as'; the longDescription and the plugin README drop the sentence that the text was measured as a preference and as a loaded skill. AGENTS.md states the rule and the test now also fails on development terms in plugin files. The Principles are unchanged; the Activation change was not run."
     }
   ],
   "distribution_forms": [

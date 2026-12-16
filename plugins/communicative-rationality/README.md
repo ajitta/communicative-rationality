@@ -10,5 +10,3 @@ and keeps simple answers short.
 Call it by name: `/communicative-rationality:communicative-rationality` in Claude Code,
 or `$communicative-rationality:communicative-rationality` in Codex. It does not load
 on its own.
-
-The principle text was measured as an account preference and as a loaded skill (placed in the prompt, not through an installed host).

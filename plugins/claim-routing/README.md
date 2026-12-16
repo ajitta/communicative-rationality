@@ -18,5 +18,4 @@ Call a skill by name: `/claim-routing:report-audit` in Claude Code, or
 `communicative-rationality` skill to be on.
 
 Each skill works like a macro: its name stands for an instruction of about 850 to
-1,300 words, so that you do not type it each time. Whether calling a skill improves
-a reply has not been established.
+1,300 words, so that you do not type it each time.

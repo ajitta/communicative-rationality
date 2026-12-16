@@ -131,9 +131,11 @@ class ClaimRoutingTests(unittest.TestCase):
 
 class SelfContainedTests(unittest.TestCase):
     # Installing a plugin copies only its own directory, so nothing in it may rely on
-    # a file or page outside that directory. The manifests' repository and $schema
-    # fields are metadata, not content, and are left out of the check.
-    OUTSIDE = re.compile(r'docs/|\.\./|https?://|README\.ko\.md|EXAMPLES\.md|\brepository\b',
+    # a file or page outside that directory, and what it says is for a user of the
+    # plugin: measurement status and records are development notes. The manifests'
+    # repository and $schema fields are metadata, not content, and are left out.
+    OUTSIDE = re.compile(r'docs/|\.\./|https?://|README\.ko\.md|EXAMPLES\.md|\brepository\b'
+                         r'|measur|\bevals?\b|\bprovenance\b|\bsamples?\b|not been established',
                          re.IGNORECASE)
 
     def test_plugin_files_rely_on_nothing_outside_the_plugin(self):
