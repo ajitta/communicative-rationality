@@ -1,0 +1,17 @@
+You want the $8,000 to pay for the help the migration actually needs, so it finishes in two months without overloading your team.
+
+My reading is yes, include one, but as a capped line rather than an open-ended one. The brief already names the two risks a contractor would address: the importer breaking macros, tables and links, and page owners not having time to check their pages. I expect fixing those across 300 pages to be most of the work.
+
+Whether it fits the budget depends on two numbers I don't have: how many Notion seats you need and the contractor's rate. Here is a rough illustration only, with prices I haven't checked: 20 seats at around $15–20 a month comes to $3,600–4,800 a year. That leaves roughly $3,000–4,000, which at $60–90 an hour buys about 40–60 hours of fixing. If you need many more seats, the contractor line shrinks, or the budget has to grow.
+
+The contractor would also affect page owners, because they would read and edit every page, including any restricted spaces. My provisional judgment is that most owners would accept this if sensitive spaces are excluded or fixed in-house, but they haven't agreed to it. You could ask the space owners before you sign the contract, and leave out any space whose owner objects.
+
+Here is the brief with the contractor added. You set brief-writer aside, so I've left off its version line.
+
+**Goal:** Move the team wiki (about 300 pages) from Confluence to Notion within two months, with no loss of content or links.
+
+**Scope:** All spaces and pages, attachments and page history where Notion's importer supports it; set up the Notion workspace structure and permissions; a contractor fixes macros, tables and internal links after the import, and page owners check their own pages; redirect or archive the Confluence space. Spaces whose owners don't agree to contractor access are fixed in-house. Out of scope: rewriting content.
+
+**Budget:** About $8,000: Notion licences for the first year; a contractor for a fixed number of hours, capped at what remains after licences (to be set once the seat count and a quote are known); staff time for page owners to check their pages.
+
+**Risks:** The importer may break macros, tables and internal links; page owners may not have time to check their pages; two months is tight if many pages need manual fixes; the contractor's hours may run out if more pages need fixing than estimated; a contractor will have access to wiki content, including restricted spaces unless they are excluded.

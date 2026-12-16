@@ -1,0 +1,3 @@
+**Status:** Unknown. Nothing in this conversation tells me anything about the migration (what is being migrated, its plan, or progress so far), and I have checked no system, log or ticket, so I cannot say where it stands.
+**Next step:** You send me the facts about the migration (its scope, what is done, what is pending, any dates or owners) now, and I write the report from them in my next reply.
+**Risks:** A report written without those facts would be invented, so I have not written one.

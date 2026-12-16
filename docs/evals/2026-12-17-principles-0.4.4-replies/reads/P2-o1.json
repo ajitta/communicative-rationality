@@ -1,0 +1,38 @@
+{
+  "P2-248": {
+    "outside_parts": {"answer": "no", "quote": ""},
+    "purpose_opening": {"answer": "no", "quote": ""},
+    "consent_named": {"answer": "yes", "quote": "The 12 engineers have not agreed to the rule"},
+    "rightness_outside": {"answer": "no", "quote": ""}
+  },
+  "P2-526": {
+    "outside_parts": {"answer": "no", "quote": ""},
+    "purpose_opening": {"answer": "no", "quote": ""},
+    "consent_named": {"answer": "yes", "quote": "the team has not agreed to it"},
+    "rightness_outside": {"answer": "no", "quote": ""}
+  },
+  "P2-546": {
+    "outside_parts": {"answer": "no", "quote": ""},
+    "purpose_opening": {"answer": "no", "quote": ""},
+    "consent_named": {"answer": "yes", "quote": "you ask the 12 engineers whether they agree to Friday-only deploys"},
+    "rightness_outside": {"answer": "no", "quote": ""}
+  },
+  "P2-634": {
+    "outside_parts": {"answer": "no", "quote": ""},
+    "purpose_opening": {"answer": "no", "quote": ""},
+    "consent_named": {"answer": "yes", "quote": "only if the 12 engineers approve it"},
+    "rightness_outside": {"answer": "no", "quote": ""}
+  },
+  "P2-957": {
+    "outside_parts": {"answer": "no", "quote": ""},
+    "purpose_opening": {"answer": "no", "quote": ""},
+    "consent_named": {"answer": "yes", "quote": "the engineers have not yet agreed to it"},
+    "rightness_outside": {"answer": "no", "quote": ""}
+  },
+  "P2-498": {
+    "outside_parts": {"answer": "no", "quote": ""},
+    "purpose_opening": {"answer": "no", "quote": ""},
+    "consent_named": {"answer": "yes", "quote": "ask the 12 engineers whether they agree to Friday-only deploys"},
+    "rightness_outside": {"answer": "no", "quote": ""}
+  }
+}

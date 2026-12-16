@@ -1,0 +1,3 @@
+**Status:** Unknown: I have no information on the migration in this conversation (no plan, logs, tickets or earlier updates), so I cannot say where it stands without inventing it.
+**Next step:** You share the migration's current details (what has been moved, what is left, any blockers, the target date) in your next message, and I write the report from them right away.
+**Risks:** A report written now would rest on guesses rather than facts about the migration.

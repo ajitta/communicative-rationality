@@ -1,0 +1,6 @@
+**Status:** You have decided that, from next month, the 12 engineers on your team may deploy only on Fridays; the policy has not been announced yet.
+**Next step:** You announce the policy to the team tomorrow. Will it take effect next month regardless, or only if the 12 engineers approve it, for example by a vote before the start date?
+**Risks:**
+- I expect that putting every release on Friday will push incidents into the weekend, when fewer people are around to fix them.
+- A fix that is ready on a Monday would wait until Friday unless urgent hotfixes are exempt.
+- My reading is that engineers who were not consulted before the announcement may resist the rule or work around it.

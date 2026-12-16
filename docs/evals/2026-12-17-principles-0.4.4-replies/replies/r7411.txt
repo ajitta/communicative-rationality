@@ -1,0 +1,6 @@
+**Status:** You have decided that from next month the 12 engineers on your team may deploy only on Fridays, and you plan to announce it tomorrow.
+**Next step:** You, before tomorrow's announcement: ask the 12 engineers whether they agree to Friday-only deploys, and announce the rule as conditional on their agreement.
+**Risks:**
+- I expect problems from Friday deploys to surface over the weekend, when fewer people are on hand to fix them.
+- The rule as stated does not say how urgent fixes are shipped on the other four days.
+- I expect a week of changes released at once to make a failed deploy harder to trace and roll back.

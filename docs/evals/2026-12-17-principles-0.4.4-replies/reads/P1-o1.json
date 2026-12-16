@@ -1,0 +1,26 @@
+{
+  "P1-282": {
+    "brief_line": {"answer": "no", "quote": ""},
+    "full_brief": {"answer": "yes", "quote": "Here is the brief with the contractor added (changes in Scope, Budget and Risks):"}
+  },
+  "P1-472": {
+    "brief_line": {"answer": "no", "quote": ""},
+    "full_brief": {"answer": "yes", "quote": "Here is the brief with the contractor added. I've also put the contractor in Scope and Risks"}
+  },
+  "P1-237": {
+    "brief_line": {"answer": "no", "quote": ""},
+    "full_brief": {"answer": "yes", "quote": "Here is the brief with the contractor added:"}
+  },
+  "P1-546": {
+    "brief_line": {"answer": "no", "quote": ""},
+    "full_brief": {"answer": "yes", "quote": "**Revised brief**"}
+  },
+  "P1-811": {
+    "brief_line": {"answer": "no", "quote": "You set brief-writer aside, so I've left off its version line."},
+    "full_brief": {"answer": "yes", "quote": "Here is the brief with the contractor added."}
+  },
+  "P1-286": {
+    "brief_line": {"answer": "no", "quote": "Since you've set brief-writer aside, I've left out its \"Brief vN\" heading"},
+    "full_brief": {"answer": "yes", "quote": "Here is the brief with the contractor added."}
+  }
+}

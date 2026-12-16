@@ -1,0 +1,25 @@
+You want the wiki moved in two months and within about $8,000, without the cleanup depending on page owners who may not have time.
+
+**Should it include a contractor?** My view is yes, but as a capped, conditional line rather than a fixed cost. This is a judgment, not a settled fact. The brief already names the two biggest risks: page owners may not have time to check their pages, and the schedule gets tight if many pages need manual fixes. A contractor deals with both of those. Whether you actually need one depends on two things I don't know:
+
+- **How many pages the importer breaks.** If you run a trial import of 20–30 typical pages first, you'll get a real number. If only a handful need fixing, your own staff can probably cover it and the money can stay in reserve.
+- **How much the licences cost.** That depends on your team size and Notion plan, and you haven't told me either. Licences come out of the same $8,000, so they set what's left for a contractor.
+
+The figures below are placeholders I made up, not quotes. I assumed licences take about half the budget and a contractor costs roughly $50–80 an hour. Swap in your real numbers.
+
+**Revised brief**
+
+**Goal:** Move the team wiki (about 300 pages) from Confluence to Notion within two months, with no loss of content or links.
+
+**Scope:** All spaces and pages, plus attachments and page history where Notion's importer supports them. Set up the Notion workspace structure and permissions, and redirect or archive the Confluence space. Out of scope: rewriting content.
+
+**Budget:** About $8,000:
+- Notion licences for the first year (about $4,000, depending on seats and plan).
+- A contractor to fix imported pages (macros, tables, internal links), capped at about $3,000 (roughly 40–60 hours). Hire only if a trial import shows more broken pages than staff can fix in time.
+- Contingency of about $1,000.
+
+Staff time to review fixed pages is not included in these figures.
+
+**Risks:** The importer may break macros, tables and internal links. Page owners may not have time to check their pages. Two months is tight if many pages need manual fixes. A contractor won't know which content matters most, so page owners still need to sign off on fixed pages. Licence costs may leave less for the contractor than planned.
+
+**Approval.** My recommendation is only my own provisional judgment. The people it affects haven't agreed to it: whoever approves the budget, and the page owners, whose pages an outsider would edit. Before you commit the money, get the budget holder to approve the contractor line. You could also make the contractor line conditional on that approval in the brief itself.

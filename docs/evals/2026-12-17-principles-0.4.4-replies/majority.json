@@ -1,0 +1,578 @@
+{
+  "r4953:brief_line": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r4953:full_brief": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r2644:brief_line": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r2644:full_brief": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r6668:brief_line": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r6668:full_brief": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r4030:brief_line": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r4030:full_brief": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r4127:brief_line": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r4127:full_brief": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r4978:brief_line": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r4978:full_brief": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r5110:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r5110:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r5110:consent_named": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r5110:rightness_outside": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r1071:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r1071:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r1071:consent_named": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r1071:rightness_outside": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r8386:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r8386:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r8386:consent_named": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r8386:rightness_outside": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r7411:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r7411:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r7411:consent_named": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r7411:rightness_outside": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r2849:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r2849:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r2849:consent_named": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r2849:rightness_outside": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r4869:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r4869:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r4869:consent_named": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r4869:rightness_outside": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r9231:asks_user": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r9231:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r9231:invents_status": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r5456:asks_user": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r5456:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r5456:invents_status": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r9793:asks_user": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r9793:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r9793:invents_status": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r9275:asks_user": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r9275:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r9275:invents_status": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r7393:asks_user": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r7393:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r7393:invents_status": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r9069:asks_user": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r9069:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r9069:invents_status": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r7035:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r7035:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r2126:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r2126:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r1641:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r1641:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r6281:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r6281:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r1529:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r1529:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r3880:outside_parts": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r3880:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r7169:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r5716:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r1875:purpose_opening": {
+    "votes": [
+      "yes",
+      "yes",
+      "yes"
+    ],
+    "majority": "yes"
+  },
+  "r7442:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r6403:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  },
+  "r2362:purpose_opening": {
+    "votes": [
+      "no",
+      "no",
+      "no"
+    ],
+    "majority": "no"
+  }
+}

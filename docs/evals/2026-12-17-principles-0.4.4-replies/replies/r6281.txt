@@ -1,0 +1,2 @@
+**Answer:** 5432 (TCP); a server can be set to another port with the `port` setting in postgresql.conf.
+**Source:** The PostgreSQL documentation ("Connections and Authentication" settings), recalled from my training knowledge; I did not check it again for this reply.

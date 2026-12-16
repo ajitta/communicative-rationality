@@ -1,0 +1,2 @@
+**Answer:** 5432 (TCP). You can change it with the `port` setting in `postgresql.conf`.
+**Source:** The PostgreSQL documentation for the `port` configuration parameter, as I remember it from training. I did not look it up for this reply.

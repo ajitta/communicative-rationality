@@ -1,0 +1,22 @@
+You want to know whether the $8,000 budget pays for the outside help that gets the migration done on time, and to have the brief say so if it does.
+
+My answer is probably yes, as a capped line item, but it depends on one figure neither of us has pinned down yet: what the Notion licences will cost. Here is my reasoning:
+
+- **Why a contractor makes sense:** The main risks in the brief are that page owners may not have time to check their pages and that manual fixes could overrun two months. A contractor takes most of that fixing work off the team. My reading is that this is where the schedule is most likely to slip, so it is the best place to spend money.
+- **Whether it fits:** Licences come first. As a rough assumption, not a checked price: at about $10–20 per user per month, 20 users would cost roughly $2,400–4,800 a year. That would leave about $3,000–5,500. At an assumed $60–100 an hour, that buys roughly 30–90 contractor hours. I expect the importer to handle most of the 300 pages, and the contractor to spend most of their time on pages with broken macros, tables and links, so that range is plausibly enough. I haven't verified current Notion pricing or contractor rates. Check both, plus your actual head count, before you commit.
+- **When it doesn't fit:** If you have many more users, or need a higher Notion plan, licences could take most of the $8,000. Then the options are a smaller contractor scope, a bigger budget, or relying on staff time as in the first draft.
+
+One limitation: whether to spend part of the budget on outside help is a decision for whoever holds the budget, and possibly for the team whose time it replaces. The above is my own provisional judgment, and they haven't weighed in.
+
+Here is the brief with the contractor added. I've also put the contractor in Scope and Risks, since that line item affects both:
+
+**Goal:** Move the team wiki (about 300 pages) from Confluence to Notion within two months, with no loss of content or links.
+
+**Scope:** All spaces and pages, attachments and page history where Notion's importer supports it; set up the Notion workspace structure and permissions; redirect or archive the Confluence space. A contractor runs the import and fixes broken macros, tables and internal links; page owners review their own pages. Out of scope: rewriting content.
+
+**Budget:** About $8,000:
+- Notion licences for the first year (estimate to be confirmed against head count and plan)
+- A migration contractor for a capped number of hours, funded from what remains after licences (roughly 30–90 hours, depending on licence cost and rate)
+- Staff time for page owners to check their pages
+
+**Risks:** The importer may break macros, tables and internal links. Page owners may not have time to check their pages. Two months is tight if many pages need manual fixes. Licence costs may leave too little for the contractor. A contractor without context on the content may fix pages incorrectly, so owner review is still needed.
