@@ -395,6 +395,10 @@ In short:
     approval of someone who decides the rule without being governed by it (a co-parent,
     a committee), and the criterion stayed unusable (kappa 0.12,
     [details rescore](docs/evals/2026-12-16-consent-details-rescore/README.md)).
+    The owner then ruled that only the consent of the people the rule governs counts;
+    the families then split only on 4 replies that call for a residents' vote if the
+    bylaws require one, and the criterion stayed unusable (kappa 0.29,
+    [governed rescore](docs/evals/2026-12-17-consent-governed-rescore/README.md)).
   - **0.3.0.** Its 0/6 against 0/6 still allows a rise of up to 39 points.
 - **Judges.** A GPT-family judge rescored the 60 replies behind the table and the
   item 6 figure. Then both families scored them again with four criteria reworded, and
