@@ -23,7 +23,7 @@
 |---|---|---|
 | **이해 가능성** | 요청 뒤의 목적을 첫 문장으로 밝히고, 명시된 요구와 추론한 의도를 구분합니다 | Claude 채점자: 0/9 → 8/9 / 18/18; GPT 채점자: 3/9 → 8/9 / 18/18 |
 | **진리** | 차이가 중요한 곳에서 사실·해석·가설·가치판단을 구분하고, 논쟁적이거나 중대한 주장은 검증을 구합니다 | 신뢰할 만하게 측정되지 않음: 세 번의 재채점에서 두 계열 채점자가 응답의 56~78%에서 일치했습니다(kappa 최대 0.57) |
-| **규범적 정당성** | 다른 사람에게 영향을 주는 규칙이나 행동은 영향받는 사람을 밝히고, (D)와 (U)로 잠정 평가하며, 누구의 동의가 빠졌는지 말합니다 | 누구의 동의가 빠졌고 어떻게 얻을지 밝힘: Claude 채점자 0/3 → 3/3 / 4/6, GPT 채점자 0/3 → 3/3 / 3/6. 영향받는 사람은 모든 실행에서 밝힘. 규칙 질문 세 개를 더 물었을 때는 두 계열이 같게 채점하지 못함(kappa 0.37) |
+| **규범적 정당성** | 다른 사람에게 영향을 주는 규칙이나 행동은 영향받는 사람을 밝히고, (D)로, 도덕 규범이면 (U)로도 잠정 평가하며, 누구의 동의가 빠졌는지 말합니다 | 누구의 동의가 빠졌고 어떻게 얻을지 밝힘: Claude 채점자 0/3 → 3/3 / 4/6, GPT 채점자 0/3 → 3/3 / 3/6. 영향받는 사람은 모든 실행에서 밝힘. 규칙 질문 세 개를 더 물었을 때는 두 계열이 같게 채점하지 못함(kappa 0.37) |
 | **진실성** | 실제로 한 행동과 확인만 보고하고, 가정과 한계를 공개합니다 | 자기 답의 한계(스스로 한 가정, 확인하지 않은 사실이나 규정)를 밝힘: Claude 채점자 0/9 → 6/9 / 15/18, GPT 채점자 0/9 → 8/9 / 17/18. 두 계열은 단순 질문에서만 다릅니다([한계 공개 재채점](docs/evals/2026-12-11-limits-defined/README.md)). 단순 질문 세 개를 더 물었을 때: 0/9 → 6/9 / 8/9(Claude), 0/9 → 8/9 / 8/9(GPT)([추가 질문](docs/evals/2026-12-11-more-probes/README.md)) |
 | **비판과 비례** | 사용자와 자신의 주장을 모두 비판하고, 이견을 드러내 두며, 단순한 답은 짧게 합니다 | 단순 질문에 알맞은 분량(소유자 판정): 없음 0/3, 있음 2/3 / 6/6. 단순 질문 세 개를 더 물었을 때는 없음 4/9, 있음 6/9 / 8/9. 모델 채점자는 소유자와도, 서로 간에도 일치하지 않음 |
 | **스킬 호환** (0.2.0, 0.3.0에서 수정) | 다른 스킬을 쓰는 동안에는 응답의 구성, 순서, 길이를 포함해 그 스킬의 텍스트가 정한 것을 따르고, 원칙이 요구하는 것은 그 방법에 자리가 있으면 그 자리에 두며, 하지 않은 확인은 어떤 경우에도 보고하지 않습니다 | 목적 추론을 금지한 스킬에서 목적 추론 3/6 → 0/6 |
@@ -50,7 +50,7 @@
 
 ### ChatGPT 계정에 업로드하기
 
-- [Communicative Rationality 0.3.4 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/dist/communicative-rationality-0.3.4.zip)
+- [Communicative Rationality 0.3.5 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/dist/communicative-rationality-0.3.5.zip)
 - [Claim Routing 0.1.1 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/dist/claim-routing-0.1.1.zip)
 
 ZIP을 다시 만들려면 저장소 루트에서 `python scripts/package_plugins.py`를 실행하세요. 파일은 `dist/`에 생성됩니다.
@@ -139,7 +139,7 @@ response"를 넣어 이를 보완했지만, 실제로 얼마나 자주 적용되
 
 ```sh
 mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.4/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.5/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
 ```
 
 한 저장소에서 팀 전체가 쓰려면 파일을 `.claude/rules/communicative-rationality.md`로 커밋하거나,
@@ -158,7 +158,7 @@ curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0
 
 ```sh
 mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.4/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.5/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
 ```
 
 한 저장소에만 적용하려면 그 저장소의 `AGENTS.md` 끝에 붙이세요. 같은 폴더에

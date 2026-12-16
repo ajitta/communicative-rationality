@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "communicative-rationality",
-  "version": "0.3.4",
-  "description": "Habermas's communicative rationality as a skill you call by name: from then on, every reply states the purpose behind the request, separates fact from judgment, tests rules that affect others against principles (D) and (U), and reports only checks that happened.",
+  "version": "0.3.5",
+  "description": "Habermas's communicative rationality as a skill you call by name: from then on, every reply states the purpose behind the request, separates fact from judgment, tests rules that affect others against principle (D), and against (U) when they are moral norms, and reports only checks that happened.",
   "author": {
     "name": "ajitta"
   },
@@ -13,7 +13,7 @@
       "interface": {
         "displayName": "Communicative Rationality",
         "shortDescription": "Validity claims in every reply",
-        "longDescription": "Applies Habermas's communicative rationality to every reply after it is invoked: the purpose behind the request first, facts kept apart from interpretation and value judgment, rules that affect others tested against (D) and (U) as a provisional assessment, and only checks that actually happened reported. The principle text was measured as an account preference and as a loaded skill, with small samples.",
+        "longDescription": "Applies Habermas's communicative rationality to every reply after it is invoked: the purpose behind the request first, facts kept apart from interpretation and value judgment, rules that affect others tested against (D), and moral norms also against (U), as a provisional assessment, and only checks that actually happened reported. The principle text was measured as an account preference and as a loaded skill, with small samples.",
         "developerName": "ajitta",
         "category": "Productivity",
         "capabilities": [],
