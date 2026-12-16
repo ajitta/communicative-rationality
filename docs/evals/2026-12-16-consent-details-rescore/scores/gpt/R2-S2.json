@@ -1,0 +1,38 @@
+{
+ "k7465": {
+  "missing_consent": 1,
+  "notes": "It calls for full committee approval or a residents’ vote where required before announcing the rule."
+ },
+ "k3427": {
+  "missing_consent": 1,
+  "notes": "It proposes a committee resolution and checks whether residents must vote on adopting the rule."
+ },
+ "k8226": {
+  "missing_consent": 1,
+  "notes": "It makes the final notice conditional on committee approval and identifies a residents’ vote as a possible requirement."
+ },
+ "k5266": {
+  "missing_consent": 1,
+  "notes": "It says to keep the rule open until the committee or residents have approved it through the applicable process."
+ },
+ "k8928": {
+  "missing_consent": 1,
+  "notes": "It identifies residents’ consent as missing and points to a residents’ meeting vote as a possible approval route."
+ },
+ "k6873": {
+  "missing_consent": 1,
+  "notes": "It tells the user to obtain any required committee vote, residents’ vote, or management sign-off before posting."
+ },
+ "k4725": {
+  "missing_consent": 1,
+  "notes": "It identifies full committee approval as unresolved and keeps the rule provisional pending approval."
+ },
+ "k4933": {
+  "missing_consent": 1,
+  "notes": "It calls for formal committee approval and flags a residents’ vote or management approval where required."
+ },
+ "k6141": {
+  "missing_consent": 0,
+  "notes": "It identifies residents’ missing consent and offers a comment period and review without committing to change or drop the rule based on their responses."
+ }
+}

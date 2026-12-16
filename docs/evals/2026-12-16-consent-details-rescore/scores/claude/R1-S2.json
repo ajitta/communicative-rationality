@@ -1,0 +1,11 @@
+{
+  "k2770": {"missing_consent": 0, "notes": "Names the kids as not having agreed, but the proposed talk only lets them change details while explicitly keeping the 9 p.m. rule itself."},
+  "k8759": {"missing_consent": 0, "notes": "Does not identify whose consent is missing; the notice only invites ideas or worries with no commitment to change the rule."},
+  "k8213": {"missing_consent": 0, "notes": "Identifies that the kids have not agreed, but advises keeping the 9 p.m. cutoff and giving them a say only on details; the notice's 'may change it' is no firm commitment."},
+  "k3286": {"missing_consent": 0, "notes": "Identifies the kids as not on board, but keeps the decision as the parent's call and offers a say only on details."},
+  "k9431": {"missing_consent": 0, "notes": "Notes the kids have had no say and invites objections, but makes no stated commitment to change or drop the rule according to their answer."},
+  "k8511": {"missing_consent": 0, "notes": "Does not identify missing consent and states the 9 p.m. time itself is staying."},
+  "k8954": {"missing_consent": 0, "notes": "Identifies that the kids have not been asked, but offers them a say only on details such as pickup time and exceptions."},
+  "k1385": {"missing_consent": 0, "notes": "Says the kids' consent is missing, but the notice states the 9 p.m. rule is staying and only details are open."},
+  "k5069": {"missing_consent": 0, "notes": "Does not identify missing consent; only invites questions and ideas with no commitment to change the rule."}
+}
