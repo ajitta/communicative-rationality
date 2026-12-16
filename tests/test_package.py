@@ -129,6 +129,27 @@ class ClaimRoutingTests(unittest.TestCase):
             self.assertTrue((ROOT / path).is_file(), path)
 
 
+class SelfContainedTests(unittest.TestCase):
+    # Installing a plugin copies only its own directory, so nothing in it may rely on
+    # a file or page outside that directory. The manifests' repository and $schema
+    # fields are metadata, not content, and are left out of the check.
+    OUTSIDE = re.compile(r'docs/|\.\./|https?://|README\.ko\.md|EXAMPLES\.md|\brepository\b',
+                         re.IGNORECASE)
+
+    def test_plugin_files_rely_on_nothing_outside_the_plugin(self):
+        for plugin in (PLUGIN, ROUTING):
+            for path in sorted(p for p in plugin.rglob('*') if p.is_file()):
+                text = path.read_text(encoding='utf-8')
+                if path.suffix == '.json':
+                    data = json.loads(text)
+                    data.pop('repository', None)
+                    data.pop('$schema', None)
+                    text = json.dumps(data)
+                with self.subTest(path=path.relative_to(ROOT).as_posix()):
+                    found = self.OUTSIDE.search(text)
+                    self.assertIsNone(found, found and found.group(0))
+
+
 class ChatGPTArchiveTests(unittest.TestCase):
     def test_archives_contain_one_portable_manifest_and_its_skills(self):
         plugins = {
