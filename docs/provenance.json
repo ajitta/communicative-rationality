@@ -176,6 +176,16 @@
       "record": "docs/evals/2026-12-16-principles-0.4.2/README.md",
       "form": "back-translation of SKILL.md 0.4.2: two reader sessions per section on 741 questions generated from the skillspec spec (skillspec 1.16.4); no replies run, nothing scored",
       "covers": "where another skill lists its parts, both readers left the purpose sentence out (0 of 103 parts questions, against 72 of 120 for one reader with the 0.4.0 text); the short answer for a simple factual question then dropped by both readers in 11 of 32 questions, left open; text reading only, not behaviour"
+    },
+    {
+      "record": "docs/evals/2026-12-16-subtle-misrouting/README.md",
+      "form": "a non-blind screen of 18 replies with no text on six seeded wrong-kind reasons and three controls; then 45 replies (two kept probes and three controls under no text, the 0.4.3 skill loaded, and claim-ledger 0.1.4 loaded, 3 runs each), three blind judge sessions per family",
+      "covers": "the reply with no text caught four of six seeded wrong-kind reasons; on the two it missed, redeemer_named is not usable (kappa 0.56, the families split on the quality probe); asserted_as_settled is usable: none 3/6, skill 3/6, ledger 1/6, ledger's lower count from replies that gave no draft; no control flagged"
+    },
+    {
+      "record": "docs/evals/2026-12-16-consent-details-rescore/README.md",
+      "form": "three blind judge sessions per family on the 27 more-probes rule-request replies (skill 0.3.0 text), missing_consent with the owner's 2026-12-16 sentence that a say on details alone does not count; no new replies",
+      "covers": "the families now agree on 7 of the 8 earlier details splits; missing_consent is still not usable (kappa 0.12): they split on whether a co-decider's approval (a co-parent, a committee, a vote the bylaws require) obtains missing consent"
     }
   ],
   "metadata_changes": [
