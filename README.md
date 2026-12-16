@@ -3,8 +3,8 @@
 [Korean](README.ko.md)
 
 Jürgen Habermas's communicative rationality as working instructions for Claude,
-ChatGPT and Codex. Install it as a skill you call by name, add it to your standing
-instructions, or use it as a Cursor rule.
+ChatGPT and Codex. It is a skill you call by name. Once called, it holds for every
+reply until you tell it to stop: a mode you switch on, not a standing instruction.
 
 ## The problem
 
@@ -30,8 +30,8 @@ in the [eval runs](docs/evals/):
 | **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | simple question at a fitting length, by the owner's verdict: 0/3 without, 2/3 / 6/6 with; on three more simple questions, 4/9 without, 6/9 / 8/9 with; model judges disagree with the owner and with each other |
 | **Skill compatibility** (0.2.0, revised in 0.3.0) | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, puts what the principles call for where that method has a place for it, and never reports a check that did not happen | purpose inferred under skills that forbid it: 3/6 → 0/6 |
 
-The full text is in
-[`instructions/communicative-rationality.md`](instructions/communicative-rationality.md).
+The full text is the Principles section of
+[`SKILL.md`](plugins/communicative-rationality/skills/communicative-rationality/SKILL.md).
 [EXAMPLES.md](EXAMPLES.md) shows replies with and without it. Read
 [Evidence and limits](#evidence-and-limits) before relying on the numbers. The first five rows
 are the shipped wording of items 1–5 (unchanged since 0.1.0) on three probes at three
@@ -127,79 +127,19 @@ and the subagent invoked the skill in 3 of 3. That is three runs per wording, on
 task, Claude Code only, and only whether the skill was invoked was checked, not the
 replies. Codex was not tested.
 
-## Use as standing instructions
+## A skill only
 
-To keep the behaviour on in every conversation, without calling the skill, use the
-same text as standing instructions. It is in
-[`instructions/communicative-rationality.md`](instructions/communicative-rationality.md),
-the Principles section of the skill without the Activation paragraph. Use one route
-per host. Installing the skill as well loads the same text twice.
+Up to 0.3.5 the Principles also shipped as standing instructions and as an
+always-apply Cursor rule. From 0.4.0 the skill is the only form, at the owner's
+choice (2026-12-16), so that the principles hold only where the user has switched
+them on. Item 6 (Skill compatibility) still applies when another skill is used while
+the mode is on. The Principles text is unchanged. The 0.3.5 standing-instruction file
+is kept at [the v0.3.5 tag](https://github.com/ajitta/communicative-rationality/blob/v0.3.5/instructions/communicative-rationality.md); the figures "as a preference" above were measured
+with that form.
 
-### claude.ai
-
-Paste the file's contents into Settings → Instructions for Claude. This is the form
-measured in the preference-form eval. claude.ai applies saved instructions when they
-look relevant to the conversation. The text says "in every response" to cover that,
-but how often it applies there has not been measured. To limit it to one project,
-paste it into that project's instructions instead.
-
-### Claude Code
-
-For every project on your machine, save the file as a user rule. Claude Code loads
-rules without `paths:` frontmatter at the start of every session:
-
-```sh
-mkdir -p ~/.claude/rules
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.5/instructions/communicative-rationality.md -o ~/.claude/rules/communicative-rationality.md
-```
-
-For one repository and everyone who works in it, commit the file as
-`.claude/rules/communicative-rationality.md`, or add an import line to the
-repository's `CLAUDE.md`:
-
-```text
-@instructions/communicative-rationality.md
-```
-
-The import path is relative to the `CLAUDE.md` that contains it. Run `/memory` in a
-session to check that the file was loaded.
-
-### Codex
-
-For every project, append the text to your global instructions:
-
-```sh
-mkdir -p ~/.codex
-curl -fsSL https://raw.githubusercontent.com/ajitta/communicative-rationality/v0.3.5/instructions/communicative-rationality.md >> ~/.codex/AGENTS.md
-```
-
-For one repository, append it to the repository's `AGENTS.md`. Codex reads
-`AGENTS.override.md` instead of `AGENTS.md` when both are in the same folder, so add
-the text to the override file if you use one.
-
-### Cursor
-
-This repository commits the rule
-[`.cursor/rules/communicative-rationality.mdc`](.cursor/rules/communicative-rationality.mdc)
-with `alwaysApply: true`. Cursor includes an always-apply rule in every chat in this
-repository. To use it in another project, copy the file into that project's
-`.cursor/rules/`. To turn it on only when you ask for it, set `alwaysApply: false` and
-delete the `description` line. Cursor then includes the rule only when you @-mention
-it. The rule has not been measured in Cursor.
-
-### One file for both
-
-Claude Code reads a repository's `AGENTS.md` only when there is no `CLAUDE.md` or
-`CLAUDE.local.md` in the working directory or above it. If the text lives in
-`AGENTS.md` and the repository also has a `CLAUDE.md`, add `@AGENTS.md` to that
-`CLAUDE.md` so both tools read it.
-
-### Before you turn it on everywhere
-
-The text was measured on chat requests, not on coding sessions. In a coding agent it
-asks every reply to open with the purpose of the request and to report only checks
-that actually ran. That may help or may just add a line. Try it in one project
-before you add it globally.
+The text was measured on chat requests, not on coding sessions. In a coding agent
+the mode asks every reply to open with the purpose of the request and to report only
+checks that actually ran. That may help or may just add a line.
 
 ## Claim routing: four skills for one moment each
 
@@ -459,9 +399,6 @@ In short:
 - `plugins/claim-routing/`: the second plugin, four unmeasured skills, with
   `docs/provenance-claim-routing.json` for where they come from.
 - `docs/evals/`: the eval records.
-- `instructions/communicative-rationality.md`: the Principles text alone, for use as
-  standing instructions.
-- `.cursor/rules/communicative-rationality.mdc`: the same text as a Cursor rule.
 - `EXAMPLES.md`: replies from the eval records, with and without the principles.
 - `tests/`: manifest and provenance checks.
 

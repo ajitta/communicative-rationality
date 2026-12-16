@@ -60,24 +60,19 @@ class PackageTests(unittest.TestCase):
     def test_one_skill_only(self):
         self.assertEqual(len(list(PLUGIN.rglob('SKILL.md'))), 1)
 
-    def test_instructions_file_equals_the_measured_text(self):
-        source = load('docs/provenance.json')['principles']['source']
-        measured = (ROOT / source).read_text(encoding='utf-8').strip()
-        standalone = (ROOT / 'instructions/communicative-rationality.md').read_text(encoding='utf-8').strip()
-        self.assertEqual(standalone, measured)
+    def test_the_skill_is_the_only_distribution_form(self):
+        for path in ('instructions/communicative-rationality.md',
+                     '.cursor/rules/communicative-rationality.mdc'):
+            self.assertFalse((ROOT / path).exists(), path)
+        forms = [f['path'] for f in load('docs/provenance.json')['distribution_forms']]
+        self.assertEqual(forms, [SKILL.relative_to(ROOT).as_posix()])
 
-    def test_cursor_rule_body_equals_the_measured_text(self):
-        source = load('docs/provenance.json')['principles']['source']
-        measured = (ROOT / source).read_text(encoding='utf-8').strip()
-        _, body = frontmatter((ROOT / '.cursor/rules/communicative-rationality.mdc').read_text(encoding='utf-8'))
-        self.assertEqual(body.strip(), measured)
-
-    def test_readme_install_urls_use_the_current_version(self):
+    def test_readme_zip_links_use_the_current_version(self):
         version = load(PLUGIN / '.claude-plugin/plugin.json')['version']
         for name in ('README.md', 'README.ko.md'):
             text = (ROOT / name).read_text(encoding='utf-8')
-            tags = set(re.findall(r'communicative-rationality/(v[0-9.]+)/instructions', text))
-            self.assertEqual(tags, {'v' + version}, name)
+            versions = set(re.findall(r'dist/communicative-rationality-([0-9.]+)\.zip', text))
+            self.assertEqual(versions, {version}, name)
 
 
 ROUTING = ROOT / 'plugins/claim-routing'

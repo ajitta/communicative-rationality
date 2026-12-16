@@ -323,20 +323,24 @@
         "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md"
       ],
       "change": "The metadata.lineage field is removed from SKILL.md at the owner's request (2026-12-16): it repeated what docs/provenance.json records (principles.source, measured_as, history, releases). The Principles and the Activation section are unchanged."
+    },
+    {
+      "date": "2026-12-16",
+      "files": [
+        "instructions/communicative-rationality.md",
+        ".cursor/rules/communicative-rationality.mdc",
+        "README.md",
+        "README.ko.md",
+        "AGENTS.md",
+        "tests/test_package.py"
+      ],
+      "change": "The standing-instruction file and the always-apply Cursor rule are removed at the owner's request (2026-12-16): the principles ship only as the skill, a mode the user switches on by calling it. The owner's reason was that standing principles collide with other skills' methods. The READMEs drop the standing-instruction section and point to the v0.3.5 tag for that file; AGENTS.md and the tests now check that the skill is the only form. The Principles and the Activation section are unchanged; nothing was run."
     }
   ],
   "distribution_forms": [
     {
       "path": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
       "form": "skill (Principles + Activation)"
-    },
-    {
-      "path": "instructions/communicative-rationality.md",
-      "form": "standing instructions (Principles only)"
-    },
-    {
-      "path": ".cursor/rules/communicative-rationality.mdc",
-      "form": "Cursor rule, alwaysApply: true (Principles only); not measured in Cursor"
     }
   ],
   "releases": [
@@ -374,6 +378,11 @@
       "version": "0.3.5",
       "date": "2026-12-16",
       "change": "Metadata only, at the owner's request: the SKILL.md description says 'until the user says to stop'; descriptions say (U) applies to moral norms; metadata.lineage removed from SKILL.md; versions bumped; README install URLs and ChatGPT ZIP link updated; dist ZIP rebuilt as 0.3.5. The Principles equal the measured 0.3.4 text and the Activation section is unchanged, so no eval applies."
+    },
+    {
+      "version": "0.4.0",
+      "date": "2026-12-16",
+      "change": "Distribution only, at the owner's request: the skill is the only form; instructions/communicative-rationality.md and .cursor/rules/communicative-rationality.mdc are removed (the 0.3.5 files stay at the v0.3.5 tag); versions bumped; README ZIP links updated; dist ZIP rebuilt as 0.4.0. The Principles equal the measured 0.3.4 text and the Activation section is unchanged, so no eval applies."
     }
   ]
 }

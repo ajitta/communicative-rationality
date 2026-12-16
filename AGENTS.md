@@ -15,9 +15,10 @@ describe an unmeasured change as an improvement. The Activation section, the nam
 the frontmatter and the host metadata may change without a new eval, but record
 each change in `docs/provenance.json`.
 
-The same text also ships as `instructions/communicative-rationality.md` and as the body of
-`.cursor/rules/communicative-rationality.mdc`. Both must equal the measured text; the
-tests check this. Quotes in `EXAMPLES.md` are English translations of replies in
+From 0.4.0 the skill is the only distribution form, at the owner's choice: the
+principles are a mode the user switches on by calling the skill. Do not ship them again
+as standing instructions or as an always-apply rule without the owner's request; the
+tests check that those files are gone. Quotes in `EXAMPLES.md` are English translations of replies in
 `docs/evals/`, each linked to its original. Keep Korean text in `README.ko.md` only; the
 eval records keep their original language.
 
