@@ -58,7 +58,7 @@ to every reply until you tell it to stop.
 ### ChatGPT account upload
 
 - [Download Communicative Rationality 0.3.5](https://github.com/ajitta/communicative-rationality/raw/main/dist/communicative-rationality-0.3.5.zip)
-- [Download Claim Routing 0.1.1](https://github.com/ajitta/communicative-rationality/raw/main/dist/claim-routing-0.1.1.zip)
+- [Download Claim Routing 0.1.2](https://github.com/ajitta/communicative-rationality/raw/main/dist/claim-routing-0.1.2.zip)
 
 To rebuild the ZIPs in `dist/`, run `python scripts/package_plugins.py`
 from the repository root.
