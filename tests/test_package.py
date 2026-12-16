@@ -71,7 +71,7 @@ class PackageTests(unittest.TestCase):
         version = load(PLUGIN / '.claude-plugin/plugin.json')['version']
         for name in ('README.md', 'README.ko.md'):
             text = (ROOT / name).read_text(encoding='utf-8')
-            versions = set(re.findall(r'dist/communicative-rationality-([0-9.]+)\.zip', text))
+            versions = set(re.findall(r'release/communicative-rationality-([0-9.]+)\.zip', text))
             self.assertEqual(versions, {version}, name)
 
 

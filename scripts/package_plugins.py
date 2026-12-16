@@ -27,7 +27,7 @@ def package_plugin(plugin, output_dir):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--output-dir', type=Path, default=ROOT / 'dist')
+    parser.add_argument('--output-dir', type=Path, default=ROOT / 'release')
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
 
