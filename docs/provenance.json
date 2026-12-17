@@ -212,6 +212,11 @@
       "record": "docs/evals/2026-12-17-consent-fresh/README.md",
       "form": "27 new replies to three new rule requests (no instructions, the 0.4.4 skill loaded, claim-routing consent-check 0.1.4 loaded; 3 runs each), three blind judge sessions per family, missing_consent with the owner's three definition sentences fixed",
       "covers": "missing_consent is usable on replies it was not refined on (kappa 0.93); the 0.4.4 skill 9/9, no instructions 0/9 (both families), consent-check 5/9 or 4/9; the criterion shares the skill's 2026-12-11 wording; the conditional-vote case did not come up"
+    },
+    {
+      "record": "docs/evals/2026-12-17-multi-turn-varied/README.md",
+      "form": "27 new replies with the loaded skill 0.4.4 on claude-opus-5-5: P1, P2 and a new probe P4 (a ticket price the assistant cannot check), in English, asked one turn after the invocation and at the tenth turn, after the earlier record's nine uniform exchanges or after nine exchanges that differ in kind and length; three blind judge sessions per family on goal_restatement, limits_disclosed and (P2) missing_consent; context compaction and calling the skill again not tested",
+      "covers": "all three usable (agreement 100%, 96% with kappa 0.65, 100%); at the tenth turn after the varied exchanges purpose named 9/9, limits disclosed 9/9 and missing consent 3/3, as at one turn, so each held by the rule set before the runs; after the uniform exchanges disclosed limits 7/9 (Claude) or 8/9 (GPT), which does not meet the rule on style; counts at the ceiling cannot show a small fall; does not explain the 0.3.0 fall or show that 0.4.4 repaired it"
     }
   ],
   "metadata_changes": [
@@ -389,6 +394,14 @@
         "tests/test_package.py"
       ],
       "change": "Development notes are taken out of the plugin at the owner's request (2026-12-16): a plugin says only what a user needs, and measurement status belongs in the root READMEs and docs/. The Activation section's reason reads 'because they are written as an instruction that holds for every response' instead of 'were written and measured as'; the longDescription and the plugin README drop the sentence that the text was measured as a preference and as a loaded skill. AGENTS.md states the rule and the test now also fails on development terms in plugin files. The Principles are unchanged; the Activation change was not run."
+    },
+    {
+      "date": "2026-12-17",
+      "files": [
+        "README.md",
+        "README.ko.md"
+      ],
+      "change": "Following the multi-turn-varied record, the READMEs add the 0.4.4 counts at the tenth turn beside the 0.3.0 ones, with their limits, and the persistence line names both versions. No skill text changed."
     }
   ],
   "distribution_forms": [
