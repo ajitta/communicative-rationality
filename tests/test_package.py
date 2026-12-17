@@ -143,20 +143,28 @@ class DocumentTests(unittest.TestCase):
             self.assertIn(f"{manifest['name']} {manifest['version']}.", current)
 
     def test_every_record_is_in_the_index(self):
-        index = self.EVIDENCE.read_text(encoding='utf-8').split('## All records')[1]
-        linked = set(re.findall(r'\(evals/([^/)]+)/README\.md\)', index))
+        index = (ROOT / 'docs/evals/README.md').read_text(encoding='utf-8').split('## All records')[1]
+        linked = set(re.findall(r'\]\(([^/)]+)/README\.md\)', index))
         records = {p.name for p in (ROOT / 'docs/evals').iterdir() if p.is_dir()}
         self.assertEqual(linked, records)
 
+    def test_provenance_ends_at_the_current_versions(self):
+        for plugin, name in ((PLUGIN, 'docs/provenance.json'),
+                             (ROUTING, 'docs/provenance-claim-routing.json')):
+            self.assertEqual(load(name)['changes'][-1]['version'],
+                             load(plugin / 'plugin.json')['version'], name)
+
     def test_relative_links_lead_somewhere(self):
-        for name in ('README.md', 'README.ko.md', 'EXAMPLES.md', 'docs/evidence.md'):
+        for name in ('README.md', 'README.ko.md', 'EXAMPLES.md', 'docs/evidence.md',
+                     'docs/evals/README.md'):
             path = ROOT / name
             for link in re.findall(r'\]\(([^)#\s]+)', path.read_text(encoding='utf-8')):
                 if not link.startswith('http'):
                     self.assertTrue((path.parent / link).exists(), f'{name}: {link}')
 
     def test_korean_stays_in_the_korean_readme(self):
-        for name in ('README.md', 'EXAMPLES.md', 'AGENTS.md', 'docs/evidence.md'):
+        for name in ('README.md', 'EXAMPLES.md', 'AGENTS.md', 'docs/evidence.md',
+                     'docs/evals/README.md'):
             text = (ROOT / name).read_text(encoding='utf-8')
             self.assertIsNone(re.search('[\uac00-\ud7a3]', text), name)
 

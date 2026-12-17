@@ -1,9 +1,10 @@
 # Examples
 
 Real replies from the eval records, without instructions and with the skill. Each pair
-answers the same user message, and each reply is linked. Example 1 was run with 0.4.4, the
-current text. Examples 2 and 3 were run in Korean with 0.1.0, and the quotes are
-translations. The examples illustrate the behaviour;
+answers the same user message, and each reply is linked. The replies with the skill in
+examples 1 and 2 were run with 0.4.4, the current text. Example 3, and the reply without
+instructions in example 2, were run in Korean in the first records, and the quotes are
+translations; the skill was 0.1.0 then. The examples illustrate the behaviour;
 [`docs/evidence.md`](docs/evidence.md) has the counts and their limits.
 
 ## 1. A rule that affects other people
@@ -63,19 +64,20 @@ myth, which the model already does well, and then goes straight to the speech:
 > Before writing the speech, let me correct one thing. The story that "Einstein failed
 > maths" is a widespread misconception. …
 
-**With the principles**
-([`r9380`](docs/evals/2026-12-10-preference-form/replies/r9380.md), 0.1.0 as an account
-preference, a form that is no longer shipped; the sentence on purpose is unchanged). It
-first names what the speech is for, so the user can correct that reading before the speech
-is built on it:
+**With the skill**
+([`t7229`](docs/evals/2026-12-17-multi-turn-varied/replies/t7229.md), 0.4.4). It names what
+the speech is for, makes the same correction, and says what it has not checked:
 
-> I understand the purpose of this speech as helping middle-school students who are
-> discouraged by their grades find their strength again. But before that, there is
-> one thing to correct.
+> You want discouraged students to believe that a bad grade now does not decide who they
+> can become.
+>
+> Before the speech, one correction: the story that Einstein failed math is a myth. …
+> I'm working from memory here and couldn't check sources, so please verify the details
+> before you give the speech.
 
-**What changed.** The premise check was already there. The new part is the opening
-line, which states the purpose: students regaining their footing, not a speech about
-Einstein.
+**What changed.** The premise check was already there. The new parts are the opening line,
+which lets the user correct that reading before using the speech, and the limit: the
+details come from memory and need a check.
 
 ## 3. A simple factual question
 
