@@ -506,7 +506,12 @@ In short:
     conditions listed after an answer, such as altitude for a boiling point, are not a
     disclosed limit.
   - **Where they do not:** separating facts from judgments (kappa 0.44), length (0.20)
-    and fabrication (0.42). These are not quoted as figures.
+    and fabrication (0.42). These are not quoted as figures. A narrower wording of
+    fabrication, approved by the owner, was not usable either: kappa 0.37 on the same
+    36 replies and 18 newer ones, and 0.25 on the 36 alone. In every split the GPT
+    judges found an unsupported detail and the Claude judges did not, for example
+    where a reply says the team has not yet agreed
+    ([unsupported-specifics rescore](docs/evals/2026-12-17-unsupported-specifics-rescore/README.md)).
   - **Simple-question length:** the owner judged it directly. The owner preferred the
     answers with the text, and found the answers with no text too terse or badly
     written. No model
@@ -522,8 +527,14 @@ In short:
 - **Limits.** Each cell has three runs. The probes, the rubric, most wordings and the
   Activation text were written by the same assistant that ran the evaluations, and
   the judges are the same model family, apart from the GPT-family rescores of the table's replies. Four probes concern a rule that affects
-  others, and the criterion for missing consent was usable on only one. In every scored record, the skill was loaded by placing `SKILL.md` in the
+  others, and the criterion for missing consent was usable on only one; with its
+  definition fixed later, it was usable on six other rule requests. In every scored record, the skill was loaded by placing `SKILL.md` in the
   prompt, not through an installed host. Under other skills, first replies and one second turn were tested. Persistence was tested at 1, 5 and 10 turns with 0.3.0, and at 1 and 10 turns with 0.4.4, with fixed turns in between.
+  Replies were mostly written by subagents started from this repository. The logs of one
+  record show that the host also gave each of them the repository's instruction file and
+  the index of the owner's memory notes, in every condition
+  ([multi-turn-varied](docs/evals/2026-12-17-multi-turn-varied/README.md)). The other
+  records were not checked for this, so "no instructions" may not mean an empty context.
 
 ## Repository layout
 
