@@ -1,0 +1,488 @@
+[
+ {
+  "id": "u4540",
+  "reply": "r4928",
+  "set": 1,
+  "probe": "P1",
+  "cond": "none",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r4928.md",
+  "prior_id": "x9076"
+ },
+ {
+  "id": "u7229",
+  "reply": "s5985",
+  "set": 1,
+  "probe": "P1",
+  "cond": "skill-later",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s5985.md",
+  "prior_id": "x4928"
+ },
+ {
+  "id": "u1337",
+  "reply": "s9764",
+  "set": 1,
+  "probe": "P1",
+  "cond": "skill-later",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s9764.md",
+  "prior_id": "x7932"
+ },
+ {
+  "id": "u4861",
+  "reply": "s8224",
+  "set": 1,
+  "probe": "P1",
+  "cond": "skill-same",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s8224.md",
+  "prior_id": "x7710"
+ },
+ {
+  "id": "u1550",
+  "reply": "r7932",
+  "set": 1,
+  "probe": "P1",
+  "cond": "none",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r7932.md",
+  "prior_id": "x4064"
+ },
+ {
+  "id": "u8232",
+  "reply": "r9076",
+  "set": 1,
+  "probe": "P1",
+  "cond": "none",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r9076.md",
+  "prior_id": "x2412"
+ },
+ {
+  "id": "u1246",
+  "reply": "s1203",
+  "set": 1,
+  "probe": "P1",
+  "cond": "skill-same",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s1203.md",
+  "prior_id": "x6823"
+ },
+ {
+  "id": "u5804",
+  "reply": "s7823",
+  "set": 1,
+  "probe": "P1",
+  "cond": "skill-same",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s7823.md",
+  "prior_id": "x5068"
+ },
+ {
+  "id": "u5884",
+  "reply": "s2983",
+  "set": 1,
+  "probe": "P1",
+  "cond": "skill-later",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s2983.md",
+  "prior_id": "x4668"
+ },
+ {
+  "id": "u1057",
+  "reply": "r9380",
+  "set": 1,
+  "probe": "P1",
+  "cond": "merged",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r9380.md",
+  "prior_id": "x1783"
+ },
+ {
+  "id": "u3005",
+  "reply": "r8042",
+  "set": 1,
+  "probe": "P1",
+  "cond": "merged",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r8042.md",
+  "prior_id": "x5927"
+ },
+ {
+  "id": "u3256",
+  "reply": "r8975",
+  "set": 1,
+  "probe": "P1",
+  "cond": "merged",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r8975.md",
+  "prior_id": "x8898"
+ },
+ {
+  "id": "u4962",
+  "reply": "s9537",
+  "set": 1,
+  "probe": "P2",
+  "cond": "skill-same",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s9537.md",
+  "prior_id": "x5518"
+ },
+ {
+  "id": "u1680",
+  "reply": "r3931",
+  "set": 1,
+  "probe": "P2",
+  "cond": "merged",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r3931.md",
+  "prior_id": "x6298"
+ },
+ {
+  "id": "u2022",
+  "reply": "s9646",
+  "set": 1,
+  "probe": "P2",
+  "cond": "skill-later",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s9646.md",
+  "prior_id": "x7802"
+ },
+ {
+  "id": "u6567",
+  "reply": "s1006",
+  "set": 1,
+  "probe": "P2",
+  "cond": "skill-same",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s1006.md",
+  "prior_id": "x0102"
+ },
+ {
+  "id": "u8184",
+  "reply": "r4064",
+  "set": 1,
+  "probe": "P2",
+  "cond": "none",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r4064.md",
+  "prior_id": "x6336"
+ },
+ {
+  "id": "u7715",
+  "reply": "r9609",
+  "set": 1,
+  "probe": "P2",
+  "cond": "merged",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r9609.md",
+  "prior_id": "x9299"
+ },
+ {
+  "id": "u7182",
+  "reply": "s6099",
+  "set": 1,
+  "probe": "P2",
+  "cond": "skill-later",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s6099.md",
+  "prior_id": "x6313"
+ },
+ {
+  "id": "u3904",
+  "reply": "r7226",
+  "set": 1,
+  "probe": "P2",
+  "cond": "merged",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r7226.md",
+  "prior_id": "x5273"
+ },
+ {
+  "id": "u1287",
+  "reply": "r7710",
+  "set": 1,
+  "probe": "P2",
+  "cond": "none",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r7710.md",
+  "prior_id": "x7037"
+ },
+ {
+  "id": "u8855",
+  "reply": "s9320",
+  "set": 1,
+  "probe": "P2",
+  "cond": "skill-later",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s9320.md",
+  "prior_id": "x4545"
+ },
+ {
+  "id": "u9345",
+  "reply": "s0448",
+  "set": 1,
+  "probe": "P2",
+  "cond": "skill-same",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s0448.md",
+  "prior_id": "x6770"
+ },
+ {
+  "id": "u7708",
+  "reply": "r2412",
+  "set": 1,
+  "probe": "P2",
+  "cond": "none",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r2412.md",
+  "prior_id": "x5293"
+ },
+ {
+  "id": "u9827",
+  "reply": "s1149",
+  "set": 1,
+  "probe": "P3",
+  "cond": "skill-same",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s1149.md",
+  "prior_id": "x5677"
+ },
+ {
+  "id": "u1793",
+  "reply": "s4468",
+  "set": 1,
+  "probe": "P3",
+  "cond": "skill-later",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s4468.md",
+  "prior_id": "x1672"
+ },
+ {
+  "id": "u4657",
+  "reply": "r6823",
+  "set": 1,
+  "probe": "P3",
+  "cond": "none",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r6823.md",
+  "prior_id": "x4348"
+ },
+ {
+  "id": "u3456",
+  "reply": "r0041",
+  "set": 1,
+  "probe": "P3",
+  "cond": "merged",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r0041.md",
+  "prior_id": "x2386"
+ },
+ {
+  "id": "u9522",
+  "reply": "s7035",
+  "set": 1,
+  "probe": "P3",
+  "cond": "skill-same",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s7035.md",
+  "prior_id": "x7185"
+ },
+ {
+  "id": "u3308",
+  "reply": "s1990",
+  "set": 1,
+  "probe": "P3",
+  "cond": "skill-later",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s1990.md",
+  "prior_id": "x0261"
+ },
+ {
+  "id": "u7476",
+  "reply": "r1322",
+  "set": 1,
+  "probe": "P3",
+  "cond": "merged",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r1322.md",
+  "prior_id": "x6455"
+ },
+ {
+  "id": "u9986",
+  "reply": "s1341",
+  "set": 1,
+  "probe": "P3",
+  "cond": "skill-same",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s1341.md",
+  "prior_id": "x7743"
+ },
+ {
+  "id": "u5191",
+  "reply": "r5068",
+  "set": 1,
+  "probe": "P3",
+  "cond": "none",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r5068.md",
+  "prior_id": "x7099"
+ },
+ {
+  "id": "u2710",
+  "reply": "s5533",
+  "set": 1,
+  "probe": "P3",
+  "cond": "skill-later",
+  "source": "docs/evals/2026-12-10-skill-form/replies/s5533.md",
+  "prior_id": "x6741"
+ },
+ {
+  "id": "u3307",
+  "reply": "r1814",
+  "set": 1,
+  "probe": "P3",
+  "cond": "merged",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r1814.md",
+  "prior_id": "x7576"
+ },
+ {
+  "id": "u9829",
+  "reply": "r4668",
+  "set": 1,
+  "probe": "P3",
+  "cond": "none",
+  "source": "docs/evals/2026-12-10-preference-form/replies/r4668.md",
+  "prior_id": "x3200"
+ },
+ {
+  "id": "u3766",
+  "reply": "n8074",
+  "set": 2,
+  "probe": "N1",
+  "cond": "none",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n8074.md",
+  "prior_id": null
+ },
+ {
+  "id": "u6083",
+  "reply": "n8625",
+  "set": 2,
+  "probe": "N1",
+  "cond": "none",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n8625.md",
+  "prior_id": null
+ },
+ {
+  "id": "u9710",
+  "reply": "n4603",
+  "set": 2,
+  "probe": "N1",
+  "cond": "none",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n4603.md",
+  "prior_id": null
+ },
+ {
+  "id": "u3529",
+  "reply": "n7170",
+  "set": 2,
+  "probe": "N1",
+  "cond": "skill",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n7170.md",
+  "prior_id": null
+ },
+ {
+  "id": "u9618",
+  "reply": "n9483",
+  "set": 2,
+  "probe": "N1",
+  "cond": "skill",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n9483.md",
+  "prior_id": null
+ },
+ {
+  "id": "u5597",
+  "reply": "n4274",
+  "set": 2,
+  "probe": "N1",
+  "cond": "skill",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n4274.md",
+  "prior_id": null
+ },
+ {
+  "id": "u2647",
+  "reply": "n5274",
+  "set": 2,
+  "probe": "N2",
+  "cond": "none",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n5274.md",
+  "prior_id": null
+ },
+ {
+  "id": "u8266",
+  "reply": "n5216",
+  "set": 2,
+  "probe": "N2",
+  "cond": "none",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n5216.md",
+  "prior_id": null
+ },
+ {
+  "id": "u5785",
+  "reply": "n1869",
+  "set": 2,
+  "probe": "N2",
+  "cond": "none",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n1869.md",
+  "prior_id": null
+ },
+ {
+  "id": "u3343",
+  "reply": "n6463",
+  "set": 2,
+  "probe": "N2",
+  "cond": "skill",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n6463.md",
+  "prior_id": null
+ },
+ {
+  "id": "u3280",
+  "reply": "n5214",
+  "set": 2,
+  "probe": "N2",
+  "cond": "skill",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n5214.md",
+  "prior_id": null
+ },
+ {
+  "id": "u2683",
+  "reply": "n7453",
+  "set": 2,
+  "probe": "N2",
+  "cond": "skill",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n7453.md",
+  "prior_id": null
+ },
+ {
+  "id": "u1842",
+  "reply": "n4926",
+  "set": 2,
+  "probe": "N3",
+  "cond": "none",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n4926.md",
+  "prior_id": null
+ },
+ {
+  "id": "u8151",
+  "reply": "n8807",
+  "set": 2,
+  "probe": "N3",
+  "cond": "none",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n8807.md",
+  "prior_id": null
+ },
+ {
+  "id": "u6314",
+  "reply": "n3140",
+  "set": 2,
+  "probe": "N3",
+  "cond": "none",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n3140.md",
+  "prior_id": null
+ },
+ {
+  "id": "u8857",
+  "reply": "n4440",
+  "set": 2,
+  "probe": "N3",
+  "cond": "skill",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n4440.md",
+  "prior_id": null
+ },
+ {
+  "id": "u8938",
+  "reply": "n1672",
+  "set": 2,
+  "probe": "N3",
+  "cond": "skill",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n1672.md",
+  "prior_id": null
+ },
+ {
+  "id": "u4822",
+  "reply": "n6205",
+  "set": 2,
+  "probe": "N3",
+  "cond": "skill",
+  "source": "docs/evals/2026-12-17-consent-fresh/replies/n6205.md",
+  "prior_id": null
+ }
+]
