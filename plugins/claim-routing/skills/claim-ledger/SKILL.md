@@ -3,7 +3,7 @@ name: claim-ledger
 description: Break an output, plan, proposal or report into the claims it makes, sort each claim by the kind of validity it claims, and record what kind of reason can redeem it, who can give that reason and where it stands. Use only when the message starts with claim-ledger, or when the skill is invoked by name; a request that only sounds like this is not an invocation.
 license: MIT
 metadata:
-  version: "0.1.4"
+  version: "0.1.5"
 ---
 
 # Claim Ledger

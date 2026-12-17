@@ -3,7 +3,7 @@ name: report-audit
 description: Check a report of work done against the records of that work (diffs, logs, test output, traces), statement by statement, so that what was reported is not taken for what was verified. Use only when the message starts with report-audit, or when the skill is invoked by name; a request that only sounds like this is not an invocation.
 license: MIT
 metadata:
-  version: "0.1.4"
+  version: "0.1.5"
 ---
 
 # Report Audit
