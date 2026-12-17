@@ -26,7 +26,7 @@ When a request is handed to a model, several things go unsaid. In the
 | **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D), and against (U) when it is a moral norm, as a provisional assessment. Says whose consent is missing and how to obtain it in a way that can change the decision | Missing consent and such a way named: 0/9 → 9/9 |
 | **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | A limit of its own answer disclosed: 0/9 → 15/18 or 17/18 |
 | **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | Not measured with the current wording |
-| **Skill compatibility** | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, and never reports a check that did not happen | Does what its text says on four probes; 0.4.3 already did |
+| **Skill compatibility** | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, and never reports a check that did not happen | Does what its text says on four probes |
 
 Where two figures stand side by side, the two model families that judged the replies
 differ. The counts come from a few short requests with three runs each, and some were run
@@ -153,14 +153,14 @@ decision:
 - `claim-ledger` called a sound reason the wrong kind in 1 or 2 of 6 control replies in one
   record, and in none of 9 in another.
 - `consent-check` named whose consent was missing and a way to obtain it that can change
-  the rule in 9 of 9 replies, after 0.1.5 put that demand in its text.
+  the rule in 9 of 9 replies. Its text asks for exactly that.
 - `delegation-contract` gave every part of the contract in 9 of 9 replies.
 
 ## Evidence and limits
 
 [`docs/evidence.md`](docs/evidence.md) says which figures apply to the current text, what
-was never shown, which criteria the judges could score alike, and where each of the
-[eval records](docs/evals/) stands. In short:
+was never shown and which criteria the judges could score alike.
+[`docs/evals/README.md`](docs/evals/README.md) lists every record. In short:
 
 - **Small.** A few short requests, mostly three runs per cell, written and run by one
   assistant. Judges from two model families scored blind, and only criteria on which the
@@ -181,10 +181,10 @@ was never shown, which criteria the judges could score alike, and where each of 
 - `.claude-plugin/marketplace.json` and `.agents/plugins/marketplace.json`: the
   marketplaces for each host.
 - `release/`: the ZIPs for upload.
-- `docs/evidence.md`: what the eval records show and which of it still applies.
-- `docs/evals/`: the eval records, never edited.
+- `docs/evidence.md`: what the eval records show about the current text.
+- `docs/evals/`: the eval records, with an index that says which are superseded.
 - `docs/provenance.json` and `docs/provenance-claim-routing.json`: where each part of the
-  skill texts comes from, and each change to them.
+  skill texts comes from, and what changed in each version.
 - `docs/researches/`: research notes behind the skills, in Korean.
 - `EXAMPLES.md`: replies from the eval records, with and without the principles.
 - `tests/`: checks on the manifests, the provenance and these documents.

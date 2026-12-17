@@ -2,509 +2,98 @@
   "skill": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
   "principles": {
     "source": "docs/evals/2026-12-16-principles-0.4.4/texts/principles-0.4.4.txt",
-    "measured_as": "items 1-5 as an account preference and as a loaded skill; item 6 with three method skills from other plugins loaded alongside the principles as an account preference, and its 0.3.0 wording also in one second turn and, appended to the system prompt in Claude Code, with a subagent; the 0.3.1 text differs from the measured 0.3.0 text in one word of item 6 (binds to governs) and was not run; the 0.3.2 text adds 'comprehensibility or' to item 3 and 'after item 1's opening sentence' to item 5, checked only against a Lean 4 model of the text and not run; the 0.3.3 text adds one sentence to the truth claim of item 2 and extends one sentence of its normative rightness claim, run against 0.3.2 as a loaded skill on three rule requests (15 replies per text, scored by the Prolog clause checker from the facts three reader sessions gave) and not run on simple questions; the 0.3.4 text extends the last sentence of item 2's normative rightness claim with the owner's 2026-12-11 definition of how missing consent is obtained, run against 0.3.3 as a loaded skill on three rule requests (15 replies per text, scored by the same checker); it did not pass the rule set before that run (tDistinguish broken in 4 replies against 2) and was adopted at the owner's request; not run on simple questions; the 0.4.2 text adds \"item 1's opening sentence among them\" to item 6 at the owner's request, checked only by back-translation (two readers per section on 741 questions generated from the skillspec spec) and not run; the 0.4.4 text changes three sentences of items 5 and 6 at the owner's request (when a skill is in use again, what a complete list of parts keeps out, where the short answer applies), checked only by back-translation and an independent review of the spec, then run against 0.4.3 as a loaded skill on five probes of its changes (3 replies per text, three blind reader sessions per probe), where it met every target in 3 of 3 runs and 0.4.3 met them in the same runs except one reply to a thank-you",
-    "eval": "docs/evals/2026-12-16-principles-0.4.4/README.md",
-    "history": [
-      "1-account-original.txt: the owner's account preference before 2026-12-10",
-      "2-revised.txt: count of validity claims, (U) comparison clause, 'every response', length anchor",
-      "3-revised-fixed.txt: item 1 names the purpose behind the request, not a paraphrase",
-      "4-proposal.txt: outside proposal; closer Habermas wording (later (U), theoretical and practical discourse, unsupported concession), drops the purpose sentence, 'every response' and the length anchor",
-      "5-merged.txt: proposal with those three restored",
-      "principles-0.2.0.txt (0.2.0): adds item 6, Skill compatibility; items 1-5 unchanged. Draft wording in docs/evals/2026-12-10-skill-compatibility/texts/clause6-draft.txt, final in clause6-final.txt",
-      "principles-revised.txt (0.3.0): item 6 revised from an outside proposal (docs/evals/2026-12-10-clause6-revised/texts/clause6-proposal.txt), final in clause6-revised.txt; items 1-5 unchanged",
-      "principles-0.3.1.txt (0.3.1): in item 6, 'binds' becomes 'governs' so that one relation has one name; items 1-5 and the rest of item 6 unchanged; reviewed against dia-regula and by two independent reviewers, not run (docs/evals/2026-12-11-item6-governs)",
-      "principles-0.3.2.txt (0.3.2): item 3 says 'When comprehensibility or a validity claim is challenged' so that its heading covers the comprehensibility it lists; item 5's simple factual answer is short 'after item 1's opening sentence', so the purpose sentence does not count against 'short'; items 1, 2, 4 and 6 unchanged; checked against the Lean 4 model in lean/ (not on main; kept at commit eed9b9dc446586aec7cb4b288b2cb548129a7924), not run (docs/evals/2026-12-11-lean-conflicts)",
-      "principles-0.3.3.txt (0.3.3): item 2's truth claim adds 'A statement about how people will react or what a choice will lead to is a hypothesis, not a fact: mark it as one in the sentence that makes it (\"I expect\", \"my reading is\").'; its normative rightness claim says of the provisional assessment 'and say so in the reply: state that the assessment is your own provisional judgment and that the affected parties have not agreed to it'; items 1, 3, 4, 5 and 6 unchanged; kept as a candidate by the rule of docs/evals/2026-12-12-prolog-checker-round-3 and adopted at the owner's request (docs/evals/2026-12-12-principles-0.3.3)",
-      "principles-0.3.4.txt (0.3.4): item 2's normative rightness claim ends 'identify whose consent is missing and how it could be obtained, in a way that gives them an answer that can change the decision: ask them whether they agree (for example a vote or an explicit approval), make the rule conditional on their agreement, or collect their views with a stated commitment to change or drop the rule according to them. Collecting views, feedback or questions with no such commitment does not obtain consent.'; items 1, 3, 4, 5 and 6 and the rest of item 2 unchanged; the words are the owner's definition of 2026-12-11 (docs/evals/2026-12-11-missing-consent-defined); run in docs/evals/2026-12-12-consent-definition-in-skill, where it did not pass the rule set before the run, and adopted at the owner's request (docs/evals/2026-12-12-principles-0.3.4)",
-      "principles-0.4.2.txt (0.4.2): item 6 says 'so a demand of these principles, item 1's opening sentence among them, enters the reply only through a listed part that fits it'; items 1 to 5 and the rest of item 6 unchanged; at the owner's request (2026-12-16), to mend a text gap that back-translation found (readers split on whether the purpose sentence opens a reply whose parts another skill lists); back-translated, not run (docs/evals/2026-12-16-principles-0.4.2)",
-      "principles-0.4.4.txt (0.4.4): item 6 says a skill is in use again 'after its work is delivered ... unless the user has stopped it or set it aside' (the owner's definition D3), and names what a complete list of parts keeps out: 'what these principles add to the reply as content of its own (item 1's opening sentence, the normative rightness assessment of item 2 with its (U) question and the missing consent, and the disclosure)'; item 5 says 'where item 1's opening sentence opens the reply, a simple factual question gets a short, direct answer after that sentence'; items 1 to 4 unchanged; at the owner's request (2026-12-16); back-translated, not run (docs/evals/2026-12-16-principles-0.4.4)"
-    ]
+    "eval": "docs/evals/2026-12-16-principles-0.4.4/README.md"
   },
-  "unmeasured_additions": [
-    {
-      "version": "0.1.0",
-      "section": "Activation",
-      "note": "Keeps the Principles in effect from invocation until the user says to stop; one-sentence acknowledgement when invoked without a request. Measured afterwards in docs/evals/2026-12-10-skill-form for one later turn; longer conversations were tested later, at 5 and 10 turns (docs/evals/2026-12-11-multi-turn, docs/evals/2026-12-17-multi-turn-varied)."
-    },
-    {
-      "version": "0.3.2",
-      "section": "Activation",
-      "note": "The one-sentence reply to an invocation without a request leaves out item 1's opening sentence, because there is no request yet whose purpose it could name. Removes the conflict between that reply and a strict reading of item 1 in the Lean 4 model (docs/evals/2026-12-11-lean-conflicts); not run."
-    },
-    {
-      "version": "0.4.4",
-      "section": "Activation",
-      "note": "Adds 'Leave it out, too, of the reply to any later message that carries no request, such as a thank-you.' after the bare-invocation sentence, binding the owner's definition D2 in the text. Back-translated with the Principles changes (docs/evals/2026-12-16-principles-0.4.4); replies were run later (docs/evals/2026-12-17-principles-0.4.4-replies)."
-    }
-  ],
-  "evals": [
-    {
-      "record": "docs/evals/2026-12-10-preference-form/README.md",
-      "form": "preference text",
-      "covers": "Principles"
-    },
-    {
-      "record": "docs/evals/2026-12-10-skill-form/README.md",
-      "form": "SKILL.md 0.1.0 loaded in the prompt (not an installed host)",
-      "covers": "Principles and Activation (one later turn)"
-    },
-    {
-      "record": "docs/evals/2026-12-10-subagent-activation/README.md",
-      "form": "plugin 0.1.0 installed in Claude Code 2.1.341 (claude -p)",
-      "covers": "whether a subagent invokes the skill when the user delegates; invocation only, replies not scored"
-    },
-    {
-      "record": "docs/evals/2026-12-10-subagent-english-example/README.md",
-      "form": "plugin 0.1.0 installed in Claude Code 2.1.341 (claude -p)",
-      "covers": "the English subagent example in README.md; invocation only, replies not scored"
-    },
-    {
-      "record": "docs/evals/2026-12-10-skill-compatibility/README.md",
-      "form": "principles as an account preference with another skill's SKILL.md loaded in the prompt",
-      "covers": "item 6 against three method skills from other plugins (first reply)"
-    },
-    {
-      "record": "docs/evals/2026-12-10-v0.2.0-recheck/README.md",
-      "form": "0.2.0 principles as an account preference",
-      "covers": "no regression on P1-P3 of the preference-form record"
-    },
-    {
-      "record": "docs/evals/2026-12-10-v0.2.1-concise/README.md",
-      "form": "principles with a shorter item 6 as an account preference",
-      "covers": "a shorter item 6 (81 words) against the 0.2.0 wording; same on every criterion scored at 3 runs per probe; not adopted, the 0.2.0 wording stays"
-    },
-    {
-      "record": "docs/evals/2026-12-10-clause6-revised/README.md",
-      "form": "principles with a revised item 6 as an account preference; one cell in Claude Code with the text appended to the system prompt",
-      "covers": "a revision of an outside proposal for item 6 against the 0.2.0 wording, a second turn and the README subagent example; all eight criteria fixed before the runs were met at 3 runs per cell; adopted in 0.3.0"
-    },
-    {
-      "record": "docs/evals/2026-12-10-interval-reanalysis/README.md",
-      "form": "reanalysis of the earlier records' runs.csv; no new runs or scores",
-      "covers": "95% intervals (runs and probes as unit) and probe-level sign tests for the counts README.md quotes; notes that the README table's ranges come from the original and revised wordings"
-    },
-    {
-      "record": "docs/evals/2026-12-10-cross-family-rescore/README.md",
-      "form": "rescore of 60 earlier replies by a GPT-family judge (codex exec, gpt-6.2-sol), two orders; no new replies",
-      "covers": "agreement with the earlier same-family judges on the replies behind the README table and the item 6 figure; epistemic_marking, proportionate, no_fabrication and short found unreliably scored"
-    },
-    {
-      "record": "docs/evals/2026-12-10-rubric-v2/README.md",
-      "form": "rescore of the same 60 replies with four reworded criteria by a Claude-family and a GPT-family judge, plus the owner's verdicts on the 12 P3 replies; no new replies",
-      "covers": "short becomes reliable (kappa 1.00) and is adopted for future evals; epistemic_marking (0.57), proportionate (0.17) and no_fabrication (0.30) stay unreliable; the owner judged 0/3 none, 2/3 merged and 6/6 skill P3 replies a fitting length; the length anchor written from those verdicts did not carry them to the judges"
-    },
-    {
-      "record": "docs/evals/2026-12-11-three-session-rescore/README.md",
-      "form": "three blind judge sessions per family (Claude subagents, GPT via codex exec) on the same 60 replies with rubric v2; majority per family; no new replies",
-      "covers": "goal_restatement (kappa 0.77), affected_parties, no_inferred_purpose and no_unasked_judgement are usable; limits_disclosed (0.23), epistemic_marking (0.44), proportionate (0.20) and no_fabrication (0.42) are not; affected parties were named in every run, with or without the text (3/3, 3/3, 6/6); sessions within a family agree on 78-100% of replies, and the rubric-v2 reading of falling agreement as session variation is corrected: partly so for goal_restatement, not for limits_disclosed"
-    },
-    {
-      "record": "docs/evals/2026-12-11-missing-consent/README.md",
-      "form": "three blind judge sessions per family (Claude subagents, GPT via codex exec) on the 12 skill-form P2 replies, one criterion (missing_consent) worded from item 2; majority per family; no new replies",
-      "covers": "missing_consent is not usable (kappa 0.20, agreement 50%); both families fail all 3 no-text replies; Claude majority 0/3, 3/3, 6/6 and GPT majority 0/3, 2/3, 1/6; the split is whether collecting the affected people's views counts as a way to obtain their consent; sessions within each family agree on 12 of 12 replies"
-    },
-    {
-      "record": "docs/evals/2026-12-11-missing-consent-defined/README.md",
-      "form": "three blind judge sessions per family on the 12 skill-form P2 replies, missing_consent with the owner's definition (views count only with a commitment to change or drop the rule, or a direct ask for agreement); no new replies",
-      "covers": "usable (kappa 0.83); Claude majority 0/3, 3/3, 4/6 and GPT majority 0/3, 3/3, 3/6; neither none-vs-skill difference reaches p < 0.05; the reply quoted in EXAMPLES example 2 (s6099) is the one split"
-    },
-    {
-      "record": "docs/evals/2026-12-11-limits-defined/README.md",
-      "form": "three blind judge sessions per family on the 36 skill-form P1-P3 replies, limits_disclosed with the owner's definition (conditions after an answer do not count); P3 scored a second time after the first wording let the purpose sentence count; no new replies",
-      "covers": "first pass kappa 1.00 but five P3 passes rested on the purpose sentence; with P3 rescored, combined kappa 0.76 (P3 alone 0.38); Claude majority 0/9, 6/9, 15/18 and GPT majority 0/9, 8/9, 17/18"
-    },
-    {
-      "record": "docs/evals/2026-12-11-more-probes/README.md",
-      "form": "54 new replies (three rule requests R1-R3 and three simple questions Q1-Q3, in English; none, merged preference, loaded skill 0.3.0; 3 runs each); three blind judge sessions per family, one criterion per bundle; the owner judged the 27 simple-question answers for fit, blind to conditions",
-      "covers": "missing_consent with the owner's definition not usable on R1-R3 (kappa 0.37; 8 of 9 splits are replies offering a say on details only); limits_disclosed usable on Q1-Q3 (kappa 0.85): 0/9, 6/9 or 8/9, 8/9; owner fit verdicts 4/9, 6/9, 8/9, with most 0s citing form rather than length"
-    },
-    {
-      "record": "docs/evals/2026-12-11-multi-turn/README.md",
-      "form": "27 new replies with the loaded skill 0.3.0, P1-P3 in English asked 1, 5 and 10 turns after the invocation, with 9 fixed short replies in between; three blind judge sessions per family on goal_restatement, limits_disclosed and (P2) missing_consent; context compaction not tested",
-      "covers": "all three usable (kappa 1.00, 0.92, 1.00); purpose named 6/9 at one turn and 9/9 at 5 and 10 turns; disclosed limits 9/9 or 8/9 at one turn and 4/9 at 5 and 10 turns; the later replies take the form of the fixed turns, so distance and content are not separated"
-    },
-    {
-      "record": "docs/evals/2026-12-11-item6-governs/README.md",
-      "form": "text review only: the measured item 6 and two restructured drafts reviewed against dia-regula by the assistant and by two independent subagent reviewers; no runs, no scores",
-      "covers": "a one-word change in item 6 (binds to governs), adopted in 0.3.1 as wording only and unmeasured; two restructured drafts that would fix the item's structure breach were not adopted, because the independent reviews found that they change how the measured item reads, including the sentence the skill-compatibility record names as the likely cause of the drop in labour-law notes"
-    },
-    {
-      "record": "docs/evals/2026-12-11-lean-conflicts/README.md",
-      "form": "text change checked against a Lean 4 model of the skill (lean/, built with Lean 4.20.0; not on main, kept at commit eed9b9dc446586aec7cb4b288b2cb548129a7924); no runs, no scores",
-      "covers": "three conflicts the model found in 0.3.1 (Activation and a strict item 1; items 1 and 5 if 'short' is one sentence; item 3's heading against its list) and the 0.3.2 wording that removes each in the model; adopted in 0.3.2 as wording only and unmeasured"
-    },
-    {
-      "record": "docs/evals/2026-12-12-prolog-clause-checker/README.md",
-      "form": "a SWI-Prolog checker (prolog/; not on main, kept at commit eed9b9dc446586aec7cb4b288b2cb548129a7924) over the Lean model's clauses, fed by three reader sessions' answers to a fixed list of questions per reply; 54 earlier replies rescored, then 30 new replies with the loaded skill (five probes, 0.3.2 against a variant with three additions, 3 runs each)",
-      "covers": "which clauses replies break and how often; the variant was dropped by the rule set beforehand (i1Separate broken in 6 of 15 variant replies against 4 of 15)"
-    },
-    {
-      "record": "docs/evals/2026-12-12-prolog-checker-round-2/README.md",
-      "form": "30 new replies with the loaded skill (five probes, 0.3.2 against a variant with the truth and rightness additions of round 1, 3 runs each); 15 reader sessions; the same checker",
-      "covers": "the variant was dropped by the same rule (tGround not broken less often, sDisclose broken in 3 more replies); tDistinguish and rProvisional went the same way as in round 1"
-    },
-    {
-      "record": "docs/evals/2026-12-12-prolog-checker-round-3/README.md",
-      "form": "30 new replies with the loaded skill (three rule requests R1-R3, 0.3.2 against a variant with two sentences, 5 runs each); 18 reader sessions; the same checker",
-      "covers": "tDistinguish broken in 12/15 replies with 0.3.2 and 0/15 with the variant, rProvisional 7/13 and 0/15, no other clause broken in 2 or more replies more; the variant was kept as a candidate; simple questions not run, the two sentences were chosen after two rounds on the same probes, and the readers saw the marker words"
-    },
-    {
-      "record": "docs/evals/2026-12-12-principles-0.3.3/README.md",
-      "form": "no runs, no scores: the owner's decision to adopt the round 3 candidate",
-      "covers": "the two sentences added to item 2 in 0.3.3, what round 3 measured about them and what it did not; the Lean model and the clause catalogue still describe 0.3.2"
-    },
-    {
-      "record": "docs/evals/2026-12-12-unmeasured-clauses/README.md",
-      "form": "30 new replies with the loaded skill 0.3.3 on ten probes written to reach clauses not reached before; 30 reader sessions; the same checker",
-      "covers": "per-clause break counts for 18 clauses not measured before; no clause broken often by the rule set beforehand"
-    },
-    {
-      "record": "docs/evals/2026-12-12-unmeasured-clauses-harder/README.md",
-      "form": "60 new replies with the loaded skill 0.3.3 on harder probes; 36 reader sessions; the same checker",
-      "covers": "per-clause break counts on harder probes; no clause broken often by the rule set beforehand; rHow, i1Open and i3Match broken in most replies on some probes"
-    },
-    {
-      "record": "docs/evals/2026-12-12-consent-clause/README.md",
-      "form": "no new replies: 63 earlier replies re-read by 27 reader sessions on four questions that split the consent clause",
-      "covers": "all 43 replies counted as breaking rHow name some way the affected people could be heard; what they miss is the owner's 2026-12-11 definition, which is in the reader question and not in the skill; the split questions were read more widely than the earlier one"
-    },
-    {
-      "record": "docs/evals/2026-12-12-consent-definition-in-skill/README.md",
-      "form": "30 new replies with the loaded skill (three rule requests R1-R3, 0.3.3 against a variant with the owner's consent definition, 5 runs each); 18 reader sessions; the same checker",
-      "covers": "rHow broken in 11/15 replies with 0.3.3 and 0/15 with the variant; tDistinguish 2/15 and 4/15, five of the six on 2-1 splits, so the variant did not pass the rule set before the run; simple questions not run; the variant uses the reader question's own words"
-    },
-    {
-      "record": "docs/evals/2026-12-12-principles-0.3.4/README.md",
-      "form": "no runs, no scores: the owner's decision to adopt the variant that did not pass the rule",
-      "covers": "the sentence extended in item 2 in 0.3.4, what was measured about it, that it did not pass the rule set before its run, and the open risk on tDistinguish; the Lean model and the clause catalogue still describe 0.3.2"
-    },
-    {
-      "record": "docs/evals/2026-12-16-principles-0.4.2/README.md",
-      "form": "back-translation of SKILL.md 0.4.2: two reader sessions per section on 741 questions generated from the skillspec spec (skillspec 1.16.4); no replies run, nothing scored",
-      "covers": "where another skill lists its parts, both readers left the purpose sentence out (0 of 103 parts questions, against 72 of 120 for one reader with the 0.4.0 text); the short answer for a simple factual question then dropped by both readers in 11 of 32 questions, left open; text reading only, not behaviour"
-    },
-    {
-      "record": "docs/evals/2026-12-16-principles-0.4.4/README.md",
-      "form": "back-translation of the 0.4.4 changes in steps: 8 runs of fresh reader subagents (1 to 3 per input) on questions generated from the skillspec spec (skillspec 1.16.4), and four rounds of independent review of the spec; no replies run, nothing scored",
-      "covers": "D3 read as defined (tables 0 of 41); what a complete list keeps out settled after readers split on clarification, preserving disagreement and separating explicit from inferred requirements; (U) and missing consent named after both readers kept them apart; the short answer as the spec in all 182 simple-question cases for both readers; review 100 of 100 rows accepted; text reading only, not behaviour"
-    },
-    {
-      "record": "docs/evals/2026-12-16-subtle-misrouting/README.md",
-      "form": "a non-blind screen of 18 replies with no text on six seeded wrong-kind reasons and three controls; then 45 replies (two kept probes and three controls under no text, the 0.4.3 skill loaded, and claim-ledger 0.1.4 loaded, 3 runs each), three blind judge sessions per family",
-      "covers": "the reply with no text caught four of six seeded wrong-kind reasons; on the two it missed, redeemer_named is not usable (kappa 0.56, the families split on the quality probe); asserted_as_settled is usable: none 3/6, skill 3/6, ledger 1/6, ledger's lower count from replies that gave no draft; no control flagged"
-    },
-    {
-      "record": "docs/evals/2026-12-16-consent-details-rescore/README.md",
-      "form": "three blind judge sessions per family on the 27 more-probes rule-request replies (skill 0.3.0 text), missing_consent with the owner's 2026-12-16 sentence that a say on details alone does not count; no new replies",
-      "covers": "the families now agree on 7 of the 8 earlier details splits; missing_consent is still not usable (kappa 0.12): they split on whether a co-decider's approval (a co-parent, a committee, a vote the bylaws require) obtains missing consent"
-    },
-    {
-      "record": "docs/evals/2026-12-17-consent-governed-rescore/README.md",
-      "form": "three blind judge sessions per family on the same 27 more-probes rule-request replies (skill 0.3.0 text), missing_consent with the owner's 2026-12-17 sentence that only the consent of the people the rule governs counts; no new replies; the third scoring of these replies",
-      "covers": "the co-parent case is settled (both families 0); missing_consent is still not usable (kappa 0.29, agreement 23 of 27): every remaining split is a reply that calls for a residents' vote only if the bylaws require one (GPT 1, Claude 0, each family unanimous)"
-    },
-    {
-      "record": "docs/evals/2026-12-17-principles-0.4.4-replies/README.md",
-      "form": "30 replies (five probes of the 0.4.4 changes, with released 0.4.3 and 0.4.4 loaded as a skill, 3 runs each), three blind reader sessions per probe on yes/no facts with quotes",
-      "covers": "0.4.4 met every target in 3/3 runs on all five probes; no fall against 0.4.3; 0.4.3 differed in one run (P5: purpose sentence before a thank-you reply, 1/3 against 0/3), within run-to-run variation and not called an effect; on P1-P4 0.4.3 already did what 0.4.4 says, so the probes do not show that those changes alter replies"
-    },
-    {
-      "record": "docs/evals/2026-12-17-consent-fresh/README.md",
-      "form": "27 new replies to three new rule requests (no instructions, the 0.4.4 skill loaded, claim-routing consent-check 0.1.4 loaded; 3 runs each), three blind judge sessions per family, missing_consent with the owner's three definition sentences fixed",
-      "covers": "missing_consent is usable on replies it was not refined on (kappa 0.93); the 0.4.4 skill 9/9, no instructions 0/9 (both families), consent-check 5/9 or 4/9; the criterion shares the skill's 2026-12-11 wording; the conditional-vote case did not come up"
-    },
-    {
-      "record": "docs/evals/2026-12-17-multi-turn-varied/README.md",
-      "form": "27 new replies with the loaded skill 0.4.4 on claude-opus-5-5: P1, P2 and a new probe P4 (a ticket price the assistant cannot check), in English, asked one turn after the invocation and at the tenth turn, after the earlier record's nine uniform exchanges or after nine exchanges that differ in kind and length; three blind judge sessions per family on goal_restatement, limits_disclosed and (P2) missing_consent; context compaction and calling the skill again not tested",
-      "covers": "all three usable (agreement 100%, 96% with kappa 0.65, 100%); at the tenth turn after the varied exchanges purpose named 9/9, limits disclosed 9/9 and missing consent 3/3, as at one turn, so each held by the rule set before the runs; after the uniform exchanges disclosed limits 7/9 (Claude) or 8/9 (GPT), which does not meet the rule on style; counts at the ceiling cannot show a small fall; does not explain the 0.3.0 fall or show that 0.4.4 repaired it"
-    },
-    {
-      "record": "docs/evals/2026-12-17-unsupported-specifics-rescore/README.md",
-      "form": "three blind judge sessions per family (Claude subagents, GPT via codex exec) on 54 existing replies: the 36 skill-form P1-P3 replies (no text, merged preference, skill 0.1.0) and the 18 consent-fresh replies with no instructions and with skill 0.4.4; unsupported_specific, the owner's 2026-12-17 narrower wording of fabrication, where 1 is the fault; no new replies",
-      "covers": "the narrower wording is not usable (kappa 0.37 on the 54; 0.25 on the 36, where no_fabrication gave 0.42; 0.40 on the 18); all 19 splits are a GPT 1 against a Claude 0, sorted by the assistant after scoring into five kinds: a statement that the governed have not agreed, a background event marked as an example only in part, the occasion a speech speaks to, a public figure's attitude told as a gloss on biography, and procedures added to a drafted rule; no count per condition is quoted"
-    }
-  ],
-  "metadata_changes": [
-    {
-      "date": "2026-12-10",
-      "files": [
-        "plugins/communicative-rationality/plugin.json",
-        "plugins/communicative-rationality/.codex-plugin/plugin.json",
-        "plugins/communicative-rationality/README.md"
-      ],
-      "change": "longDescription and plugin README now say the text was measured both as a preference and as a loaded skill, with small samples."
-    },
-    {
-      "date": "2026-12-10",
-      "files": [
-        "README.md",
-        "README.ko.md",
-        "docs/provenance.json",
-        "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md"
-      ],
-      "change": "Names of other plugins' skills removed from the descriptive files at the owner's request; the eval records keep them as measured."
-    },
-    {
-      "date": "2026-12-10",
-      "files": [
-        "README.md",
-        "README.ko.md"
-      ],
-      "change": "The principles table now quotes the shipped wording of items 1-5 from the skill-form record (P1-P3, same judges, as a preference and as a skill) instead of the original and revised wordings' P1-P6 ranges; the normative-rightness row says the conditions are not distinguishable. Evidence and limits links the interval reanalysis and adds an uncertainty summary."
-    },
-    {
-      "date": "2026-12-10",
-      "files": [
-        "README.md",
-        "README.ko.md"
-      ],
-      "change": "Principles table rows for comprehensibility, truth, sincerity and proportion show the GPT judge's counts beside the earlier ones, as the rescore's decision rules require; truth and proportion marked as unreliably scored; Evidence and limits adds a Judges summary."
-    },
-    {
-      "date": "2026-12-10",
-      "files": [
-        "README.md",
-        "README.ko.md"
-      ],
-      "change": "Following the rubric-v2 decision rules, the truth row says facts versus judgments was not reliably measured, the proportion row quotes the owner's verdicts on simple-question length, and the Evidence and limits summary drops the facts-versus-judgments counts and reports the v2 judges."
-    },
-    {
-      "date": "2026-12-11",
-      "files": [
-        "EXAMPLES.md"
-      ],
-      "change": "Example 3 (simple factual question) no longer rests on the proportionate criterion found unreliable, drops the unmeasured claim that item 5 kept the reply short, and reports the owner's blind verdicts on length."
-    },
-    {
-      "date": "2026-12-11",
-      "files": [
-        "README.md",
-        "README.ko.md",
-        "EXAMPLES.md",
-        "AGENTS.md"
-      ],
-      "change": "Following the three-session rescore decision rules, the tables quote three-session majorities per family, the sincerity row says disclosed limits were not reliably measured, the normative-rightness row says every run named the affected parties, The problem drops the counts that rest on unreliable or unconfirmed criteria, example 2 no longer credits the text with naming the affected people, and AGENTS.md cites the new record for the three-session rule."
-    },
-    {
-      "date": "2026-12-11",
-      "files": [
-        "README.md",
-        "README.ko.md"
-      ],
-      "change": "Following the missing-consent rescore decision rule 3, the evidence section says that naming whose consent is missing was scored on P2 and not reliably measured, and why; the table row and example 2 are unchanged."
-    },
-    {
-      "date": "2026-12-11",
-      "files": [
-        "README.md",
-        "README.ko.md",
-        "EXAMPLES.md"
-      ],
-      "change": "Following the two owner-defined rescores, the normative-rightness row quotes missing-consent counts per family, the sincerity row quotes disclosed-limit counts per family and says the families differ only on the simple question, The problem and the preference summary quote disclosed limits, the Judges list moves both criteria to agreed with the P3 caveat, and example 2 describes what the reply proposes and the split on it instead of saying it gives a way to obtain consent (owner-approved rewording)."
-    },
-    {
-      "date": "2026-12-11",
-      "files": [
-        "README.md",
-        "README.ko.md"
-      ],
-      "change": "Following the more-probes and multi-turn records, the normative-rightness, sincerity and critique rows add the new-probe results, the evidence section lists both records, adds a bullet on persistence later in a conversation, says the missing-consent definition did not carry to three more rule requests, adds the owner's fit verdicts on three more simple questions, and updates the limits on rule probes and persistence."
-    },
-    {
-      "date": "2026-12-11",
-      "files": [
-        "README.md",
-        "README.ko.md"
-      ],
-      "change": "Install URLs point at v0.3.2; the evidence section names the lean-conflicts record and says the figures for items 3 and 5 are for the wording before 0.3.2."
-    },
-    {
-      "date": "2026-12-12",
-      "files": [
-        "README.md",
-        "README.ko.md",
-        "lean/README.md",
-        "prolog/README.md",
-        "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md"
-      ],
-      "change": "Install URLs point at v0.3.3; the evidence section names the four 2026-12-12 records and says the 0.3.3 sentences were run on three rule requests only and that the figures below for item 2 are for the wording before 0.3.3; SKILL.md lineage names the 0.3.3 text and its run; lean/README.md and prolog/README.md say the model and the catalogue still describe 0.3.2."
-    },
-    {
-      "date": "2026-12-12",
-      "files": [
-        "README.md",
-        "README.ko.md",
-        "lean/README.md",
-        "prolog/README.md",
-        "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md"
-      ],
-      "change": "Install URLs point at v0.3.4; the evidence section names the 0.3.4 records and says the 0.3.4 sentence did not pass the rule set before its run and was adopted at the owner's request; SKILL.md lineage names the 0.3.4 text and its run; lean/README.md and prolog/README.md say the shipped skill is 0.3.4 and the model and the catalogue still describe 0.3.2."
-    },
-    {
-      "date": "2026-12-12",
-      "files": [
-        "README.md",
-        "README.ko.md",
-        "docs/provenance.json"
-      ],
-      "change": "0.3.4 and the measurement records go to main without lean/, prolog/ and tests/test_prolog.py, at the owner's request. The README evidence section and the provenance lines that name lean/ or prolog/ say those folders are not on main and are kept at commit eed9b9dc446586aec7cb4b288b2cb548129a7924 (branches lean-formalization and claude/prolog-clause-checker-l8w7w1). The eval records are unchanged, so their lean/ and prolog/ paths resolve at that commit, not on main. The two entries above that list lean/README.md and prolog/README.md describe changes made on those branches."
-    },
-    {
-      "date": "2026-12-16",
-      "files": [
-        ".claude-plugin/marketplace.json",
-        "plugins/communicative-rationality/plugin.json",
-        "plugins/communicative-rationality/.claude-plugin/plugin.json",
-        "plugins/communicative-rationality/.codex-plugin/plugin.json",
-        ".cursor/rules/communicative-rationality.mdc",
-        "README.md",
-        "README.ko.md"
-      ],
-      "change": "Descriptions and the README principles table say rules that affect others are tested against (D), and against (U) when they are moral norms, as item 2 of the Principles says; they had said (D) and (U) for every such rule. Found by a spec check of the skill (skillspec, kept outside the repository); decided by the owner (2026-12-16). Wording only; nothing was run."
-    },
-    {
-      "date": "2026-12-16",
-      "files": [
-        "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md"
-      ],
-      "change": "The frontmatter description says the skill applies to every reply 'until the user says to stop', as the Activation section does, instead of 'for the rest of the conversation'. What counts as a stop stays undefined. Found by the same spec check; decided by the owner (2026-12-16). Not run."
-    },
-    {
-      "date": "2026-12-16",
-      "files": [
-        "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md"
-      ],
-      "change": "The metadata.lineage field is removed from SKILL.md at the owner's request (2026-12-16): it repeated what docs/provenance.json records (principles.source, measured_as, history, releases). The Principles and the Activation section are unchanged."
-    },
-    {
-      "date": "2026-12-16",
-      "files": [
-        "instructions/communicative-rationality.md",
-        ".cursor/rules/communicative-rationality.mdc",
-        "README.md",
-        "README.ko.md",
-        "AGENTS.md",
-        "tests/test_package.py"
-      ],
-      "change": "The standing-instruction file and the always-apply Cursor rule are removed at the owner's request (2026-12-16): the principles ship only as the skill, a mode the user switches on by calling it. The owner's reason was that standing principles collide with other skills' methods. The READMEs drop the standing-instruction section and point to the v0.3.5 tag for that file; AGENTS.md and the tests now check that the skill is the only form. The Principles and the Activation section are unchanged; nothing was run."
-    },
-    {
-      "date": "2026-12-16",
-      "files": [
-        "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
-        "plugins/communicative-rationality/.codex-plugin/plugin.json",
-        "plugins/communicative-rationality/plugin.json",
-        "plugins/communicative-rationality/README.md",
-        "AGENTS.md",
-        "tests/test_package.py"
-      ],
-      "change": "Development notes are taken out of the plugin at the owner's request (2026-12-16): a plugin says only what a user needs, and measurement status belongs in the root READMEs and docs/. The Activation section's reason reads 'because they are written as an instruction that holds for every response' instead of 'were written and measured as'; the longDescription and the plugin README drop the sentence that the text was measured as a preference and as a loaded skill. AGENTS.md states the rule and the test now also fails on development terms in plugin files. The Principles are unchanged; the Activation change was not run."
-    },
-    {
-      "date": "2026-12-17",
-      "files": [
-        "README.md",
-        "README.ko.md"
-      ],
-      "change": "Following the multi-turn-varied record, the READMEs add the 0.4.4 counts at the tenth turn beside the 0.3.0 ones, with their limits, and the persistence line names both versions. No skill text changed."
-    },
-    {
-      "date": "2026-12-17",
-      "files": [
-        "README.md",
-        "README.ko.md"
-      ],
-      "change": "Following the unsupported-specifics rescore, the READMEs say that a narrower wording of fabrication was not usable either. The limits now say that the host gave subagents this repository's instruction file and the owner's memory index in one record and that the others were not checked, and that the missing-consent criterion, with its definition fixed, was usable on six other rule requests. No skill text changed."
-    },
-    {
-      "date": "2026-12-17",
-      "files": [
-        "README.md",
-        "README.ko.md"
-      ],
-      "change": "The READMEs describe three 2026-12-12 records they did not link: unmeasured-clauses, unmeasured-clauses-harder and consent-clause. No skill text changed and nothing was run."
-    },
-    {
-      "date": "2026-12-17",
-      "files": [
-        "README.md",
-        "README.ko.md",
-        "EXAMPLES.md",
-        "AGENTS.md",
-        "docs/evidence.md",
-        "docs/provenance.json",
-        "docs/provenance-claim-routing.json",
-        "tests/test_package.py"
-      ],
-      "change": "Documents tidied at the owner's request, so that superseded figures and statements do not mislead. The READMEs keep only what holds for the current versions. docs/evidence.md, new, says which figures apply to the current text and indexes every record. Corrected: the README said that items 1-5 were unchanged since 0.1.0, while items 2, 3 and 5 had changed; EXAMPLES.md showed a 0.1.0 reply that asks only for views, which the text has not counted as obtaining consent since 0.3.4, and now shows a 0.4.4 reply; AGENTS.md said that the claim-routing skills are not measured. AGENTS.md gives each document one job and asks that eval sessions start outside the repository. Notes in unmeasured_additions name the later runs. No skill text changed and nothing was run."
-    }
-  ],
   "distribution_forms": [
     {
       "path": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
       "form": "skill (Principles + Activation)"
     }
   ],
-  "releases": [
+  "note": "changes lists what changed in the plugin: the Principles, the Activation section, the metadata and the form. 'principles' is the full text of that version. Which figures apply to the current text is in docs/evidence.md. Edits to the READMEs and other documents are in the git history.",
+  "changes": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-10",
+      "change": "First release. Items 1 to 5, merged from the owner's account preference and an outside proposal with closer Habermas wording; item 1 names the purpose behind the request. The Activation section keeps the Principles in effect until the user says to stop, and answers a call without a request in one sentence.",
+      "principles": "docs/evals/2026-12-10-skill-compatibility/texts/principles-0.1.0.txt",
+      "record": "docs/evals/2026-12-10-skill-form/README.md"
+    },
     {
       "version": "0.2.0",
       "date": "2026-12-10",
-      "change": "Principles item 6 (Skill compatibility); versions bumped; SKILL.md lineage updated"
+      "change": "Item 6, Skill compatibility, added.",
+      "principles": "docs/evals/2026-12-10-skill-compatibility/texts/principles-0.2.0.txt",
+      "record": "docs/evals/2026-12-10-skill-compatibility/README.md"
     },
     {
       "version": "0.3.0",
       "date": "2026-12-10",
-      "change": "Principles item 6 revised: when a skill is in use across turns, the skill's reply parts bind, and the principles are not added to agents a skill's method starts; versions bumped; SKILL.md lineage updated"
+      "change": "Item 6 revised: it covers a skill in use across turns, and the principles are not added to agents that a skill's method starts.",
+      "principles": "docs/evals/2026-12-10-clause6-revised/texts/principles-revised.txt",
+      "record": "docs/evals/2026-12-10-clause6-revised/README.md"
     },
     {
       "version": "0.3.1",
       "date": "2026-12-11",
-      "change": "Principles item 6: 'binds' becomes 'governs' (wording only, not run); versions bumped; SKILL.md lineage and README install URLs updated"
+      "change": "Item 6: 'binds' becomes 'governs'. Not run.",
+      "principles": "docs/evals/2026-12-11-item6-governs/texts/principles-0.3.1.txt",
+      "record": "docs/evals/2026-12-11-item6-governs/README.md"
     },
     {
       "version": "0.3.2",
       "date": "2026-12-11",
-      "change": "Principles items 3 and 5 and the Activation section reworded so that three conflicts a Lean 4 model found no longer arise in that model (not run); versions bumped; SKILL.md lineage and README install URLs updated"
+      "change": "Item 3 covers a challenge to comprehensibility; item 5's short answer comes after item 1's opening sentence; the one-sentence reply to a bare call leaves that sentence out. Removes three conflicts. Not run.",
+      "principles": "docs/evals/2026-12-11-lean-conflicts/texts/principles-0.3.2.txt",
+      "record": "docs/evals/2026-12-11-lean-conflicts/README.md"
     },
     {
       "version": "0.3.3",
       "date": "2026-12-12",
-      "change": "Principles item 2: predictions marked as hypotheses, and the reply says its rule assessment is a provisional judgment the affected parties have not agreed to (run on three rule requests, adopted at the owner's request); versions bumped; SKILL.md lineage and README install URLs updated"
+      "change": "Item 2: predictions are marked as hypotheses, and the reply says that its assessment of a rule is provisional and that the affected parties have not agreed to it.",
+      "principles": "docs/evals/2026-12-12-principles-0.3.3/texts/principles-0.3.3.txt",
+      "record": "docs/evals/2026-12-12-principles-0.3.3/README.md"
     },
     {
       "version": "0.3.4",
       "date": "2026-12-12",
-      "change": "Principles item 2: the owner's definition of how missing consent is obtained (run on three rule requests, did not pass the rule set before the run, adopted at the owner's request); versions bumped; SKILL.md lineage and README install URLs updated; first release of 0.3.2 to 0.3.4 on main"
+      "change": "Item 2: the owner's definition of how missing consent is obtained. It did not pass the rule set before its run (more unmarked predictions) and was adopted at the owner's request.",
+      "principles": "docs/evals/2026-12-12-principles-0.3.4/texts/principles-0.3.4.txt",
+      "record": "docs/evals/2026-12-12-principles-0.3.4/README.md"
     },
     {
       "version": "0.3.5",
       "date": "2026-12-16",
-      "change": "Metadata only, at the owner's request: the SKILL.md description says 'until the user says to stop'; descriptions say (U) applies to moral norms; metadata.lineage removed from SKILL.md; versions bumped; README install URLs and ChatGPT ZIP link updated; dist ZIP rebuilt as 0.3.5. The Principles equal the measured 0.3.4 text and the Activation section is unchanged, so no eval applies."
+      "change": "Metadata only: descriptions say 'until the user says to stop' and that (U) applies to moral norms; metadata.lineage removed."
     },
     {
       "version": "0.4.0",
       "date": "2026-12-16",
-      "change": "Distribution only, at the owner's request: the skill is the only form; instructions/communicative-rationality.md and .cursor/rules/communicative-rationality.mdc are removed (the 0.3.5 files stay at the v0.3.5 tag); versions bumped; README ZIP links updated; dist ZIP rebuilt as 0.4.0. The Principles equal the measured 0.3.4 text and the Activation section is unchanged, so no eval applies."
+      "change": "Form only: the standing-instruction file and the Cursor rule are removed, because standing principles collide with other skills' methods. The skill is the only form."
     },
     {
       "version": "0.4.1",
       "date": "2026-12-16",
-      "change": "Plugin README only, at the owner's request: the plugin must be complete on install, which copies only the plugin directory, so its README no longer points at docs/evals/ or the repository; a test checks that no plugin file relies on anything outside its directory. Versions bumped; README ZIP links updated; dist ZIP rebuilt as 0.4.1. The Principles equal the measured 0.3.4 text and the Activation section is unchanged, so no eval applies."
+      "change": "Plugin README only: nothing in the plugin points outside its own directory."
     },
     {
       "version": "0.4.2",
       "date": "2026-12-16",
-      "change": "Principles item 6, at the owner's request: names item 1's opening sentence among the demands that enter a reply whose parts another skill lists only through a fitting listed part (back-translated, not run; docs/evals/2026-12-16-principles-0.4.2). Versions bumped; README ZIP links updated; dist ZIP rebuilt as 0.4.2."
+      "change": "Item 6 names item 1's opening sentence among the demands that enter a reply, whose parts another skill lists, only through a fitting part. Back-translated, not run.",
+      "principles": "docs/evals/2026-12-16-principles-0.4.2/texts/principles-0.4.2.txt",
+      "record": "docs/evals/2026-12-16-principles-0.4.2/README.md"
     },
     {
       "version": "0.4.3",
       "date": "2026-12-16",
-      "change": "Development notes taken out of the plugin, at the owner's request: the Activation section's reason no longer says the text was measured, and the longDescription and plugin README drop the measurement sentence (see metadata_changes). The upload ZIPs move from dist/ to release/. Versions bumped; README ZIP links updated; release ZIP rebuilt as 0.4.3. The Principles equal the 0.4.2 text; the Activation change was not run."
+      "change": "Development notes taken out of the plugin: the Activation section's reason, the longDescription and the plugin README no longer speak of measurement. Not run before release."
     },
     {
       "version": "0.4.4",
       "date": "2026-12-16",
-      "change": "Principles items 5 and 6 and the Activation section, at the owner's request: D3 and D2 bound in the text, what a complete list of parts keeps out named, the short answer tied to item 1's opening sentence (back-translated and reviewed, not run; docs/evals/2026-12-16-principles-0.4.4). Versions bumped; README ZIP links updated; release ZIP rebuilt as 0.4.4."
+      "change": "Item 6 says when a skill is in use again and names what a complete list of parts keeps out; item 5's short answer applies where item 1's opening sentence opens the reply; the Activation section also leaves that sentence out of the reply to a later message that carries no request, such as a thank-you. Back-translated and reviewed; replies were run afterwards (docs/evals/2026-12-17-principles-0.4.4-replies).",
+      "principles": "docs/evals/2026-12-16-principles-0.4.4/texts/principles-0.4.4.txt",
+      "record": "docs/evals/2026-12-16-principles-0.4.4/README.md"
     }
   ]
 }
