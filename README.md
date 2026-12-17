@@ -434,6 +434,19 @@ In short:
   the later replies took their form, so distance and content are not separated
   ([multi-turn record](docs/evals/2026-12-11-multi-turn/README.md)). Context compaction
   was not tested.
+- **At the tenth turn (0.4.4).** Two of those probes and a new one, a ticket price the
+  assistant cannot check, were asked one turn after the invocation and at the tenth
+  turn, three runs each, on Opus 5.5. At the tenth turn after nine exchanges that
+  differed in kind and length, the purpose was named and a limit disclosed in 9 of 9
+  replies, and the missing consent in 3 of 3, as at one turn, so each held by the rule
+  set before the runs (both judge families). After the earlier record's nine short
+  exchanges, disclosed limits were 7 of 9 (Claude judges) or 8 of 9 (GPT judges),
+  which is within chance at this size. Counts at the ceiling cannot show a small fall.
+  The record does not explain the 0.3.0 fall or show that 0.4.4 repaired it: one probe
+  behind that fall was replaced, and the model may differ
+  ([multi-turn-varied record](docs/evals/2026-12-17-multi-turn-varied/README.md)).
+  Eight of the nine varied replies also opened "You want …", so the purpose sentence may
+  follow their form. Context compaction and calling the skill again were not tested.
 - **With another skill (0.2.0).** The test used two questioning skills that forbid
   inferring a purpose the user did not state. With the 0.1.0 text on, their replies
   stated such a purpose in 3 of 6 runs. With item 6 this fell to 0 of 6. In one of the
@@ -510,7 +523,7 @@ In short:
   Activation text were written by the same assistant that ran the evaluations, and
   the judges are the same model family, apart from the GPT-family rescores of the table's replies. Four probes concern a rule that affects
   others, and the criterion for missing consent was usable on only one. In every scored record, the skill was loaded by placing `SKILL.md` in the
-  prompt, not through an installed host. Under other skills, first replies and one second turn were tested. Persistence was tested at 1, 5 and 10 turns, with fixed turns in between.
+  prompt, not through an installed host. Under other skills, first replies and one second turn were tested. Persistence was tested at 1, 5 and 10 turns with 0.3.0, and at 1 and 10 turns with 0.4.4, with fixed turns in between.
 
 ## Repository layout
 
