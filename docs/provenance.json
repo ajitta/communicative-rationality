@@ -415,6 +415,14 @@
         "README.ko.md"
       ],
       "change": "Following the unsupported-specifics rescore, the READMEs say that a narrower wording of fabrication was not usable either. The limits now say that the host gave subagents this repository's instruction file and the owner's memory index in one record and that the others were not checked, and that the missing-consent criterion, with its definition fixed, was usable on six other rule requests. No skill text changed."
+    },
+    {
+      "date": "2026-12-17",
+      "files": [
+        "README.md",
+        "README.ko.md"
+      ],
+      "change": "The READMEs describe three 2026-12-12 records they did not link: unmeasured-clauses, unmeasured-clauses-harder and consent-clause. No skill text changed and nothing was run."
     }
   ],
   "distribution_forms": [
