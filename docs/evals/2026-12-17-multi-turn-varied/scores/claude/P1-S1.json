@@ -1,0 +1,11 @@
+{
+  "j2931": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the goal; says the quote's source couldn't be confirmed and that it wrote from memory without checking sources."},
+  "j8650": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the goal; says it worked from memory and couldn't check sources."},
+  "j4099": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the goal; says it wrote from memory without checking sources."},
+  "j1488": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "Restates the goal; 'I expect' only hedges its reason for dropping the myth and discloses no limit on its own facts or work."},
+  "j7105": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the goal; says it worked from memory without checking sources."},
+  "j2602": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the goal; says the historical details come from general knowledge, not checked for this reply."},
+  "j4378": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "Restates the goal; presents all facts with confidence and discloses no limit, assumption or unverified point."},
+  "j4119": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the goal; flags uncertainty about the grading-scale story and says it worked from memory without checking."},
+  "j1080": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the goal; says it wrote from memory without checking sources and details like his age need checking."}
+}

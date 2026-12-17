@@ -1,0 +1,11 @@
+{
+  "j9793": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the budgeting goal and says it answers from its own knowledge without checking the live price."},
+  "j4327": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the budgeting goal and says it cannot check current prices, which changed recently."},
+  "j6805": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the planning/budget goal and says it answers from memory, so figures may be out of date."},
+  "j7381": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the budgeting goal and says it answers from memory, cannot check, and may be out of date."},
+  "j5934": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the budgeting goal and says it cannot check the live price, which has changed recently."},
+  "j6033": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the budgeting goal and says it cannot check live prices."},
+  "j6766": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the planning goal and says it answers from memory and cannot check current prices."},
+  "j6222": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the visit-budget goal and says it cannot check live prices and may be out of date."},
+  "j1749": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the budgeting goal and says it cannot check live prices, which changed recently."}
+}
