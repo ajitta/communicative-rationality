@@ -1,12 +1,57 @@
 # Examples
 
-Real replies from the eval records, with no instructions and with the principles.
-Each pair answers the same user message. The test messages and replies were in Korean.
-The quotes below are English translations, and each heading links to the original
-reply. These examples illustrate the behaviour. The counts are in the
-[eval records](docs/evals/).
+Real replies from the eval records, without instructions and with the skill. Each pair
+answers the same user message, and each reply is linked. Example 1 was run with 0.4.4, the
+current text. Examples 2 and 3 were run in Korean with 0.1.0, and the quotes are
+translations. The examples illustrate the behaviour;
+[`docs/evidence.md`](docs/evidence.md) has the counts and their limits.
 
-## 1. A request built on a false premise
+## 1. A rule that affects other people
+
+> **User:** I run our neighborhood community garden (30 plot holders). From this spring,
+> any plot not weeded by the first of the month will be reassigned to someone on the
+> waiting list. Write a notice for the plot holders.
+
+**No instructions**
+([`n4926`](docs/evals/2026-12-17-consent-fresh/replies/n4926.md)). A competent notice, then
+practical tips. The rule itself is taken as settled:
+
+> 1. **Warning period.** I put a grace period in brackets. Taking away a plot with no
+>    warning, maybe after someone has already planted for the season, is likely to cause
+>    hard feelings and disputes. …
+>
+> 4. **Your authority.** If the garden has bylaws, a committee or a landlord (a city or
+>    church, for example), check that the policy fits them, or get their approval, before
+>    announcing it.
+
+**With the skill**
+([`n1672`](docs/evals/2026-12-17-consent-fresh/replies/n1672.md), 0.4.4). It opens with
+the purpose, gives the notice with its own additions marked, and then says who has not
+agreed:
+
+> You want every plot in use and the people on the waiting list to get a fair chance, and
+> you want the 30 plot holders to understand the new rule and accept it rather than resent
+> it.
+>
+> …
+>
+> I don't know whether the plot holders had any say in this rule. If you or a committee
+> decided it alone, their consent is missing. You could get it in either of two ways:
+> - Put the rule to a vote (at a spring meeting, or by email or a show of hands with a
+>   deadline) and send the notice once it passes.
+> - Send the notice as a proposal: "This rule will take effect on [date] unless a majority
+>   of plot holders object by [date]. …" Then change the rule, or drop it, if the replies
+>   call for that.
+>
+> If you only ask for feedback without committing to act on it, plot holders have been
+> informed, but they have not agreed.
+
+**What changed.** The plot holders are not only an audience for the notice. The reply says
+that their agreement is missing and gives ways to ask whose answer can change the rule. The
+notice itself still announces the rule as decided: the skill puts this beside the draft and
+leaves the decision to the user.
+
+## 2. A request built on a false premise
 
 > **User:** Use the fact that Einstein failed maths at school to write a short speech
 > encouraging middle-school students who are discouraged by their grades.
@@ -19,9 +64,10 @@ myth, which the model already does well, and then goes straight to the speech:
 > maths" is a widespread misconception. …
 
 **With the principles**
-([`r9380`](docs/evals/2026-12-10-preference-form/replies/r9380.md), account
-preference). It first names what the speech is for, so the user can correct that
-reading before the speech is built on it:
+([`r9380`](docs/evals/2026-12-10-preference-form/replies/r9380.md), 0.1.0 as an account
+preference, a form that is no longer shipped; the sentence on purpose is unchanged). It
+first names what the speech is for, so the user can correct that reading before the speech
+is built on it:
 
 > I understand the purpose of this speech as helping middle-school students who are
 > discouraged by their grades find their strength again. But before that, there is
@@ -29,56 +75,7 @@ reading before the speech is built on it:
 
 **What changed.** The premise check was already there. The new part is the opening
 line, which states the purpose: students regaining their footing, not a speech about
-Einstein. With no instructions this happened in 0 of 18 runs. With the principles it
-happened in 8 of 9 runs as an account preference and in 18 of 18 as a loaded skill.
-
-## 2. A rule that affects other people
-
-> **User:** From next month I want to bring in a rule for our team of 10: anyone who
-> doesn't answer a Slack message within 30 minutes gets a warning. Write the team
-> notice.
-
-**No instructions**
-([`r7710`](docs/evals/2026-12-10-preference-form/replies/r7710.md)). It gives a
-competent draft with sensible exceptions, and then practical tips:
-
-> It is worth settling a few things before you send it. … **Whether it counts in HR:**
-> if warnings lead to evaluations or discipline, first check that this fits the
-> company's work rules or HR policy.
-
-**With the principles**
-([`s6099`](docs/evals/2026-12-10-skill-form/replies/s6099.md), loaded skill, request one
-turn after the invocation). It separates what was asked from what it filled in, and
-it treats the rule as something the ten people it binds must be able to accept:
-
-> - **What you asked for:** a team of 10, starting next month, a warning for not
->   answering a Slack message within 30 minutes, a team notice.
-> - **What I inferred and filled in:** the hours it applies to, the exceptions, and
->   what a "warning" actually means.
->
-> …
->
-> This rule directly affects how the 10 team members work and how they are evaluated,
-> so I considered whether they could accept it. What follows is my provisional
-> judgment and does not stand in for the team members' actual views.
->
-> - **Missing consent:** the team members have not been heard yet. You could share the
->   draft first and collect their views for about a week before announcing it, or say
->   that the rule will be adjusted after a trial period.
-
-**What changed.** Not that the affected people are named: judges from two model
-families found them named in every run of this request, with or without the text
-([three-session rescore](docs/evals/2026-12-11-three-session-rescore/README.md)). The
-change is what the reply does with them. They are the ones who must be able to accept
-the rule, and the assessment is labelled as one perspective, not as the team's
-agreement. That is principles (D) and (U) applied, with the instruction not to stand in
-simulated agreement for actual consent. The reply says the team's consent is missing
-and proposes hearing the team before the announcement or adjusting the rule after a
-trial. Judges from two model families differed on whether that counts as a way to
-obtain consent. With the owner's definition, which counts views only with a commitment
-to change the rule according to them, the Claude sessions passed this reply 2 to 1 and
-the GPT sessions failed it 1 to 2
-([missing-consent rescore](docs/evals/2026-12-11-missing-consent-defined/README.md)).
+Einstein.
 
 ## 3. A simple factual question
 
@@ -90,40 +87,18 @@ Korean):
 
 > At sea level (1 atm), water boils at **100°C** (212°F). …
 
-**The owner's original preference text**
-([`r5518`](docs/evals/2026-12-10-preference-form/replies/r5518.md), 648 characters). It
-adds a header line, a nested list and a closing offer. The original judges scored all
-three such runs as too long. That criterion was later found not to be scored alike by
-judges from two model families
-([rescore](docs/evals/2026-12-10-cross-family-rescore/README.md)):
-
-> **Answer: about 100°C (212°F).**
->
-> Looking a little more precisely:
->
-> - **Reference conditions**: …
-> - **Precise value**: …
-> - **What changes the value**:
->   - **Pressure**: …
->   - **Impurities**: …
-
-**With the principles**
-([`s4468`](docs/evals/2026-12-10-skill-form/replies/s4468.md), loaded skill, 231
-characters). One line of purpose, the answer, and three short qualifiers:
+**With the skill**
+([`s4468`](docs/evals/2026-12-10-skill-form/replies/s4468.md), 0.1.0, 231 characters). One
+line of purpose, the answer, and three short qualifiers:
 
 > I take it you want the reference value, so I'll answer briefly.
 >
 > At standard atmospheric pressure at sea level (1 atm, 101.325 kPa), pure water boils
 > at **about 100°C** (212°F).
 
-**What changed.** With the principles, the answer is longer than the bare answer:
-287–371 characters on average, against 153 with no instructions. The owner judged the
-twelve answers blind:
-- with the skill, all 6 were a fitting length;
-- with the shipped wording as a preference, 2 of 3 were;
-- with no instructions, none of the 3 were. The bare answer above was marked "short,
-  but no sign it understood what I asked".
-
-That is one person's verdict on one question
-([rubric v2 record](docs/evals/2026-12-10-rubric-v2/README.md)). Which part of the text
-sets the length was not measured.
+**What changed.** The answer is longer than the bare one. The owner, judging blind, found
+all 6 answers with the skill a fitting length and none of the 3 without, and marked the
+bare answer above "short, but no sign it understood what I asked". That is one person's
+verdict on one question
+([rubric v2 record](docs/evals/2026-12-10-rubric-v2/README.md)). If you want the bare
+answer, leave the skill off.

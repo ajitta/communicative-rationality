@@ -73,6 +73,8 @@ class PackageTests(unittest.TestCase):
             text = (ROOT / name).read_text(encoding='utf-8')
             versions = set(re.findall(r'release/communicative-rationality-([0-9.]+)\.zip', text))
             self.assertEqual(versions, {version}, name)
+            routing = set(re.findall(r'release/claim-routing-([0-9.]+)\.zip', text))
+            self.assertEqual(routing, {load(ROUTING / 'plugin.json')['version']}, name)
 
 
 ROUTING = ROOT / 'plugins/claim-routing'
@@ -119,14 +121,44 @@ class ClaimRoutingTests(unittest.TestCase):
             self.assertRegex(head, rf'(?m)^description: .*message starts with {name},.*invoked by name')
             self.assertTrue((ROUTING / 'skills' / name / 'agents/openai.yaml').is_file(), name)
 
-    def test_provenance_lists_every_skill_and_says_unmeasured(self):
+    def test_provenance_lists_every_skill_and_claims_no_improvement(self):
         record = load('docs/provenance-claim-routing.json')
-        self.assertIs(record['measured'], False)
+        self.assertIs(record['improvement_measured'], False)
         self.assertEqual(record['version'], load(ROUTING / '.claude-plugin/plugin.json')['version'])
         listed = {s['name']: s['path'] for s in record['skills']}
         self.assertEqual(set(listed), set(ROUTING_SKILLS))
         for name, path in listed.items():
             self.assertTrue((ROOT / path).is_file(), path)
+
+
+class DocumentTests(unittest.TestCase):
+    EVIDENCE = ROOT / 'docs/evidence.md'
+
+    def test_evidence_names_the_current_versions(self):
+        # A version change has to bring the evidence page up to date with it.
+        text = self.EVIDENCE.read_text(encoding='utf-8')
+        current = text.split('## What applies to the current text')[1].split('\n## ')[0]
+        for plugin in (PLUGIN, ROUTING):
+            manifest = load(plugin / 'plugin.json')
+            self.assertIn(f"{manifest['name']} {manifest['version']}.", current)
+
+    def test_every_record_is_in_the_index(self):
+        index = self.EVIDENCE.read_text(encoding='utf-8').split('## All records')[1]
+        linked = set(re.findall(r'\(evals/([^/)]+)/README\.md\)', index))
+        records = {p.name for p in (ROOT / 'docs/evals').iterdir() if p.is_dir()}
+        self.assertEqual(linked, records)
+
+    def test_relative_links_lead_somewhere(self):
+        for name in ('README.md', 'README.ko.md', 'EXAMPLES.md', 'docs/evidence.md'):
+            path = ROOT / name
+            for link in re.findall(r'\]\(([^)#\s]+)', path.read_text(encoding='utf-8')):
+                if not link.startswith('http'):
+                    self.assertTrue((path.parent / link).exists(), f'{name}: {link}')
+
+    def test_korean_stays_in_the_korean_readme(self):
+        for name in ('README.md', 'EXAMPLES.md', 'AGENTS.md', 'docs/evidence.md'):
+            text = (ROOT / name).read_text(encoding='utf-8')
+            self.assertIsNone(re.search('[\uac00-\ud7a3]', text), name)
 
 
 class SelfContainedTests(unittest.TestCase):

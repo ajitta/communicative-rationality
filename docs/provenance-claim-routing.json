@@ -1,7 +1,7 @@
 {
   "plugin": "plugins/claim-routing",
   "version": "0.1.5",
-  "measured": false,
+  "improvement_measured": false,
   "note": "Each skill is a named instruction of about 850 to 1,300 words, loaded when called. All four were measured for whether calling them gives the parts their text names; report-audit was also measured for what it catches, and caught no more than replies with no instructions; claim-ledger was measured for what it flags beyond a planted misrouting, and flagged a reason on 1 or 2 of 6 control replies where replies with no instructions flagged none; consent-check was measured for whether it names whose consent is missing and a way whose answer can change the rule, which it did in 9 of 9 replies with the sentence added in 0.1.5 and in 4 or 2 of 9 with the 0.1.4 text, by a criterion that shares that sentence's wording; and the owner, blind to conditions, preferred its reply to a plain one in three of three pairs. None was measured for whether its content is right or better than a plain request; nothing in this repository claims that any of them improves a model's replies.",
   "evals": [
     {
@@ -106,7 +106,7 @@
     }
   ],
   "source": {
-    "document": "A research note in Korean, 'Validity Routing', written on 2026-12-11 in a conversation between the owner and a model. It reads Addy Osmani's 'Your Ambition is your Agent's Bottleneck' (2026-12-02) through Habermas's validity claims. It is not in this repository.",
+    "document": "A research note in Korean, 'Validity Routing', written on 2026-12-11 in a conversation between the owner and a model. It reads Addy Osmani's 'Your Ambition is your Agent's Bottleneck' (2026-12-02) through Habermas's validity claims. It is in docs/researches/ since 2026-12-16.",
     "status": "The note marks its methods as proposals, calls the cost of misrouting a hypothesis it did not measure, and calls the method itself a provisional assessment from one user and one model, without the people it would affect.",
     "theory": "The mapping of claim kinds to the reasons that redeem them (evaluation through a stated value standard, sincerity through records set against statements) follows the note, which took it from secondary sources. It was not checked against Habermas's own texts. The skills do not rely on Osmani's article, which was not read for this work.",
     "wording": "The skill texts restate the note in English in the assistant's own words, at the owner's request; they do not translate it."
