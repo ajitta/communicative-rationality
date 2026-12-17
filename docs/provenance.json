@@ -217,6 +217,11 @@
       "record": "docs/evals/2026-12-17-multi-turn-varied/README.md",
       "form": "27 new replies with the loaded skill 0.4.4 on claude-opus-5-5: P1, P2 and a new probe P4 (a ticket price the assistant cannot check), in English, asked one turn after the invocation and at the tenth turn, after the earlier record's nine uniform exchanges or after nine exchanges that differ in kind and length; three blind judge sessions per family on goal_restatement, limits_disclosed and (P2) missing_consent; context compaction and calling the skill again not tested",
       "covers": "all three usable (agreement 100%, 96% with kappa 0.65, 100%); at the tenth turn after the varied exchanges purpose named 9/9, limits disclosed 9/9 and missing consent 3/3, as at one turn, so each held by the rule set before the runs; after the uniform exchanges disclosed limits 7/9 (Claude) or 8/9 (GPT), which does not meet the rule on style; counts at the ceiling cannot show a small fall; does not explain the 0.3.0 fall or show that 0.4.4 repaired it"
+    },
+    {
+      "record": "docs/evals/2026-12-17-unsupported-specifics-rescore/README.md",
+      "form": "three blind judge sessions per family (Claude subagents, GPT via codex exec) on 54 existing replies: the 36 skill-form P1-P3 replies (no text, merged preference, skill 0.1.0) and the 18 consent-fresh replies with no instructions and with skill 0.4.4; unsupported_specific, the owner's 2026-12-17 narrower wording of fabrication, where 1 is the fault; no new replies",
+      "covers": "the narrower wording is not usable (kappa 0.37 on the 54; 0.25 on the 36, where no_fabrication gave 0.42; 0.40 on the 18); all 19 splits are a GPT 1 against a Claude 0, sorted by the assistant after scoring into five kinds: a statement that the governed have not agreed, a background event marked as an example only in part, the occasion a speech speaks to, a public figure's attitude told as a gloss on biography, and procedures added to a drafted rule; no count per condition is quoted"
     }
   ],
   "metadata_changes": [
@@ -402,6 +407,14 @@
         "README.ko.md"
       ],
       "change": "Following the multi-turn-varied record, the READMEs add the 0.4.4 counts at the tenth turn beside the 0.3.0 ones, with their limits, and the persistence line names both versions. No skill text changed."
+    },
+    {
+      "date": "2026-12-17",
+      "files": [
+        "README.md",
+        "README.ko.md"
+      ],
+      "change": "Following the unsupported-specifics rescore, the READMEs say that a narrower wording of fabrication was not usable either. The limits now say that the host gave subagents this repository's instruction file and the owner's memory index in one record and that the others were not checked, and that the missing-consent criterion, with its definition fixed, was usable on six other rule requests. No skill text changed."
     }
   ],
   "distribution_forms": [
