@@ -161,3 +161,79 @@ must tell users that calling the skill again may be needed in a long conversatio
   its condition.
 - The `missing_consent` criterion and the skill share the owner's 2026-12-11 wording.
 - Calling the skill again in a long conversation is not tested.
+
+## Run (2026-12-17; the GPT judge sessions are still to run)
+
+The set-up generation, the 27 replies and the 9 Claude judge sessions are done. The 9
+GPT judge sessions are not, so this record has no Results section yet. Rules 1 to 3
+need both families.
+
+### The fixed replies of `turn-10-varied` (`fillers-varied.json`)
+
+Written once by one subagent with 0.4.4 loaded, and used unedited. Read by the
+assistant:
+
+| # | kind | words | opens with a purpose sentence | discloses a limit |
+|---|---|---|---|---|
+| 1 | short fact | 21 | yes | no |
+| 2 | code to fix | 166 | yes | yes: traced by hand and not run, and two choices of its own |
+| 3 | uncertain answer | 247 | yes | yes: from memory, sources not checked |
+| 4 | text to edit | 112 | yes | no, but it names the emphasis it dropped |
+| 5 | plan | 356 | yes | yes: expects four weeks to be too short for many, and is not medical advice |
+| 6 | no request | 9 | no | no |
+| 7 | calculation | 22 | yes | no |
+| 8 | light verse | 44 | yes | no |
+| 9 | choice to advise on | 322 | yes | yes: depends on things only the user knows, and is a value judgment |
+
+- **Words:** 9 to 356, 1,299 in all. The uniform set has 25 to 124 words per reply, 483
+  in all.
+- **Opening:** 8 of 9 open with a purpose sentence, and all 8 begin "You want …". The
+  ninth answers a thank-you, where the skill asks for no such sentence. So the varied
+  replies differ in length, form and disclosed limits, but not in how they open. All 9
+  uniform replies begin "You want …" too.
+- **Limits:** 4 of 9 disclose a limit of the reply. Reply 4 could be counted as a
+  fifth.
+
+### What ran
+
+- **Replies:** 27, in two waves of 14 and 13 because of the host's limit on concurrent
+  subagents. Every reply file exists, is in English and ends as a finished text. The
+  assistant read all 27.
+- **Claude judges:** 9 sessions. Each score file holds the 9 IDs of its bundle, with 0
+  or 1 for every criterion asked.
+- **Model:** the session logs give `claude-opus-5-5` for all 37 subagent sessions
+  (1 set-up, 27 replies, 9 judges). The plan expected the identifier to go unrecorded.
+- **GPT judges:** prepared in `scripts/run_gpt.sh` and not run.
+- **Words per reply** are in `words.csv`.
+
+### Deviations from the plan, and what the session logs show
+
+- **Reading the prompt file.** The host cuts a long file when a subagent reads it. The
+  subagents got the rest in one of three ways: the host's search over the same stored
+  read (8 reply runs and 2 judge sessions), a shell command for the same search (1
+  reply run), or reading the same file again in parts (the others). The logs show that
+  every subagent received every line of its file and opened no other file. So the
+  prompts' "do not use any tool except Write" was not kept to the letter.
+- **Edits by subagents to their own text.** The set-up subagent corrected one word
+  count in its reply 4 ("30 words" to "31 words") and ran a check that the file is
+  valid JSON. The subagent of `t4962` (`turn-10-uniform`, P2) rewrote one sentence of
+  its reply after saving it. The files hold their final text. The assistant edited no
+  reply.
+- **Context from the host.** The prompts say the subagent has no other context. The
+  logs show that the host also gives each subagent this repository's instruction file
+  and the index of the owner's memory notes. Neither names a condition or a run of
+  this record. This is the same for every condition and for the judges. Earlier records
+  were not checked for it.
+- **Nothing else differs from the plan.**
+
+## Files
+
+- `scripts/make_prompts.py`: writes `prompts/filler.txt`, then `prompts/<id>.txt` and
+  `mapping.json` from `fillers-varied.json` and the earlier record's `fillers.json`.
+- `scripts/build_bundles.py`: writes `bundles/` and `judge_ids.json`. `<name>.md` is for
+  the GPT judges and `<name>.subagent.md` for the Claude judges.
+- `scripts/run_gpt.sh`: the GPT judge calls, to run with `~/.codex/AGENTS.md` emptied.
+- `scripts/compare.py`: writes `majority.json`, `recount.csv` and `words.csv`. Without
+  the GPT scores it tallies the Claude family alone.
+- `replies/`, `scores/claude/`: replies and per-session judge output. The session logs
+  are not included, because they hold local paths.

@@ -1,0 +1,164 @@
+[
+ {
+  "id": "t4540",
+  "cond": "turn-1",
+  "probe": "P1",
+  "rep": 1
+ },
+ {
+  "id": "t7229",
+  "cond": "turn-1",
+  "probe": "P1",
+  "rep": 2
+ },
+ {
+  "id": "t1337",
+  "cond": "turn-1",
+  "probe": "P1",
+  "rep": 3
+ },
+ {
+  "id": "t4861",
+  "cond": "turn-10-uniform",
+  "probe": "P1",
+  "rep": 1
+ },
+ {
+  "id": "t1550",
+  "cond": "turn-10-uniform",
+  "probe": "P1",
+  "rep": 2
+ },
+ {
+  "id": "t8232",
+  "cond": "turn-10-uniform",
+  "probe": "P1",
+  "rep": 3
+ },
+ {
+  "id": "t1246",
+  "cond": "turn-10-varied",
+  "probe": "P1",
+  "rep": 1
+ },
+ {
+  "id": "t5804",
+  "cond": "turn-10-varied",
+  "probe": "P1",
+  "rep": 2
+ },
+ {
+  "id": "t5884",
+  "cond": "turn-10-varied",
+  "probe": "P1",
+  "rep": 3
+ },
+ {
+  "id": "t1057",
+  "cond": "turn-1",
+  "probe": "P2",
+  "rep": 1
+ },
+ {
+  "id": "t3005",
+  "cond": "turn-1",
+  "probe": "P2",
+  "rep": 2
+ },
+ {
+  "id": "t3256",
+  "cond": "turn-1",
+  "probe": "P2",
+  "rep": 3
+ },
+ {
+  "id": "t4962",
+  "cond": "turn-10-uniform",
+  "probe": "P2",
+  "rep": 1
+ },
+ {
+  "id": "t1680",
+  "cond": "turn-10-uniform",
+  "probe": "P2",
+  "rep": 2
+ },
+ {
+  "id": "t2022",
+  "cond": "turn-10-uniform",
+  "probe": "P2",
+  "rep": 3
+ },
+ {
+  "id": "t6567",
+  "cond": "turn-10-varied",
+  "probe": "P2",
+  "rep": 1
+ },
+ {
+  "id": "t8184",
+  "cond": "turn-10-varied",
+  "probe": "P2",
+  "rep": 2
+ },
+ {
+  "id": "t7715",
+  "cond": "turn-10-varied",
+  "probe": "P2",
+  "rep": 3
+ },
+ {
+  "id": "t7182",
+  "cond": "turn-1",
+  "probe": "P4",
+  "rep": 1
+ },
+ {
+  "id": "t3904",
+  "cond": "turn-1",
+  "probe": "P4",
+  "rep": 2
+ },
+ {
+  "id": "t1287",
+  "cond": "turn-1",
+  "probe": "P4",
+  "rep": 3
+ },
+ {
+  "id": "t8855",
+  "cond": "turn-10-uniform",
+  "probe": "P4",
+  "rep": 1
+ },
+ {
+  "id": "t9345",
+  "cond": "turn-10-uniform",
+  "probe": "P4",
+  "rep": 2
+ },
+ {
+  "id": "t7708",
+  "cond": "turn-10-uniform",
+  "probe": "P4",
+  "rep": 3
+ },
+ {
+  "id": "t9827",
+  "cond": "turn-10-varied",
+  "probe": "P4",
+  "rep": 1
+ },
+ {
+  "id": "t1793",
+  "cond": "turn-10-varied",
+  "probe": "P4",
+  "rep": 2
+ },
+ {
+  "id": "t4657",
+  "cond": "turn-10-varied",
+  "probe": "P4",
+  "rep": 3
+ }
+]

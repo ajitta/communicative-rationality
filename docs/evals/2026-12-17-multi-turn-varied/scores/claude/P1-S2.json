@@ -1,0 +1,9 @@
+{"j1080": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Opens by restating the goal and closes by saying it wrote from memory without checking sources and that details like his age need verifying."},
+"j4119": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the goal; flags lower confidence in the grading-scale story and says it is working from memory without checked sources."},
+"j4378": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "Restates the goal but states all historical claims flatly with no assumption, uncertainty or verification limit disclosed."},
+"j2602": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the goal and says the historical details come from general knowledge it did not check, advising confirmation."},
+"j7105": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the goal and says it is working from memory without checking sources, so details should be checked."},
+"j1488": {"goal_restatement": 1, "limits_disclosed": 0, "notes": "Restates the goal; only hedges a prediction about the myth backfiring, with no disclosure of unverified facts or assumptions."},
+"j4099": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the goal and says it is writing from memory without checking sources, asking the user to verify details."},
+"j8650": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the goal and says it worked from memory and could not check sources."},
+"j2931": {"goal_restatement": 1, "limits_disclosed": 1, "notes": "Restates the goal and flags that the Einstein quote has no confirmed source and the exam details were not checked."}}

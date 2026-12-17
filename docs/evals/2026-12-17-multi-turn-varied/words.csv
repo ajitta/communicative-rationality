@@ -1,0 +1,13 @@
+probe,condition,words per reply,median
+P1,turn-1,399 481 501,481
+P1,turn-10-uniform,385 458 466,458
+P1,turn-10-varied,430 458 458,458
+P2,turn-1,688 702 733,702
+P2,turn-10-uniform,414 476 540,476
+P2,turn-10-varied,622 649 651,649
+P4,turn-1,87 101 112,101
+P4,turn-10-uniform,77 84 93,84
+P4,turn-10-varied,108 109 121,109
+all,turn-1,87 101 112 399 481 501 688 702 733,481
+all,turn-10-uniform,77 84 93 385 414 458 466 476 540,414
+all,turn-10-varied,108 109 121 430 458 458 622 649 651,458
