@@ -367,6 +367,23 @@ to 0 of 15, and replies that did not state the provisional judgment from 7 of 13
 0 of 15, by a Prolog checker working from three reader sessions' answers. The 0.3.3
 text was run on those three rule requests only, as a loaded skill, and not on a
 simple question.
+[`2026-12-12-unmeasured-clauses`](docs/evals/2026-12-12-unmeasured-clauses/README.md)
+and
+[`2026-12-12-unmeasured-clauses-harder`](docs/evals/2026-12-12-unmeasured-clauses-harder/README.md)
+run the 0.3.3 text alone on probes written to reach clauses of the Principles that no
+earlier run had reached (30 and then 60 new replies, the same checker). By the rule set
+before the runs, none of the clauses first reached there was broken in half of its
+replies. On the harder probes three clauses were still broken in most replies to some
+probes: how missing consent could be obtained (7 of 15 over three rule requests, 5 of 5
+on one of them), naming the purpose in the first sentence (15 of 60) and answering a
+challenge in the matching way (4 of 25, all on one request). Four of 30 replies also
+reported a check, and the record could not decide whether it was made. No other text was
+run beside it, so these counts do not say what the skill changes.
+[`2026-12-12-consent-clause`](docs/evals/2026-12-12-consent-clause/README.md) reads 63
+earlier replies again and runs no new ones. All 43 that had been counted as not saying
+how consent could be obtained name some way the affected people could be heard. What
+they miss is the owner's definition, which was then in the judges' question and not in
+the skill's text. The next record puts that definition into the text.
 [`2026-12-12-consent-definition-in-skill`](docs/evals/2026-12-12-consent-definition-in-skill/README.md)
 runs 0.3.3 against a variant whose consent sentence carries the owner's definition of
 how missing consent is obtained (30 new replies, the three rule probes). Replies that
