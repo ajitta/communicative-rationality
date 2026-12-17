@@ -174,6 +174,22 @@ Also reported, with no rule attached:
   wording can be applied the same way. It does not show that a detail both scored 1 is
   false, only that the conversation did not give it.
 
+### Clarification, 2026-12-17, added before any judge ran
+
+The plan above was committed first. Two points were then put to the coordinator of
+this work, and the answers are recorded here before the first judge session.
+
+- **The total of 36 judge sessions.** The coordinator had told the owner in chat that
+  this task rescores 54 existing replies in 36 judge sessions, and the owner then
+  answered "권고대로 계속 진행해줘" (go on as you recommend). So the owner was told the
+  total and said to go on. It was not put to the owner as a separate question.
+- **The reading of rule 2.** The rule as given with the task says "2 or more extra such
+  replies per 9 than no instructions in both families". The reading in rule 2 above is
+  confirmed as the one meant: per family majority, the rate of 1 with the skill minus
+  the rate with no instructions, times 9, at 2 or more in both families. In Set 1 the
+  skill condition is `skill-same` and `skill-later` together. `merged` is reported
+  beside them, outside rule 2.
+
 ## Results
 
 Not yet run.
