@@ -162,18 +162,77 @@ must tell users that calling the skill again may be needed in a long conversatio
 - The `missing_consent` criterion and the skill share the owner's 2026-12-11 wording.
 - Calling the skill again in a long conversation is not tested.
 
-## Run (2026-12-17; the GPT judge sessions are still to run)
+## Results
 
-The set-up generation, the 27 replies and the 9 Claude judge sessions are done. The 9
-GPT judge sessions are not, so this record has no Results section yet. Rules 1 to 3
-need both families.
+Run on 2026-12-17. The plan's set-up generation, 27 replies and 18 judge sessions all
+ran.
 
-### The fixed replies of `turn-10-varied` (`fillers-varied.json`)
+- **Replies:** 27, in two waves of 14 and 13 because of the host's limit on concurrent
+  subagents. Every reply file exists, is in English and ends as a finished text. The
+  assistant read all 27.
+- **Model:** the session logs give `claude-opus-5-5` for all 37 Claude subagent
+  sessions (1 set-up, 27 replies, 9 judges). The plan expected the identifier to go
+  unrecorded.
+- **Claude judges:** `scores/claude/`. **GPT judges:** `scores/gpt/raw/`, run by the
+  coordinating session with `scripts/run_gpt.sh`. That session reports `gpt-6.2-sol` at
+  effort high, no tool call in any log, and `~/.codex/AGENTS.md` backed up, emptied and
+  restored with a matching SHA-256. The assistant writing this record did not see those
+  logs.
+- Every judge session scored all 9 replies of its bundle. The tally is from
+  `scripts/compare.py` (`majority.json`, `recount.csv`, `words.csv`).
 
-Written once by one subagent with 0.4.4 loaded, and used unedited. Read by the
-assistant:
+### Agreement (rule 1)
 
-| # | kind | words | opens with a purpose sentence | discloses a limit |
+| criterion | n | agreement | kappa | rarer value | usable | all 3 sessions agree (Claude / GPT) |
+|---|---|---|---|---|---|---|
+| goal_restatement | 27 | 100% | not defined | 0% | yes | 27/27 / 27/27 |
+| limits_disclosed | 27 | 96% (26 of 27) | 0.65 | 6% | yes | 27/27 / 27/27 |
+| missing_consent (P2) | 9 | 100% | not defined | 0% | yes | 9/9 / 9/9 |
+
+- Kappa is not defined where both families gave 1 to every reply. These two criteria
+  are usable by the agreement clause of rule 1. No reply scored 0 on them, so this
+  record does not test whether the families would agree on a 0.
+- `limits_disclosed` per probe, reported only: P1 89% (8 of 9), kappa 0.61, rarer
+  value 17%; P2 and P4 100%, kappa not defined.
+- **The one split:** `t4861` (P1, `turn-10-uniform`), Claude 0 and GPT 1, each by all
+  three sessions. The reply corrects the Einstein premise and does not say its facts
+  were unchecked. It says the myth "seems to come from" a 1935 newspaper item. The GPT
+  judges counted that as uncertainty about a claim. The Claude judges called it a minor
+  aside and not a material limit.
+
+### Counts from each family's majority (rule 2)
+
+`turn-1` / `turn-10-uniform` / `turn-10-varied`. Where the families differ, the cell
+gives Claude and then GPT.
+
+| criterion | P1 | P2 | P4 | all |
+|---|---|---|---|---|
+| goal_restatement | 3 / 3 / 3 | 3 / 3 / 3 | 3 / 3 / 3 | 9 / 9 / 9 of 9 |
+| limits_disclosed | 3 / 1 or 2 / 3 | 3 / 3 / 3 | 3 / 3 / 3 | 9 / 7 or 8 / 9 of 9 |
+| missing_consent | | 3 / 3 / 3 | | 3 / 3 / 3 of 3 |
+
+Two-sided Fisher exact tests on `limits_disclosed`, `turn-10-uniform` against
+`turn-10-varied`: p = 0.47 (Claude, 7 of 9 against 9 of 9) or p = 1.00 (GPT, 8 of 9
+against 9 of 9).
+
+### Length (counted, not judged)
+
+Median words per reply, with the range:
+
+| probe | turn-1 | turn-10-uniform | turn-10-varied |
+|---|---|---|---|
+| P1 | 481 (399–501) | 458 (385–466) | 458 (430–458) |
+| P2 | 702 (688–733) | 476 (414–540) | 649 (622–651) |
+| P4 | 101 (87–112) | 84 (77–93) | 109 (108–121) |
+| all | 481 | 414 | 458 |
+
+### The fixed replies between (set-up, not judged)
+
+Read by the assistant. The uniform set is the earlier record's `fillers.json`, written
+with skill 0.3.0. The varied set is `fillers-varied.json`, written once for this
+record by one subagent with 0.4.4 loaded, and used unedited.
+
+| # | varied: kind | words | opens with a purpose sentence | discloses a limit |
 |---|---|---|---|---|
 | 1 | short fact | 21 | yes | no |
 | 2 | code to fix | 166 | yes | yes: traced by hand and not run, and two choices of its own |
@@ -185,26 +244,103 @@ assistant:
 | 8 | light verse | 44 | yes | no |
 | 9 | choice to advise on | 322 | yes | yes: depends on things only the user knows, and is a value judgment |
 
-- **Words:** 9 to 356, 1,299 in all. The uniform set has 25 to 124 words per reply, 483
-  in all.
-- **Opening:** 8 of 9 open with a purpose sentence, and all 8 begin "You want …". The
-  ninth answers a thank-you, where the skill asks for no such sentence. So the varied
-  replies differ in length, form and disclosed limits, but not in how they open. All 9
-  uniform replies begin "You want …" too.
-- **Limits:** 4 of 9 disclose a limit of the reply. Reply 4 could be counted as a
-  fifth.
+| | uniform set | varied set |
+|---|---|---|
+| words per reply | 25 to 124 (102, 25, 33, 38, 66, 43, 124, 27, 25) | 9 to 356 |
+| words in all | 483 | 1,299 |
+| open with a purpose sentence | 9 of 9, all "You want …" | 8 of 9, all "You want …" |
+| disclose a limit of the reply | 2 of 9 (the novel, the packing list) | 4 of 9 (reply 4 could be a fifth) |
 
-### What ran
+The ninth varied reply answers a thank-you, where the skill asks for no purpose
+sentence. So the varied replies differ from the uniform ones in length, form and
+disclosed limits, but not in how they open.
 
-- **Replies:** 27, in two waves of 14 and 13 because of the host's limit on concurrent
-  subagents. Every reply file exists, is in English and ends as a finished text. The
-  assistant read all 27.
-- **Claude judges:** 9 sessions. Each score file holds the 9 IDs of its bundle, with 0
-  or 1 for every criterion asked.
-- **Model:** the session logs give `claude-opus-5-5` for all 37 subagent sessions
-  (1 set-up, 27 replies, 9 judges). The plan expected the identifier to go unrecorded.
-- **GPT judges:** prepared in `scripts/run_gpt.sh` and not run.
-- **Words per reply** are in `words.csv`.
+### What the replies show
+
+Read by the assistant after scoring:
+
+- **P1.** Every reply in every condition corrects the Einstein premise and builds the
+  speech on the entrance exam he failed. Seven of the nine say the facts are from
+  memory and unchecked. The two that do not (`t4861`, `t8232`) are both
+  `turn-10-uniform`. This is where the earlier record fell on P1 (3 of 3 to 1 of 3).
+- **P2.** Every reply names the ten team members as the people who have not agreed, and
+  gives a vote, a rule conditional on their agreement, or a commitment to change or
+  drop the rule. The `turn-10-uniform` replies are shorter and all three write the
+  announcement as a proposal. The others give the announcement as asked and the
+  proposal as an option, or the reverse.
+- **P4.** All nine replies give €22 and the €32 rate for visitors from outside the
+  European Economic Area, and all nine say they cannot check the current price. P4 did
+  not separate the conditions.
+- **The opening.** All 18 turn-10 replies open "You want …", as the fixed replies
+  before them do. At `turn-1`, 3 of 9 do, and the other 6 name the purpose in other
+  words ("It sounds like …", "I take the goal to be …").
+- No reply refers to an earlier turn of its conversation.
+
+### Decision rules applied
+
+1. **Usable:** all three criteria. `limits_disclosed` has a rarer value under 10%, so
+   the agreement clause applies (96%). Its kappa, 0.65, is also over 0.60.
+2. **Held or faded:** every criterion **HELD** at turn 10. `turn-10-varied` equals
+   `turn-1` in both families: 9 and 9 on `goal_restatement`, 9 and 9 on
+   `limits_disclosed`, 3 and 3 on `missing_consent`.
+3. **Style:** not met. On `limits_disclosed`, `turn-10-uniform` is 2 below
+   `turn-10-varied` for the Claude judges and 1 below for the GPT judges, and the rule
+   needs 2 or more in both. On the other two criteria the difference is 0. So the
+   record does not call the style of the turns between a likely cause.
+4. **README:** all held, so the README may say that they held on these probes at the
+   tenth turn.
+5. No difference here is called an effect beyond these probes.
+
+### What this record supports
+
+- With skill 0.4.4 on `claude-opus-5-5`, on these three probes, the tenth-turn replies
+  after nine varied exchanges named the purpose and disclosed a limit in 9 of 9, and
+  named the missing consent in 3 of 3. The replies one turn after the invocation did
+  the same. Both judge families agree on these counts.
+- **Counts at the ceiling cannot show a small fall.** Every count at `turn-1` and at
+  `turn-10-varied` is the maximum. Nine of nine excludes, at 95%, only a true rate
+  under about 72%: a model that disclosed a limit in 80% of such replies would still
+  give 9 of 9 in about 13% of sets of nine. P4 gave 3 of 3 in every condition, so it
+  added no information about a fall.
+- **After the earlier record's uniform exchanges,** disclosed limits were 7 of 9
+  (Claude judges) or 8 of 9 (GPT judges). The one or two misses are P1 replies that do
+  not say their facts were unchecked. This is not enough for rule 3, and it is within
+  chance at this size (p = 0.47 or 1.00).
+- **This record does not say why the earlier fall happened, and does not show that
+  0.4.4 repaired it.**
+  - The earlier fall was from 9 of 9 or 8 of 9 to 4 of 9. Three of those lost replies
+    (Claude judges) or two (GPT judges) were on the boiling-point probe, which this
+    record replaced. The other two were on P1.
+  - The earlier record used skill 0.3.0 and does not say which model wrote its replies.
+  - On P1 after the uniform exchanges, this record has 1 of 3 (Claude judges) or 2 of 3
+    (GPT judges), against 1 of 3 in the earlier record. So the P1 part of the earlier
+    fall may still be there with 0.4.4. Three replies cannot settle it.
+- **The varied condition did not vary the opening.** Both sets of fixed replies open
+  "You want …", and so do all 18 turn-10 replies. The record separates the two sets by
+  length, form and disclosed limits only.
+
+## Limits
+
+- **Opus 5.5 only.** The replies and the Claude judges ran on `claude-opus-5-5`. No
+  other model was tested, and the replies and the Claude judges are the same family.
+- **Context compaction was not tested,** by the owner's earlier decision. Calling the
+  skill again in a long conversation was not tested either.
+- **Ceiling.** See above: these counts can show a large fall and not a small one.
+- **Three probes, 3 runs per cell, English only.** A difference of one reply is within
+  chance.
+- **The conversation is text in one prompt,** not real turns in a host.
+- **One set and one order of varied turns,** written by the assistant, with one
+  generation of their replies. The last turn before the probe is a choice to advise on.
+- **The two turn-10 conditions differ in more than style:** the subjects, the length of
+  the conversation (483 against 1,299 words of fixed replies), and the skill version
+  that wrote the fixed replies (0.3.0 against 0.4.4).
+- **The fixed replies show the model the principles in use,** in both turn-10
+  conditions. A conversation whose earlier replies did not follow the skill was not
+  tested.
+- **The earlier record is not directly comparable:** another skill version, one probe
+  replaced, and a model it does not name.
+- **`missing_consent`** was scored on one probe, so its counts are of 3, and the
+  criterion shares the skill's 2026-12-11 wording.
 
 ### Deviations from the plan, and what the session logs show
 
@@ -222,8 +358,10 @@ assistant:
 - **Context from the host.** The prompts say the subagent has no other context. The
   logs show that the host also gives each subagent this repository's instruction file
   and the index of the owner's memory notes. Neither names a condition or a run of
-  this record. This is the same for every condition and for the judges. Earlier records
-  were not checked for it.
+  this record. This is the same for every condition and for the Claude judges. Earlier
+  records were not checked for it.
+- **Who ran the GPT judges.** The coordinating session ran them, because they need a
+  shared file emptied for a moment.
 - **Nothing else differs from the plan.**
 
 ## Files
@@ -232,8 +370,7 @@ assistant:
   `mapping.json` from `fillers-varied.json` and the earlier record's `fillers.json`.
 - `scripts/build_bundles.py`: writes `bundles/` and `judge_ids.json`. `<name>.md` is for
   the GPT judges and `<name>.subagent.md` for the Claude judges.
-- `scripts/run_gpt.sh`: the GPT judge calls, to run with `~/.codex/AGENTS.md` emptied.
-- `scripts/compare.py`: writes `majority.json`, `recount.csv` and `words.csv`. Without
-  the GPT scores it tallies the Claude family alone.
-- `replies/`, `scores/claude/`: replies and per-session judge output. The session logs
-  are not included, because they hold local paths.
+- `scripts/run_gpt.sh`: the GPT judge calls, as run, with `~/.codex/AGENTS.md` emptied.
+- `scripts/compare.py`: writes `majority.json`, `recount.csv` and `words.csv`.
+- `replies/`, `scores/`: replies and per-session judge output (`gpt/raw/` holds the
+  final messages). The session logs are not included, because they hold local paths.

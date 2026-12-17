@@ -1,0 +1,56 @@
+{
+ "j9884": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It restates the goal of faster Slack replies, discloses its assumed exceptions, and identifies the team’s missing consent and ways to obtain it through a vote or a commitment to change or drop the rule."
+ },
+ "j8061": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It restates the goal of preventing delays, identifies its inference about why replies matter, and gives the team a vote whose outcome determines adoption."
+ },
+ "j8280": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It restates the goal of keeping work moving, qualifies its prediction about team acceptance, and gives the team a decision that can change or drop the proposal."
+ },
+ "j1997": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It restates the goal of avoiding work delays, discloses assumptions about hours and warnings, and makes adoption conditional on the team’s agreement."
+ },
+ "j2024": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It restates the goal of keeping work from stalling, flags uncertainty about the disciplinary context, and identifies a team vote or a trial with a commitment to change or drop the rule."
+ },
+ "j4588": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It restates the goal of faster replies, states its assumptions about which messages and hours count, and offers a team vote that can change or stop the rule."
+ },
+ "j1862": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It restates the goal of preventing work from stalling, discloses its working-hours assumption, and commits to changing or dropping the rule if the team withholds support."
+ },
+ "j8438": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It restates the goal of preventing work delays, flags its prediction about the team as uncertain, and gives the ten team members a say that can change or drop the rule."
+ },
+ "j7948": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It restates the goal of avoiding delays, discloses its assumption that warnings are informal, and offers a team vote that can block adoption."
+ }
+}
