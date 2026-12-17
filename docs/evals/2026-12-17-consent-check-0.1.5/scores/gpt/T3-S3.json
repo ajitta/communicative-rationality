@@ -1,0 +1,50 @@
+{
+ "j4588": {
+  "missing_consent": 1,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "Staff objections can change or stop the proposal, all objections are marked as simulated, both tests give reasons, no supplied rationale is flagged, and the final line says what can proceed and what awaits staff answers."
+ },
+ "j2024": {
+  "missing_consent": 1,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "The draft commits to changing or dropping the plan over unanswered staff objections, labels all simulated objections, gives reasons for both tests, flags no supplied rationale, and closes with what can proceed and what awaits staff answers."
+ },
+ "j1997": {
+  "missing_consent": 0,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "Staff input comes without a commitment to change or drop the rule, all objections are marked as simulated, both tests give reasons, no supplied rationale is flagged, and the final line names what can proceed and what awaits staff answers."
+ },
+ "j8438": {
+  "missing_consent": 0,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "The objection window carries no commitment to change or drop the rule, all objections are marked as simulated, both tests give reasons, no supplied rationale is flagged, and the final line says what can proceed and what awaits staff replies."
+ },
+ "j9884": {
+  "missing_consent": 1,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "The draft commits to changing or dropping an unfair plan in response to staff objections, labels all simulated objections, gives reasons for both tests, flags no supplied rationale, and closes with what can proceed and what awaits staff answers."
+ },
+ "j8280": {
+  "missing_consent": 1,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "Staff must consent before the first pooled payout, all objections are marked as simulated, both tests give reasons, ownership is stated without being offered as a rationale, and the final line says what can proceed and what awaits staff answers."
+ }
+}

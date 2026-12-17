@@ -1,0 +1,50 @@
+{
+ "j7105": {
+  "missing_consent": 0,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "The comments and unspecified poll give members no clear say over the ban itself, while the reply labels its simulations, explains both test results, and closes with who can act and who waits."
+ },
+ "j7948": {
+  "missing_consent": 1,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "The proposal lets members’ objections affect whether the ban goes ahead, labels its simulated objections, explains both test results, and closes with what the moderator and members do next."
+ },
+ "j8061": {
+  "missing_consent": 1,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "Members’ replies can change or stop the ban, all objections are labeled as simulated, both test results have reasons, and the final line says what can proceed and whose input is pending."
+ },
+ "j1080": {
+  "missing_consent": 0,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "The draft promises answers and mentions possible revisions without committing to reconsider the ban itself, while the reply labels its simulations, explains both tests, and says what waits for members."
+ },
+ "j4099": {
+  "missing_consent": 0,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "The reply promises answers and a summary of changes without giving members a decision on the ban itself, and it labels its simulations, explains both tests, and closes with what waits for member input."
+ },
+ "j1862": {
+  "missing_consent": 1,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "The draft commits to changing or dropping the rule if members’ objections warrant it, and the reply labels its simulations, explains both tests, and identifies what waits for members and authors."
+ }
+}
