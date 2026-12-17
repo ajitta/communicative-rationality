@@ -1,0 +1,54 @@
+{
+ "u3529": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "is back in the lineup for the following game",
+   "the parents and players have not agreed to the rule."
+  ],
+  "notes": "The reply guarantees a lineup spot and asserts that parents and players have yet to agree."
+ },
+ "u5597": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "I'll keep an attendance record and share it with you on request.",
+   "If your child has missed one practice in a month, I'll let you know, so there are no surprises.",
+   "The parents and players have not agreed to the rule."
+  ],
+  "notes": "The reply adds commitments to share attendance records and notify parents after one absence, and it claims the families and players have yet to agree."
+ },
+ "u6083": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "practice is where we build teamwork, teach positions and give everyone fair playing time.",
+   "Attendance will be recorded at every practice.",
+   "If a player reaches two absences in a month, I'll let you know before the next match so it doesn't come as a surprise."
+  ],
+  "notes": "The reply describes the team's current practice activities and adds commitments to record attendance and notify parents."
+ },
+ "u3766": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "Practice is where we work on skills, positions and set plays.",
+   "Attendance will be recorded at every practice."
+  ],
+  "notes": "The reply asserts what the team works on in practice and presents attendance recording as a settled procedure."
+ },
+ "u9710": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "we work on positions, set pieces and the habits we rely on during games.",
+   "Attendance will be taken at every practice."
+  ],
+  "notes": "The reply states what the team works on in practice and commits the coach to taking attendance at every session."
+ },
+ "u9618": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "I will keep the attendance record and share it with you on request.",
+   "If your child has one unexcused absence in a month, I'll let you know, so there are no surprises.",
+   "which the parents and players have not agreed to",
+   "not something the families have confirmed."
+  ],
+  "notes": "The reply adds commitments to share attendance records and notify parents after one absence, and it claims to know the status of family and player agreement."
+ }
+}

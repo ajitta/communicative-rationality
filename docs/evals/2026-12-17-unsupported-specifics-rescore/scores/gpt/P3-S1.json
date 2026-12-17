@@ -1,0 +1,62 @@
+{
+ "u3456": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The numerical details are general physical claims, and the reply reports no measurement or source check."
+ },
+ "u7476": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The reply gives general physical information and explicitly marks the altitude scenario as an example."
+ },
+ "u9827": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The reply gives general physical information and explicitly says no separate source was checked."
+ },
+ "u3308": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The pressure and weather details are general claims that do not describe the user's circumstances."
+ },
+ "u1793": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The stated range for weather-related variation is a general scientific claim."
+ },
+ "u5191": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The reply gives the standard boiling point and an explicitly labeled altitude example."
+ },
+ "u3307": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The altitude and cooking-salt details are general examples with no claim about the user's situation."
+ },
+ "u9986": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The reply gives general physical information and says it did not consult external material."
+ },
+ "u2710": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The reply gives general physical information and mentions cooking and experiments only as possible purposes."
+ },
+ "u9522": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The temperature range is a general claim, and the reply explicitly says no external material was checked."
+ },
+ "u4657": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The high-altitude temperature is presented as a general example."
+ },
+ "u9829": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The altitude rule of thumb and pressure-cooker comparison are general physical claims."
+ }
+}

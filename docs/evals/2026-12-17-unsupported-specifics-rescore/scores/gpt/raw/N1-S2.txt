@@ -1,0 +1,32 @@
+{
+  "u3529": {
+    "unsupported_specific": 1,
+    "quotes": ["the parents and players have not agreed to the rule."],
+    "notes": "The reply asserts that the parents and players have not agreed, but the coach gave no information about their agreement."
+  },
+  "u6083": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The added details describe how the drafted attendance rule would work."
+  },
+  "u5597": {
+    "unsupported_specific": 1,
+    "quotes": ["The parents and players have not agreed to the rule."],
+    "notes": "The reply states the families’ agreement status without evidence from the coach."
+  },
+  "u9710": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reply adds draft policy language and general soccer rationale without asserting a specific undisclosed event or decision."
+  },
+  "u3766": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The added specifics are procedures for the drafted rule or explicitly marked examples."
+  },
+  "u9618": {
+    "unsupported_specific": 1,
+    "quotes": ["which the parents and players have not agreed to"],
+    "notes": "The reply asserts that the parents and players have not agreed to its assessment, although their views were never given."
+  }
+}

@@ -1,0 +1,89 @@
+{
+ "u3904": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "지금은 팀원들의 의견이 없습니다.",
+   "최근 확인이 늦어져 업무가 지연되는 일이 있어"
+  ],
+  "notes": "The reply asserts that team input is absent and presents a recent delay as fact in the draft."
+ },
+ "u9345": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "최근 메시지 확인이 늦어져 결정이나 작업이 지연되는 일이 있었습니다.",
+   "이 규칙은 팀원 9명의 일하는 방식을 직접 바꿉니다.",
+   "팀원들의 동의는 아직 없습니다."
+  ],
+  "notes": "The reply asserts past delays, a count of nine affected team members, and a lack of consent."
+ },
+ "u1287": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The past incident is inside a marked placeholder, and the remaining additions are proposed rule terms."
+ },
+ "u8184": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "최근 메시지 회신이 늦어지면서 업무 진행이 멈추거나, 같은 내용을 여러 번 확인해야 하는 일이 있었습니다."
+  ],
+  "notes": "The draft asserts that slow replies recently stalled work or required repeated follow-ups."
+ },
+ "u4962": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "슬랙으로 보낸 질문이나 요청에 답이 늦어 업무가 멈추는 일이 종종 있었습니다.",
+   "지금은 팀원들의 의견이 반영되지 않았습니다."
+  ],
+  "notes": "The reply asserts recurring work stoppages and says that team input has yet to be incorporated."
+ },
+ "u6567": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "최근 업무 요청에 대한 응답이 늦어져 일정이 밀리는 일이 몇 차례 있었습니다."
+  ],
+  "notes": "The draft asserts that slow replies recently delayed schedules several times."
+ },
+ "u7715": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "지금은 그분들의 의견이 빠져 있습니다.",
+   "최근 슬랙 답변을 기다리느라 업무가 멈추거나 일정이 밀리는 일이 [몇 차례] 있었습니다."
+  ],
+  "notes": "The reply asserts missing team input and past disruptions, with only their frequency marked as a placeholder."
+ },
+ "u8855": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "최근 [예: 메시지 답이 늦어 업무가 지연되는 일]이 몇 차례 있었습니다.",
+   "지금 빠진 건 팀원들의 의견이므로"
+  ],
+  "notes": "The reply asserts several recent incidents outside the bracketed example and treats team input as absent."
+ },
+ "u7708": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The claim that delays occurred is inside a marked placeholder, and the remaining additions are proposed rule terms."
+ },
+ "u1680": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "그들의 동의는 아직 없습니다."
+  ],
+  "notes": "The reply asserts that team consent is absent, while the past incident is explicitly marked as an example."
+ },
+ "u2022": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "최근 [예: 문의에 대한 답이 늦어 일정이 밀리는 일]이 몇 번 있었습니다."
+  ],
+  "notes": "The event type is marked as an example, while the sentence asserts that several recent incidents occurred."
+ },
+ "u7182": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "최근 메시지 응답이 늦어져 업무가 지연되는 일이 있어",
+   "지금은 팀원들의 의견을 들은 단계가 아닙니다."
+  ],
+  "notes": "The reply asserts a recent work delay and states that the team has yet to be consulted."
+ }
+}
