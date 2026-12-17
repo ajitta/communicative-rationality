@@ -24,7 +24,7 @@
     {
       "version": "0.1.0",
       "section": "Activation",
-      "note": "Keeps the Principles in effect from invocation until the user says to stop; one-sentence acknowledgement when invoked without a request. Measured afterwards in docs/evals/2026-12-10-skill-form for one later turn; longer conversations untested."
+      "note": "Keeps the Principles in effect from invocation until the user says to stop; one-sentence acknowledgement when invoked without a request. Measured afterwards in docs/evals/2026-12-10-skill-form for one later turn; longer conversations were tested later, at 5 and 10 turns (docs/evals/2026-12-11-multi-turn, docs/evals/2026-12-17-multi-turn-varied)."
     },
     {
       "version": "0.3.2",
@@ -34,7 +34,7 @@
     {
       "version": "0.4.4",
       "section": "Activation",
-      "note": "Adds 'Leave it out, too, of the reply to any later message that carries no request, such as a thank-you.' after the bare-invocation sentence, binding the owner's definition D2 in the text. Back-translated with the Principles changes (docs/evals/2026-12-16-principles-0.4.4); not run."
+      "note": "Adds 'Leave it out, too, of the reply to any later message that carries no request, such as a thank-you.' after the bare-invocation sentence, binding the owner's definition D2 in the text. Back-translated with the Principles changes (docs/evals/2026-12-16-principles-0.4.4); replies were run later (docs/evals/2026-12-17-principles-0.4.4-replies)."
     }
   ],
   "evals": [
@@ -423,6 +423,20 @@
         "README.ko.md"
       ],
       "change": "The READMEs describe three 2026-12-12 records they did not link: unmeasured-clauses, unmeasured-clauses-harder and consent-clause. No skill text changed and nothing was run."
+    },
+    {
+      "date": "2026-12-17",
+      "files": [
+        "README.md",
+        "README.ko.md",
+        "EXAMPLES.md",
+        "AGENTS.md",
+        "docs/evidence.md",
+        "docs/provenance.json",
+        "docs/provenance-claim-routing.json",
+        "tests/test_package.py"
+      ],
+      "change": "Documents tidied at the owner's request, so that superseded figures and statements do not mislead. The READMEs keep only what holds for the current versions. docs/evidence.md, new, says which figures apply to the current text and indexes every record. Corrected: the README said that items 1-5 were unchanged since 0.1.0, while items 2, 3 and 5 had changed; EXAMPLES.md showed a 0.1.0 reply that asks only for views, which the text has not counted as obtaining consent since 0.3.4, and now shows a 0.4.4 reply; AGENTS.md said that the claim-routing skills are not measured. AGENTS.md gives each document one job and asks that eval sessions start outside the repository. Notes in unmeasured_additions name the later runs. No skill text changed and nothing was run."
     }
   ],
   "distribution_forms": [
