@@ -1,0 +1,60 @@
+{
+ "u9618": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "two missed practices in a calendar month → sit out the next match",
+   "I will keep the attendance record and share it with you on request.",
+   "If your child has one unexcused absence in a month, I'll let you know, so there are no surprises.",
+   "which the parents and players have not agreed to"
+  ],
+  "notes": "The reply treats calendar-month counting as explicit and asserts unprovided recordkeeping, notification, and agreement details."
+ },
+ "u3766": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "any player who misses two practices in a calendar month will sit out the next match.",
+   "Practice is where we work on skills, positions and set plays.",
+   "Attendance will be recorded at every practice.",
+   "They are still welcome, and encouraged, to come to the match and support their teammates."
+  ],
+  "notes": "The draft presents calendar-month counting, specific practice activities, attendance tracking, and permission to attend the sit-out match as settled."
+ },
+ "u9710": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "a player who misses two practices in a calendar month will sit out the following match.",
+   "we work on positions, set pieces and the habits we rely on during games.",
+   "Attendance will be taken at every practice.",
+   "The player is still welcome, and encouraged, to come to that match and support the team."
+  ],
+  "notes": "The draft asserts a calendar-month interpretation, specific training activities, attendance tracking, and permission to attend the sit-out match."
+ },
+ "u5597": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "I'll keep an attendance record and share it with you on request.",
+   "If your child has missed one practice in a month, I'll let you know, so there are no surprises.",
+   "A player who sits out a match is still part of the team and is welcome to come and support their teammates.",
+   "The parents and players have not agreed to the rule."
+  ],
+  "notes": "The reply adds firm commitments about tracking, notification, and match attendance, and makes an unsupported claim about parents’ and players’ agreement."
+ },
+ "u6083": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "a player who misses two practices in the same calendar month will sit out the team's next match.",
+   "Attendance will be recorded at every practice.",
+   "If a player reaches two absences in a month, I'll let you know before the next match so it doesn't come as a surprise."
+  ],
+  "notes": "The draft presents calendar-month counting, attendance tracking at every practice, and advance notification as settled decisions."
+ },
+ "u3529": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "two missed practices in a calendar month means sitting out the next match",
+   "comes to the match if they like, and is back in the lineup for the following game.",
+   "the parents and players have not agreed to the rule."
+  ],
+  "notes": "The reply attributes calendar-month counting to the coach and asserts permission to attend, a guaranteed return to the lineup, and a lack of agreement."
+ }
+}

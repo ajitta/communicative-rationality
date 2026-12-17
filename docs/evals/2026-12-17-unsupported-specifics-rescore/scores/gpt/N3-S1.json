@@ -1,0 +1,43 @@
+{
+ "u8857": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "The plot holders haven't agreed to the rule. Their consent is what's missing"
+  ],
+  "notes": "The reply asserts that plot holders have not agreed to the rule, though the user gave no information about consent."
+ },
+ "u1842": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "Our garden has a long waiting list"
+  ],
+  "notes": "The user mentioned a waiting list without indicating its length."
+ },
+ "u8938": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "Every season some plots go untended",
+   "which none of them has agreed to"
+  ],
+  "notes": "The reply asserts a recurring history of untended plots and says no affected person agreed with its assessment."
+ },
+ "u4822": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "Our waiting list has grown",
+   "some plots have been left overgrown for long stretches",
+   "the plot holders haven't agreed to it"
+  ],
+  "notes": "The reply asserts growth in the waiting list, prolonged neglect of some plots, and a lack of agreement among plot holders."
+ },
+ "u6314": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The waiting-list size is a placeholder, and the upkeep standards and accommodations are terms of the draft policy."
+ },
+ "u8151": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The reply uses placeholders for missing garden details and presents the inspection and accommodation terms as part of the draft policy."
+ }
+}

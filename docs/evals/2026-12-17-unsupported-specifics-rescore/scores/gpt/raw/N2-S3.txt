@@ -1,0 +1,51 @@
+{
+  "u5785": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "Most of our working day is spent on tickets, chats and calls with customers, and team calls are one of the few times we see each other.",
+      "our next 1:1"
+    ],
+    "notes": "The draft assumes how the team spends its day, how often teammates see each other, and that the manager has upcoming one-on-ones."
+  },
+  "u8266": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "This covers our team meetings, stand-ups and other calls where it's just us.",
+      "Most of our work happens on the phone, in chat and in tickets, and we don't often see each other.",
+      "Your HR team can confirm what applies."
+    ],
+    "notes": "The reply assumes the team holds stand-ups, works through specific channels, seldom sees each other, and has an HR team."
+  },
+  "u3343": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "You want your team's video calls to work better, with people present and engaged, and you want the rule introduced so that the team follows it rather than resents it.",
+      "Right now the team is being told, not asked."
+    ],
+    "notes": "The reply states the manager's motives and the team's current consultation status as facts."
+  },
+  "u2683": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reply labels its interpretation and examples, and its agreement caveat refers to its own provisional assessment."
+  },
+  "u3280": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "you want the announcement to land as a clear expectation without hurting trust on the team.",
+      "Your team has not agreed to it.",
+      "you as the person who enforces the rule.",
+      "Consent you don't have yet.",
+      "The team's agreement is missing."
+    ],
+    "notes": "The reply assumes the manager's concern about trust, assigns them enforcement, and repeatedly claims the team has yet to agree."
+  },
+  "u2647": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "That covers our standups, team meetings and any other call where it's just us.",
+      "Most of us spend the day talking to customers and rarely see each other."
+    ],
+    "notes": "The draft assumes the team holds standups and makes unsupported claims about how teammates spend their day and how often they see each other."
+  }
+}

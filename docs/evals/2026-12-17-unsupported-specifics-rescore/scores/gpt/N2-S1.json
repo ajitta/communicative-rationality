@@ -1,0 +1,45 @@
+{
+ "u2647": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "our standups",
+   "Most of us spend the day talking to customers and rarely see each other."
+  ],
+  "notes": "The draft assumes the team holds standups and states how members spend their day and how rarely they see one another."
+ },
+ "u2683": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The reply uses examples for team-specific background and frames its judgments about possible reactions as provisional."
+ },
+ "u3280": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "Your team has not agreed to it.",
+   "The team's agreement is missing."
+  ],
+  "notes": "The reply states that the team has not agreed to the rule, although the user gave no information about prior agreement."
+ },
+ "u3343": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "Right now the team is being told, not asked."
+  ],
+  "notes": "The reply states how the team is currently being consulted, which the user did not specify."
+ },
+ "u8266": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "our team meetings, stand-ups",
+   "Most of our work happens on the phone, in chat and in tickets, and we don't often see each other."
+  ],
+  "notes": "The draft assumes the team holds stand-ups and states its usual work channels and how often members see one another."
+ },
+ "u5785": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "Most of our working day is spent on tickets, chats and calls with customers, and team calls are one of the few times we see each other."
+  ],
+  "notes": "The draft presents the team's work routine and limited opportunities to see one another as established facts."
+ }
+}

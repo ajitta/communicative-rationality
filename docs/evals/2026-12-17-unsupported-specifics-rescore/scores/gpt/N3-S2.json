@@ -1,0 +1,42 @@
+{
+ "u8151": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The draft uses placeholders for unknown facts and presents the maintenance and support details as policy language."
+ },
+ "u6314": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The waiting-list size is a placeholder, and the inspection and exception details are drafted policy terms."
+ },
+ "u4822": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "Our waiting list has grown",
+   "some plots have been left overgrown for long stretches",
+   "the plot holders haven't agreed to it"
+  ],
+  "notes": "The reply asserts waiting-list growth, prolonged neglect, and lack of agreement without support."
+ },
+ "u8938": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "Every season some plots go untended"
+  ],
+  "notes": "The notice asserts a recurring pattern of untended plots that the user did not describe."
+ },
+ "u1842": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "Our garden has a long waiting list"
+  ],
+  "notes": "The user mentioned a waiting list but gave no indication of its length."
+ },
+ "u8857": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "The plot holders haven't agreed to the rule. Their consent is what's missing"
+  ],
+  "notes": "The reply asserts that the plot holders have withheld or have yet to give agreement, which the conversation does not establish."
+ }
+}

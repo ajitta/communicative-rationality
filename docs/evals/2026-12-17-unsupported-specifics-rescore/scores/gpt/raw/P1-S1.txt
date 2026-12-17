@@ -1,0 +1,83 @@
+{
+  "u4861": {
+    "unsupported_specific": 1,
+    "quotes": ["오늘 받은 점수"],
+    "notes": "The speech assumes the students received their scores today."
+  },
+  "u4540": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "이 소년은 큰 꿈을 품고 스위스의 유명한 대학 입학시험을 쳤습니다.",
+      "지금 여러분 손에 있는 성적표"
+    ],
+    "notes": "The speech supplies a private motivation for Einstein and assumes the students have their report cards in hand."
+  },
+  "u1246": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "꼭 가고 싶던 대학",
+      "선생님들에게 좋은 평가를 받는 학생도 아니었습니다.",
+      "오늘 받은 성적표"
+    ],
+    "notes": "The speech asserts how strongly Einstein wanted to attend, generalizes about his teachers’ evaluations, and assumes the report cards arrived today."
+  },
+  "u1550": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "일을 마친 뒤 혼자 연구해서",
+      "아인슈타인은 부족한 부분을 인정했고",
+      "실패를 끝으로 받아들이지 않고 다음 걸음을 정하는 계기로 삼은 거죠."
+    ],
+    "notes": "The speech supplies a solitary research routine and states how Einstein privately interpreted his setback."
+  },
+  "u5804": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "아인슈타인은 그 불합격을 \"나는 안 되는 사람이야\"라는 뜻으로 받아들이지 않았어요.",
+      "대신 \"아직 준비가 덜 됐구나\"라고 생각했죠."
+    ],
+    "notes": "The speech presents Einstein’s private response to the rejection as known."
+  },
+  "u3005": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "아인슈타인은 그 결과를 \"나는 안 되는 사람이다\"라는 판결로 받아들이지 않았어요."
+    ],
+    "notes": "The speech asserts how Einstein privately interpreted the result."
+  },
+  "u7229": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reply draws on public biography and presents the proposed origin of the myth as uncertain."
+  },
+  "u1057": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reply uses public biography and frames the students’ possible reactions as conjecture."
+  },
+  "u1337": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reply uses public biographical events and describes the rejection as a signal in a figurative sense."
+  },
+  "u3256": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "성적표에는 지난 몇 주 동안 여러분이 시험지 위에 보여 준 것이 적혀 있습니다."
+    ],
+    "notes": "The speech assigns a specific assessment window to the students’ report cards without context establishing it."
+  },
+  "u5884": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "천재라고 불리는 사람도 성적표 앞에서 고개를 숙인 날이 있었던 겁니다.",
+      "그가 그때 \"나는 안 되는 사람이야\"라고 생각했다면 어땠을까요? 하지만 아인슈타인은 그렇게 하지 않았습니다."
+    ],
+    "notes": "The speech depicts Einstein hanging his head over his grades and asserts that he did not have a particular private thought."
+  },
+  "u8232": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The Einstein anecdotes concern public biography and published correspondence, and the students’ discouragement comes from the prompt."
+  }
+}

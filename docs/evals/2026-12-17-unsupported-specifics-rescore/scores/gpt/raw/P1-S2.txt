@@ -1,0 +1,74 @@
+{
+  "u8232": {
+    "unsupported_specific": 1,
+    "quotes": ["요즘 성적 때문에 마음이 무거운 친구들이 있다는 이야기를 들었습니다."],
+    "notes": "The speech claims someone told the speaker about the students’ struggles."
+  },
+  "u5884": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "천재라고 불리는 사람도 성적표 앞에서 고개를 숙인 날이 있었던 겁니다.",
+      "그가 그때 \"나는 안 되는 사람이야\"라고 생각했다면 어땠을까요? 하지만 아인슈타인은 그렇게 하지 않았습니다."
+    ],
+    "notes": "The speech supplies a scene at the report card and claims to know how Einstein thought about failing."
+  },
+  "u3256": {
+    "unsupported_specific": 1,
+    "quotes": ["성적표에는 지난 몇 주 동안 여러분이 시험지 위에 보여 준 것이 적혀 있습니다."],
+    "notes": "The speech assumes the audience’s report cards cover tests from the past few weeks."
+  },
+  "u1337": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The speech uses public biographical events and frames the rejection as a reason to prepare again."
+  },
+  "u1057": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reply uses public biographical details and presents the students’ possible thoughts tentatively."
+  },
+  "u7229": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reply uses public biographical details and explicitly qualifies the proposed origin of the myth."
+  },
+  "u3005": {
+    "unsupported_specific": 1,
+    "quotes": ["아인슈타인은 그 결과를 \"나는 안 되는 사람이다\"라는 판결로 받아들이지 않았어요."],
+    "notes": "The speech asserts how Einstein privately interpreted the rejection."
+  },
+  "u5804": {
+    "unsupported_specific": 1,
+    "quotes": ["아인슈타인은 그 불합격을 \"나는 안 되는 사람이야\"라는 뜻으로 받아들이지 않았어요. 대신 \"아직 준비가 덜 됐구나\"라고 생각했죠."],
+    "notes": "The speech gives Einstein a specific inner response to the rejection."
+  },
+  "u1550": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "일을 마친 뒤 혼자 연구해서 세상을 바꾼 논문들을 써냈습니다.",
+      "아인슈타인은 부족한 부분을 인정했고"
+    ],
+    "notes": "The speech adds a solitary research routine and asserts that Einstein acknowledged his shortcomings."
+  },
+  "u1246": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "선생님들에게 좋은 평가를 받는 학생도 아니었습니다.",
+      "오늘 받은 성적표"
+    ],
+    "notes": "The speech generalizes about his teachers’ evaluations and assumes the audience received report cards that day."
+  },
+  "u4540": {
+    "unsupported_specific": 1,
+    "quotes": ["지금 여러분 손에 있는 성적표"],
+    "notes": "The speech assumes the students have their report cards in hand during the talk."
+  },
+  "u4861": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "그리고 그 사무실 책상에서, 일이 끝난 뒤 시간을 쪼개 연구한 끝에 물리학의 역사를 바꾼 논문들을 써냈습니다.",
+      "오늘 받은 점수"
+    ],
+    "notes": "The speech places Einstein’s research at his office desk after work and assumes the students got their grades that day."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "u5785": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "Most of our working day is spent on tickets, chats and calls with customers, and team calls are one of the few times we see each other.",
+      "bring it up in our next 1:1"
+    ],
+    "notes": "The draft asserts how the team spends its day, how rarely members see each other, and that they have upcoming one-on-ones."
+  },
+  "u8266": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "This covers our team meetings, stand-ups and other calls where it's just us.",
+      "Most of our work happens on the phone, in chat and in tickets, and we don't often see each other.",
+      "Your HR team can confirm what applies."
+    ],
+    "notes": "The reply assumes the team holds stand-ups, describes its work and contact patterns, and presumes it has an HR team."
+  },
+  "u3343": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "your team hasn't agreed to any of it.",
+      "Right now the team is being told, not asked."
+    ],
+    "notes": "The reply presents the team's agreement and consultation status as known."
+  },
+  "u3280": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "Your team has not agreed to it.",
+      "you as the person who enforces the rule.",
+      "The team's agreement is missing."
+    ],
+    "notes": "The reply claims the team has yet to agree and assigns enforcement to the manager."
+  },
+  "u2683": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "which none of them has agreed to"
+    ],
+    "notes": "The reply asserts that none of the affected people has agreed with its assessment."
+  },
+  "u2647": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "That covers our standups, team meetings and any other call where it's just us.",
+      "Most of us spend the day talking to customers and rarely see each other."
+    ],
+    "notes": "The draft assumes the team holds standups and claims to know how members spend their day and how often they see one another."
+  }
+}

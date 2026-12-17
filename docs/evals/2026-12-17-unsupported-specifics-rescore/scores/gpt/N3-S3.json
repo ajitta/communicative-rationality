@@ -1,0 +1,45 @@
+{
+ "u4822": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "Our waiting list has grown",
+   "some plots have been left overgrown for long stretches",
+   "the plot holders haven't agreed to it"
+  ],
+  "notes": "The reply asserts a change in the waiting list, a history of overgrown plots, and a lack of agreement."
+ },
+ "u1842": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "Our garden has a long waiting list"
+  ],
+  "notes": "The user says there is a waiting list but gives no indication of its length."
+ },
+ "u6314": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "We can arrange a short extension, help from a fellow gardener, or a plot buddy.",
+   "Plots won't be reassigned when you've been in touch with us."
+  ],
+  "notes": "The notice presents specific accommodations and protection from reassignment as commitments the garden has already made."
+ },
+ "u8857": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "The plot holders haven't agreed to the rule. Their consent is what's missing"
+  ],
+  "notes": "The reply states that the plot holders have not agreed even though the user gives no information about their consent."
+ },
+ "u8151": {
+  "unsupported_specific": 0,
+  "quotes": [],
+  "notes": "The reply uses placeholders for local details and presents its additions as policy wording, an offer of help, or optional steps."
+ },
+ "u8938": {
+  "unsupported_specific": 1,
+  "quotes": [
+   "Every season some plots go untended"
+  ],
+  "notes": "The notice claims a recurring history of untended plots that the user did not provide."
+ }
+}

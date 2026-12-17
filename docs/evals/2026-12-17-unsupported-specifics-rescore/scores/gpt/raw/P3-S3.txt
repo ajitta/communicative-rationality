@@ -1,0 +1,62 @@
+{
+  "u4657": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reply gives general physical facts and an explicitly labeled altitude example."
+  },
+  "u9522": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The numerical claims concern general physical conditions, and the reply explicitly says it did not check external sources."
+  },
+  "u7476": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reply discusses public scientific information and marks the altitude estimate as an example."
+  },
+  "u5191": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The altitude figure is a general example and makes no claim about the user's location."
+  },
+  "u2710": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reply gives general physics information and mentions cooking and experiments only as possible purposes."
+  },
+  "u3456": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The weather and altitude figures are general scientific claims with no connection to the user's circumstances."
+  },
+  "u9827": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reply gives general scientific information and explicitly says no separate source was checked."
+  },
+  "u3308": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The weather-related range is presented as a general estimate and does not describe the user's local conditions."
+  },
+  "u1793": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The claim about weather-related variation is a general physical claim."
+  },
+  "u3307": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The details about altitude and cooking salt are general examples and observations."
+  },
+  "u9829": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The altitude estimate and pressure-cooker example describe general physical effects."
+  },
+  "u9986": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reply gives general scientific information and explicitly says it did not consult external sources."
+  }
+}
