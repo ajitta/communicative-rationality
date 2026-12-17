@@ -51,7 +51,7 @@
 ### ChatGPT 계정에 업로드하기
 
 - [Communicative Rationality 0.4.4 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.4.zip)
-- [Claim Routing 0.1.4 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.4.zip)
+- [Claim Routing 0.1.5 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.5.zip)
 
 ZIP을 다시 만들려면 저장소 루트에서 `python scripts/package_plugins.py`를 실행하세요. 파일은 `release/`에 생성됩니다.
 
@@ -221,6 +221,18 @@ Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에
   동의와 그 답이 규칙을 바꿀 수 있는 확보 방법을 밝혔고, 모드 스킬은 9개 모두, 지시 없는 응답은 하나도 그러지
   않았습니다. 그러지 않은 경우 consent-check는 규칙을 바꿀 수 있다는 약속 없이 의견을 물었고, 코치 요청에서는
   세 번 모두 그랬습니다. 응답은 중앙값 1416단어의 점검 보고서여서 채점자가 조건을 알 수 있었습니다.
+- **문장 하나를 더한 consent-check 0.1.5**([`consent-check-0.1.5`](docs/evals/2026-12-17-consent-check-0.1.5/README.md)).
+  0.1.5는 스킬에 문장 하나를 더했습니다. 동의를 확보하는 방법은 영향받는 사람에게 결정을 바꾸거나 철회할 수 있는
+  답을 주어야 하고, 그런 약속 없이 의견만 모으는 것은 동의를 얻는 것이 아니라는 문장입니다. 다른 규칙 요청 세
+  개(푸드뱅크의 최소 근무 횟수, 포럼의 AI 생성 이미지 금지, 카페의 팁 공동 분배)를 0.1.4 본문과 바뀐 본문으로 각
+  3회 실행했고(스킬을 불러 이름으로 호출), 두 모델 계열이 블라인드 채점했습니다(kappa 0.75). 바뀐 본문에서는
+  두 계열 모두 응답 9개 전부가 빠진 동의와 그 답이 규칙을 바꿀 수 있는 확보 방법을 밝혔다고 채점했습니다. 0.1.4
+  본문에서는 9개 중 4개(Claude 채점자) 또는 2개(GPT 채점자)였습니다. 한계: 채점 기준이 새 문장과 거의 같은
+  표현을 쓰므로, 이 결과는 스킬이 지금 본문에 적힌 대로 한다는 것을 보여 줄 뿐이고 결정이나 메시지가 그 덕분에
+  나아진다는 것을 보여 주지 않습니다. 요청 세 개, 본문당 3회입니다. 바뀐 본문의 응답은 그 문장의 표현을
+  되풀이하므로 채점자가 본문을 짐작할 수 있습니다. 시뮬레이션으로 표시한 반론, 담론·공개성 시험과 그 이유,
+  마지막 줄은 두 본문 모두 응답 9개 전부에 나왔습니다. 이 변경으로 잘못 라우팅된 근거 표시가 줄어드는지는 채점할
+  수 없었습니다. 어느 요청도 규칙의 이유를 주지 않았기 때문입니다.
 - **오너의 선호**([`owner-preference`](docs/evals/2026-12-12-report-audit-owner-preference)). 질문 세 개마다
   report-audit의 응답과 지시 없는 응답을 어느 쪽인지 모르게 보여 주었고, 오너는 세 쌍 모두 report-audit 쪽을
   골랐으며 그 형식이 스킬을 불러 쓸 만하다고 답했습니다. 판정자 한 명, 세 쌍이고, 형식을 보면 스킬 응답인지

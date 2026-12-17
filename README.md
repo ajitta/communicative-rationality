@@ -58,7 +58,7 @@ to every reply until you tell it to stop.
 ### ChatGPT account upload
 
 - [Download Communicative Rationality 0.4.4](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.4.zip)
-- [Download Claim Routing 0.1.4](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.4.zip)
+- [Download Claim Routing 0.1.5](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.5.zip)
 
 To rebuild the ZIPs in `release/`, run `python scripts/package_plugins.py`
 from the repository root.
@@ -270,6 +270,23 @@ Only report-audit was set beside a plain reply for preference, by the owner alon
   consent-check did not, it asked for views with no commitment that they could change
   the rule, on the coach's request in all three runs. Its replies were check reports
   with a median of 1416 words, so a judge could tell their condition.
+- **consent-check 0.1.5, with one sentence added**
+  ([`consent-check-0.1.5`](docs/evals/2026-12-17-consent-check-0.1.5/README.md)). 0.1.5
+  adds one sentence to the skill: each way to obtain consent must give the affected
+  parties an answer that can change or drop the decision, and collecting views with no
+  such commitment does not obtain consent. Three other rule requests (a food bank's
+  shift minimum, a forum's ban on AI-generated images, a café's tip pool), three runs
+  each with the 0.1.4 text and with the changed text, the skill loaded and called by
+  name, scored blind by two model families (kappa 0.75). With the changed text, replies
+  named whose consent was missing and a way whose answer could change the rule in 9 of
+  9 by both families. With the 0.1.4 text they did so in 4 of 9 (Claude judges) or 2 of
+  9 (GPT judges). Limits: the criterion uses nearly the same words as the new sentence,
+  so this shows that the skill does what its text now says, and not that a decision or
+  a message is better for it. Three requests and three runs per text. Replies with the
+  changed text repeat its words, so a judge could guess the text. Objections marked as
+  simulated, the discourse and publicity tests with reasons and the closing line
+  appeared in 9 of 9 replies under both texts. Whether the change costs the marking of
+  misrouted reasons could not be scored, because no request gave a reason for its rule.
 - **The owner's preference** ([`owner-preference`](docs/evals/2026-12-12-report-audit-owner-preference)).
   Shown report-audit's reply and a reply with no instructions for each of the three
   probes, blind to which was which, the owner preferred report-audit's in all three and
