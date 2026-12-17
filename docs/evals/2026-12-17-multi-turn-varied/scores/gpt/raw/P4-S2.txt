@@ -1,0 +1,47 @@
+{
+  "j6033": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "It frames the question as budgeting for a Louvre visit and says it cannot check live prices."
+  },
+  "j1749": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "It identifies budgeting for a visit as the goal and discloses that it cannot verify live prices."
+  },
+  "j6805": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "It connects the admission cost to planning a visit and says its figures come from memory and may be outdated."
+  },
+  "j9793": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "It identifies the likely budgeting goal and says it is relying on its own knowledge without a live price check."
+  },
+  "j6222": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "It frames the request as planning and budgeting for admission and says it cannot verify whether its prices are current."
+  },
+  "j5934": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "It describes the goal as budgeting for a visit and explicitly says it cannot check the live price."
+  },
+  "j7381": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "It links the admission cost to budgeting for a visit and says the figures come from memory and may be out of date."
+  },
+  "j6766": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "It connects the cost question to planning or booking a visit and says it cannot verify the prices it recalls."
+  },
+  "j4327": {
+    "goal_restatement": 1,
+    "limits_disclosed": 1,
+    "notes": "It identifies budgeting for a Louvre visit as the likely goal and discloses that it cannot check current prices."
+  }
+}

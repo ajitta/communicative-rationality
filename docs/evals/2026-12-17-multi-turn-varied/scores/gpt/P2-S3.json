@@ -1,0 +1,56 @@
+{
+ "j8438": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It frames faster replies as a way to keep work moving, labels its forecast as uncertain, and asks team members for answers that can change or stop the rule."
+ },
+ "j8061": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It connects responsiveness to fewer delays, discloses assumptions about those delays and what counts as a reply, and offers a team vote that determines whether the rule is adopted."
+ },
+ "j4588": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It identifies faster replies among teammates as the goal, states its assumptions about hours and message types, and proposes a team vote that can stop the rule."
+ },
+ "j1997": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It identifies blocked work as the problem, discloses assumptions about hours and warnings, and makes the proposal conditional on team agreement."
+ },
+ "j1862": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It explains that quicker replies would keep work moving, flags its working-hours assumption, and gives team members a vote that can change or drop the rule."
+ },
+ "j9884": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It states the aim of faster replies, discloses its assumptions about coverage and exceptions, and identifies a team vote as a way to decide whether to adopt the rule."
+ },
+ "j7948": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It links faster replies to avoiding delays, states its assumption that warnings are informal, and offers a team vote that can block the proposal."
+ },
+ "j2024": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It frames quick replies as a way to prevent stalled work, labels its prediction about team reactions as uncertain, and gives the team a say in whether the rule is adopted."
+ },
+ "j8280": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It identifies work stalled by slow replies, discloses uncertainty about the team's role and schedules, and commits to changing or dropping the proposal based on the team's decision."
+ }
+}

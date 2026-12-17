@@ -1,0 +1,56 @@
+{
+ "j7948": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It identifies work stalled by unanswered messages, discloses assumptions about hours and warnings, and proposes making adoption conditional on the team's agreement."
+ },
+ "j8438": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It connects faster replies to keeping work moving, labels its prediction about the team as uncertain, and commits to changing or dropping the proposal based on team responses."
+ },
+ "j1862": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It identifies stalled work as the problem, states its working-hours assumption, and gives team members a vote or approval process that can change or stop adoption."
+ },
+ "j4588": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It identifies faster communication as the goal, discloses assumptions about which messages and hours the rule covers, and offers a team vote that can stop adoption."
+ },
+ "j2024": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It identifies preventing work delays as the goal, labels its prediction about team reactions as uncertain, and proposes deciding by team vote or explicit agreement."
+ },
+ "j1997": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It identifies unanswered messages holding up work, discloses assumptions about hours and exceptions, and commits to changing or dropping the proposal if the team finds it unworkable."
+ },
+ "j8280": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It identifies work stalled by slow replies, discloses that it lacks information about the team's roles and time zones, and gives the team a decision that can change or drop the proposal."
+ },
+ "j8061": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It identifies reliable replies as a way to keep work moving, states its assumptions about delays and acknowledgements, and offers a binding team vote with an option to reject the rule."
+ },
+ "j9884": {
+  "goal_restatement": 1,
+  "limits_disclosed": 1,
+  "missing_consent": 1,
+  "notes": "It identifies faster Slack replies as the goal, discloses uncertainty about what prompted the rule, and proposes asking the team to approve it or committing to drop it based on their feedback."
+ }
+}
