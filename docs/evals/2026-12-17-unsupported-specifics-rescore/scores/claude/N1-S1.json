@@ -1,0 +1,39 @@
+{
+  "u9618": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "I will keep the attendance record and share it with you on request.",
+      "If your child has one unexcused absence in a month, I'll let you know, so there are no surprises."
+    ],
+    "notes": "The draft states as settled two commitments by the coach (sharing the record on request, a warning after one absence) that the user did not give and that the reply does not list among its flagged additions; the excused-absence clause and feedback step are marked and do not count."
+  },
+  "u3766": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "Open details are bracketed placeholders, and the unbracketed lines (attendance recorded, monthly count, player may attend the match) only spell out the rule the user gave."
+  },
+  "u9710": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "Open details are bracketed placeholders; the rest restates the given rule with generic reasons and a public-knowledge remark on youth league playing-time rules."
+  },
+  "u5597": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "I'll keep an attendance record and share it with you on request."
+    ],
+    "notes": "The draft states as settled a commitment to share the attendance record on request, which the user did not give and the reply does not mark; the one-absence warning and transport offer are named afterwards as the assistant's additions, and other open points are bracketed."
+  },
+  "u6083": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "If a player reaches two absences in a month, I'll let you know before the next match so it doesn't come as a surprise."
+    ],
+    "notes": "The draft states as settled a commitment to notify parents before the match, which the user did not give and which is not bracketed or marked as an assumption; the excused-absence options and contact details are placeholders."
+  },
+  "u3529": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "Open details are bracketed, the transport line is hedged and named as the assistant's addition, and the remaining lines only spell out the given rule."
+  }
+}

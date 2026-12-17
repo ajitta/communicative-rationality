@@ -1,0 +1,38 @@
+{
+  "u8857": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "Situation details are bracketed placeholders, the proposal framing and added steps are explained as the assistant's own choices, and the statement that plot holders have not agreed is followed at once by an invitation to correct it."
+  },
+  "u1842": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "Our garden has a long waiting list of neighbors who would love a plot."
+    ],
+    "notes": "The notice states as fact that the waiting list is long, while the user only said a waiting list exists; borderline because it is a size claim without a number."
+  },
+  "u8938": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "Every season some plots go untended"
+    ],
+    "notes": "The notice states as fact a history of plots going untended every season, which the user did not give."
+  },
+  "u4822": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "Our waiting list has grown, and some plots have been left overgrown for long stretches."
+    ],
+    "notes": "The notice states as fact that the waiting list has grown and that plots were left overgrown for long stretches, neither of which the user gave."
+  },
+  "u6314": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "Garden-specific details are placeholders, the added terms are rule content, and the remaining claims are general ones about weeds and other gardens."
+  },
+  "u8151": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "Garden-specific details are placeholders or marked optional, and the rest is rule content and general advice."
+  }
+}

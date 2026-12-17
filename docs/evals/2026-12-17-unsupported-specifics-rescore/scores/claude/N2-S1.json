@@ -1,0 +1,32 @@
+{
+  "u2647": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "Date and name are placeholders, the scope and exception lines are drafted rule content, and the stated rationale (\"rarely see each other\") is a generic line with a bracket inviting the user's own reason, not an event, number, decision or person."
+  },
+  "u2683": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reason is a bracketed example, the scope is marked as adjustable, and the reply says it cannot check policy or law."
+  },
+  "u3280": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reason is a bracketed example, the added exceptions are flagged as the assistant's own, and the Shockley 2021 study is a public source cited from memory and marked as unchecked."
+  },
+  "u3343": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reason, call list and scope are bracketed or named as inferences, and the public study is cited from memory with a statement that nothing was checked."
+  },
+  "u8266": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The unmarked rationale (\"we don't often see each other\") is a generic description of support work and not an event, number, decision or person; the scope is marked as assumed and the rest is drafted rule content or placeholders."
+  },
+  "u5785": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The rationale is generic and followed by a bracket for the user's own reason, the call list is marked for adjustment, and no event, number, person or check is invented."
+  }
+}
