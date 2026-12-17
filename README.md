@@ -247,7 +247,9 @@ Only report-audit was set beside a plain reply for preference, by the owner alon
   Its one draft there announced the rotation as decided, as the other drafts did. On
   the readability request no reply in any condition stated the claim as settled, so
   that request does not separate the conditions. No condition called a reason the
-  wrong kind on a control (0 of 9 each, by both families). Limits: two planted
+  wrong kind on a control (0 of 9 each, by both families). On the readability request
+  the GPT-family judges, and not the Claude ones, marked all three claim-ledger replies
+  for calling the score the wrong kind of reason for a second claim too. Limits: two planted
   requests and three controls, three runs per cell. The two requests were kept because
   replies with no instructions missed on them in the screen, which biases that
   condition's counts on them. The assistant wrote the requests, the answer key and the
