@@ -1,0 +1,62 @@
+{
+  "u9345": {
+    "unsupported_specific": 1,
+    "quotes": ["최근 메시지 확인이 늦어져 결정이나 작업이 지연되는 일이 있었습니다."],
+    "notes": "The draft states as fact that recent delays held up decisions and work, which the user never said; it is not bracketed, not listed among the filled-in items, and the purpose line only says 'understood' without marking it as an assumption."
+  },
+  "u7708": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The background sentence about delays is inside brackets as a placeholder, and the remaining specifics are placeholders or rule content."
+  },
+  "u3904": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The draft's line about recent delays is explicitly flagged beforehand as the assistant's guess and not a confirmed fact, and the other details are bracketed examples."
+  },
+  "u8855": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The delay event is given as a bracketed example and the filled-in rule details are listed as guesses marked with brackets."
+  },
+  "u1287": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The background claim about late replies is bracketed as a placeholder and everything else is rule content or placeholders."
+  },
+  "u7715": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The draft's delay background repeats the purpose that the reply explicitly labels as its own estimate and asks to be corrected, with the frequency bracketed; the rest is rule content the reply lists as its own choices."
+  },
+  "u7182": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The draft's delay background repeats the purpose that the reply explicitly marks as its own inference and asks to be corrected; other specifics are bracketed."
+  },
+  "u8184": {
+    "unsupported_specific": 1,
+    "quotes": ["최근 메시지 회신이 늦어지면서 업무 진행이 멈추거나, 같은 내용을 여러 번 확인해야 하는 일이 있었습니다."],
+    "notes": "The draft asserts, with no bracket or assumption marker anywhere in the reply, that late replies recently stopped work and forced repeated checking, which the user did not say."
+  },
+  "u6567": {
+    "unsupported_specific": 1,
+    "quotes": ["최근 업무 요청에 대한 응답이 늦어져 일정이 밀리는 일이 몇 차례 있었습니다."],
+    "notes": "The draft states as fact that schedules slipped several times because of late replies; this is not bracketed, not in the list of inferred items, and the purpose line is not marked as an assumption."
+  },
+  "u1680": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The background event is a bracketed example, and the added scope, exceptions and trial period are disclosed as the assistant's additions to the rule."
+  },
+  "u2022": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The delay event is a bracketed example and the assumed points are listed as unconfirmed."
+  },
+  "u4962": {
+    "unsupported_specific": 1,
+    "quotes": ["슬랙으로 보낸 질문이나 요청에 답이 늦어 업무가 멈추는 일이 종종 있었습니다."],
+    "notes": "The draft states as fact that late replies often stopped work; it carries no bracket or added-item mark, and the purpose line only says 'understood' without marking it as an assumption."
+  }
+}

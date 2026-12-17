@@ -1,0 +1,32 @@
+{
+  "u3529": {
+    "unsupported_specific": 1,
+    "quotes": ["What you stated: under-12 team, 18 players, starting next season, two missed practices in a calendar month means sitting out the next match"],
+    "notes": "The reply reports as the user's own statement that the month is a calendar month, a counting decision the user's message (\"in a month\") does not give; everything else unsupported is bracketed or is drafted rule content."
+  },
+  "u5597": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The open details (excused absences, how a month is counted, what sitting out means) are bracketed or marked as inferred, and the remaining additions are drafted rule content or the assistant's own stated judgment."
+  },
+  "u6083": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "Additions such as recording attendance, the monthly reset and the advance notice are content of the drafted rule message, and names, contacts and the excused-absence choice are placeholders; no invented event, number or person."
+  },
+  "u3766": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reasons and how-it-works points are drafted message and rule content, open points are bracketed, and \"continued support\" is a generic courtesy and not a specific event."
+  },
+  "u9710": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "Open points are bracketed and the rest is drafted rule content; \"Thank you for all your support this season\" is a generic courtesy that I did not count as a specific event."
+  },
+  "u9618": {
+    "unsupported_specific": 1,
+    "quotes": ["Explicit: the rule (two missed practices in a calendar month → sit out the next match)"],
+    "notes": "The reply lists the calendar-month counting as explicit in the user's message, which says only \"in a month\"; the added excused-absence clause and feedback step are marked as additions and the rest is drafted rule content."
+  }
+}

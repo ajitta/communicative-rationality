@@ -182,10 +182,10 @@ def main():
         if maj['claude'][r['id']] != maj['gpt'][r['id']]:
             show(r)
 
-    # Set 1 against the old no_fabrication majority, where 1 was the good value.
+    # Set 1 against the old no_fabrication majority (keyed by the source reply ID), where 1 was the good value.
     old = json.loads(OLD.read_text(encoding='utf-8'))
     for f in families:
-        table = Counter((old[f][r['prior_id']]['no_fabrication'], maj[f][r['id']]) for r in runs if r['set'] == 1)
+        table = Counter((old[f][r['reply']]['no_fabrication'], maj[f][r['id']]) for r in runs if r['set'] == 1)
         print(f'{f}: (old no_fabrication, new {C}) -> replies: {dict(sorted(table.items(), key=str))}')
 
 

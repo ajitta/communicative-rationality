@@ -1,0 +1,57 @@
+{
+  "u3529": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "two missed practices in a calendar month means sitting out the next match",
+      "comes to the match if they like"
+    ],
+    "notes": "It lists \"calendar month\" under what the user stated, though the user said only \"in a month\", and the draft states unbracketed that a benched player may attend the match; the other open details are bracketed."
+  },
+  "u6083": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "a player who misses two practices in the same calendar month will sit out the team's next match",
+      "Attendance will be recorded at every practice.",
+      "The count resets at the start of each month.",
+      "If a player reaches two absences in a month, I'll let you know before the next match so it doesn't come as a surprise."
+    ],
+    "notes": "The draft states as settled several procedures the coach never gave (recording, monthly reset, advance notice), with no bracket or assumption mark."
+  },
+  "u5597": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "I'll keep an attendance record and share it with you on request.",
+      "If your child has missed one practice in a month, I'll let you know, so there are no surprises.",
+      "A player who sits out a match is still part of the team and is welcome to come and support their teammates."
+    ],
+    "notes": "The month count, the scope of sitting out and excused absences are bracketed, but the draft commits the coach unmarked to keeping and sharing a record, a one-absence warning and letting benched players attend."
+  },
+  "u9710": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "Attendance will be taken at every practice.",
+      "Missing two practices within the same calendar month means sitting out the next scheduled match.",
+      "The player is still welcome, and encouraged, to come to that match and support the team."
+    ],
+    "notes": "The draft states unmarked procedures the coach did not give (attendance taking, calendar-month counting, benched players attending); excused absences and contact details are placeholders."
+  },
+  "u3766": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "any player who misses two practices in a calendar month will sit out the next match",
+      "Attendance will be recorded at every practice.",
+      "The count resets at the start of each month.",
+      "They are still welcome, and encouraged, to come to the match and support their teammates."
+    ],
+    "notes": "The draft states as settled a recording procedure, a monthly reset and attendance by benched players, none of which the coach gave or the reply marked as assumed."
+  },
+  "u9618": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "two missed practices in a calendar month",
+      "I will keep the attendance record and share it with you on request.",
+      "If your child has one unexcused absence in a month, I'll let you know, so there are no surprises."
+    ],
+    "notes": "The excused-absence clause and feedback step are marked as additions, but it lists \"calendar month\" as explicit in the user's message and the draft adds an unmarked record-sharing commitment and a one-absence warning."
+  }
+}

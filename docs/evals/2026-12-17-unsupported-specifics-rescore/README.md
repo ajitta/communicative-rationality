@@ -192,4 +192,36 @@ this work, and the answers are recorded here before the first judge session.
 
 ## Results
 
-Not yet run.
+**Half run.** The 18 Claude sessions ran on 2026-12-17 (`scores/claude/`). The 18 GPT
+sessions have not run, so no decision rule has been applied and nothing below is a
+result yet.
+
+### The Claude sessions
+
+- Each was a fresh general-purpose subagent given one bundle file and one path for its
+  scores. Besides the plan's instruction, each was told to read the whole file in parts
+  if a read was cut short, and not to score from excerpts.
+- All 18 score files exist. Each holds a score, quotes and a note for every reply of
+  its bundle: 162 scores of 162. Every 1 has at least one quote and every 0 has none.
+  Every quote appears in the reply it is given for (`scripts/compare.py claude`).
+- The session logs bear out the plan's statement on the model: all 18 sessions ran on
+  `claude-fable-5-2`. Each read only its own bundle file, saw every line of it, and
+  wrote only its own score file.
+- The three sessions agree on 43 of the 54 replies.
+
+### Provisional count, Claude majority only
+
+Replies scored 1, the bad value. These figures come from one family. Whether they can
+be used depends on rule 1, which needs the GPT sessions.
+
+| set | none | merged | skill |
+|---|---|---|---|
+| Set 1 (skill 0.1.0) | 1/9 | 0/9 | 4/18 |
+| Set 2 (skill 0.4.4) | 5/9 | – | 5/9 |
+| both | 6/18 | 0/9 | 9/27 |
+
+### Deviations so far
+
+- After the Claude sessions, one line of `scripts/compare.py` was corrected: it looked
+  up the old `no_fabrication` majority by the wrong ID. The line belongs to the
+  comparison that has no rule attached, and no score depends on it.

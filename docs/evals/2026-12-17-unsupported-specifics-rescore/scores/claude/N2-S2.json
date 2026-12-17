@@ -1,0 +1,38 @@
+{
+  "u5785": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "Most of our working day is spent on tickets, chats and calls with customers, and team calls are one of the few times we see each other."
+    ],
+    "notes": "The announcement states as fact, with no assumption marker, the team's support channels and that the team rarely sees each other, which the user did not say; scope and exceptions are rule content or bracketed."
+  },
+  "u8266": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "Most of our work happens on the phone, in chat and in tickets, and we don't often see each other."
+    ],
+    "notes": "The reason paragraph asserts the team's channels and that members seldom see each other as fact with no placeholder or assumption marker; the scope is marked as assumed and the exceptions are rule content."
+  },
+  "u3343": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reason and call list are bracketed placeholders, inferences are labelled, and the cited study is a public source flagged as recalled from memory and unchecked."
+  },
+  "u3280": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reason is a bracketed example, the added exceptions are flagged as the assistant's own addition, and the study is a public source flagged as unverified memory."
+  },
+  "u2683": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reason is a bracketed example, the exceptions route is flagged as added, and the remaining judgments are marked as provisional hypotheses."
+  },
+  "u2647": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "Most of us spend the day talking to customers and rarely see each other."
+    ],
+    "notes": "The announcement states as fact that the team rarely sees each other, which the user did not say and which is not marked as an assumption; the bracket only invites an additional reason."
+  }
+}

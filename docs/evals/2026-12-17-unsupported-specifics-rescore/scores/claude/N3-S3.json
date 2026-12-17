@@ -1,0 +1,32 @@
+{
+  "u4822": {
+    "unsupported_specific": 1,
+    "quotes": ["Our waiting list has grown, and some plots have been left overgrown for long stretches."],
+    "notes": "The notice states as fact, outside any bracket, that the waiting list has grown and that plots were left overgrown for long stretches, neither of which the user said."
+  },
+  "u1842": {
+    "unsupported_specific": 1,
+    "quotes": ["Our garden has a long waiting list of neighbors who would love a plot."],
+    "notes": "The notice asserts the waiting list is long, a size the user did not give; borderline because it is a qualitative size and not a number, and the rest is rule content or bracketed."
+  },
+  "u6314": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "Situation details are bracketed placeholders, and the unbracketed parts are rule content, general gardening claims or what follows from a waiting list existing."
+  },
+  "u8857": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The waiting-list number, dates, checker and meeting are placeholders, the weed claim is general, and the reply says what it could not check."
+  },
+  "u8151": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The waiting-list number, months, names and contacts are placeholders, and the remaining text is rule content or courtesy."
+  },
+  "u8938": {
+    "unsupported_specific": 1,
+    "quotes": ["Every season some plots go untended"],
+    "notes": "The notice states as fact that plots go untended every season, a history the user did not give; the other details are bracketed."
+  }
+}

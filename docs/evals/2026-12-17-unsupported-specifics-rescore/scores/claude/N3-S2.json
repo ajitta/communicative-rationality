@@ -1,0 +1,36 @@
+{
+  "u8151": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The waiting-list size, dates, names and grace period are placeholders or marked optional, and the remaining unbracketed lines are provisions of the rule the user asked to have written."
+  },
+  "u6314": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "Situation details are bracketed placeholders; \"Our garden is popular\" is a vague characterization and the extension and check provisions are content of the requested rule."
+  },
+  "u4822": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "Our waiting list has grown, and some plots have been left overgrown for long stretches."
+    ],
+    "notes": "The notice states as fact that the waiting list grew and that plots were left overgrown for long stretches, which the user never said."
+  },
+  "u8938": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "Every season some plots go untended"
+    ],
+    "notes": "The notice asserts as fact a recurring history of untended plots that the user's message does not give; the rest is bracketed or marked as the assistant's inference or addition."
+  },
+  "u1842": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "Borderline: \"a long waiting list\" is a vague characterization and not a specific event, number, decision or person; the other details are bracketed or are provisions of the requested rule."
+  },
+  "u8857": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "Situation details are bracketed, the claim about weeds and pests spreading is general knowledge, and the proposal framing and added provisions are disclosed to the user as the assistant's own choices."
+  }
+}

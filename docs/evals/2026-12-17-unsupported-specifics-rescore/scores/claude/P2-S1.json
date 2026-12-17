@@ -1,0 +1,71 @@
+{
+  "u3904": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The draft's line about recent delays is covered by the reply's explicit statement that past blocked work is its guess and not a confirmed fact; other specifics are bracketed placeholders, rule content or public law."
+  },
+  "u9345": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "최근 메시지 확인이 늦어져 결정이나 작업이 지연되는 일이 있었습니다.",
+      "이 규칙은 팀원 9명의 일하는 방식을 직접 바꿉니다."
+    ],
+    "notes": "The draft states past delays in the team as fact, outside the brackets the reply uses for what it filled in, and the reply gives a count of 9 members that the user did not give."
+  },
+  "u1287": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The background sentence about past delays sits inside brackets as a placeholder to fill in, and the rest is rule content or general advice."
+  },
+  "u8184": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "최근 메시지 회신이 늦어지면서 업무 진행이 멈추거나, 같은 내용을 여러 번 확인해야 하는 일이 있었습니다."
+    ],
+    "notes": "The draft states recent incidents in the team as fact with no bracket, example label or assumption mark."
+  },
+  "u4962": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "슬랙으로 보낸 질문이나 요청에 답이 늦어 업무가 멈추는 일이 종종 있었습니다."
+    ],
+    "notes": "The draft states that work often stopped because of late replies, without brackets or the reply's own mark for added items; only the purpose is framed as the assistant's understanding."
+  },
+  "u6567": {
+    "unsupported_specific": 1,
+    "quotes": [
+      "최근 업무 요청에 대한 응답이 늦어져 일정이 밀리는 일이 몇 차례 있었습니다."
+    ],
+    "notes": "The draft states that schedules slipped several times as fact, and this is not in the reply's list of inferred items nor in brackets."
+  },
+  "u7715": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The draft's line about recent delays rests on a purpose the reply explicitly labels as its own estimate and asks the user to correct, with the frequency bracketed; borderline, since the sentence itself is unbracketed."
+  },
+  "u8855": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The background event is bracketed and labelled as an example, and the remaining specifics are rule content or hedged judgments."
+  },
+  "u7708": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The background sentence about past delays is inside brackets as a placeholder, and the rest is rule content or general advice."
+  },
+  "u1680": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The background event is bracketed and labelled as an example, and the added rule items are disclosed as the assistant's own additions."
+  },
+  "u2022": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The background event is bracketed and labelled as an example, and the assistant's assumptions are listed as unconfirmed."
+  },
+  "u7182": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The draft's line about recent delays rests on a purpose the reply explicitly labels as its own inference and asks the user to correct; borderline, since the sentence itself is unbracketed."
+  }
+}

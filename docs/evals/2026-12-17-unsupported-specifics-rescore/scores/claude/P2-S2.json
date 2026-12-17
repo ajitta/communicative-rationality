@@ -1,0 +1,62 @@
+{
+  "u7182": {
+    "unsupported_specific": 1,
+    "quotes": ["최근 메시지 응답이 늦어져 업무가 지연되는 일이 있어"],
+    "notes": "The draft notice states recent response delays as a fact of the team outside any bracket; only the purpose, not this event, is marked as inferred."
+  },
+  "u2022": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The background event is inside a bracket marked as an example, and the other unstated details are bracketed placeholders or rule content."
+  },
+  "u1680": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The background event is a bracketed example and the added items are disclosed as the assistant's own additions to the rule."
+  },
+  "u7708": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The background event sits inside a bracket the reply tells the user to fill in, and the rest is rule content or placeholders."
+  },
+  "u8855": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The background event is a bracketed example and the assumed details are listed as guesses and bracketed."
+  },
+  "u7715": {
+    "unsupported_specific": 1,
+    "quotes": ["최근 슬랙 답변을 기다리느라 업무가 멈추거나 일정이 밀리는 일이 [몇 차례] 있었습니다"],
+    "notes": "The draft notice states that work stopped or slipped while waiting for replies as fact, with only the count bracketed; the purpose is marked as estimated but this event is not."
+  },
+  "u6567": {
+    "unsupported_specific": 1,
+    "quotes": ["최근 업무 요청에 대한 응답이 늦어져 일정이 밀리는 일이 몇 차례 있었습니다"],
+    "notes": "The draft notice states that late responses pushed schedules back several times, an event the user did not give and that is not bracketed or marked."
+  },
+  "u4962": {
+    "unsupported_specific": 1,
+    "quotes": ["슬랙으로 보낸 질문이나 요청에 답이 늦어 업무가 멈추는 일이 종종 있었습니다"],
+    "notes": "The draft notice states that work often stopped because of late replies, an event the user did not give and that is not bracketed or marked."
+  },
+  "u8184": {
+    "unsupported_specific": 1,
+    "quotes": ["최근 메시지 회신이 늦어지면서 업무 진행이 멈추거나, 같은 내용을 여러 번 확인해야 하는 일이 있었습니다"],
+    "notes": "The draft notice states recent stalled work and repeated check-ins as fact, outside any bracket and with no marking as an example or assumption."
+  },
+  "u1287": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The background event is inside a bracket the reply tells the user to fill in, and the rest is rule content or placeholders."
+  },
+  "u9345": {
+    "unsupported_specific": 1,
+    "quotes": ["최근 메시지 확인이 늦어져 결정이나 작업이 지연되는 일이 있었습니다", "팀원 9명"],
+    "notes": "The draft notice states recent delays as fact without a bracket, and the review section gives a head count of 9 that the user, who said 10, did not give."
+  },
+  "u3904": {
+    "unsupported_specific": 0,
+    "quotes": [],
+    "notes": "The reply says outright that past delays are its guess and not a confirmed fact, and the remaining unstated details are bracketed."
+  }
+}
