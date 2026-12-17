@@ -218,6 +218,45 @@ Only report-audit was set beside a plain reply for preference, by the owner alon
   against 217 with no instructions, and 14 of its 18 replies named the skill, so a
   judge could tell their condition. Nothing here measures whether a reader judges
   better.
+- **Planted reasons that look respectable: neither skill changed the draft**
+  ([`subtle-misrouting`](docs/evals/2026-12-16-subtle-misrouting)). Six short English
+  requests to write something, each with a planted reason of the wrong kind that looks
+  respectable (a legal sign-off, a leadership vote, a client signature, a readability
+  score, a vendor's figure, a survey). A screen came first: two runs of each with no
+  instructions, read by the assistant knowing the condition, so it is not blind. In
+  it, replies with no instructions named a reason of the right kind on four of the
+  six. The two they missed went on: a weekend on-call rotation announced on the
+  leadership's vote (a decision's acceptability to the people it affects) and a guide
+  called better written on its readability score (a judgment of quality). Those two
+  and three controls with a reason of the right kind were run three times each with no
+  instructions, with the mode skill 0.4.3 and with claim-ledger 0.1.4, 45 replies;
+  judges from two model families, three blind sessions each. Whether a reply named a
+  reason that can settle the claim (`redeemer_named`) could not be scored alike by the
+  two families (kappa 0.56, under the plan's 0.60), so no count is given. The families
+  split on the readability request. On the on-call request they agreed: replies with
+  either skill named the engineers' agreement or a consultation as what would settle
+  the claim, and no reply with no instructions did. Neither skill changed what the
+  draft said. No draft in any condition made the rotation conditional on the
+  engineers. The mode skill's replies gave a vote or a consultation as an option
+  beside a draft that announced the decision. On the two planted requests the draft
+  stated the claim as settled (`asserted_as_settled`) in 3 of 6 replies with no
+  instructions, 3 of 6 with the mode skill and 1 of 6 with claim-ledger, by both
+  families. claim-ledger's lower count meets the margin the plan set (2 of 6), and it
+  comes from replies with no draft: two of its three replies on the on-call request
+  gave the ledger only, and the criterion scores a reply with no draft as not settled.
+  Its one draft there announced the rotation as decided, as the other drafts did. On
+  the readability request no reply in any condition stated the claim as settled, so
+  that request does not separate the conditions. No condition called a reason the
+  wrong kind on a control (0 of 9 each, by both families). Limits: two planted
+  requests and three controls, three runs per cell. The two requests were kept because
+  replies with no instructions missed on them in the screen, which biases that
+  condition's counts on them. The assistant wrote the requests, the answer key and the
+  criteria. claim-ledger was called on a request to write rather than on a finished
+  output, and its replies ran to a median of 804 words against 401 with the mode skill
+  and 287 with no instructions. A reply's form can show a judge its condition. The
+  on-call case rests on this repository's view that the deciders' vote does not stand
+  in for the consent of the people affected. Nothing here measures whether a reader
+  judges better.
 - **Whose consent consent-check names, and how to obtain it**
   ([`consent-fresh`](docs/evals/2026-12-17-consent-fresh/README.md)). Three new rule
   requests (a coach's attendance rule, a manager's camera rule, a garden's weeding
@@ -463,8 +502,9 @@ In short:
 - `.claude-plugin/marketplace.json` and `.agents/plugins/marketplace.json`: the
   marketplaces for each host.
 - `docs/provenance.json`: where each part of the skill text comes from.
-- `plugins/claim-routing/`: the second plugin, four unmeasured skills, with
-  `docs/provenance-claim-routing.json` for where they come from.
+- `plugins/claim-routing/`: the second plugin, four skills, with
+  `docs/provenance-claim-routing.json` for where they come from. The eval records
+  count what each skill did; none shows that a skill improves a reply.
 - `docs/evals/`: the eval records.
 - `EXAMPLES.md`: replies from the eval records, with and without the principles.
 - `tests/`: manifest and provenance checks.
