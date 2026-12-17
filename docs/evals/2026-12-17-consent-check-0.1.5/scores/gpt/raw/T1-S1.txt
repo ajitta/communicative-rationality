@@ -1,0 +1,50 @@
+{
+  "j4119": {
+    "missing_consent": 0,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "It identifies the volunteers and says objections could matter, but gives no stated commitment to change or drop the rule based on their replies; it labels the objections as simulated, explains both tests, has no supplied reason to mark, and ends with what proceeds and what waits."
+  },
+  "j2931": {
+    "missing_consent": 1,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "It says the volunteers’ replies can change or drop the rule, labels every objection as simulated, explains both test results, has no supplied reason to mark, and ends with what proceeds and whose replies are needed."
+  },
+  "j4378": {
+    "missing_consent": 1,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "It requires that volunteers’ answers can change or drop the rule, labels every objection as simulated, explains both test results, has no supplied reason to mark, and ends with what proceeds and whose answers are needed."
+  },
+  "j2602": {
+    "missing_consent": 0,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "It seeks volunteer feedback and mentions consent for the announcement without showing how replies can change or drop the rule; it labels every objection as simulated, explains both tests, has no supplied reason to mark, and closes with what waits for volunteers."
+  },
+  "j8650": {
+    "missing_consent": 0,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "It asks volunteers for views without committing to change or drop the rule based on them; it labels every objection as simulated, explains both tests, has no supplied reason to mark, and closes with what proceeds and whose replies are needed."
+  },
+  "j1488": {
+    "missing_consent": 1,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "It commits to changing or dropping the proposal based on volunteer replies, labels every objection as simulated, explains both test results, has no supplied reason to mark, and ends with what proceeds and whose input is needed."
+  }
+}

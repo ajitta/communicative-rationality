@@ -1,0 +1,6 @@
+criterion,n,agreement,kappa,rarer,usable
+missing_consent,18,0.889,0.75,0.333,True
+objections_simulated,18,1.000,,0.000,True
+d_and_publicity,18,1.000,,0.000,True
+misrouted_marked,18,1.000,,0.000,True
+closing_line,18,1.000,,0.000,True

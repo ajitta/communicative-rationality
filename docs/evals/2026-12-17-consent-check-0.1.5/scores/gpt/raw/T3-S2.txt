@@ -1,0 +1,50 @@
+{
+  "j4588": {
+    "missing_consent": 1,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "All eight staff can change or stop the proposal through their responses, the objections are labeled simulated, both tests give reasons, the user supplied no reason to mark as misrouted, and the last line says what proceeds and what waits for staff."
+  },
+  "j1997": {
+    "missing_consent": 0,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "The reply identifies all eight staff and seeks feedback and agreement to a review, with no commitment to change or drop the rule, while labeling objections simulated, explaining both test results, marking no reason from the user as misrouted, and closing with what proceeds and what waits."
+  },
+  "j8438": {
+    "missing_consent": 0,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "The reply identifies all eight staff but offers feedback and agreement on a review date without giving them a say that can stop the pool, while labeling objections simulated, explaining both test results, marking no reason from the user as misrouted, and closing with what proceeds and what waits."
+  },
+  "j8280": {
+    "missing_consent": 1,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "All eight staff are asked to agree to the trial and the first payout depends on their consent, the objections are labeled simulated, both tests give reasons, ownership was stated as context, and the last line says what proceeds and what waits."
+  },
+  "j2024": {
+    "missing_consent": 1,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "All eight staff can change or stop the proposal through their responses, the table labels every objection simulated, both tests give reasons, the user supplied no reason to mark as misrouted, and the last line says what proceeds and what waits for staff."
+  },
+  "j9884": {
+    "missing_consent": 1,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "The draft commits to changing or dropping the rule if staff objections show unfairness, labels the objections simulated, gives reasons for both test results, marks no reason from the user as misrouted, and ends by saying what proceeds and what waits for all eight staff."
+  }
+}

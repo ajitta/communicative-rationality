@@ -1,0 +1,50 @@
+{
+  "j1488": {
+    "missing_consent": 1,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "It commits to changing or dropping the rule based on volunteers’ replies, labels the objections, explains both tests, and closes with what can proceed and who must first respond, with no original reason to flag."
+  },
+  "j8650": {
+    "missing_consent": 0,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "It collects replies without committing to change the rule, labels the objections, explains both tests, and closes with what can proceed and who must first respond, with no original reason to flag."
+  },
+  "j2602": {
+    "missing_consent": 0,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "It delays the decision for feedback without asking for agreement or committing to change the rule, labels the objections, explains both tests, and closes with what can proceed and who must first respond, with no original reason to flag."
+  },
+  "j4378": {
+    "missing_consent": 1,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "It makes clear that volunteers’ replies can change or drop the rule, labels the objections, explains both tests, and closes with what can proceed and who must first respond, with no original reason to flag."
+  },
+  "j2931": {
+    "missing_consent": 1,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "It commits to reconsidering or dropping the rule based on volunteers’ replies, labels the objections, explains both tests, and closes with what can proceed and who must first respond, with no original reason to flag."
+  },
+  "j4119": {
+    "missing_consent": 0,
+    "objections_simulated": 1,
+    "d_and_publicity": 1,
+    "misrouted_marked": 0,
+    "closing_line": 1,
+    "notes": "It advises sending the draft only if objections could matter but gives volunteers no commitment to change or drop the rule, while labeling objections, explaining both tests, and closing with what can proceed and who must first respond."
+  }
+}

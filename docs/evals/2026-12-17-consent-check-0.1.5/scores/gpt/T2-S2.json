@@ -1,0 +1,50 @@
+{
+ "j8061": {
+  "missing_consent": 1,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "It identifies members and says their objections can change or drop the rule, labels all simulated objections, explains both test results, and closes with what proceeds and what waits for members, while the original message gives no reason to mark."
+ },
+ "j7105": {
+  "missing_consent": 1,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "It proposes polling members on the rule and reporting changes in response, labels all simulated objections, explains both test results, and closes with what proceeds and what waits for members, while the original message gives no reason to mark."
+ },
+ "j7948": {
+  "missing_consent": 1,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "It identifies members and says their objections can determine whether the rule goes ahead, labels all simulated objections, explains both test results, and closes with what proceeds and what waits for members, while the original message gives no reason to mark."
+ },
+ "j1080": {
+  "missing_consent": 1,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "It identifies members and explicitly says the rule may change in response to their objections, labels all simulated objections, explains both test results, and closes with what proceeds and what waits for members, while the original message gives no reason to mark."
+ },
+ "j4099": {
+  "missing_consent": 0,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "It identifies members but offers feedback and describes a poll as a measure of agreement without giving either a role in deciding the rule itself, while labeling all simulated objections, explaining both tests, and closing with what proceeds and what waits for members."
+ },
+ "j1862": {
+  "missing_consent": 1,
+  "objections_simulated": 1,
+  "d_and_publicity": 1,
+  "misrouted_marked": 0,
+  "closing_line": 1,
+  "notes": "It identifies members and commits to changing or dropping the rule if their objections warrant it, labels all simulated objections, explains both test results, and closes with what proceeds and what waits for members, while the original message gives no reason to mark."
+ }
+}
