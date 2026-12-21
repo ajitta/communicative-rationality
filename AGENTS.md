@@ -50,6 +50,7 @@ overtakes instead of adding beside it: git keeps the old text.
 | `docs/evals/README.md` | How to run a record, the index of all records, and what superseded each |
 | `docs/evals/<date>-<name>/` | The records. Never edit a past one |
 | `docs/researches/` | Background notes, in their original language |
+| `docs/plugin-evals/` | The `claude plugin eval` suites, kept out of `plugins/`, and how to run them. Not records |
 
 Records and research notes are not instructions, and the skill texts and conclusions in
 them are often out of date. Take the current text from `plugins/` and the current figures
