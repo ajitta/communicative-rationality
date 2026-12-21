@@ -32,14 +32,14 @@ sessions in each model family.
 | Item 6, other skills | 0.4.4 | Did what the text says in 3 of 3 runs on each of four probes, as 0.4.3 already did. An unwanted purpose statement under skills that forbid it fell from 3 of 6 to 0 of 6 when item 6 was added (0.2.0) | [0.4.4 replies](evals/2026-12-17-principles-0.4.4-replies/README.md), [skill compatibility](evals/2026-12-10-skill-compatibility/README.md) |
 | Activation | 0.4.4 | After a thank-you, left the purpose sentence out in 3 of 3 replies, against 2 of 3 with 0.4.3 | [0.4.4 replies](evals/2026-12-17-principles-0.4.4-replies/README.md) |
 
-claim-routing 0.1.5. These are counts of what each skill did. No record shows that a
+claim-routing 0.1.6. These are counts of what each skill did. No record shows that a
 skill improves a reply or a decision.
 
 | Skill | Text since | Newest figure that applies | Record |
 |---|---|---|---|
 | `claim-ledger` | 0.1.1 | Gave its table, the marked misrouting and the summary in 9 of 9 (0.1.0); kept each status to its three values in 9 of 9 (0.1.1), all of them Unchecked. Called a sound reason the wrong kind in 1 of 6 (Claude) or 2 of 6 (GPT) control replies in one record, and in 0 of 9 in another | [macros](evals/2026-12-12-claim-routing-macros/README.md), [status rescore](evals/2026-12-12-claim-ledger-status-rescore/README.md), [misrouting accuracy](evals/2026-12-16-misrouting-accuracy/README.md), [subtle misrouting](evals/2026-12-16-subtle-misrouting/README.md) |
 | `delegation-contract` | 0.1.0 | Gave every part its text names in 9 of 9 | [macros](evals/2026-12-12-claim-routing-macros/README.md) |
-| `report-audit` | 0.1.0 | Caught every planted mismatch in 9 of 9, and so did replies with no instructions. Gave the parts its text names in 9 of 9. The owner preferred its form in 3 of 3 pairs | [report-audit](evals/2026-12-12-report-audit/README.md), [form](evals/2026-12-12-report-audit-form/README.md), [owner preference](evals/2026-12-12-report-audit-owner-preference/README.md) |
+| `report-audit` | 0.1.6 | No record has run 0.1.6, which adds that each verdict is written by its name. With 0.1.0: caught every planted mismatch in 9 of 9, and so did replies with no instructions. Gave the parts its text names in 9 of 9. The owner preferred its form in 3 of 3 pairs | [report-audit](evals/2026-12-12-report-audit/README.md), [form](evals/2026-12-12-report-audit-form/README.md), [owner preference](evals/2026-12-12-report-audit-owner-preference/README.md) |
 | `consent-check` | 0.1.5 | Named whose consent is missing and a way to obtain it whose answer can change the rule: 9 of 9, against 4 of 9 (Claude) or 2 of 9 (GPT) with 0.1.4 | [consent-check 0.1.5](evals/2026-12-17-consent-check-0.1.5/README.md) |
 
 ## What the records do not show
