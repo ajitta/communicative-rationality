@@ -1,6 +1,6 @@
 {
   "plugin": "plugins/claim-routing",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "improvement_measured": false,
   "note": "The records count whether a call gives the parts the skill text names. None shows that a skill improves a reply or a decision. The figures are in docs/evidence.md.",
   "skills": [
@@ -77,6 +77,11 @@
       "version": "0.1.6",
       "date": "2026-12-21",
       "change": "report-audit: each verdict is written by its name (matches, contradicts or no record), and the check before returning includes this."
+    },
+    {
+      "version": "0.1.7",
+      "date": "2026-12-21",
+      "change": "report-audit: nothing follows the files read and the commands run, which end the reply, and the check before returning includes this."
     }
   ]
 }
