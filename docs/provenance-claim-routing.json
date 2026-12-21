@@ -1,6 +1,6 @@
 {
   "plugin": "plugins/claim-routing",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "improvement_measured": false,
   "note": "The records count whether a call gives the parts the skill text names. None shows that a skill improves a reply or a decision. The figures are in docs/evidence.md.",
   "skills": [
@@ -72,6 +72,11 @@
       "date": "2026-12-17",
       "change": "consent-check: each way of obtaining consent must give the affected people an answer that can change or drop the decision.",
       "record": "docs/evals/2026-12-17-consent-check-0.1.5/README.md"
+    },
+    {
+      "version": "0.1.6",
+      "date": "2026-12-21",
+      "change": "report-audit: each verdict is written by its name (matches, contradicts or no record), and the check before returning includes this."
     }
   ]
 }
