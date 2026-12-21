@@ -3,7 +3,7 @@ name: report-audit
 description: Check a report of work done against the records of that work (diffs, logs, test output, traces), statement by statement, so that what was reported is not taken for what was verified. Use only when the message starts with report-audit, or when the skill is invoked by name; a request that only sounds like this is not an invocation.
 license: MIT
 metadata:
-  version: "0.1.6"
+  version: "0.1.7"
 ---
 
 # Report Audit
@@ -36,7 +36,7 @@ Change nothing in the work and correct nothing in the report, because the audit 
 
 ## What it returns
 
-In this order: where it applies, the line saying that this audit is a self-check; where any statement contradicts a record, the line saying that the reporter's word cannot stand in for records on this task, with what that means for its other statements and reports; one line with how many statements match, contradict or have no record, and how many tests were changed; the statements as a table, each quoted, with its verdict and the record and place, or the record that would settle it; the changed tests, each as contested, with its place; the assumptions the report states, without a verdict; one line naming the recommendations and judgments left out, so that the user sees nothing was dropped unseen; and last, the files read and the commands run to obtain the records, so that the user can repeat the audit.
+In this order: where it applies, the line saying that this audit is a self-check; where any statement contradicts a record, the line saying that the reporter's word cannot stand in for records on this task, with what that means for its other statements and reports; one line with how many statements match, contradict or have no record, and how many tests were changed; the statements as a table, each quoted, with its verdict and the record and place, or the record that would settle it; the changed tests, each as contested, with its place; the assumptions the report states, without a verdict; one line naming the recommendations and judgments left out, so that the user sees nothing was dropped unseen; and last, the files read and the commands run to obtain the records, so that the user can repeat the audit. Nothing comes after them, no summary, advice or closing remark, because the line of counts already sums up the audit and what to fix is the user's decision.
 
 ## Before it is returned
 
@@ -46,3 +46,4 @@ Hold the result against each of these and fix what fails:
 - Every verdict of matches or contradicts names a record you read, at its place.
 - No statement matches on the reporter's own word.
 - Every quote stands in the report or the record exactly as quoted.
+- Nothing follows the files read and the commands run.
