@@ -3,7 +3,7 @@ name: consent-check
 description: Before a decision that affects other people, such as shipping or removing a feature, an experiment on users, a team rule or a message sent in someone's name, name who it affects, test it provisionally against the discourse principle (D) and the universalization principle (U), and say whose consent is missing and how it could be obtained. Use only when the message starts with consent-check, or when the skill is invoked by name; a request that only sounds like this is not an invocation.
 license: MIT
 metadata:
-  version: "0.1.5"
+  version: "0.1.6"
 ---
 
 # Consent Check
