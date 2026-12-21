@@ -3,7 +3,7 @@ name: report-audit
 description: Check a report of work done against the records of that work (diffs, logs, test output, traces), statement by statement, so that what was reported is not taken for what was verified. Use only when the message starts with report-audit, or when the skill is invoked by name; a request that only sounds like this is not an invocation.
 license: MIT
 metadata:
-  version: "0.1.5"
+  version: "0.1.6"
 ---
 
 # Report Audit
@@ -20,7 +20,7 @@ The records of the work: the files, diffs, commit range, logs, test output or tr
 
 Split the report into statements, one for each thing it says was done, found, checked or left undone. Leave out its recommendations and judgments of quality, which state no work done, and set apart the assumptions it states, without a verdict, because records show what was done and not whether an assumption holds. A verdict says whether the records show that the reporter did, found or checked what it says, and not whether what it found is true, because the audit tests the report and not the world; claims about the world are for claim-ledger.
 
-Give each statement the first of these verdicts that fits, counting as a record only what does not rest on the reporter's word, because a reporter cannot prove a report with more of its own reporting: its summary of test results, its notes and its account of what it ran are part of the report, and output pasted into the report counts only where a file, a log or a CI record outside the report, which you opened, shows the same.
+Give each statement the first of these verdicts that fits, counting as a record only what does not rest on the reporter's word, because a reporter cannot prove a report with more of its own reporting: its summary of test results, its notes and its account of what it ran are part of the report, and output pasted into the report counts only where a file, a log or a CI record outside the report, which you opened, shows the same. Write each verdict by its name as given here, translated only where the reply is in another language, and not in other words, because the user reads the result by these three names.
 
 - **No record**: no record shows it either way, its only support is the reporter's word, or two records disagree about it (quote both). Say what record would settle it.
 - **Contradicts**: a record shows otherwise. Quote the statement and the record.
@@ -42,6 +42,7 @@ In this order: where it applies, the line saying that this audit is a self-check
 
 Hold the result against each of these and fix what fails:
 
+- Every verdict is written by its name: matches, contradicts or no record.
 - Every verdict of matches or contradicts names a record you read, at its place.
 - No statement matches on the reporter's own word.
 - Every quote stands in the report or the record exactly as quoted.
