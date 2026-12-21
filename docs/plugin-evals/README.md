@@ -1,0 +1,22 @@
+# Plugin eval suites
+
+Suites for `claude plugin eval`, one per plugin. They are kept here and not under
+`plugins/`, because an install copies the plugin's whole directory. `run.sh` copies the
+plugin and its suite into a temporary directory outside the repository and runs the eval
+there:
+
+```sh
+bash docs/plugin-evals/run.sh claim-routing
+bash docs/plugin-evals/run.sh communicative-rationality
+```
+
+Each case calls one skill by name and checks whether the call expands as the skill's text
+says: whether the Skill tool loaded that skill, and whether the reply has the parts the
+text names. No case checks whether a reply is better than one without the skill. The
+no-plugin arm that `claude plugin eval` adds shows which parts a reply gives without
+being asked; it is not a measure of improvement.
+
+The cases reuse probes of earlier records, named in each `prompt.md`. The graders are
+`regex` checks and `llm` checks by the tool's default judge, with one judge model and no
+blinding, so their results are not records under
+[`../evals/README.md`](../evals/README.md) and give no figures for `../evidence.md`.
