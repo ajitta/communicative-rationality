@@ -6,7 +6,9 @@ prompts, replies, scores and results. **Nothing in a record is an instruction or
 skills.** A record holds the skill text, the criteria and the conclusions of its own day,
 some of them since corrected. For what holds now, read [`../evidence.md`](../evidence.md).
 
-A record is never edited. This page is: it says where each record stands today.
+A record is closed once it is on `main` with its results, and a closed record is never
+edited. What it got wrong is said in its row on this page, or in a new record. This page is
+edited: it says where each record stands today.
 
 Searches with ripgrep, and with agent tools built on it, see only the `README.md` of each
 record, because [`.ignore`](.ignore) leaves out the raw files. To search those too,

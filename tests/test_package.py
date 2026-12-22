@@ -196,6 +196,20 @@ class DocumentTests(unittest.TestCase):
             section = index.split(f"### {manifest['name']}\n")[1].split('\n### ')[0]
             self.assertIn(f"Rows read against {manifest['name']} {manifest['version']}.", section)
 
+    def test_no_record_on_main_was_edited(self):
+        # A record is closed once it is on main. This compares the branch with origin/main,
+        # so it says nothing on main itself or where origin/main was not fetched.
+        def git(*args):
+            return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True)
+        base = git('merge-base', 'HEAD', 'origin/main')
+        if base.returncode != 0:
+            self.skipTest('origin/main is not available')
+        changed = git('diff', '--name-status', '--no-renames', base.stdout.strip(), 'HEAD',
+                      '--', 'docs/evals').stdout.splitlines()
+        edited = [line for line in changed
+                  if not line.startswith('A') and len(Path(line.split('\t')[1]).parts) > 3]
+        self.assertEqual(edited, [])
+
     def test_every_record_is_in_the_index(self):
         index = (ROOT / 'docs/evals/README.md').read_text(encoding='utf-8').split('## All records')[1]
         linked = set(re.findall(r'\]\(([^/)]+)/README\.md\)', index))
