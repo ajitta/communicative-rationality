@@ -1,7 +1,7 @@
 # Eval records
 
 Each directory is one record: a run, a rescore of earlier replies, a reanalysis, or a
-decision about a text with the review behind it. A record of a run holds its plan,
+decision about a text with what it rests on. A record of a run holds its plan,
 prompts, replies, scores and results. **Nothing in a record is an instruction or a description of the current
 skills.** A record holds the skill text, the criteria and the conclusions of its own day,
 some of them since corrected. For what holds now, read [`../evidence.md`](../evidence.md).
@@ -37,8 +37,8 @@ use `rg --no-ignore` or `git grep`.
 
 ## All records
 
-The last column says where a record stands today. "Yes" means that its figures are about
-wording still shipped. "Superseded" means that a later record or a later wording replaced
+The last column says where a record stands today. "Yes" means that what the record shows
+still holds for what is shipped. "Superseded" means that a later record or a later wording replaced
 what its figures are about. "History" marks a decision or a review with no figure in use.
 Any other entry names the part that still applies, or what happened to the rest.
 
@@ -49,7 +49,7 @@ Rows read against communicative-rationality 0.4.4.
 
 | Record | Text | What it did | Still applies? |
 |---|---|---|---|
-| [preference-form](2026-12-10-preference-form/README.md) | drafts to 0.1.0 | The Principles as an account preference, against none | Form no longer shipped |
+| [preference-form](2026-12-10-preference-form/README.md) | drafts to 0.1.0 | The Principles as an account preference, against none | Form no longer shipped. Its replies without instructions are the baseline of the item 1 and sincerity figures |
 | [skill-form](2026-12-10-skill-form/README.md) | 0.1.0 | The loaded skill, with and one turn after the call | Items 1 and 4, sincerity |
 | [subagent-activation](2026-12-10-subagent-activation/README.md) | 0.1.0 | Whether a subagent calls the skill, by wording of the request | Yes, Claude Code only |
 | [subagent-english-example](2026-12-10-subagent-english-example/README.md) | 0.1.0 | The same, with the README's English example | Yes, Claude Code only |

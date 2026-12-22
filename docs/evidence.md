@@ -14,9 +14,11 @@ Three warnings before you quote a figure:
   them the repository's instruction file and the index of the owner's memory notes, in
   every condition ([multi-turn-varied](evals/2026-12-17-multi-turn-varied/README.md)). The
   other records were not checked for this.
-- **A figure belongs to the model that wrote the replies.** Seven of the 48 record READMEs
-  name a Claude model, `claude-opus-5-5` or `claude-fable-5-2`. The others do not say which
-  model wrote their replies.
+- **A figure belongs to the model that wrote the replies.** Five of the 48 record READMEs
+  give the identifier of that model: `claude-opus-5-5` in clause6-revised, the two subagent
+  records and multi-turn-varied, and `claude-fable-5-2` in consent-check 0.1.5. Nine more
+  say only that the replies came from the Agent tool's `opus` setting. The others name no
+  reply model.
 
 ## What applies to the current text
 
@@ -52,8 +54,9 @@ skill improves a reply or a decision.
 
 - **The drafts did not change.** On a decision announced on the leaders' vote, both the
   mode skill (0.4.3) and claim-ledger (0.1.4) said that the people affected have to agree,
-  and replies without instructions did not. But no draft in any condition made the
-  decision depend on them ([subtle misrouting](evals/2026-12-16-subtle-misrouting/README.md)).
+  and replies without instructions did not. The judge families agreed on that request, but
+  the criterion failed over the record's two requests, so this is no count. No draft in any
+  condition made the decision depend on them ([subtle misrouting](evals/2026-12-16-subtle-misrouting/README.md)).
 - **The consent criteria share the skills' own wording.** They show that a skill does what
   its text says, not that a decision is better for it.
 - **Whether the mode skill raises or lowers fabrication is not known.** Two definitions
