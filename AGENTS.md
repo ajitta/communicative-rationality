@@ -17,6 +17,10 @@ marketplace paths pointed at the plugin directory. The READMEs link to the ZIPs 
 `LICENSE`, a `SKILL.md`, an `agents/openai.yaml`), and after a version change delete the
 ZIP of the version before.
 
+A plugin reaches users from `main`: the marketplace commands and the ZIP links in the
+READMEs read that branch. So a change under `plugins/` goes to `main` together with its new
+version, its `changes` entry and its ZIPs.
+
 The skill is the only distribution form, at the owner's choice. Do not ship the principles
 as standing instructions or as an always-apply rule without the owner's request.
 
