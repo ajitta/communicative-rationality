@@ -3,7 +3,7 @@
 import argparse
 import json
 from pathlib import Path
-from zipfile import ZIP_DEFLATED, ZipFile
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -19,9 +19,15 @@ def package_plugin(plugin, output_dir):
         if agent_metadata.is_file():
             files.append(agent_metadata)
 
-    with ZipFile(archive_path, 'w', compression=ZIP_DEFLATED) as archive:
+    # Fixed entry metadata, so that a rebuild of unchanged files gives the same bytes and
+    # git shows a ZIP as changed only when a file in it changed.
+    with ZipFile(archive_path, 'w') as archive:
         for path in files:
-            archive.writestr(path.relative_to(plugin).as_posix(), path.read_bytes())
+            entry = ZipInfo(path.relative_to(plugin).as_posix(), date_time=(1980, 1, 1, 0, 0, 0))
+            entry.compress_type = ZIP_DEFLATED
+            entry.create_system = 3
+            entry.external_attr = 0o644 << 16
+            archive.writestr(entry, path.read_bytes())
     return archive_path
 
 

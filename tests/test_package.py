@@ -405,6 +405,17 @@ class ChatGPTArchiveTests(unittest.TestCase):
                             self.assertEqual(archive.read(path), (plugin / path).read_bytes(), path)
             self.assertCountEqual([path.name for path in output.iterdir()], expected_archives)
 
+            # A second build of the same files gives the same bytes.
+            with tempfile.TemporaryDirectory() as again:
+                subprocess.run(
+                    [sys.executable, str(ROOT / 'scripts/package_plugins.py'),
+                     '--output-dir', again],
+                    check=True, capture_output=True,
+                )
+                for filename in expected_archives:
+                    self.assertEqual((Path(again) / filename).read_bytes(),
+                                     (output / filename).read_bytes(), filename)
+
             # The READMEs link to the ZIPs committed in release/, so those must be the
             # current build and no older one may be left beside them.
             committed = ROOT / 'release'
