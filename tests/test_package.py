@@ -226,16 +226,29 @@ class DocumentTests(unittest.TestCase):
 
     def test_ripgrep_sees_only_the_readme_of_each_record(self):
         # docs/evals/.ignore keeps the raw files of the records out of searches, from
-        # whichever directory the search starts.
+        # whichever directory the search starts, and leaves each record's README in.
         if not shutil.which('rg'):
             self.skipTest('ripgrep is not installed')
-        for cwd, target in ((ROOT, '.'), (ROOT, 'docs'), (ROOT, 'docs/evals'),
-                            (ROOT / 'docs/evals', '.')):
-            found = subprocess.run(['rg', '--files', target], cwd=cwd, check=True,
-                                   capture_output=True, text=True).stdout.splitlines()
-            raw = [f for f in found
-                   if re.search(r'(^|/)\d{4}-\d\d-\d\d-[^/]+/', f) and not f.endswith('/README.md')]
-            self.assertEqual(raw, [], f'rg --files {target} in {cwd}')
+        evals = ROOT / 'docs/evals'
+        records = sorted(p.name for p in evals.iterdir() if p.is_dir())
+        nested = next(p for p in sorted((evals / records[0]).iterdir()) if p.is_dir())
+
+        def search(cwd, target):
+            found = subprocess.run(['rg', '--files', target], cwd=cwd, capture_output=True,
+                                   text=True).stdout.splitlines()
+            return [(Path(cwd) / f).resolve().relative_to(evals) for f in found
+                    if evals in (Path(cwd) / f).resolve().parents]
+
+        for cwd, target in ((ROOT, '.'), (ROOT, 'docs'), (ROOT, 'docs/evals'), (evals, '.')):
+            found = search(cwd, target)
+            self.assertEqual(sorted(f.parts[0] for f in found if f.name == 'README.md' and len(f.parts) == 2),
+                             records, f'rg --files {target} in {cwd}')
+            self.assertEqual([f for f in found if len(f.parts) > 1 and f.parts[1:] != ('README.md',)],
+                             [], f'rg --files {target} in {cwd}')
+        # Started inside a record, or below it, a search finds no raw file either.
+        self.assertEqual(search(evals / records[0], '.'), [Path(records[0]) / 'README.md'])
+        self.assertEqual(search(nested, '.'), [])
+        self.assertEqual(search(ROOT, nested.relative_to(ROOT).as_posix()), [])
 
 
 class SelfContainedTests(unittest.TestCase):
