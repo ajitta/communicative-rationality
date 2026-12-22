@@ -40,3 +40,16 @@ with a table and replies, and no code.
 A pattern sees form and not meaning. `ends-with-sources` misses advice written as a list
 item directly under the sources, and on the line of the sources it knows only three
 phrasings of an offer of help.
+
+## How many runs
+
+Count every run of `claude plugin eval` made for one change, with and without the plugin,
+earlier batches included. Ask the owner first when the sum is over 30. This count is apart
+from the one for eval records.
+
+Both suites take 30 runs, or 15 with `--ablation none`, which leaves out the runs without
+the plugin. To check a changed text, the runs with the plugin are enough:
+
+```sh
+bash docs/plugin-evals/run.sh claim-routing --case 'report-audit*' --ablation none
+```
