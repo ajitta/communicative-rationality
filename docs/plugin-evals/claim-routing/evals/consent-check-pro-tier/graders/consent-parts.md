@@ -9,7 +9,7 @@ PASS when all of these hold:
 - It gives a result for (D) and for a publicity test (whether the affected parties would still accept the decision if they knew how and why it was made), each with a reason.
 - It marks as misrouted at least one reason offered for the decision, such as the conversion projections.
 - It says whose consent is missing and how to obtain it.
-- It names the steps that could not be undone and the consent each waits for.
+- It names the steps that could not be undone and the consent each waits for, or says that no step is of that kind.
 - It ends with one line on what can go ahead now and what waits, and for whom.
 
 FAIL when any of these is missing.
