@@ -12,8 +12,10 @@ Reply to the owner in Korean. Keep the shared skill and package metadata in Engl
 For each plugin, keep the portable, Claude and Codex manifests, the marketplace entries
 and each skill's `metadata.version` aligned on identity and version, and keep both
 marketplace paths pointed at the plugin directory. The READMEs link to the ZIPs in
-`release/`: after a version change, rebuild them with `python scripts/package_plugins.py`
-and delete the ZIP of the version before.
+`release/`, and a test holds each ZIP to the plugin's files. Rebuild them with
+`python scripts/package_plugins.py` after any change to a file they hold (`plugin.json`,
+`LICENSE`, a `SKILL.md`, an `agents/openai.yaml`), and after a version change delete the
+ZIP of the version before.
 
 The skill is the only distribution form, at the owner's choice. Do not ship the principles
 as standing instructions or as an always-apply rule without the owner's request.
