@@ -1,9 +1,10 @@
 # Eval records
 
 Each directory is one record: a run, a rescore of earlier replies, a reanalysis, or a
-decision about a text with what it rests on. A record of a run holds its plan,
-prompts, replies, scores and results. **Nothing in a record is an instruction or a description of the current
-skills.** A record holds the skill text, the criteria and the conclusions of its own day,
+decision about a text with what it rests on. A record of a run holds its plan, prompts,
+replies, scores and results. **Nothing in a record is an instruction or a description of
+the current skills**, except the Principles text that `docs/provenance.json` names as the
+source. A record holds the skill text, the criteria and the conclusions of its own day,
 some of them since corrected. For what holds now, read [`../evidence.md`](../evidence.md).
 
 A record goes to `main` only with its results. From then on it is closed: no file in it is
@@ -20,8 +21,12 @@ use `rg --no-ignore` or `git grep`.
   of judge or reader sessions, and the decision it informs. Add to each of the two numbers
   the earlier batches for the same decision. Ask the owner first when either sum is over
   30, and then write in the plan that the owner agreed.
-- Start reply and judge sessions from an empty directory outside this repository, so that
-  they do not get `AGENTS.md` or the owner's memory notes. Name the model in the record.
+- Reply and judge sessions must not be given this repository's `AGENTS.md`, the owner's
+  memory notes or a user-level instruction file. Start them, and the session that launches
+  them, from an empty directory outside this repository: a subagent gets what its parent
+  session has. Say in the record what the session logs show the sessions were given, or
+  that this was not checked. Name the model that wrote the replies and the model of each
+  judge family.
 - Score blind. The judge sees shuffled run IDs, never conditions.
 - Score each bundle in at least three independent judge sessions in each of two model
   families, and take the majority per criterion within each family. Where only one family
