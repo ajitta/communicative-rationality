@@ -202,7 +202,7 @@ class DocumentTests(unittest.TestCase):
         index = (ROOT / 'docs/evals/README.md').read_text(encoding='utf-8')
         for plugin in (PLUGIN, ROUTING):
             manifest = load(plugin / 'plugin.json')
-            section = index.split(f"### {manifest['name']}\n")[1].split('\n### ')[0]
+            section = index.split(f"### {manifest['name']}\n")[1].split('\n|')[0]
             self.assertIn(f"Rows read against {manifest['name']} {manifest['version']}.", section)
 
     def test_no_record_on_main_was_edited(self):
