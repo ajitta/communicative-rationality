@@ -22,7 +22,7 @@ Three warnings before you quote a figure:
 
 ## What applies to the current text
 
-communicative-rationality 0.4.5, whose skill text is that of 0.4.4. "Claude / GPT" are the majorities of three blind judge
+communicative-rationality 0.4.5. Its skill text is that of 0.4.4. "Claude / GPT" are the majorities of three blind judge
 sessions in each model family. Four records had readers of the Claude family only: round
 3, consent definition, harder probes and 0.4.4 replies. The two subagent records are
 counts from the host's log, with no judge.
