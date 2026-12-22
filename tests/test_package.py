@@ -1,5 +1,6 @@
 import json
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -28,22 +29,34 @@ class PackageTests(unittest.TestCase):
         claude = load(PLUGIN / '.claude-plugin/plugin.json')
         codex = load(PLUGIN / '.codex-plugin/plugin.json')
         portable = load(PLUGIN / 'plugin.json')
-        market = load('.claude-plugin/marketplace.json')['plugins'][0]
+        market = market_entry('.claude-plugin/marketplace.json', 'communicative-rationality')
         head, _ = frontmatter(SKILL.read_text(encoding='utf-8'))
         skill_version = re.search(r'version:\s*"([^"]+)"', head).group(1)
         versions = {claude['version'], codex['version'], portable['version'], market['version'], skill_version}
         self.assertEqual(len(versions), 1, versions)
         names = {claude['name'], codex['name'], portable['name'], market['name']}
         self.assertEqual(names, {'communicative-rationality'})
+        for manifest in (claude, codex, portable, market):
+            self.assertEqual(manifest['description'], claude['description'])
         for manifest in (claude, codex, portable):
             self.assertEqual(manifest['license'], 'MIT')
-            self.assertEqual(manifest['description'], claude['description'])
 
     def test_marketplaces_point_at_the_plugin(self):
-        self.assertEqual(load('.claude-plugin/marketplace.json')['plugins'][0]['source'],
-                         './plugins/communicative-rationality')
-        self.assertEqual(load('.agents/plugins/marketplace.json')['plugins'][0]['source']['path'],
-                         './plugins/communicative-rationality')
+        self.assertEqual(
+            market_entry('.claude-plugin/marketplace.json', 'communicative-rationality')['source'],
+            './plugins/communicative-rationality')
+        self.assertEqual(
+            market_entry('.agents/plugins/marketplace.json',
+                         'communicative-rationality')['source']['path'],
+            './plugins/communicative-rationality')
+
+    def test_both_marketplaces_list_the_two_plugins_and_nothing_else(self):
+        plugins = sorted(p.name for p in (ROOT / 'plugins').iterdir() if p.is_dir())
+        self.assertEqual(plugins, ['claim-routing', 'communicative-rationality'])
+        for path in ('.claude-plugin/marketplace.json', '.agents/plugins/marketplace.json'):
+            market = load(path)
+            self.assertEqual(market['name'], 'communicative-rationality', path)
+            self.assertEqual(sorted(p['name'] for p in market['plugins']), plugins, path)
 
     def test_skill_name_matches_directory(self):
         head, _ = frontmatter(SKILL.read_text(encoding='utf-8'))
@@ -131,6 +144,22 @@ class ClaimRoutingTests(unittest.TestCase):
             self.assertTrue((ROOT / path).is_file(), path)
 
 
+SKIPPED_DIRS = {'.git', '.venv', '.serena', '__pycache__', 'release', 'researches'}
+TEXT_SUFFIXES = {'.md', '.json', '.py', '.sh', '.yml', '.yaml', '.txt', '.ignore', ''}
+
+
+def documents(suffix=None):
+    """The text files of the repository outside the eval records and the research notes."""
+    for path in sorted(ROOT.rglob('*')):
+        relative = path.relative_to(ROOT)
+        if not path.is_file() or SKIPPED_DIRS & set(relative.parts):
+            continue
+        if relative.parts[:2] == ('docs', 'evals') and len(relative.parts) > 3:
+            continue
+        if path.suffix == suffix or (suffix is None and path.suffix in TEXT_SUFFIXES):
+            yield path
+
+
 class DocumentTests(unittest.TestCase):
     EVIDENCE = ROOT / 'docs/evidence.md'
 
@@ -155,18 +184,58 @@ class DocumentTests(unittest.TestCase):
                              load(plugin / 'plugin.json')['version'], name)
 
     def test_relative_links_lead_somewhere(self):
-        for name in ('README.md', 'README.ko.md', 'EXAMPLES.md', 'docs/evidence.md',
-                     'docs/evals/README.md'):
-            path = ROOT / name
+        for path in documents('.md'):
             for link in re.findall(r'\]\(([^)#\s]+)', path.read_text(encoding='utf-8')):
                 if not link.startswith('http'):
-                    self.assertTrue((path.parent / link).exists(), f'{name}: {link}')
+                    self.assertTrue((path.parent / link).exists(),
+                                    f'{path.relative_to(ROOT).as_posix()}: {link}')
 
     def test_korean_stays_in_the_korean_readme(self):
-        for name in ('README.md', 'EXAMPLES.md', 'AGENTS.md', 'docs/evidence.md',
-                     'docs/evals/README.md'):
-            text = (ROOT / name).read_text(encoding='utf-8')
-            self.assertIsNone(re.search('[\uac00-\ud7a3]', text), name)
+        # The records and the research notes may hold Korean too; documents() leaves
+        # them out.
+        for path in documents():
+            if path.name == 'README.ko.md':
+                continue
+            text = path.read_text(encoding='utf-8')
+            self.assertIsNone(re.search('[\uac00-\ud7a3]', text),
+                              path.relative_to(ROOT).as_posix())
+
+    def test_the_two_readmes_have_the_same_structure(self):
+        # "Same content in both" cannot be checked by a test. This holds the part that
+        # can: the same sections in the same order, each with as many table rows, list
+        # items and code blocks, and the same link targets. Read the sentences yourself.
+        def outline(name):
+            sections, links = [], set()
+            for line in (ROOT / name).read_text(encoding='utf-8').splitlines():
+                heading = re.match(r'(#+) ', line)
+                if heading:
+                    sections.append([len(heading.group(1)), 0, 0, 0])
+                elif line.startswith('|'):
+                    sections[-1][1] += 1
+                elif re.match(r'(- |\d+\. )', line):
+                    sections[-1][2] += 1
+                elif line.startswith('```'):
+                    sections[-1][3] += 1
+                for link in re.findall(r'\]\(([^)\s]+)', line):
+                    if not link.startswith('#') and link not in ('README.md', 'README.ko.md'):
+                        links.add(link)
+            return sections, links
+        english, korean = outline('README.md'), outline('README.ko.md')
+        self.assertEqual(english[0], korean[0], 'level, table rows, list items, fences')
+        self.assertEqual(english[1], korean[1])
+
+    def test_ripgrep_sees_only_the_readme_of_each_record(self):
+        # docs/evals/.ignore keeps the raw files of the records out of searches, from
+        # whichever directory the search starts.
+        if not shutil.which('rg'):
+            self.skipTest('ripgrep is not installed')
+        for cwd, target in ((ROOT, '.'), (ROOT, 'docs'), (ROOT, 'docs/evals'),
+                            (ROOT / 'docs/evals', '.')):
+            found = subprocess.run(['rg', '--files', target], cwd=cwd, check=True,
+                                   capture_output=True, text=True).stdout.splitlines()
+            raw = [f for f in found
+                   if re.search(r'(^|/)\d{4}-\d\d-\d\d-[^/]+/', f) and not f.endswith('/README.md')]
+            self.assertEqual(raw, [], f'rg --files {target} in {cwd}')
 
 
 class SelfContainedTests(unittest.TestCase):
@@ -230,6 +299,16 @@ class ChatGPTArchiveTests(unittest.TestCase):
                         for path in expected_files:
                             self.assertEqual(archive.read(path), (plugin / path).read_bytes(), path)
             self.assertCountEqual([path.name for path in output.iterdir()], expected_archives)
+
+            # The READMEs link to the ZIPs committed in release/, so those must be the
+            # current build and no older one may be left beside them.
+            committed = ROOT / 'release'
+            self.assertCountEqual([path.name for path in committed.iterdir()], expected_archives)
+            for filename in expected_archives:
+                with ZipFile(output / filename) as built, ZipFile(committed / filename) as kept:
+                    self.assertCountEqual(kept.namelist(), built.namelist(), filename)
+                    for name in built.namelist():
+                        self.assertEqual(kept.read(name), built.read(name), f'{filename}: {name}')
 
 
 if __name__ == '__main__':
