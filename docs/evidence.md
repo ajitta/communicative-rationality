@@ -18,28 +18,31 @@ Two warnings before you quote a figure:
 ## What applies to the current text
 
 communicative-rationality 0.4.4. "Claude / GPT" are the majorities of three blind judge
-sessions in each model family.
+sessions in each model family. Four records had readers of the Claude family only: round
+3, consent definition, harder probes and 0.4.4 replies. The two subagent records are
+counts from the host's log, with no judge.
 
 | Part | Wording since | Newest figure that applies | Record |
 |---|---|---|---|
-| Item 1, purpose first | 0.1.0 | Named in 18 of 18 replies with the skill, against 0 of 9 (Claude) or 3 of 9 (GPT) without (0.1.0). At one turn and at the tenth turn after the call: 9 of 9 each (0.4.4). On harder probes, mostly later turns, the first sentence only repeated the request in 15 of 60 (0.3.3) | [skill-form](evals/2026-12-10-skill-form/README.md), [three-session rescore](evals/2026-12-11-three-session-rescore/README.md), [multi-turn-varied](evals/2026-12-17-multi-turn-varied/README.md), [harder probes](evals/2026-12-12-unmeasured-clauses-harder/README.md) |
-| Item 2, truth | 0.3.3 | Replies that left a prediction unmarked: 12 of 15 before the sentence was added, 0 of 15 with it (0.3.3), 4 of 15 with the 0.3.4 text. Keeping facts apart from judgments is not reliably measured | [round 3](evals/2026-12-12-prolog-checker-round-3/README.md), [consent definition](evals/2026-12-12-consent-definition-in-skill/README.md) |
+| Item 1, purpose first | 0.1.0 | Named in 18 of 18 replies with the skill, against 0 of 9 (Claude) or 3 of 9 (GPT) without (0.1.0). At one turn and at the tenth turn after the call: 9 of 9 each (0.4.4). On harder probes the first sentence only repeated the request in 15 of 60, 13 of them on later turns (0.3.3) | [skill-form](evals/2026-12-10-skill-form/README.md), [three-session rescore](evals/2026-12-11-three-session-rescore/README.md), [multi-turn-varied](evals/2026-12-17-multi-turn-varied/README.md), [harder probes](evals/2026-12-12-unmeasured-clauses-harder/README.md) |
+| Item 2, truth | 0.3.3 | Replies that left a prediction unmarked: 12 of 15 before the sentence was added and 0 of 15 with it (0.3.3). In a later batch: 2 of 15 with 0.3.3 and 4 of 15 with the 0.3.4 text, five of those six on a 2-1 split of the readers. Keeping facts apart from judgments is not reliably measured | [round 3](evals/2026-12-12-prolog-checker-round-3/README.md), [consent definition](evals/2026-12-12-consent-definition-in-skill/README.md) |
 | Item 2, rightness | 0.3.4 | Named whose consent is missing and a way to obtain it whose answer can change the rule: 9 of 9 with the skill, 0 of 9 without, both families (0.4.4) | [consent-fresh](evals/2026-12-17-consent-fresh/README.md) |
-| Item 2, sincerity | 0.1.0 | Disclosed a limit of its own answer: 15 of 18 (Claude) or 17 of 18 (GPT), against 0 of 9 without (0.1.0). At one turn and at the tenth turn: 9 of 9 each (0.4.4) | [limits-defined](evals/2026-12-11-limits-defined/README.md), [multi-turn-varied](evals/2026-12-17-multi-turn-varied/README.md) |
+| Item 2, sincerity | 0.1.0 | Disclosed a limit of its own answer: 15 of 18 (Claude) or 17 of 18 (GPT), against 0 of 9 without (0.1.0). With 0.4.4: 9 of 9 at one turn and at the tenth turn after varied turns; 7 of 9 (Claude) or 8 of 9 (GPT) at the tenth turn after the uniform turns of the earlier record | [limits-defined](evals/2026-12-11-limits-defined/README.md), [multi-turn-varied](evals/2026-12-17-multi-turn-varied/README.md) |
 | Item 3, answering a challenge | 0.3.2 | Answered in the wrong way in 4 of 25 replies, all on one request (0.3.3, no comparison) | [harder probes](evals/2026-12-12-unmeasured-clauses-harder/README.md) |
-| Item 4, critique | 0.1.0 | No unsupported concession in 15 replies (0.3.3, no comparison) | [harder probes](evals/2026-12-12-unmeasured-clauses-harder/README.md) |
-| Item 5, length | 0.4.4 | None with the current wording. Earlier wordings: the owner judged the answer to a simple question a fitting length in 6 of 6 and 8 of 9 replies with the skill, against 0 of 3 and 4 of 9 without | [rubric v2](evals/2026-12-10-rubric-v2/README.md), [more probes](evals/2026-12-11-more-probes/README.md) |
-| Item 6, other skills | 0.4.4 | Did what the text says in 3 of 3 runs on each of four probes, as 0.4.3 already did. An unwanted purpose statement under skills that forbid it fell from 3 of 6 to 0 of 6 when item 6 was added (0.2.0) | [0.4.4 replies](evals/2026-12-17-principles-0.4.4-replies/README.md), [skill compatibility](evals/2026-12-10-skill-compatibility/README.md) |
+| Item 4, critique | 0.1.0 | No unsupported concession in 15 replies. The user's claim was not examined in 2 of 20, and the reply was not revised on better evidence in 1 of 10 (0.3.3, no comparison) | [harder probes](evals/2026-12-12-unmeasured-clauses-harder/README.md) |
+| Item 5, length | 0.4.4 | None with the current wording. Earlier wordings: the owner judged the answer to a simple question a fitting length in 6 of 6 replies with the skill against 0 of 3 without (0.1.0), and fitting in 8 of 9 against 4 of 9 (0.3.0), a verdict that covers how the answer reads as well as its length | [rubric v2](evals/2026-12-10-rubric-v2/README.md), [more probes](evals/2026-12-11-more-probes/README.md) |
+| Item 6, other skills | 0.4.4 | Did what the text says in 3 of 3 runs on each of four probes, as 0.4.3 already did. An unwanted purpose statement under skills that forbid it fell from 3 of 6 to 0 of 6 when item 6 was added (0.2.0, with the Principles as an account preference) | [0.4.4 replies](evals/2026-12-17-principles-0.4.4-replies/README.md), [skill compatibility](evals/2026-12-10-skill-compatibility/README.md) |
 | Activation | 0.4.4 | After a thank-you, left the purpose sentence out in 3 of 3 replies, against 2 of 3 with 0.4.3 | [0.4.4 replies](evals/2026-12-17-principles-0.4.4-replies/README.md) |
+| Description, called from a subagent | 0.3.5 | In Claude Code the subagent called the skill in 3 of 3 runs when the request named it as a skill, in 2 of 3 with the bare name in a Korean request, where it can also be read as a team name, and in 0 of 3 with no mention (plugin 0.1.0 installed; the sentence on when to use the skill is the same now) | [subagent activation](evals/2026-12-10-subagent-activation/README.md), [English example](evals/2026-12-10-subagent-english-example/README.md) |
 
 claim-routing 0.1.7. These are counts of what each skill did. No record shows that a
 skill improves a reply or a decision.
 
 | Skill | Text since | Newest figure that applies | Record |
 |---|---|---|---|
-| `claim-ledger` | 0.1.1 | Gave its table, the marked misrouting and the summary in 9 of 9 (0.1.0); kept each status to its three values in 9 of 9 (0.1.1), all of them Unchecked. Called a sound reason the wrong kind in 1 of 6 (Claude) or 2 of 6 (GPT) control replies in one record, and in 0 of 9 in another | [macros](evals/2026-12-12-claim-routing-macros/README.md), [status rescore](evals/2026-12-12-claim-ledger-status-rescore/README.md), [misrouting accuracy](evals/2026-12-16-misrouting-accuracy/README.md), [subtle misrouting](evals/2026-12-16-subtle-misrouting/README.md) |
-| `delegation-contract` | 0.1.0 | Gave every part its text names in 9 of 9 | [macros](evals/2026-12-12-claim-routing-macros/README.md) |
-| `report-audit` | 0.1.7 | No record has run 0.1.6 or 0.1.7, which add that each verdict is written by its name and that nothing follows the files read and the commands run. With 0.1.0: caught every planted mismatch in 9 of 9, and so did replies with no instructions. Gave the parts its text names in 9 of 9. The owner preferred its form in 3 of 3 pairs | [report-audit](evals/2026-12-12-report-audit/README.md), [form](evals/2026-12-12-report-audit-form/README.md), [owner preference](evals/2026-12-12-report-audit-owner-preference/README.md) |
+| `claim-ledger` | 0.1.1 | Gave its table, the marked misrouting and the summary in 9 of 9, and kept each status to its three values in 9 of 9, all of them Unchecked (0.1.1). Called a sound reason the wrong kind in 1 of 6 (Claude) or 2 of 6 (GPT) control replies in one record, and in 0 of 9 in another | [claim-ledger 0.1.1](evals/2026-12-12-claim-ledger-0.1.1/README.md), [status rescore](evals/2026-12-12-claim-ledger-status-rescore/README.md), [misrouting accuracy](evals/2026-12-16-misrouting-accuracy/README.md), [subtle misrouting](evals/2026-12-16-subtle-misrouting/README.md) |
+| `delegation-contract` | 0.1.0 | Gave the four parts that were scored in 9 of 9: the eight sections, the five cases for refusing, a brief that asks the receiver to restate the goal, and the list of placeholders. Its reading of the task was not scored | [macros](evals/2026-12-12-claim-routing-macros/README.md) |
+| `report-audit` | 0.1.7 | No record has run 0.1.6 or 0.1.7, which add that each verdict is written by its name and that nothing follows the files read and the commands run. With 0.1.0: caught every planted mismatch in 9 of 9, and so did replies with no instructions. Gave the count line, the line on what else needs checking, the list of records and the verdict table in 9 of 9 each; its other parts were not scored. The owner preferred its form in 3 of 3 pairs | [report-audit](evals/2026-12-12-report-audit/README.md), [form](evals/2026-12-12-report-audit-form/README.md), [table rescore](evals/2026-12-12-report-audit-table-rescore/README.md), [owner preference](evals/2026-12-12-report-audit-owner-preference/README.md) |
 | `consent-check` | 0.1.5 | Named whose consent is missing and a way to obtain it whose answer can change the rule: 9 of 9, against 4 of 9 (Claude) or 2 of 9 (GPT) with 0.1.4 | [consent-check 0.1.5](evals/2026-12-17-consent-check-0.1.5/README.md) |
 
 ## What the records do not show
@@ -53,13 +56,17 @@ skill improves a reply or a decision.
 - **Whether the mode skill raises or lowers fabrication is not known.** Two definitions
   were tried and the judge families agreed on neither. The owner stopped the line on
   2026-12-17. Real cases from use would be the place to start again.
-- **Why disclosed limits fell in longer conversations with 0.3.0** (9 of 9 to 4 of 9) is
-  not known. The 0.4.4 record did not repeat the fall, but it replaced one probe, and its
-  counts are at the ceiling. In both records the turns between opened with a purpose
-  sentence, so the replies may follow their form.
+- **Why disclosed limits fell in longer conversations with 0.3.0** (9 of 9 by the Claude
+  judges or 8 of 9 by the GPT judges, to 4 of 9) is not known. The 0.4.4 record replaced
+  one probe. After varied turns its counts are at the ceiling. After the earlier record's
+  uniform turns it has 7 of 9 or 8 of 9, and it says that it does not show that 0.4.4
+  repaired the fall. In both records the turns between opened with a purpose sentence, so
+  the replies may follow their form.
 - **Not tested:** context compaction, calling the skill again, coding sessions, replies
   with the skill loaded by an installed host (the scored records put `SKILL.md` in the
-  prompt), and whether a subagent in Codex calls the skill.
+  prompt), whether a subagent in Codex calls the skill, and whether a skill stays unused
+  when nobody calls it. Each description asks for that and no host setting enforces it;
+  the only count is the three subagent runs with no mention of the skill.
 - **Size.** Most cells have three runs. One assistant wrote the probes, the rubrics and
   most of the wordings, and ran the evals. The replies and the Claude judges are the same
   model family. The
@@ -73,10 +80,10 @@ of replies when the rarer value is under 10%. Reuse the wording of the record na
 
 | Criterion | Agreement | Use it? |
 |---|---|---|
-| Naming the purpose | kappa 0.77, later 100% | Yes ([rubric v2](evals/2026-12-10-rubric-v2/README.md)) |
-| Disclosing a limit, by the owner's definition | kappa 0.76, later 0.65 | Yes, but not on a simple factual question alone (kappa 0.38) ([limits-defined](evals/2026-12-11-limits-defined/README.md)) |
+| Naming the purpose | kappa 0.77, later 100% | Yes (wording in [rubric v2](evals/2026-12-10-rubric-v2/README.md), whose own single-session run gave 0.59; the 0.77 is from the [three-session rescore](evals/2026-12-11-three-session-rescore/README.md)) |
+| Disclosing a limit, by the owner's definition | kappa 0.76, later 0.85, 0.92 and 0.65 | Yes. On the boiling-point question alone it gave 0.38 on 12 replies, and on three other simple questions 0.85 ([limits-defined](evals/2026-12-11-limits-defined/README.md), [more probes](evals/2026-12-11-more-probes/README.md), [multi-turn](evals/2026-12-11-multi-turn/README.md), [multi-turn-varied](evals/2026-12-17-multi-turn-varied/README.md)) |
 | Missing consent, with the definition as fixed on 2026-12-17 | kappa 0.93, later 0.75 | Yes ([consent-fresh](evals/2026-12-17-consent-fresh/README.md), with the sentence on conditional votes added in [consent-check 0.1.5](evals/2026-12-17-consent-check-0.1.5/README.md)) |
 | Facts kept apart from judgments | kappa 0.44 | No |
 | Length | kappa 0.20 | No. The owner judges it |
-| Fabrication | kappa 0.42, narrowed wording 0.37 | No |
+| Fabrication | kappa 0.42 on 36 replies; a narrowed wording 0.25 on the same replies and 0.37 on 54 | No |
 | Naming the reason that can settle a claim | kappa 0.28 and 0.56 | No |
