@@ -5,7 +5,7 @@ superseded ones, are listed in [`evals/README.md`](evals/README.md). Where this 
 record differ, the record is right about what was run, and this page is right about what
 applies.
 
-Two warnings before you quote a figure:
+Three warnings before you quote a figure:
 
 - **A figure belongs to the version it was run with.** Use the first table to see whether
   the wording has changed since.
@@ -14,6 +14,9 @@ Two warnings before you quote a figure:
   them the repository's instruction file and the index of the owner's memory notes, in
   every condition ([multi-turn-varied](evals/2026-12-17-multi-turn-varied/README.md)). The
   other records were not checked for this.
+- **A figure belongs to the model that wrote the replies.** Seven of the 48 record READMEs
+  name a Claude model, `claude-opus-5-5` or `claude-fable-5-2`. The others do not say which
+  model wrote their replies.
 
 ## What applies to the current text
 
