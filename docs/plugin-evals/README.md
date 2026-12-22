@@ -22,4 +22,6 @@ judge model and no blinding, so their results are not records under
 [`../evals/README.md`](../evals/README.md) and give no figures for `../evidence.md`. Use a
 suite to see whether a call still gives the parts after a skill's text has changed. An
 `llm` grader restates the parts of the text it checks, so change it together with that
-text.
+text. The exception is `missing-consent.md` of camera-rule: it carries the criterion that
+`../evidence.md` lists as usable, which asks for more than the skill's text, so a failure
+there is not a failure to follow the text, and it changes when that criterion does.

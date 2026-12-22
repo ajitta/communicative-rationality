@@ -39,7 +39,8 @@ plugin text for the rest.
   explicit request from the owner, a new record under `docs/evals/` that holds the new
   text and says what was run with it and what was not, and an updated `principles` entry.
 - The Activation section, the name, the frontmatter and the host metadata may change
-  without a new eval.
+  without a new record. Keep each manifest's `shortDescription` to 30 characters, the
+  limit of the ChatGPT upload; a test checks it.
 - Where a grader in `docs/plugin-evals/` restates the text you change, change it too.
 - Add one entry per version to `changes` in `docs/provenance.json` or
   `docs/provenance-claim-routing.json`: what changed in the plugin, in a sentence or two.
