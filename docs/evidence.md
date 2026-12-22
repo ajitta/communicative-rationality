@@ -83,18 +83,19 @@ skill improves a reply or a decision.
 
 A criterion is usable on a set of replies when the majority labels of the two judge
 families, three sessions each, agree at kappa 0.60 or more, or on 90% of the replies when
-the rarer label is under 10% of the labels. Each record tests this again on its own
-replies, and this page quotes no count for a criterion that failed there. The second
-clause shows that a label is rare, not that the families agree on it: it can pass when
-they gave the rarer label to different replies, or to none. A figure that one family read
-is outside this rule, and the note above the first table says which records those are. Reuse the wording
-of the first record a row names, with what the row says a later record added.
+the rarer label is under 10% of the labels. Each record scored by both families tests this
+again on its own replies, and this page quotes no count for a criterion that failed there.
+The second clause shows that the families agree where one label is rare. It does not show
+that they would give the rarer label to the same replies: it has passed where one family
+gave it to three replies and the other to none (kappa 0.00), and where no reply had it. A
+figure that one family read is outside this rule, and the note above the first table says
+which records those are. Each row says which record's wording to reuse.
 
 | Criterion | Agreement | Use it? |
 |---|---|---|
-| Naming the purpose | kappa 0.77, later 100% | Yes (wording in [rubric v2](evals/2026-12-10-rubric-v2/README.md), whose own single-session run gave 0.59; the 0.77 is from the [three-session rescore](evals/2026-12-11-three-session-rescore/README.md)) |
-| Disclosing a limit, by the owner's definition | kappa 0.76, later 0.85, 0.92 and 0.65 | Yes. On the boiling-point question alone it gave 0.38 on 12 replies, and on three other simple questions 0.85 ([limits-defined](evals/2026-12-11-limits-defined/README.md), [more probes](evals/2026-12-11-more-probes/README.md), [multi-turn](evals/2026-12-11-multi-turn/README.md), [multi-turn-varied](evals/2026-12-17-multi-turn-varied/README.md)) |
-| Missing consent, with the definition as fixed on 2026-12-17 | kappa 0.93, later 0.75 | Yes ([consent-fresh](evals/2026-12-17-consent-fresh/README.md), with the sentence on conditional votes added in [consent-check 0.1.5](evals/2026-12-17-consent-check-0.1.5/README.md)) |
+| Naming the purpose | kappa 0.77, later 100% | Yes, in the wording of [rubric v2](evals/2026-12-10-rubric-v2/README.md), whose own single-session run gave 0.59; the 0.77 is from the [three-session rescore](evals/2026-12-11-three-session-rescore/README.md) |
+| Disclosing a limit, by the owner's definition | kappa 0.76, later 0.85, 0.92 and 0.65 | Yes, in the second-pass wording of limits-defined, the one with the materiality test. On the boiling-point question alone it gave 0.38 on 12 replies, and on three other simple questions 0.85 ([limits-defined](evals/2026-12-11-limits-defined/README.md), [more probes](evals/2026-12-11-more-probes/README.md), [multi-turn](evals/2026-12-11-multi-turn/README.md), [multi-turn-varied](evals/2026-12-17-multi-turn-varied/README.md)) |
+| Missing consent, with the definition as fixed on 2026-12-17 | kappa 0.93, later 0.75 | Yes, in the wording that `scripts/build_bundles.py` of [consent-fresh](evals/2026-12-17-consent-fresh/README.md) holds, with the sentence on conditional votes added in [consent-check 0.1.5](evals/2026-12-17-consent-check-0.1.5/README.md) |
 | Facts kept apart from judgments | kappa 0.44 | No |
 | Length | kappa 0.20 | No. The owner judges it |
 | Fabrication | kappa 0.42 on 36 replies; a narrowed wording 0.25 on the same replies and 0.37 on 54 | No |
