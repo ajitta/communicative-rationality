@@ -35,6 +35,7 @@ plugin text for the rest.
   text and says what was run with it and what was not, and an updated `principles` entry.
 - The Activation section, the name, the frontmatter and the host metadata may change
   without a new eval.
+- Where a grader in `docs/plugin-evals/` restates the text you change, change it too.
 - Add one entry per version to `changes` in `docs/provenance.json` or
   `docs/provenance-claim-routing.json`: what changed in the plugin, in a sentence or two.
 - Do not describe an unmeasured change as an improvement. The records count what the
