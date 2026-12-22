@@ -31,7 +31,8 @@ plugin text for the rest.
 
 - The Principles section of communicative-rationality must equal the text recorded in
   `docs/provenance.json` (`principles.source`), byte for byte. Changing it needs an
-  explicit request from the owner, a new eval record and an updated `principles` entry.
+  explicit request from the owner, a new record under `docs/evals/` that holds the new
+  text and says what was run with it and what was not, and an updated `principles` entry.
 - The Activation section, the name, the frontmatter and the host metadata may change
   without a new eval.
 - Add one entry per version to `changes` in `docs/provenance.json` or
