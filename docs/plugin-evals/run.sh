@@ -6,7 +6,7 @@
 #
 #   bash docs/plugin-evals/run.sh <plugin> [extra claude plugin eval options...]
 set -euo pipefail
-plugin="$1"; shift
+plugin="${1:?usage: run.sh <plugin> [claude plugin eval options...]}"; shift
 root="$(cd "$(dirname "$0")/../.." && pwd)"
 [ -d "$root/plugins/$plugin" ] || { echo "no plugin: $plugin" >&2; exit 1; }
 work="$(mktemp -d "${TMPDIR:-/tmp}/plugin-eval-$plugin.XXXXXX")"

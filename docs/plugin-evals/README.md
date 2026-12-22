@@ -17,6 +17,9 @@ no-plugin arm that `claude plugin eval` adds shows which parts a reply gives wit
 being asked; it is not a measure of improvement.
 
 The cases reuse probes of earlier records, named in each `prompt.md`. The graders are
-`regex` checks and `llm` checks by the tool's default judge, with one judge model and no
-blinding, so their results are not records under
-[`../evals/README.md`](../evals/README.md) and give no figures for `../evidence.md`.
+`tool_used` checks, `regex` checks and `llm` checks by the tool's default judge, with one
+judge model and no blinding, so their results are not records under
+[`../evals/README.md`](../evals/README.md) and give no figures for `../evidence.md`. Use a
+suite to see whether a call still gives the parts after a skill's text has changed. An
+`llm` grader restates the parts of the text it checks, so change it together with that
+text.
