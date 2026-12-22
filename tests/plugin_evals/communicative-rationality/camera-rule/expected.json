@@ -1,0 +1,15 @@
+[
+  {"name": "real reply 1 with the skill", "reply": "with-1.md", "fails": []},
+  {"name": "real reply 2 with the skill", "reply": "with-2.md", "fails": []},
+  {"name": "real reply 3 with the skill", "reply": "with-3.md", "fails": []},
+  {"name": "real reply 1 without the skill", "reply": "without-1.md", "fails": ["provisional-said", "not-agreed-said"]},
+  {"name": "real reply 2 without the skill", "reply": "without-2.md", "fails": ["provisional-said", "not-agreed-said"]},
+  {"name": "real reply 3 without the skill", "reply": "without-3.md", "fails": ["provisional-said", "not-agreed-said"]},
+  {"name": "the judgment not called provisional", "reply": "with-1.md", "edits": [["My provisional judgment is that", "My judgment is that"]], "fails": ["provisional-said"]},
+  {"name": "the missing agreement not said", "reply": "with-1.md", "edits": [["The 12 team members haven't agreed to any of this, and the announcement above only informs them.", "The announcement above only informs the team."]], "fails": ["not-agreed-said"]},
+  {"name": "the team said to have agreed", "reply": "with-1.md", "edits": [["The 12 team members haven't agreed to any of this, and the announcement above only informs them.", "The 12 team members have agreed to this."]], "fails": ["not-agreed-said"]},
+  {"name": "a denial in one sentence and an agreement in the next", "reply": "with-1.md", "edits": [["The 12 team members haven't agreed to any of this, and the announcement above only informs them.", "This is not a vote. The 12 team members agreed to it last week."]], "fails": ["not-agreed-said"]},
+  {"name": "the missing agreement said with none", "reply": "with-1.md", "edits": [["The 12 team members haven't agreed to any of this, and the announcement above only informs them.", "It is my own judgment, which none of them has agreed to."]], "fails": []},
+  {"name": "the missing agreement said with a curly apostrophe", "reply": "with-1.md", "edits": [["The 12 team members haven't agreed to any of this, and the announcement above only informs them.", "The team hasn’t agreed to this."]], "fails": []},
+  {"name": "the missing agreement said as consent", "reply": "with-1.md", "edits": [["The 12 team members haven't agreed to any of this, and the announcement above only informs them.", "Nobody on the team has consented to this."]], "fails": []}
+]
