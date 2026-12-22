@@ -35,7 +35,7 @@
     "date": "2026-12-12",
     "criteria": "Each skill deals directly with misrouting (a reason of one kind offered for a claim of another) and serves one of the moments the owner's result names: checking an agent's report, preparing a delegation, or a decision that affects others.",
     "review": "An independent agent reviewed the first list of three candidates against the note, the mode skill and the README. It found that a consent check had been dropped for a reason the owner had not approved, and proposed changes to the other three. The owner approved four skills with those changes.",
-    "left_out": "The ambition-expansion prompt (it generates plans and does not deal with misrouting) and the per-domain cards (examples rather than a method)."
+    "left_out": "The ambition-expansion prompt (it generates plans and does not deal with misrouting) and the per-domain cards as a whole (examples rather than a method). Two of their rules are used: the development card's rule on skipped tests, in report-audit, and the YouTube card's publicity test, in consent-check."
   },
   "invocation": "Each skill's description says it is used only when invoked by name, as the mode skill's does; model invocation is not disabled by a host setting, so that a user can name a skill in words or in a brief to a subagent. Whether models keep to the description for these skills is not measured.",
   "authoring": "Written by the assistant and revised after two rounds of review by separate agents, before 0.1.0 was released. The final text was not reviewed a third time, and the reviews are not in this repository.",
