@@ -29,7 +29,8 @@ use `rg --no-ignore` or `git grep`.
 - Report what was measured, with which version and in which form, and keep limits next to
   the figures.
 - Afterwards add a row below, correct the rows the record supersedes, and update
-  `../evidence.md`.
+  `../evidence.md`. After a version change, read every row of that plugin again and set
+  the version in the line above its table.
 
 ## All records
 
@@ -37,6 +38,8 @@ use `rg --no-ignore` or `git grep`.
 
 
 ### communicative-rationality
+
+Rows read against communicative-rationality 0.4.4.
 
 | Record | Text | What it did | Still applies? |
 |---|---|---|---|
@@ -78,6 +81,8 @@ use `rg --no-ignore` or `git grep`.
 | [unsupported-specifics-rescore](2026-12-17-unsupported-specifics-rescore/README.md) | no runs | A narrower wording of fabrication: not usable | Yes, as a negative result |
 
 ### claim-routing
+
+Rows read against claim-routing 0.1.7.
 
 | Record | Text | What it did | Still applies? |
 |---|---|---|---|
