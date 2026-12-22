@@ -15,7 +15,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          # The test that no record on main was edited compares the branch with origin/main.
+          # Two tests compare the branch with origin/main: no record on main was edited,
+          # and a changed plugin has a new version.
           fetch-depth: 0
       - uses: actions/setup-python@v7
         with:
@@ -23,7 +24,10 @@ jobs:
       - name: Unit tests
         # One test runs ripgrep against docs/evals/.ignore and skips itself without it.
         run: |
-          command -v rg || { sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ripgrep; }
+          if ! command -v rg; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ripgrep
+          fi
           python -m unittest discover -s tests -v
       - name: Claude Code validation
         run: |

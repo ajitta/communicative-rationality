@@ -1,4 +1,5 @@
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -151,7 +152,8 @@ TEXT_SUFFIXES = {'.md', '.json', '.py', '.sh', '.yml', '.yaml', '.txt', ''}
 def git(*args):
     """Run git in the repository; None where git is not installed."""
     try:
-        return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True)
+        return subprocess.run(['git', '-c', 'core.quotepath=off', *args], cwd=ROOT,
+                              capture_output=True, encoding='utf-8')
     except OSError:
         return None
 
@@ -215,10 +217,11 @@ class DocumentTests(unittest.TestCase):
             self.assertIn(f"Rows read against {manifest['name']} {manifest['version']}.", section)
 
     def test_no_record_on_main_was_edited(self):
-        # A record is closed once it is on main: a branch may not change, delete or add a
-        # file in a record directory that origin/main has. This compares the branch with
-        # origin/main, so it says nothing once HEAD is origin/main, or where origin/main
-        # was not fetched.
+        # A record goes to main only with its results, and from then on it is closed: a
+        # branch may not change, delete or add a file in a record directory that
+        # origin/main has. Whether a record has its results is not checked. This compares
+        # the branch with origin/main, so it says nothing once HEAD is origin/main, or
+        # where origin/main was not fetched.
         base = git('merge-base', 'HEAD', 'origin/main')
         if base is None or base.returncode != 0:
             self.skipTest('origin/main is not available')
@@ -246,7 +249,9 @@ class DocumentTests(unittest.TestCase):
             if not git('diff', '--name-only', base, 'HEAD', '--', path).stdout.strip():
                 continue
             before = json.loads(git('show', f'{base}:{path}/plugin.json').stdout)['version']
-            self.assertNotEqual(load(plugin / 'plugin.json')['version'], before, path)
+            now = json.loads(git('show', f'HEAD:{path}/plugin.json').stdout)['version']
+            self.assertGreater(tuple(int(n) for n in now.split('.')),
+                               tuple(int(n) for n in before.split('.')), path)
 
     def test_every_record_is_in_the_index(self):
         index = (ROOT / 'docs/evals/README.md').read_text(encoding='utf-8').split('## All records')[1]
@@ -327,9 +332,9 @@ class DocumentTests(unittest.TestCase):
 
         def search(cwd, target):
             found = subprocess.run(['rg', '--files', target], cwd=cwd, capture_output=True,
-                                   text=True).stdout.splitlines()
-            return [(Path(cwd) / f).resolve().relative_to(evals) for f in found
-                    if evals in (Path(cwd) / f).resolve().parents]
+                                   encoding='utf-8').stdout.splitlines()
+            paths = [os.path.normpath(os.path.join(cwd, f)) for f in found]
+            return [Path(p).relative_to(evals) for p in paths if p.startswith(f'{evals}{os.sep}')]
 
         for cwd, target in ((ROOT, '.'), (ROOT, 'docs'), (ROOT, 'docs/evals'), (evals, '.')):
             found = search(cwd, target)
@@ -405,7 +410,14 @@ class ChatGPTArchiveTests(unittest.TestCase):
                             self.assertEqual(archive.read(path), (plugin / path).read_bytes(), path)
             self.assertCountEqual([path.name for path in output.iterdir()], expected_archives)
 
-            # A second build of the same files gives the same bytes.
+            # Every entry has the fixed metadata, so that a second build of the same
+            # files gives the same bytes.
+            for filename in expected_archives:
+                with ZipFile(output / filename) as archive:
+                    for info in archive.infolist():
+                        self.assertEqual(
+                            (info.date_time, info.create_system, info.external_attr),
+                            ((1980, 1, 1, 0, 0, 0), 3, 0o644 << 16), info.filename)
             with tempfile.TemporaryDirectory() as again:
                 subprocess.run(
                     [sys.executable, str(ROOT / 'scripts/package_plugins.py'),
