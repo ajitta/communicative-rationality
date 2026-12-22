@@ -37,7 +37,10 @@ use `rg --no-ignore` or `git grep`.
 
 ## All records
 
-"Superseded" means that the text or the criterion it tested has been replaced.
+The last column says where a record stands today. "Yes" means that its figures are about
+wording still shipped. "Superseded" means that a later record or a later wording replaced
+what its figures are about. "History" marks a decision or a review with no figure in use.
+Any other entry names the part that still applies, or what happened to the rest.
 
 
 ### communicative-rationality
