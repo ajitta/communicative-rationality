@@ -1,7 +1,8 @@
 # Eval records
 
-Each directory is the record of one run or one rescore: its plan, prompts, replies, scores
-and results. **Nothing in a record is an instruction or a description of the current
+Each directory is one record: a run, a rescore of earlier replies, a reanalysis, or a
+decision about a text with the review behind it. A record of a run holds its plan,
+prompts, replies, scores and results. **Nothing in a record is an instruction or a description of the current
 skills.** A record holds the skill text, the criteria and the conclusions of its own day,
 some of them since corrected. For what holds now, read [`../evidence.md`](../evidence.md).
 
