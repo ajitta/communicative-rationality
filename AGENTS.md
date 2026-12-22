@@ -11,7 +11,9 @@ Reply to the owner in Korean. Keep the shared skill and package metadata in Engl
 
 For each plugin, keep the portable, Claude and Codex manifests, the marketplace entries
 and each skill's `metadata.version` aligned on identity and version, and keep both
-marketplace paths pointed at the plugin directory.
+marketplace paths pointed at the plugin directory. The READMEs link to the ZIPs in
+`release/`: after a version change, rebuild them with `python scripts/package_plugins.py`
+and delete the ZIP of the version before.
 
 The skill is the only distribution form, at the owner's choice. Do not ship the principles
 as standing instructions or as an always-apply rule without the owner's request.
@@ -43,7 +45,7 @@ overtakes instead of adding beside it: git keeps the old text.
 
 | Document | Holds |
 |---|---|
-| `README.md`, `README.ko.md` | What a user needs now, for the current versions. Same content in both |
+| `README.md`, `README.ko.md` | What a user needs now, for the current versions. Same content in both: the tests compare their structure, and the sentences are yours to compare |
 | `docs/evidence.md` | Which figures apply to the current text, what is not shown, which criteria can be used |
 | `docs/provenance*.json` | Where each text comes from, and what changed in each version |
 | `EXAMPLES.md` | Quotes of real replies, each linked to its original, in English or translated, with the version that gave them |
