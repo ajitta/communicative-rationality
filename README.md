@@ -46,8 +46,8 @@ that, it applies the principles to every reply until you tell it to stop.
 
 ### ChatGPT account upload
 
-- [Download Communicative Rationality 0.4.4](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.4.zip)
-- [Download Claim Routing 0.1.7](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.7.zip)
+- [Download Communicative Rationality 0.4.5](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.5.zip)
+- [Download Claim Routing 0.1.8](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.8.zip)
 
 To rebuild the ZIPs in `release/`, run `python scripts/package_plugins.py`
 from the repository root.
@@ -152,8 +152,8 @@ skill gives the parts of its text that were scored. None shows that a skill impr
 reply or a decision:
 
 - `report-audit` caught no more planted mismatches than replies without instructions did.
-  What it adds is the form of the report. No eval record has run the two sentences that
-  0.1.6 and 0.1.7 added to its text.
+  What it adds is the form of the report. No eval record has run the wording that
+  0.1.6 to 0.1.8 changed in its text.
 - `claim-ledger` called a sound reason the wrong kind in 1 or 2 of 6 control replies in one
   record, and in none of 9 in another.
 - `consent-check` named whose consent was missing and a way to obtain it that can change

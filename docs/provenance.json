@@ -94,6 +94,11 @@
       "change": "Item 6 says when a skill is in use again and names what a complete list of parts keeps out; item 5's short answer applies where item 1's opening sentence opens the reply; the Activation section also leaves that sentence out of the reply to a later message that carries no request, such as a thank-you. Back-translated and reviewed; replies were run afterwards (docs/evals/2026-12-17-principles-0.4.4-replies).",
       "principles": "docs/evals/2026-12-16-principles-0.4.4/texts/principles-0.4.4.txt",
       "record": "docs/evals/2026-12-16-principles-0.4.4/README.md"
+    },
+    {
+      "version": "0.4.5",
+      "date": "2026-12-22",
+      "change": "The plugin README says that the description asks for calls by name and that no setting enforces it, in place of \"It does not load on its own\". The skill text is unchanged."
     }
   ]
 }

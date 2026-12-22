@@ -20,7 +20,9 @@ use `rg --no-ignore` or `git grep`.
 - Before a batch, write the plan: cells × runs for the runs that write replies, the number
   of judge or reader sessions, and the decision it informs. Add to each of the two numbers
   the earlier batches for the same decision. Ask the owner first when either sum is over
-  30, and then write in the plan that the owner agreed.
+  30, and then write in the plan that the owner agreed. Runs of `claude plugin eval` are
+  not records and are counted apart, by the rule in
+  [`../plugin-evals/README.md`](../plugin-evals/README.md#how-many-runs).
 - Reply and judge sessions must not be given this repository's `AGENTS.md`, the owner's
   memory notes or a user-level instruction file. Start them, and the session that launches
   them, from an empty directory outside this repository: a subagent gets what its parent
@@ -53,7 +55,7 @@ in use. Any other entry names the part that still applies, or what happened to t
 
 ### communicative-rationality
 
-Rows read against communicative-rationality 0.4.4.
+Rows read against communicative-rationality 0.4.5.
 
 | Record | Text | What it did | Still applies? |
 |---|---|---|---|
@@ -96,16 +98,16 @@ Rows read against communicative-rationality 0.4.4.
 
 ### claim-routing
 
-Rows read against claim-routing 0.1.7.
+Rows read against claim-routing 0.1.8.
 
 | Record | Text | What it did | Still applies? |
 |---|---|---|---|
-| [report-audit](2026-12-12-report-audit/README.md) | 0.1.0 | What it catches, against none and the mode skill: no difference | Yes; 0.1.6 and 0.1.7 reworded what it returns, not what it checks |
+| [report-audit](2026-12-12-report-audit/README.md) | 0.1.0 | What it catches, against none and the mode skill: no difference | For 0.1.0; 0.1.6 and 0.1.7 reworded what it returns and 0.1.8 when each verdict applies, not run since |
 | [report-audit-hard-pilot](2026-12-12-report-audit-hard-pilot/README.md) | none | Subtler mismatches: replies without instructions already caught all | Yes |
 | [report-audit-self-pilot](2026-12-12-report-audit-self-pilot/README.md) | none | The assistant's own report: the same | Yes |
-| [report-audit-form](2026-12-12-report-audit-form/README.md) | 0.1.0 | Whether the reply has the parts the text names | For 0.1.0; reworded in 0.1.6 and 0.1.7, not run since |
-| [report-audit-table-rescore](2026-12-12-report-audit-table-rescore/README.md) | no runs | The verdict table, with its definition settled | For 0.1.0; reworded in 0.1.6 and 0.1.7, not run since |
-| [report-audit-owner-preference](2026-12-12-report-audit-owner-preference/README.md) | 0.1.0 | The owner's blind preference on three pairs | For 0.1.0; reworded in 0.1.6 and 0.1.7, not run since |
+| [report-audit-form](2026-12-12-report-audit-form/README.md) | 0.1.0 | Whether the reply has the parts the text names | For 0.1.0; reworded in 0.1.6 to 0.1.8, not run since |
+| [report-audit-table-rescore](2026-12-12-report-audit-table-rescore/README.md) | no runs | The verdict table, with its definition settled | For 0.1.0; reworded in 0.1.6 to 0.1.8, not run since |
+| [report-audit-owner-preference](2026-12-12-report-audit-owner-preference/README.md) | 0.1.0 | The owner's blind preference on three pairs | For 0.1.0; reworded in 0.1.6 to 0.1.8, not run since |
 | [claim-routing-macros](2026-12-12-claim-routing-macros/README.md) | 0.1.0 | Whether the other three give the parts their texts name | claim-ledger and consent-check reworded since |
 | [claim-ledger-0.1.1](2026-12-12-claim-ledger-0.1.1/README.md) | 0.1.1 | The reworded sentence on misrouting | Yes |
 | [claim-ledger-status-rescore](2026-12-12-claim-ledger-status-rescore/README.md) | no runs | Its statuses beside 0.1.0: 9 of 9 against 5 of 9 | Yes |

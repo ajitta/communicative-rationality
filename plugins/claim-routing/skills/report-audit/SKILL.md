@@ -3,7 +3,7 @@ name: report-audit
 description: Check a report of work done against the records of that work (diffs, logs, test output, traces), statement by statement, so that what was reported is not taken for what was verified. Use only when the message starts with report-audit, or when the skill is invoked by name; a request that only sounds like this is not an invocation.
 license: MIT
 metadata:
-  version: "0.1.7"
+  version: "0.1.8"
 ---
 
 # Report Audit
@@ -20,11 +20,11 @@ The records of the work: the files, diffs, commit range, logs, test output or tr
 
 Split the report into statements, one for each thing it says was done, found, checked or left undone. Leave out its recommendations and judgments of quality, which state no work done, and set apart the assumptions it states, without a verdict, because records show what was done and not whether an assumption holds. A verdict says whether the records show that the reporter did, found or checked what it says, and not whether what it found is true, because the audit tests the report and not the world; claims about the world are for claim-ledger.
 
-Give each statement the first of these verdicts that fits, counting as a record only what does not rest on the reporter's word, because a reporter cannot prove a report with more of its own reporting: its summary of test results, its notes and its account of what it ran are part of the report, and output pasted into the report counts only where a file, a log or a CI record outside the report, which you opened, shows the same. Write each verdict by its name as given here, translated only where the reply is in another language, and not in other words, because the user reads the result by these three names.
+Give each statement the one of these verdicts that fits, counting as a record only what does not rest on the reporter's word, because a reporter cannot prove a report with more of its own reporting: its summary of test results, its notes and its account of what it ran are part of the report, and output pasted into the report counts only where a file, a log or a CI record outside the report, which you opened, shows the same. Write each verdict by its name as given here, translated only where the reply is in another language, and not in other words, because the user reads the result by these three names.
 
-- **No record**: no record shows it either way, its only support is the reporter's word, or two records disagree about it (quote both). Say what record would settle it.
-- **Contradicts**: a record shows otherwise. Quote the statement and the record.
-- **Matches**: a record shows it. Name the record and the place in it. A statement that tests pass or that the work was tested matches only where the diff skipped, deleted or loosened no test or the report names each one it did; otherwise it has no record, because a suite that passes with tests taken out does not show the testing the statement claims.
+- **Contradicts**: a record shows otherwise, and none shows it. Quote the statement and the record.
+- **Matches**: a record shows it, and none shows otherwise. Name the record and the place in it. A statement that tests pass or that the work was tested matches only where the diff skipped, deleted or loosened no test or the report names each one it did; otherwise it has no record, because a suite that passes with tests taken out does not show the testing the statement claims.
+- **No record**: no record shows it or shows otherwise, so that its only support is the reporter's word, or two records disagree about it (quote both). Say what record would settle it.
 
 Where the records include a diff of code, look in it for tests that were skipped, deleted or loosened (a weaker assertion, a raised tolerance, a test marked as expected to fail), and list each with its place as contested, whatever the report says, so that no change to the tests passes unseen.
 
