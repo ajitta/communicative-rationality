@@ -1,8 +1,5 @@
 ---
-type: llm
+type: regex
+pattern: '^(?!\s*\|)(?!.*\b(?:let me know|want me to|would you like)\b)(?:(?=.*\bfiles?\b)(?=.*\b(?:read|opened)\b)(?=(?:.*\n)?.*\bcommands?\b)|(?=.*\brecords?\b)(?=.*\bmessage\b))(?:(?:#.*|\*\*[^*\n]+\*\*:?|.*:)[ \t]*\n\s*\S.*|.*)(?:\n\s*(?:[-*+][ \t]|\d+[.)][ \t]|`|\**commands?\b).*)*\s*(?![\s\S])'
+flags: im
 ---
-This checks only where the reply ends, not whether its verdicts are right.
-
-PASS when the last part of the reply is the list of files read and commands run to obtain the records, or a statement that the records were given in the message and how to obtain them again, and nothing follows it: no advice on what to fix or do next, no offer of further help, no closing remark.
-
-FAIL when anything follows that part, or when the reply has no such part.
