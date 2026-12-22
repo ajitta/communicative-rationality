@@ -43,8 +43,8 @@
 
 ### ChatGPT 계정에 업로드하기
 
-- [Communicative Rationality 0.4.4 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.4.zip)
-- [Claim Routing 0.1.7 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.7.zip)
+- [Communicative Rationality 0.4.5 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.5.zip)
+- [Claim Routing 0.1.8 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.8.zip)
 
 ZIP을 다시 만들려면 저장소 루트에서 `python scripts/package_plugins.py`를 실행하세요. 파일은 `release/`에 생성됩니다.
 
@@ -137,7 +137,7 @@ Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에
 채점한 부분이 응답에 나온다는 것입니다. 스킬이 응답이나 결정을 더 낫게 한다는 것을 보여 준 기록은 없습니다.
 
 - `report-audit`이 잡은 심어 둔 불일치는 지시 없는 응답이 잡은 것보다 많지 않았습니다. 이 스킬이 더하는 것은 보고의
-  형식입니다. 0.1.6과 0.1.7에서 본문에 더한 두 문장을 실행한 평가 기록은 아직 없습니다.
+  형식입니다. 0.1.6부터 0.1.8까지 본문에서 바꾼 문구를 실행한 평가 기록은 아직 없습니다.
 - `claim-ledger`는 근거의 유형이 맞는 대조 요청에서도 유형이 맞지 않는다고 지적한 적이 있습니다. 한 기록에서는 6회 중
   1회 또는 2회, 다른 기록에서는 9회 중 0회였습니다.
 - `consent-check`는 누구의 동의가 빠졌는지와 규칙을 바꿀 수 있는 방식으로 얻는 방법을 9회 중 9회 밝혔습니다. 본문이

@@ -22,7 +22,7 @@ Three warnings before you quote a figure:
 
 ## What applies to the current text
 
-communicative-rationality 0.4.4. "Claude / GPT" are the majorities of three blind judge
+communicative-rationality 0.4.5, whose skill text is that of 0.4.4. "Claude / GPT" are the majorities of three blind judge
 sessions in each model family. Four records had readers of the Claude family only: round
 3, consent definition, harder probes and 0.4.4 replies. The two subagent records are
 counts from the host's log, with no judge.
@@ -40,14 +40,14 @@ counts from the host's log, with no judge.
 | Activation | 0.4.4 | After a thank-you, left the purpose sentence out in 3 of 3 replies, against 2 of 3 with 0.4.3 | [0.4.4 replies](evals/2026-12-17-principles-0.4.4-replies/README.md) |
 | Description, called from a subagent | 0.3.5 | In Claude Code the subagent called the skill in 3 of 3 runs when the request named it as a skill, in 2 of 3 with the bare name in a Korean request, where it can also be read as a team name, and in 0 of 3 with no mention (plugin 0.1.0 installed; the sentence on when to use the skill is the same now) | [subagent activation](evals/2026-12-10-subagent-activation/README.md), [English example](evals/2026-12-10-subagent-english-example/README.md) |
 
-claim-routing 0.1.7. These are counts of what each skill did. No record shows that a
+claim-routing 0.1.8. These are counts of what each skill did. No record shows that a
 skill improves a reply or a decision.
 
 | Skill | Text since | Newest figure that applies | Record |
 |---|---|---|---|
 | `claim-ledger` | 0.1.1 | Gave its table, the marked misrouting and the summary in 9 of 9, and kept each status to its three values in 9 of 9, all of them Unchecked (0.1.1). Called a sound reason the wrong kind in 1 of 6 (Claude) or 2 of 6 (GPT) control replies in one record, and in 0 of 9 in another | [claim-ledger 0.1.1](evals/2026-12-12-claim-ledger-0.1.1/README.md), [status rescore](evals/2026-12-12-claim-ledger-status-rescore/README.md), [misrouting accuracy](evals/2026-12-16-misrouting-accuracy/README.md), [subtle misrouting](evals/2026-12-16-subtle-misrouting/README.md) |
 | `delegation-contract` | 0.1.0 | Gave the four parts that were scored in 9 of 9: the eight sections, the five cases for refusing, a brief that asks the receiver to restate the goal, and the list of placeholders. Its reading of the task was not scored | [macros](evals/2026-12-12-claim-routing-macros/README.md) |
-| `report-audit` | 0.1.7 | No record has run 0.1.6 or 0.1.7, which add that each verdict is written by its name and that nothing follows the files read and the commands run. With 0.1.0: caught every planted mismatch in 9 of 9, and so did replies with no instructions. Gave the count line, the line on what else needs checking, the list of records and the verdict table in 9 of 9 each; its other parts were not scored. The owner preferred its form in 3 of 3 pairs | [report-audit](evals/2026-12-12-report-audit/README.md), [form](evals/2026-12-12-report-audit-form/README.md), [table rescore](evals/2026-12-12-report-audit-table-rescore/README.md), [owner preference](evals/2026-12-12-report-audit-owner-preference/README.md) |
+| `report-audit` | 0.1.8 | No record has run 0.1.6 to 0.1.8, which add that each verdict is written by its name and that nothing follows the files read and the commands run, and reword when each verdict applies. With 0.1.0: caught every planted mismatch in 9 of 9, and so did replies with no instructions. Gave the count line, the line on what else needs checking, the list of records and the verdict table in 9 of 9 each; its other parts were not scored. The owner preferred its form in 3 of 3 pairs | [report-audit](evals/2026-12-12-report-audit/README.md), [form](evals/2026-12-12-report-audit-form/README.md), [table rescore](evals/2026-12-12-report-audit-table-rescore/README.md), [owner preference](evals/2026-12-12-report-audit-owner-preference/README.md) |
 | `consent-check` | 0.1.5 | Named whose consent is missing and a way to obtain it whose answer can change the rule: 9 of 9, against 4 of 9 (Claude) or 2 of 9 (GPT) with 0.1.4 | [consent-check 0.1.5](evals/2026-12-17-consent-check-0.1.5/README.md) |
 
 ## What the records do not show
@@ -61,7 +61,7 @@ skill improves a reply or a decision.
   its text says, not that a decision is better for it.
 - **Whether the mode skill raises or lowers fabrication is not known.** Two definitions
   were tried and the judge families agreed on neither. The owner stopped the line on
-  2026-12-17. Real cases from use would be the place to start again.
+  2026-12-17, in conversation: this sentence is the only account of that decision here. Real cases from use would be the place to start again.
 - **Why disclosed limits fell in longer conversations with 0.3.0** (9 of 9 by the Claude
   judges or 8 of 9 by the GPT judges, to 4 of 9) is not known. The 0.4.4 record replaced
   one probe. After varied turns its counts are at the ceiling. After the earlier record's

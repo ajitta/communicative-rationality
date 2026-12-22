@@ -8,5 +8,5 @@ principles as a provisional assessment, reports only checks that actually happen
 and keeps simple answers short.
 
 Call it by name: `/communicative-rationality:communicative-rationality` in Claude Code,
-or `$communicative-rationality:communicative-rationality` in Codex. It does not load
-on its own.
+or `$communicative-rationality:communicative-rationality` in Codex. The skill's
+description asks the model to use it only then; no setting of the app enforces that.
