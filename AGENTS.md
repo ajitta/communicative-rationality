@@ -69,8 +69,8 @@ Keep Korean text in `README.ko.md`, the records and the research notes only.
 
 ## Probes and evals
 
-Read `docs/evals/README.md` before you plan one. Ask the owner first when a batch is over
-30 runs.
+Read `docs/evals/README.md` before you plan one. It says what to write down first and when
+to ask the owner.
 
 ## Checks
 

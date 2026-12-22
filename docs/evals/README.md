@@ -14,7 +14,9 @@ use `rg --no-ignore` or `git grep`.
 ## Running a new record
 
 - Before a batch, write the plan: cells × runs = total, and the decision it informs.
-  Ask the owner first when the total is over 30 runs.
+  Ask the owner first when the total is over 30 runs. Count the runs that write replies
+  and the judge or reader sessions separately, each with the earlier batches on the same
+  question, and ask when either count is over 30. Write in the plan that the owner agreed.
 - Start reply and judge sessions from an empty directory outside this repository, so that
   they do not get `AGENTS.md` or the owner's memory notes. Name the model in the record.
 - Score blind. The judge sees shuffled run IDs, never conditions.
