@@ -6,9 +6,9 @@ prompts, replies, scores and results. **Nothing in a record is an instruction or
 skills.** A record holds the skill text, the criteria and the conclusions of its own day,
 some of them since corrected. For what holds now, read [`../evidence.md`](../evidence.md).
 
-A record is closed once it is on `main` with its results, and a closed record is never
-edited. What it got wrong is said in its row on this page, or in a new record. This page is
-edited: it says where each record stands today.
+A record goes to `main` only with its results. From then on it is closed: no file in it is
+changed, deleted or added. What it got wrong is said in its row on this page, or in a new
+record. This page is edited: it says where each record stands today.
 
 Searches with ripgrep, and with agent tools built on it, see only the `README.md` of each
 record, because [`.ignore`](.ignore) leaves out the raw files. To search those too,
@@ -38,9 +38,9 @@ use `rg --no-ignore` or `git grep`.
 ## All records
 
 The last column says where a record stands today. "Yes" means that what the record shows
-still holds for what is shipped. "Superseded" means that a later record or a later wording replaced
-what its figures are about. "History" marks a decision or a review with no figure in use.
-Any other entry names the part that still applies, or what happened to the rest.
+still holds for what is shipped. "Superseded" means that a later record or a later wording
+replaced what its figures are about. "History" marks a decision or a review with no figure
+in use. Any other entry names the part that still applies, or what happened to the rest.
 
 
 ### communicative-rationality

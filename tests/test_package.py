@@ -148,11 +148,20 @@ class ClaimRoutingTests(unittest.TestCase):
 TEXT_SUFFIXES = {'.md', '.json', '.py', '.sh', '.yml', '.yaml', '.txt', ''}
 
 
+def git(*args):
+    """Run git in the repository; None where git is not installed."""
+    try:
+        return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True)
+    except OSError:
+        return None
+
+
 def tracked_files():
     """The files git tracks, or every file where the tests run outside a checkout."""
-    listed = subprocess.run(['git', 'ls-files', '-z'], cwd=ROOT, capture_output=True)
-    if listed.returncode == 0 and listed.stdout:
-        return sorted(ROOT / name for name in listed.stdout.decode('utf-8').split('\0') if name)
+    listed = git('ls-files', '-z')
+    if listed and listed.returncode == 0 and listed.stdout:
+        names = listed.stdout.split('\0')
+        return sorted(ROOT / name for name in names if name and (ROOT / name).is_file())
     return sorted(p for p in ROOT.rglob('*') if p.is_file() and '.git' not in p.parts)
 
 
@@ -197,17 +206,23 @@ class DocumentTests(unittest.TestCase):
             self.assertIn(f"Rows read against {manifest['name']} {manifest['version']}.", section)
 
     def test_no_record_on_main_was_edited(self):
-        # A record is closed once it is on main. This compares the branch with origin/main,
-        # so it says nothing on main itself or where origin/main was not fetched.
-        def git(*args):
-            return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True)
+        # A record is closed once it is on main: a branch may not change, delete or add a
+        # file in a record directory that origin/main has. This compares the branch with
+        # origin/main, so it says nothing once HEAD is origin/main, or where origin/main
+        # was not fetched.
         base = git('merge-base', 'HEAD', 'origin/main')
-        if base.returncode != 0:
+        if base is None or base.returncode != 0:
             self.skipTest('origin/main is not available')
-        changed = git('diff', '--name-status', '--no-renames', base.stdout.strip(), 'HEAD',
-                      '--', 'docs/evals').stdout.splitlines()
-        edited = [line for line in changed
-                  if not line.startswith('A') and len(Path(line.split('\t')[1]).parts) > 3]
+        base = base.stdout.strip()
+        closed = set(git('ls-tree', '-d', '--name-only', base, 'docs/evals/').stdout.splitlines())
+        changed = git('diff', '--name-status', '--no-renames', base, 'HEAD', '--', 'docs/evals')
+        self.assertEqual(changed.returncode, 0, changed.stderr)
+        edited = []
+        for line in changed.stdout.splitlines():
+            status, name = line.split('\t', 1)
+            parts = Path(name).parts
+            if len(parts) > 3 and (status != 'A' or '/'.join(parts[:3]) in closed):
+                edited.append(line)
         self.assertEqual(edited, [])
 
     def test_every_record_is_in_the_index(self):
