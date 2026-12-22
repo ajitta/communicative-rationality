@@ -21,7 +21,8 @@ The skill is the only distribution form, at the owner's choice. Do not ship the 
 as standing instructions or as an always-apply rule without the owner's request.
 
 Each plugin must be complete on install, which copies only the plugin's own directory.
-Nothing under `plugins/` may rely on a file, path or page outside its plugin's directory,
+Nothing under `plugins/` may rely on a file, path or page outside its plugin's directory
+(the manifests' `repository` and `$schema` fields are metadata and are left out of this),
 and the plugin's files (manifests, README, skills) say only what a user needs to use it.
 Development notes, such as measurement status, eval figures, record paths and version
 history, belong in `docs/`. The tests check paths, URLs and development terms; read new
