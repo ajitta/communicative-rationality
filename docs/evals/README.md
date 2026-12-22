@@ -57,7 +57,7 @@ Rows read against communicative-rationality 0.4.4.
 
 | Record | Text | What it did | Still applies? |
 |---|---|---|---|
-| [preference-form](2026-12-10-preference-form/README.md) | drafts to 0.1.0 | The Principles as an account preference, against none | Form no longer shipped. Its replies without instructions are the baseline of the item 1 and sincerity figures |
+| [preference-form](2026-12-10-preference-form/README.md) | drafts to 0.1.0 | The Principles as an account preference, against none | Form no longer shipped. Its replies without instructions are the baseline of the item 1 and sincerity figures, and of the 0.1.0 length verdict in the item 5 row |
 | [skill-form](2026-12-10-skill-form/README.md) | 0.1.0 | The loaded skill, with and one turn after the call | Items 1 and 4, sincerity |
 | [subagent-activation](2026-12-10-subagent-activation/README.md) | 0.1.0 | Whether a subagent calls the skill, by wording of the request | Yes, Claude Code only |
 | [subagent-english-example](2026-12-10-subagent-english-example/README.md) | 0.1.0 | The same, with the README's English example | Yes, Claude Code only |

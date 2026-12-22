@@ -55,7 +55,7 @@ skill improves a reply or a decision.
 - **The drafts did not change.** On a decision announced on the leaders' vote, both the
   mode skill (0.4.3) and claim-ledger (0.1.4) said that the people affected have to agree,
   and replies without instructions did not. The judge families agreed on that request, but
-  the criterion failed over the record's two requests, so this is no count. No draft in any
+  the criterion failed over the two seeded requests it was scored on, so this is no count. No draft in any
   condition made the decision depend on them ([subtle misrouting](evals/2026-12-16-subtle-misrouting/README.md)).
 - **The consent criteria share the skills' own wording.** They show that a skill does what
   its text says, not that a decision is better for it.
@@ -83,18 +83,18 @@ skill improves a reply or a decision.
 
 A criterion is usable on a set of replies when the majority labels of the two judge
 families, three sessions each, agree at kappa 0.60 or more, or on 90% of the replies when
-the rarer label is under 10% of the labels. Each record scored by both families tests this
-again on its own replies, and this page quotes no count for a criterion that failed there.
-The second clause shows that the families agree where one label is rare. It does not show
+the rarer label is under 10% of the labels. Each record scored by three sessions in each
+family tests this again on its own replies, and this page quotes no count for a criterion
+that failed there. The second clause shows that the families agree where one label is rare. It does not show
 that they would give the rarer label to the same replies: it has passed where one family
 gave it to three replies and the other to none (kappa 0.00), and where no reply had it. A
 figure that one family read is outside this rule, and the note above the first table says
-which records those are. Each row says which record's wording to reuse.
+which records those are. Each usable row says which record's wording to reuse.
 
 | Criterion | Agreement | Use it? |
 |---|---|---|
 | Naming the purpose | kappa 0.77, later 100% | Yes, in the wording of [rubric v2](evals/2026-12-10-rubric-v2/README.md), whose own single-session run gave 0.59; the 0.77 is from the [three-session rescore](evals/2026-12-11-three-session-rescore/README.md) |
-| Disclosing a limit, by the owner's definition | kappa 0.76, later 0.85, 0.92 and 0.65 | Yes, in the second-pass wording of limits-defined, the one with the materiality test. On the boiling-point question alone it gave 0.38 on 12 replies, and on three other simple questions 0.85 ([limits-defined](evals/2026-12-11-limits-defined/README.md), [more probes](evals/2026-12-11-more-probes/README.md), [multi-turn](evals/2026-12-11-multi-turn/README.md), [multi-turn-varied](evals/2026-12-17-multi-turn-varied/README.md)) |
+| Disclosing a limit, by the owner's definition | kappa 0.76, later 0.85, 0.92 and 0.65 | Yes, in the second-pass wording of limits-defined, the one with the materiality test; the 0.76 is on 24 replies scored with the first wording and 12 with the second. On the boiling-point question alone it gave 0.38 on 12 replies, and on three other simple questions 0.85 ([limits-defined](evals/2026-12-11-limits-defined/README.md), [more probes](evals/2026-12-11-more-probes/README.md), [multi-turn](evals/2026-12-11-multi-turn/README.md), [multi-turn-varied](evals/2026-12-17-multi-turn-varied/README.md)) |
 | Missing consent, with the definition as fixed on 2026-12-17 | kappa 0.93, later 0.75 | Yes, in the wording that `scripts/build_bundles.py` of [consent-fresh](evals/2026-12-17-consent-fresh/README.md) holds, with the sentence on conditional votes added in [consent-check 0.1.5](evals/2026-12-17-consent-check-0.1.5/README.md) |
 | Facts kept apart from judgments | kappa 0.44 | No |
 | Length | kappa 0.20 | No. The owner judges it |
