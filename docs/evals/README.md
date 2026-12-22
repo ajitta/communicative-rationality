@@ -23,8 +23,10 @@ use `rg --no-ignore` or `git grep`.
 - Start reply and judge sessions from an empty directory outside this repository, so that
   they do not get `AGENTS.md` or the owner's memory notes. Name the model in the record.
 - Score blind. The judge sees shuffled run IDs, never conditions.
-- Score each bundle in at least three independent judge sessions and take the majority
-  per criterion. Reuse a criterion that
+- Score each bundle in at least three independent judge sessions in each of two model
+  families, and take the majority per criterion within each family. Where only one family
+  is available, say so beside every figure: such a figure is outside the usability rule.
+  Reuse a criterion that
   [`../evidence.md`](../evidence.md#criteria-which-can-be-used) lists as usable, in its
   wording.
 - Where a criterion turns on the owner's preference, such as how long an answer should
