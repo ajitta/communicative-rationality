@@ -179,10 +179,19 @@ def documents(suffix=None):
 
 def anchors(path):
     """The heading anchors of a Markdown file, as GitHub makes them."""
-    found = set()
-    for heading in re.findall(r'(?m)^#+ +(.+?)\s*$', path.read_text(encoding='utf-8')):
-        heading = re.sub(r'[`*]', '', heading).lower()
-        found.add(re.sub(r'[^\w\- ]', '', heading).replace(' ', '-'))
+    found, fenced = set(), False
+    for line in path.read_text(encoding='utf-8').splitlines():
+        if line.lstrip().startswith(('```', '~~~')):
+            fenced = not fenced
+        heading = None if fenced else re.match(r' {0,3}#{1,6} +(.+?)( +#+)?\s*$', line)
+        if heading:
+            text = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', heading.group(1))
+            base = re.sub(r'[^\w\- ]', '', re.sub(r'[`*]', '', text).lower()).replace(' ', '-')
+            anchor, n = base, 0
+            while anchor in found:
+                n += 1
+                anchor = f'{base}-{n}'
+            found.add(anchor)
     return found
 
 
@@ -224,6 +233,20 @@ class DocumentTests(unittest.TestCase):
             if len(parts) > 3 and (status != 'A' or '/'.join(parts[:3]) in closed):
                 edited.append(line)
         self.assertEqual(edited, [])
+
+    def test_a_changed_plugin_has_a_new_version(self):
+        # main is what users install, so a change under plugins/ goes there with a new
+        # version. Compared with origin/main, like the test above, and as silent on main.
+        base = git('merge-base', 'HEAD', 'origin/main')
+        if base is None or base.returncode != 0:
+            self.skipTest('origin/main is not available')
+        base = base.stdout.strip()
+        for plugin in (PLUGIN, ROUTING):
+            path = plugin.relative_to(ROOT).as_posix()
+            if not git('diff', '--name-only', base, 'HEAD', '--', path).stdout.strip():
+                continue
+            before = json.loads(git('show', f'{base}:{path}/plugin.json').stdout)['version']
+            self.assertNotEqual(load(plugin / 'plugin.json')['version'], before, path)
 
     def test_every_record_is_in_the_index(self):
         index = (ROOT / 'docs/evals/README.md').read_text(encoding='utf-8').split('## All records')[1]
