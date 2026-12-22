@@ -21,16 +21,18 @@ When a request is handed to a model, several things go unsaid. In the
 
 | Principle | What it does in a reply | Replies without → with the skill |
 |---|---|---|
-| **Comprehensibility** | Opens with one sentence naming the purpose behind the request, and keeps explicit requirements apart from inferred intentions | Purpose named: 0/9 or 3/9 → 18/18. On harder requests, mostly later in a conversation, 15 of 60 replies only repeated the request |
-| **Truth** | Keeps facts, interpretations, hypotheses and value judgments apart where it matters, marks predictions as hypotheses, and seeks verification for contested or consequential claims | Not reliably measured |
+| **Comprehensibility** | Opens with one sentence naming the purpose behind the request, and keeps explicit requirements apart from inferred intentions | Purpose named: 0/9 or 3/9 → 18/18. On harder requests the opening sentence only repeated the request in 15 of 60 replies, 13 of them later in a conversation |
+| **Truth** | Keeps facts, interpretations, hypotheses and value judgments apart where it matters, marks predictions as hypotheses, and seeks verification for contested or consequential claims | A prediction left unmarked: 12 of 15 replies before that sentence was added; with it 0, 2 and 4 of 15 in three batches. Facts kept apart from judgments: not reliably measured |
 | **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D), and against (U) when it is a moral norm, as a provisional assessment. Says whose consent is missing and how to obtain it in a way that can change the decision | Missing consent and such a way named: 0/9 → 9/9 |
 | **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | A limit of its own answer disclosed: 0/9 → 15/18 or 17/18 |
-| **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | Not measured with the current wording |
+| **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | Critique: no unsupported concession in 15 replies, with no replies without the skill to compare. Length: not measured with the current wording |
 | **Skill compatibility** | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, and never reports a check that did not happen | Does what its text says on four probes |
 
 Where two figures stand side by side, the two model families that judged the replies
-differ. The counts come from a few short requests with three runs each, and some were run
-with an earlier version whose wording of that principle is the same.
+differ. The figures on predictions, on the 15 of 60, on critique and on skill
+compatibility were read by one model family only. The counts come from a few short
+requests with three or five runs each, and some were run with an earlier version whose
+wording of that principle is the same.
 [Evidence](docs/evidence.md) gives the version, the record and the limits behind each one.
 
 The full text is the Principles section of
@@ -39,8 +41,8 @@ The full text is the Principles section of
 
 ## Install as a skill
 
-The skill runs only when you call it by name. After that, it applies the principles
-to every reply until you tell it to stop.
+The skill's description tells the model to use it only when you call it by name. After
+that, it applies the principles to every reply until you tell it to stop.
 
 ### ChatGPT account upload
 
@@ -103,8 +105,9 @@ for it. To have the subagent use the skill, name it as a skill:
 Use a subagent with the communicative-rationality skill: Draft a notice introducing a 30-minute Slack reply rule for my team.
 ```
 
-In Claude Code this led the subagent to call the skill in 3 of 3 runs. With the bare name,
-which can also be read as a team name, it did so in 2 of 3, and with no mention in 0 of 3
+In Claude Code this led the subagent to call the skill in 3 of 3 runs. With the bare name in
+a Korean request, where it can also be read as a team name, it did so in 2 of 3, and with
+no mention in 0 of 3
 ([probe](docs/evals/2026-12-10-subagent-activation/README.md),
 [second probe](docs/evals/2026-12-10-subagent-english-example/README.md)). Codex was not
 tested.
@@ -127,10 +130,10 @@ marketplace added as in [Install as a skill](#install-as-a-skill):
 
 | Skill | Use it | It returns |
 |---|---|---|
-| `claim-ledger` | On an output, plan, proposal or report | Its claims sorted by kind (comprehensibility, truth, rightness, sincerity, evaluation), the reason that can redeem each, who can give it, and status; reasons of the wrong kind are marked |
+| `claim-ledger` | On an output, plan, proposal or report | A table of its claims: kind (comprehensibility, truth, rightness, sincerity, evaluation), the reason that can redeem each, who can give it, and status; reasons of the wrong kind are marked |
 | `delegation-contract` | Before handing a task to an agent or a person | The terms (purpose, checks other than the receiver's report, whom it affects, report format, when to refuse) and a brief to hand over |
 | `report-audit` | On a report of work done, with its records | Each statement set against diffs, logs or test output: matches, contradicts or no record |
-| `consent-check` | Before a decision that affects other people | Who it affects, a provisional test against (D) and (U), whose consent is missing and how to get it |
+| `consent-check` | Before a decision that affects other people | Who it affects, a provisional test against (D) and (U), whose consent is missing and how to get it, and the steps that wait for it |
 
 ```text
 /plugin install claim-routing@communicative-rationality
@@ -138,23 +141,25 @@ marketplace added as in [Install as a skill](#install-as-a-skill):
 ```
 
 In Codex, `codex plugin add claim-routing@communicative-rationality`, then
-`$claim-routing:report-audit`. Each skill runs only when you call it by name, and
-does not need the `communicative-rationality` skill to be on.
+`$claim-routing:report-audit`. Each skill's description limits it to calls by name, and
+none needs the `communicative-rationality` skill to be on.
 
 Each skill works like a macro: its name stands for an instruction of about 850 to
 1,300 words, which calling it loads, so that you do not type it each time.
 
 What the [records](docs/evidence.md#what-applies-to-the-current-text) show is that each
-skill gives the parts its text names. None shows that a skill improves a reply or a
-decision:
+skill gives the parts of its text that were scored. None shows that a skill improves a
+reply or a decision:
 
 - `report-audit` caught no more planted mismatches than replies without instructions did.
-  What it adds is the form of the report.
+  What it adds is the form of the report. The two sentences that 0.1.6 and 0.1.7 added to
+  its text have not been run.
 - `claim-ledger` called a sound reason the wrong kind in 1 or 2 of 6 control replies in one
   record, and in none of 9 in another.
 - `consent-check` named whose consent was missing and a way to obtain it that can change
   the rule in 9 of 9 replies. Its text asks for exactly that.
-- `delegation-contract` gave every part of the contract in 9 of 9 replies.
+- `delegation-contract` gave each of the four scored parts of the contract in 9 of 9
+  replies.
 
 ## Evidence and limits
 
@@ -163,8 +168,8 @@ was never shown and which criteria the judges could score alike.
 [`docs/evals/README.md`](docs/evals/README.md) lists every record. In short:
 
 - **Small.** A few short requests, mostly three runs per cell, written and run by one
-  assistant. Judges from two model families scored blind, and only criteria on which the
-  families agreed are quoted.
+  assistant. Judges from two model families scored most of them blind, and of those only
+  criteria on which the families agreed are quoted. The rest were read by one family.
 - **Close to the text.** Some criteria use the skill's own words. They show that a skill
   does what its text says, and not that you decide better with it.
 - **Advice, not a changed draft.** When a user announced a decision that binds others, the
@@ -180,14 +185,16 @@ was never shown and which criteria the judges could score alike.
   complete on its own, with its skills and the manifests for each host.
 - `.claude-plugin/marketplace.json` and `.agents/plugins/marketplace.json`: the
   marketplaces for each host.
-- `release/`: the ZIPs for upload.
+- `release/`: the ZIPs for upload, built by `scripts/package_plugins.py`.
 - `docs/evidence.md`: what the eval records show about the current text.
 - `docs/evals/`: the eval records, with an index that says which are superseded.
 - `docs/provenance.json` and `docs/provenance-claim-routing.json`: where each part of the
   skill texts comes from, and what changed in each version.
-- `docs/researches/`: research notes behind the skills, in Korean.
+- `docs/researches/`: the research note behind the claim-routing skills, in Korean.
+- `docs/plugin-evals/`: suites for `claude plugin eval`, kept out of the plugins.
 - `EXAMPLES.md`: replies from the eval records, with and without the principles.
 - `tests/`: checks on the manifests, the provenance and these documents.
+- `AGENTS.md`: the rules for changing this repository.
 
 ## License
 
