@@ -22,7 +22,7 @@ When a request is handed to a model, several things go unsaid. In the
 | Principle | What it does in a reply | Replies without → with the skill |
 |---|---|---|
 | **Comprehensibility** | Opens with one sentence naming the purpose behind the request, and keeps explicit requirements apart from inferred intentions | Purpose named: 0/9 or 3/9 → 18/18. On harder requests the opening sentence only repeated the request in 15 of 60 replies, 13 of them later in a conversation |
-| **Truth** | Keeps facts, interpretations, hypotheses and value judgments apart where it matters, marks predictions as hypotheses, and seeks verification for contested or consequential claims | A prediction left unmarked: 12 of 15 replies before that sentence was added; with it 0, 2 and 4 of 15 in three batches. Facts kept apart from judgments: not reliably measured |
+| **Truth** | Keeps facts, interpretations, hypotheses and value judgments apart where it matters, marks predictions as hypotheses, and seeks verification for contested or consequential claims | A prediction left unmarked: 12 of 15 replies before that sentence was added; with it 0 of 15, and in a later batch 2 of 15, or 4 of 15 with the 0.3.4 text. Facts kept apart from judgments: not reliably measured |
 | **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D), and against (U) when it is a moral norm, as a provisional assessment. Says whose consent is missing and how to obtain it in a way that can change the decision | Missing consent and such a way named: 0/9 → 9/9 |
 | **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | A limit of its own answer disclosed: 0/9 → 15/18 or 17/18 |
 | **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | Critique: no unsupported concession in 15 replies, with no replies without the skill to compare. Length: not measured with the current wording |
@@ -169,7 +169,8 @@ was never shown and which criteria the judges could score alike.
 
 - **Small.** A few short requests, mostly three runs per cell, written and run by one
   assistant. Judges from two model families scored most of them blind, and of those only
-  criteria on which the families agreed are quoted. The rest were read by one family.
+  criteria on which the families agreed are quoted. The rest were read by one family, or
+  counted from the host's log.
 - **Close to the text.** Some criteria use the skill's own words. They show that a skill
   does what its text says, and not that you decide better with it.
 - **Advice, not a changed draft.** When a user announced a decision that binds others, the
