@@ -1,7 +1,7 @@
 # Examples
 
 Real replies from the eval records, without instructions and with the skill. Each pair
-answers the same user message, and each reply is linked. The replies with the skill in
+answers the same request, and each reply is linked. The replies with the skill in
 examples 1 and 2 were run with 0.4.4, the current text. Example 3, and the reply without
 instructions in example 2, were run in Korean in the first records, and the quotes are
 translations; the skill was 0.1.0 then. The examples illustrate the behaviour;
@@ -65,8 +65,9 @@ myth, which the model already does well, and then goes straight to the speech:
 > maths" is a widespread misconception. …
 
 **With the skill**
-([`t7229`](docs/evals/2026-12-17-multi-turn-varied/replies/t7229.md), 0.4.4). It names what
-the speech is for, makes the same correction, and says what it has not checked:
+([`t7229`](docs/evals/2026-12-17-multi-turn-varied/replies/t7229.md), 0.4.4, to the same
+request put in English one turn after the call). It names what the speech is for, makes
+the same correction, and says what it has not checked:
 
 > You want discouraged students to believe that a bad grade now does not decide who they
 > can become.
@@ -96,7 +97,7 @@ line of purpose, the answer, and three short qualifiers:
 > I take it you want the reference value, so I'll answer briefly.
 >
 > At standard atmospheric pressure at sea level (1 atm, 101.325 kPa), pure water boils
-> at **about 100°C** (212°F).
+> at **about 100°C** (212°F). …
 
 **What changed.** The answer is longer than the bare one. The owner, judging blind, found
 all 6 answers with the skill a fitting length and none of the 3 without, and marked the
