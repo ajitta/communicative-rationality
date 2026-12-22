@@ -53,7 +53,7 @@ overtakes instead of adding beside it: git keeps the old text.
 | `docs/provenance*.json` | Where each text comes from, and what changed in each version |
 | `EXAMPLES.md` | Quotes of real replies, each linked to its original, in English or translated, with the version that gave them |
 | `docs/evals/README.md` | How to run a record, the index of all records, and what superseded each |
-| `docs/evals/<date>-<name>/` | The records. Never edit a past one |
+| `docs/evals/<date>-<name>/` | The records. Never edit one that is on `main`: a test compares the branch with `origin/main`, and `docs/evals/README.md` says where a correction goes |
 | `docs/researches/` | Background notes, in their original language |
 | `docs/plugin-evals/` | The `claude plugin eval` suites, kept out of `plugins/`, and how to run them. Not records |
 
