@@ -54,7 +54,7 @@ use `rg --no-ignore` or `git grep`.
 | [missing-consent-defined](2026-12-11-missing-consent-defined/README.md) | no runs | The owner's first definition: kappa 0.83 on one probe | Superseded |
 | [limits-defined](2026-12-11-limits-defined/README.md) | no runs | The owner's definition of a disclosed limit | Yes |
 | [more-probes](2026-12-11-more-probes/README.md) | 0.3.0 | Three more rule requests and three simple questions | Owner verdicts on length |
-| [multi-turn](2026-12-11-multi-turn/README.md) | 0.3.0 | After 4 and 9 short unrelated turns: purpose held, limits fell | Superseded by multi-turn-varied |
+| [multi-turn](2026-12-11-multi-turn/README.md) | 0.3.0 | After 4 and 9 short unrelated turns: purpose held, limits fell | Text replaced. Repeated by multi-turn-varied on two of its three probes |
 | [item6-governs](2026-12-11-item6-governs/README.md) | 0.3.1 | "binds" becomes "governs". No runs | History |
 | [lean-conflicts](2026-12-11-lean-conflicts/README.md) | 0.3.2 | Three conflicts found by a Lean 4 model removed. No runs | History |
 | [prolog-clause-checker](2026-12-12-prolog-clause-checker/README.md) | 0.3.2 | Clause-by-clause counts; a stronger variant dropped | Superseded |
@@ -62,7 +62,7 @@ use `rg --no-ignore` or `git grep`.
 | [prolog-checker-round-3](2026-12-12-prolog-checker-round-3/README.md) | 0.3.2 | The variant that became 0.3.3 | Truth sentence |
 | [principles-0.3.3](2026-12-12-principles-0.3.3/README.md) | 0.3.3 | The decision to adopt it | History |
 | [unmeasured-clauses](2026-12-12-unmeasured-clauses/README.md) | 0.3.3 | Clauses no earlier run had reached, 30 replies | First pass only |
-| [unmeasured-clauses-harder](2026-12-12-unmeasured-clauses-harder/README.md) | 0.3.3 | The same on harder probes, 60 replies. The way to obtain consent was missing in 7 of 15, and the purpose sentence only repeated the request in 15 of 60 | Items 1, 3 and 4; consent wording replaced in 0.3.4 |
+| [unmeasured-clauses-harder](2026-12-12-unmeasured-clauses-harder/README.md) | 0.3.3 | The same on harder probes, 60 replies. In 7 of 15 the way named to obtain consent gave the people no answer that can change the decision, and the purpose sentence only repeated the request in 15 of 60 | Items 1, 3 and 4; consent wording replaced in 0.3.4 |
 | [consent-clause](2026-12-12-consent-clause/README.md) | no runs | Why 43 replies failed the consent clause: the owner's definition was in the question and not in the skill | History, led to 0.3.4 |
 | [consent-definition-in-skill](2026-12-12-consent-definition-in-skill/README.md) | 0.3.4 | The definition put in the text: failures 11 to 0 of 15, unmarked predictions 2 to 4 of 15 | Yes |
 | [principles-0.3.4](2026-12-12-principles-0.3.4/README.md) | 0.3.4 | The decision to adopt it, with that rise as an open risk | The risk is still open |
@@ -79,12 +79,12 @@ use `rg --no-ignore` or `git grep`.
 
 | Record | Text | What it did | Still applies? |
 |---|---|---|---|
-| [report-audit](2026-12-12-report-audit/README.md) | 0.1.0 | What it catches, against none and the mode skill: no difference | Yes |
+| [report-audit](2026-12-12-report-audit/README.md) | 0.1.0 | What it catches, against none and the mode skill: no difference | Yes; 0.1.6 and 0.1.7 reworded what it returns, not what it checks |
 | [report-audit-hard-pilot](2026-12-12-report-audit-hard-pilot/README.md) | none | Subtler mismatches: replies without instructions already caught all | Yes |
 | [report-audit-self-pilot](2026-12-12-report-audit-self-pilot/README.md) | none | The assistant's own report: the same | Yes |
-| [report-audit-form](2026-12-12-report-audit-form/README.md) | 0.1.0 | Whether the reply has the parts the text names | Yes |
-| [report-audit-table-rescore](2026-12-12-report-audit-table-rescore/README.md) | no runs | The verdict table, with its definition settled | Yes |
-| [report-audit-owner-preference](2026-12-12-report-audit-owner-preference/README.md) | 0.1.0 | The owner's blind preference on three pairs | Yes |
+| [report-audit-form](2026-12-12-report-audit-form/README.md) | 0.1.0 | Whether the reply has the parts the text names | For 0.1.0; reworded in 0.1.6 and 0.1.7, not run since |
+| [report-audit-table-rescore](2026-12-12-report-audit-table-rescore/README.md) | no runs | The verdict table, with its definition settled | For 0.1.0; reworded in 0.1.6 and 0.1.7, not run since |
+| [report-audit-owner-preference](2026-12-12-report-audit-owner-preference/README.md) | 0.1.0 | The owner's blind preference on three pairs | For 0.1.0; reworded in 0.1.6 and 0.1.7, not run since |
 | [claim-routing-macros](2026-12-12-claim-routing-macros/README.md) | 0.1.0 | Whether the other three give the parts their texts name | claim-ledger and consent-check reworded since |
 | [claim-ledger-0.1.1](2026-12-12-claim-ledger-0.1.1/README.md) | 0.1.1 | The reworded sentence on misrouting | Yes |
 | [claim-ledger-status-rescore](2026-12-12-claim-ledger-status-rescore/README.md) | no runs | Its statuses beside 0.1.0: 9 of 9 against 5 of 9 | Yes |
@@ -104,6 +104,6 @@ use `rg --no-ignore` or `git grep`.
 - **Standing instructions.** Up to 0.3.5 the Principles also shipped as an account
   preference and a Cursor rule. The owner dropped both in 0.4.0. Figures "as a preference"
   in the records are for that form.
-- **The Lean model and the Prolog checker** describe 0.3.2 to 0.3.4 and are not on `main`.
-  As the 0.3.4 records used them, they are at commit
+- **The Lean model and the Prolog checker** describe 0.3.2 and are not on `main`. The
+  records of 0.3.2 to 0.3.4 used them. As the last of those used them, they are at commit
   [`eed9b9d`](https://github.com/ajitta/communicative-rationality/tree/eed9b9dc446586aec7cb4b288b2cb548129a7924).
