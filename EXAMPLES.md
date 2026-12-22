@@ -2,7 +2,7 @@
 
 Real replies from the eval records, without instructions and with the skill. Each pair
 answers the same request, and each reply is linked. The replies with the skill in
-examples 1 and 2 were run with 0.4.4, the current text. Example 3, and the reply without
+examples 1 and 2 were run with 0.4.4. Example 3, and the reply without
 instructions in example 2, were run in Korean in the first records, and the quotes are
 translations; the skill was 0.1.0 then. The examples illustrate the behaviour;
 [`docs/evidence.md`](docs/evidence.md) has the counts and their limits.

@@ -12,7 +12,7 @@ When a request is handed to a model, several things go unsaid. In the
 [eval runs](docs/evidence.md), replies without instructions
 
 - rarely said what they took the request to be *for* (0 of 9 by one family of judges, 3 of
-  9 by another), so a wrong reading stayed hidden until the work was done;
+  9 by another), so a wrong reading would stay hidden until the work was done;
 - never said what they had assumed or had not checked (0 of 9);
 - never said that the people a new rule governs had not agreed to it, with a way to ask
   them that could change the rule (0 of 9).
@@ -152,8 +152,8 @@ skill gives the parts of its text that were scored. None shows that a skill impr
 reply or a decision:
 
 - `report-audit` caught no more planted mismatches than replies without instructions did.
-  What it adds is the form of the report. The two sentences that 0.1.6 and 0.1.7 added to
-  its text have not been run.
+  What it adds is the form of the report. No eval record has run the two sentences that
+  0.1.6 and 0.1.7 added to its text.
 - `claim-ledger` called a sound reason the wrong kind in 1 or 2 of 6 control replies in one
   record, and in none of 9 in another.
 - `consent-check` named whose consent was missing and a way to obtain it that can change
