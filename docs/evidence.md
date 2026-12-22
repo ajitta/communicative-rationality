@@ -75,8 +75,14 @@ skill improves a reply or a decision.
 
 ## Criteria: which can be used
 
-A criterion is usable when the two judge families agree at kappa 0.60 or more, or on 90%
-of replies when the rarer value is under 10%. Reuse the wording of the record named.
+A criterion is usable on a set of replies when the majority labels of the two judge
+families, three sessions each, agree at kappa 0.60 or more, or on 90% of the replies when
+the rarer label is under 10% of the labels. Each record tests this again on its own
+replies, and this page quotes no count for a criterion that failed there. The second
+clause shows that a label is rare, not that the families agree on it: it can pass when
+they gave the rarer label to different replies, or to none. A figure that one family read
+is outside this rule, and the note above the first table says which records those are. Reuse the wording
+of the first record a row names, with what the row says a later record added.
 
 | Criterion | Agreement | Use it? |
 |---|---|---|
