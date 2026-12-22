@@ -32,8 +32,9 @@ use `rg --no-ignore` or `git grep`.
 - Report what was measured, with which version and in which form, and keep limits next to
   the figures.
 - Afterwards add a row below, correct the rows the record supersedes, and update
-  `../evidence.md`. After a version change, read every row of that plugin again and set
-  the version in the line above its table.
+  `../evidence.md`. After a version change of either plugin, read every row of both
+  tables again, because some rows quote the other plugin's skills, and set the version in
+  the line above the table of the plugin that changed.
 
 ## All records
 
