@@ -39,6 +39,10 @@ plugin text for the rest.
   `docs/provenance.json` (`principles.source`), byte for byte. Changing it needs an
   explicit request from the owner, a new record under `docs/evals/` that holds the new
   text and says what was run with it and what was not, and an updated `principles` entry.
+- A claim-routing skill's text below the frontmatter changes only at the owner's request.
+  Before the change goes to `main`, run the case of each changed skill in
+  `docs/plugin-evals/` three times with the new text. Every grader passes, or the pull
+  request says which failed and why. A new record is needed only to claim a figure.
 - The Activation section, the name, the frontmatter and the host metadata may change
   without a new record. Keep each manifest's `shortDescription` to 30 characters, the
   limit of the ChatGPT upload; a test checks it.
@@ -79,7 +83,7 @@ Keep Korean text in `README.ko.md`, the records and the research notes only.
 ## Probes and evals
 
 Read `docs/evals/README.md` before you plan one. It says what to write down first and when
-to ask the owner.
+to ask the owner. For `claude plugin eval`, read `docs/plugin-evals/README.md`.
 
 ## Checks
 
