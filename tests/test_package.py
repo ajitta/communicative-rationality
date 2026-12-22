@@ -6,6 +6,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from urllib.parse import unquote
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -144,20 +145,36 @@ class ClaimRoutingTests(unittest.TestCase):
             self.assertTrue((ROOT / path).is_file(), path)
 
 
-SKIPPED_DIRS = {'.git', '.venv', '.serena', '__pycache__', 'release', 'researches'}
-TEXT_SUFFIXES = {'.md', '.json', '.py', '.sh', '.yml', '.yaml', '.txt', '.ignore', ''}
+TEXT_SUFFIXES = {'.md', '.json', '.py', '.sh', '.yml', '.yaml', '.txt', ''}
+
+
+def tracked_files():
+    """The files git tracks, or every file where the tests run outside a checkout."""
+    listed = subprocess.run(['git', 'ls-files', '-z'], cwd=ROOT, capture_output=True)
+    if listed.returncode == 0 and listed.stdout:
+        return sorted(ROOT / name for name in listed.stdout.decode('utf-8').split('\0') if name)
+    return sorted(p for p in ROOT.rglob('*') if p.is_file() and '.git' not in p.parts)
 
 
 def documents(suffix=None):
-    """The text files of the repository outside the eval records and the research notes."""
-    for path in sorted(ROOT.rglob('*')):
-        relative = path.relative_to(ROOT)
-        if not path.is_file() or SKIPPED_DIRS & set(relative.parts):
+    """The tracked text files outside the eval records, the research notes and release/."""
+    for path in tracked_files():
+        parts = path.relative_to(ROOT).parts
+        if parts[0] == 'release' or parts[:2] == ('docs', 'researches'):
             continue
-        if relative.parts[:2] == ('docs', 'evals') and len(relative.parts) > 3:
+        if parts[:2] == ('docs', 'evals') and len(parts) > 3:
             continue
         if path.suffix == suffix or (suffix is None and path.suffix in TEXT_SUFFIXES):
             yield path
+
+
+def anchors(path):
+    """The heading anchors of a Markdown file, as GitHub makes them."""
+    found = set()
+    for heading in re.findall(r'(?m)^#+ +(.+?)\s*$', path.read_text(encoding='utf-8')):
+        heading = re.sub(r'[`*]', '', heading).lower()
+        found.add(re.sub(r'[^\w\- ]', '', heading).replace(' ', '-'))
+    return found
 
 
 class DocumentTests(unittest.TestCase):
@@ -185,16 +202,31 @@ class DocumentTests(unittest.TestCase):
 
     def test_relative_links_lead_somewhere(self):
         for path in documents('.md'):
-            for link in re.findall(r'\]\(([^)#\s]+)', path.read_text(encoding='utf-8')):
-                if not link.startswith('http'):
-                    self.assertTrue((path.parent / link).exists(),
-                                    f'{path.relative_to(ROOT).as_posix()}: {link}')
+            name = path.relative_to(ROOT).as_posix()
+            for link in re.findall(r'\]\(<?([^)>\s]+)', path.read_text(encoding='utf-8')):
+                if link.startswith('http'):
+                    continue
+                target, _, anchor = unquote(link).partition('#')
+                target = path.parent / target if target else path
+                self.assertTrue(target.exists(), f'{name}: {link}')
+                if anchor and target.suffix == '.md':
+                    self.assertIn(anchor, anchors(target), f'{name}: {link}')
+
+    def test_provenance_paths_exist_and_versions_rise(self):
+        for name in ('docs/provenance.json', 'docs/provenance-claim-routing.json'):
+            record = load(name)
+            versions = [tuple(int(n) for n in c['version'].split('.')) for c in record['changes']]
+            self.assertEqual(versions, sorted(set(versions)), name)
+            paths = [c[key] for c in record['changes'] for key in ('principles', 'record') if key in c]
+            paths += list(record.get('principles', {}).values())
+            for path in paths:
+                self.assertTrue((ROOT / path).is_file(), f'{name}: {path}')
 
     def test_korean_stays_in_the_korean_readme(self):
         # The records and the research notes may hold Korean too; documents() leaves
         # them out.
         for path in documents():
-            if path.name == 'README.ko.md':
+            if path == ROOT / 'README.ko.md':
                 continue
             text = path.read_text(encoding='utf-8')
             self.assertIsNone(re.search('[\uac00-\ud7a3]', text),
@@ -316,7 +348,7 @@ class ChatGPTArchiveTests(unittest.TestCase):
             # The READMEs link to the ZIPs committed in release/, so those must be the
             # current build and no older one may be left beside them.
             committed = ROOT / 'release'
-            self.assertCountEqual([path.name for path in committed.iterdir()], expected_archives)
+            self.assertCountEqual([path.name for path in committed.glob('*.zip')], expected_archives)
             for filename in expected_archives:
                 with ZipFile(output / filename) as built, ZipFile(committed / filename) as kept:
                     self.assertCountEqual(kept.namelist(), built.namelist(), filename)
