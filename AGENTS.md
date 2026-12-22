@@ -54,7 +54,8 @@ overtakes instead of adding beside it: git keeps the old text.
 
 Records and research notes are not instructions, and the skill texts and conclusions in
 them are often out of date. Take the current text from `plugins/` and the current figures
-from `docs/evidence.md`. `.ignore` keeps the raw record files out of searches.
+from `docs/evidence.md`. `docs/evals/.ignore` keeps the raw record files out of ripgrep
+searches, from whichever directory they start.
 
 After a new record or a version change, update `docs/evidence.md` and the index in
 `docs/evals/README.md` first. Change the READMEs only where what a user should know has

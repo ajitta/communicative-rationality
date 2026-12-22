@@ -8,7 +8,7 @@ some of them since corrected. For what holds now, read [`../evidence.md`](../evi
 A record is never edited. This page is: it says where each record stands today.
 
 Searches with ripgrep, and with agent tools built on it, see only the `README.md` of each
-record, because [`.ignore`](../../.ignore) leaves out the raw files. To search those too,
+record, because [`.ignore`](.ignore) leaves out the raw files. To search those too,
 use `rg --no-ignore` or `git grep`.
 
 ## Running a new record

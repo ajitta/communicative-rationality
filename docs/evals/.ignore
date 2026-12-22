@@ -1,0 +1,7 @@
+# Read by ripgrep and the agent search tools built on it, not by git. The raw eval files
+# hold every old skill text, so a search would return them instead of the current one.
+# The file is here and not at the repository root, where its rules did not apply to a
+# search that started in docs/ or docs/evals/.
+# To search the raw files too: rg --no-ignore, or git grep.
+/*/*
+!/*/README.md
