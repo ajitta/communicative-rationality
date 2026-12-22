@@ -25,3 +25,18 @@ suite to see whether a call still gives the parts after a skill's text has chang
 text. The exception is `missing-consent.md` of camera-rule: it carries the criterion that
 `../evidence.md` lists as usable, which asks for more than the skill's text, so a failure
 there is not a failure to follow the text, and it changes when that criterion does.
+
+A grader checks one condition, so that a failure says which part is missing, and it is a
+`regex` grader wherever the skill's text fixes the form. The graders `ledger-parts`,
+`consent-parts` and `contract-parts` still check several parts at once.
+
+The `regex` graders are tested without running a model. For each eval case that has one,
+`tests/plugin_evals/<plugin>/<case>/expected.json` is a table: a saved reply, the edits
+made to it, and the graders that must fail it; all others must pass it.
+`tests/test_plugin_evals.py` runs every table. To change or add a `regex` grader, add the
+rows first, see them fail, then write the pattern. Another case needs only its directory
+with a table and replies, and no code.
+
+A pattern sees form and not meaning. `ends-with-sources` misses advice written as a list
+item directly under the sources, and on the line of the sources it knows only three
+phrasings of an offer of help.
