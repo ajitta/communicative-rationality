@@ -188,6 +188,14 @@ class DocumentTests(unittest.TestCase):
             manifest = load(plugin / 'plugin.json')
             self.assertIn(f"{manifest['name']} {manifest['version']}.", current)
 
+    def test_the_index_was_read_against_the_current_versions(self):
+        # A version change has to bring the "Still applies?" column up to date too.
+        index = (ROOT / 'docs/evals/README.md').read_text(encoding='utf-8')
+        for plugin in (PLUGIN, ROUTING):
+            manifest = load(plugin / 'plugin.json')
+            section = index.split(f"### {manifest['name']}\n")[1].split('\n### ')[0]
+            self.assertIn(f"Rows read against {manifest['name']} {manifest['version']}.", section)
+
     def test_every_record_is_in_the_index(self):
         index = (ROOT / 'docs/evals/README.md').read_text(encoding='utf-8').split('## All records')[1]
         linked = set(re.findall(r'\]\(([^/)]+)/README\.md\)', index))

@@ -61,9 +61,10 @@ them are often out of date. Take the current text from `plugins/` and the curren
 from `docs/evidence.md`. `docs/evals/.ignore` keeps the raw record files out of ripgrep
 searches, from whichever directory they start.
 
-After a new record or a version change, update `docs/evidence.md` and the index in
-`docs/evals/README.md` first. Change the READMEs only where what a user should know has
-changed.
+After a new record or a version change, update `docs/evidence.md`, then go through the
+"Still applies?" column of the index in `docs/evals/README.md` and set the version in the
+line above each of its tables. Change the READMEs only where what a user should know has
+changed, and take their figures from `docs/evidence.md`.
 
 Keep Korean text in `README.ko.md`, the records and the research notes only.
 
