@@ -1,9 +1,10 @@
 """Check the regex graders of docs/plugin-evals against replies with known results.
 
 The cases are data: tests/plugin_evals/<plugin>/<case>/expected.json has one row for each
-reply, with the edits made to it and the regex graders that must fail it. Every other regex
-grader of the case must pass it. To cover another eval case, add its directory; the code
-stays as it is. `llm` graders need a judge and are not checked here.
+reply, with what is cut from it (`cut_from`), changed (`edits`) or added (`append`) and the
+regex graders that must fail it. Every other regex grader of the case must pass it. To cover
+another eval case, add its directory; the code stays as it is. `llm` graders need a judge
+and are not checked here.
 """
 import json
 import re
@@ -32,13 +33,20 @@ def regex_graders(case):
             for name, g in graders.items() if g['type'] == 'regex'}
 
 
-def edited(reply, edits):
-    """The reply with each [old, new] pair applied. An edit that finds nothing is an error."""
-    for old, new in edits:
-        if reply.count(old) != 1:
-            raise ValueError(f'found {reply.count(old)} times, not once: {old!r}')
-        reply = reply.replace(old, new)
-    return reply
+def once(reply, text):
+    """The text, if the reply has it exactly once: an edit that finds nothing is an error."""
+    if reply.count(text) != 1:
+        raise ValueError(f'found {reply.count(text)} times, not once: {text!r}')
+    return text
+
+
+def edited(reply, row):
+    """The reply of a row with its cut, its edits and its addition, in that order."""
+    if 'cut_from' in row:
+        reply = reply[:reply.index(once(reply, row['cut_from']))]
+    for old, new in row.get('edits', []):
+        reply = reply.replace(once(reply, old), new)
+    return reply + row.get('append', '')
 
 
 def failed(graders, reply):
@@ -59,7 +67,7 @@ class RegexGraderTests(unittest.TestCase):
             for row in rows:
                 with self.subTest(case=case, row=row['name']):
                     reply = (home / 'replies' / row['reply']).read_text(encoding='utf-8')
-                    self.assertEqual(failed(graders, edited(reply, row.get('edits', []))),
+                    self.assertEqual(failed(graders, edited(reply, row)),
                                      set(row['fails']))
 
     def test_each_regex_grader_has_a_reply_it_must_fail(self):

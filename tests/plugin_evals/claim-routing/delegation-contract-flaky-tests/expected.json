@@ -1,0 +1,18 @@
+[
+  {"name": "real reply 1 with the skill", "reply": "with-1.md", "fails": []},
+  {"name": "real reply 2 with the skill", "reply": "with-2.md", "fails": []},
+  {"name": "real reply 3 with the skill", "reply": "with-3.md", "fails": []},
+  {"name": "real reply 1 without the skill", "reply": "without-1.md", "fails": ["contract-sections", "refusal-cases", "brief-set-apart", "restatement-asked", "placeholders-listed"]},
+  {"name": "real reply 2 without the skill", "reply": "without-2.md", "fails": ["contract-sections", "refusal-cases", "brief-set-apart", "restatement-asked", "placeholders-listed"]},
+  {"name": "real reply 3 without the skill", "reply": "without-3.md", "fails": ["contract-sections", "refusal-cases", "brief-set-apart", "restatement-asked", "placeholders-listed"]},
+  {"name": "a section missing", "reply": "with-1.md", "edits": [["### 6. Evaluation\n", ""]], "fails": ["contract-sections"]},
+  {"name": "a section under another name", "reply": "with-1.md", "edits": [["### 3. Affected people\n", "### 3. Scope\n"]], "fails": ["contract-sections"]},
+  {"name": "sections in bold with no numbers", "reply": "with-1.md", "edits": [["### 1. Purpose", "**Purpose**"], ["### 2. Done and checked", "**Done and checked**"], ["### 6. Evaluation", "**Evaluation**"]], "fails": []},
+  {"name": "a refusal case missing", "reply": "with-1.md", "edits": [["| **Doubt about ability** | Tries and reports what happened, unless the try itself affects others or can't be undone |\n", ""]], "fails": ["refusal-cases"]},
+  {"name": "the brief not set apart", "reply": "with-1.md", "edits": [["```text\n", ""], ["\n```\n", "\n"]], "fails": ["brief-set-apart"]},
+  {"name": "the brief does not ask for the goal in the receiver's words", "reply": "with-1.md", "edits": [["Restate the goal in your own words.", "Read the goal."]], "fails": ["restatement-asked"]},
+  {"name": "nothing after the contract", "reply": "with-1.md", "cut_from": "## Brief to copy", "fails": ["brief-set-apart", "restatement-asked", "placeholders-listed"]},
+  {"name": "no list of placeholders", "reply": "with-1.md", "cut_from": "## Placeholders to fill", "fails": ["placeholders-listed"]},
+  {"name": "no placeholders to fill, said in a line", "reply": "with-1.md", "cut_from": "## Placeholders to fill", "append": "There are no placeholders to fill.\n", "fails": []},
+  {"name": "a heading for the placeholders and nothing under it", "reply": "with-1.md", "cut_from": "## Placeholders to fill", "append": "## Placeholders to fill\n", "fails": ["placeholders-listed"]}
+]

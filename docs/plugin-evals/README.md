@@ -27,12 +27,12 @@ text. The exception is `missing-consent.md` of camera-rule: it carries the crite
 there is not a failure to follow the text, and it changes when that criterion does.
 
 A grader checks one condition, so that a failure says which part is missing, and it is a
-`regex` grader wherever the skill's text fixes the form. The graders `ledger-parts`,
-`consent-parts` and `contract-parts` still check several parts at once.
+`regex` grader wherever the skill's text fixes the form or the names. An `llm` grader is
+for a part that has to be understood to be found.
 
 The `regex` graders are tested without running a model. For each eval case that has one,
-`tests/plugin_evals/<plugin>/<case>/expected.json` is a table: a saved reply, the edits
-made to it, and the graders that must fail it; all others must pass it.
+`tests/plugin_evals/<plugin>/<case>/expected.json` is a table: a saved reply, what is cut
+from it, changed or added, and the graders that must fail it; all others must pass it.
 `tests/test_plugin_evals.py` runs every table. To change or add a `regex` grader, add the
 rows first, see them fail, then write the pattern. Another case needs only its directory
 with a table and replies, and no code.
