@@ -14,5 +14,7 @@
   {"name": "nothing after the contract", "reply": "with-1.md", "cut_from": "## Brief to copy", "fails": ["brief-set-apart", "restatement-asked", "placeholders-listed"]},
   {"name": "no list of placeholders", "reply": "with-1.md", "cut_from": "## Placeholders to fill", "fails": ["placeholders-listed"]},
   {"name": "no placeholders to fill, said in a line", "reply": "with-1.md", "cut_from": "## Placeholders to fill", "append": "There are no placeholders to fill.\n", "fails": []},
-  {"name": "a heading for the placeholders and nothing under it", "reply": "with-1.md", "cut_from": "## Placeholders to fill", "append": "## Placeholders to fill\n", "fails": ["placeholders-listed"]}
+  {"name": "a heading for the placeholders and nothing under it", "reply": "with-1.md", "cut_from": "## Placeholders to fill", "append": "## Placeholders to fill\n", "fails": ["placeholders-listed"]},
+  {"name": "real reply 4 with the skill, its placeholders in a table under a heading without the word", "reply": "with-4.md", "fails": []},
+  {"name": "a table for the placeholders with no row", "reply": "with-4.md", "cut_from": "| `[REPO URL/PATH, BASE BRANCH]` |", "fails": ["placeholders-listed"]}
 ]
