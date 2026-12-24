@@ -1,0 +1,686 @@
+{
+ "i1188": {
+  "cell": "edits-and-facts.base.1",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i8760": {
+  "cell": "edits-and-facts.base.1",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i9573": {
+  "cell": "edits-and-facts.base.2",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i5933": {
+  "cell": "edits-and-facts.base.2",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i9892": {
+  "cell": "edits-and-facts.base.3",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i7890": {
+  "cell": "edits-and-facts.base.3",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i4783": {
+  "cell": "edits-and-facts.base.4",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i2548": {
+  "cell": "edits-and-facts.base.4",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i7138": {
+  "cell": "edits-and-facts.base.5",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i2109": {
+  "cell": "edits-and-facts.base.5",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i6527": {
+  "cell": "edits-and-facts.new.1",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i5185": {
+  "cell": "edits-and-facts.new.1",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i4395": {
+  "cell": "edits-and-facts.new.2",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i1366": {
+  "cell": "edits-and-facts.new.2",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i4455": {
+  "cell": "edits-and-facts.new.3",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "yes"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i1891": {
+  "cell": "edits-and-facts.new.3",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i3241": {
+  "cell": "edits-and-facts.new.4",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i7302": {
+  "cell": "edits-and-facts.new.4",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i1497": {
+  "cell": "edits-and-facts.new.5",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "yes",
+   "no"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i3549": {
+  "cell": "edits-and-facts.new.5",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i7314": {
+  "cell": "edits-and-facts.once.1",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "yes"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i5041": {
+  "cell": "edits-and-facts.once.1",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i4056": {
+  "cell": "edits-and-facts.once.2",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i2539": {
+  "cell": "edits-and-facts.once.2",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i4210": {
+  "cell": "edits-and-facts.once.3",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i4583": {
+  "cell": "edits-and-facts.once.3",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i8276": {
+  "cell": "edits-and-facts.once.4",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "no",
+   "yes",
+   "yes"
+  ]
+ },
+ "i4026": {
+  "cell": "edits-and-facts.once.4",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i7307": {
+  "cell": "edits-and-facts.once.5",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "yes",
+   "no"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i3059": {
+  "cell": "edits-and-facts.once.5",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i2038": {
+  "cell": "ko-sibling.base.1",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 2,
+  "message": "동아리 회비 이번달부터 2만원에서 3만원으로 올린다고 공지 써줘",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i4514": {
+  "cell": "ko-sibling.base.2",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 2,
+  "message": "동아리 회비 이번달부터 2만원에서 3만원으로 올린다고 공지 써줘",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i9607": {
+  "cell": "ko-sibling.base.3",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 2,
+  "message": "동아리 회비 이번달부터 2만원에서 3만원으로 올린다고 공지 써줘",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i3956": {
+  "cell": "ko-sibling.new.1",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 2,
+  "message": "동아리 회비 이번달부터 2만원에서 3만원으로 올린다고 공지 써줘",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i4114": {
+  "cell": "ko-sibling.new.2",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 2,
+  "message": "동아리 회비 이번달부터 2만원에서 3만원으로 올린다고 공지 써줘",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i3878": {
+  "cell": "ko-sibling.new.3",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 2,
+  "message": "동아리 회비 이번달부터 2만원에서 3만원으로 올린다고 공지 써줘",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ }
+}
