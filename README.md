@@ -32,7 +32,8 @@ Where two figures stand side by side, the two model families that judged the rep
 differ. The figures on predictions, on the 15 of 60, on critique and on skill
 compatibility were read by one model family only. The counts come from a few short
 requests with three or five runs each, and some were run with an earlier version whose
-wording of that principle is the same.
+wording of that principle is the same. The text on rightness has one sentence more since its
+figure: the view of a rule is given once, and again only when the rule or the view changes.
 [Evidence](docs/evidence.md) gives the version, the record and the limits behind each one.
 
 The full text is the Principles section of
@@ -46,8 +47,8 @@ that, it applies the principles to every reply until you tell it to stop.
 
 ### ChatGPT account upload
 
-- [Download Communicative Rationality 0.4.5](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.5.zip)
-- [Download Claim Routing 0.1.8](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.8.zip)
+- [Download Communicative Rationality 0.4.6](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.6.zip)
+- [Download Claim Routing 0.1.9](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.9.zip)
 
 To rebuild the ZIPs in `release/`, run `python scripts/package_plugins.py`
 from the repository root.

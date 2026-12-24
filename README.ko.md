@@ -30,7 +30,8 @@
 
 수치가 둘이면 응답을 채점한 두 모델 계열의 결과가 다른 것입니다. 예측, 60개 중 15개, 비판, 스킬 호환의 수치는 한 모델
 계열만 읽었습니다. 수치는 짧은 요청 몇 개를 각 3회 또는 5회 실행한 것이고, 일부는 해당 원칙의 문구가 지금과 같은 이전
-버전으로 실행했습니다. 수치마다 버전, 기록, 한계는
+버전으로 실행했습니다. 규범적 정당성의 문구에는 그 수치를 잰 뒤 한 문장이 더해졌습니다. 규칙에 대한 평가는 한 번만
+말하고, 규칙이나 평가가 바뀔 때만 다시 말한다는 문장입니다. 수치마다 버전, 기록, 한계는
 [근거 문서](docs/evidence.md)(영어)에 있습니다.
 
 전문은 [`SKILL.md`](plugins/communicative-rationality/skills/communicative-rationality/SKILL.md)의 Principles
@@ -43,8 +44,8 @@
 
 ### ChatGPT 계정에 업로드하기
 
-- [Communicative Rationality 0.4.5 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.5.zip)
-- [Claim Routing 0.1.8 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.8.zip)
+- [Communicative Rationality 0.4.6 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.6.zip)
+- [Claim Routing 0.1.9 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.9.zip)
 
 ZIP을 다시 만들려면 저장소 루트에서 `python scripts/package_plugins.py`를 실행하세요. 파일은 `release/`에 생성됩니다.
 
