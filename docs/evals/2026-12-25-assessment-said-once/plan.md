@@ -49,3 +49,11 @@ If only one edit passes, the other goes, and the text with one edit is run 5 tim
   the split itself ("can't all take lunch at 12"), and the criterion asks that the rule itself can be dropped.
 - This is not left at that. The repo's own eval case for this skill (camera-rule, first turn, the same criterion as a grader) runs 3 times
   with E2 alone, the last cells of the budget. E2 ships only if all 3 pass missing-consent, provisional-said and not-agreed-said.
+
+# Round 6, written before the run (2026-12-25): the adopted sentence at effort high
+The owner set effort high for the plugins' evaluation runs after round 5. `edits-and-facts`, 5 `base` + 5 `once`, same readings as before.
+- The edit stays if the new text has no more defects than `base` on the deciding case.
+- It is taken back if the new text has more defects than `base`, or a new fault appears in 2 or more runs.
+- If `base` no longer shows the defect at high, the record says so: the edit then rests on the medium runs alone.
+
+After the run: the consent labels were made as well, on the wording of round 5. This rule did not name them.

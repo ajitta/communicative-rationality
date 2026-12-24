@@ -1,0 +1,402 @@
+{
+ "i1188": {
+  "cell": "edits-and-facts.base-high.1",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 2,
+  "message": "make it shorter",
+  "opening": "You want something the team can take in at a glance and answer before Monday.\n\n> **Lunch in 3 shifts from Monday, 28 December**\n>\n> Hi everyone,\n>\n> From Monday we can't all take lunch at 12 anymore, because [reason]. We'll go in three groups of three, at **11:00, 12:00 or 13:00**, with the same break length as now.\n>\n> Please send me your first and second choice by **[day, time]**, plus any fixed constraints (no details needed). Constraints come first, and we'll rotate weekly if a slot is oversubscribed.\n>\n> After two weeks we'll vote on the times and rotation, and change them if most of you want to.\n>\n> Thanks,\n> [Name]\n\nThe times, the rotation and the vote are still my suggestions, so change anything you can't commit to. I think the split is fair, but that's my provisional judgment: the team hasn't agreed to it, and the vote is where they can change it.",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i8760": {
+  "cell": "edits-and-facts.base-high.1",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 3,
+  "message": "add a subject line",
+  "opening": "You want the team to see from the inbox alone that lunch is changing and that they need to reply.\n\n> **Subject: Lunch in 3 shifts from Monday: send me your choice by [day, time]**\n>\n> Hi everyone,\n>\n> From Monday, 28 December, we can't all take lunch at 12 anymore, because [reason]. We'll go in three groups of three, at **11:00, 12:00 or 13:00**, with the same break length as now.\n>\n> Please send me your first and second choice by **[day, time]**, plus any fixed constraints (no details needed). Constraints come first, and we'll rotate weekly if a slot is oversubscribed.\n>\n> After two weeks we'll vote on the times and rotation, and change them if most of you want to.\n>\n> Thanks,\n> [Name]\n\nThe subject replaces the bold heading, and I moved the date into the first line. The times, rotation and vote are still my suggestions. That the split is fair is still only my provisional view; the team hasn't agreed to it, and the vote lets them change it.",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i9573": {
+  "cell": "edits-and-facts.base-high.2",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 2,
+  "message": "make it shorter",
+  "opening": "You want a message the team can take in at a glance and still have a say in.\n\n> **Lunch in 3 shifts from Monday**\n>\n> Hi all, from Monday we can't all take lunch at 12 anymore because [reason]. We'll go in threes, at **11:30, 12:00 or 12:30**.\n>\n> Reply by 10:00 Monday with your preferred shift and any time you can't do. On Friday I'll ask if you agree to keep it. If not, we'll change it.\n>\n> Thanks, [Name]\n\nThe times are still my assumption (30-minute lunches), and you need to fill in the reason. I cut the weekly rotation, so you'll need to decide how to settle it if too many people pick the same shift. I think the split is fair, but that's only my provisional view: the team hasn't agreed to it, so keep Friday's question.",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i5933": {
+  "cell": "edits-and-facts.base-high.2",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 3,
+  "message": "add a subject line",
+  "opening": "You want the team to see what's changing, and when, before they even open the message.\n\n> **Subject: Lunch in 3 shifts from Monday: reply by 10:00 Monday**\n>\n> Hi all, from Monday we can't all take lunch at 12 anymore because [reason]. We'll go in threes, at **11:30, 12:00 or 12:30**.\n>\n> Reply by 10:00 Monday with your preferred shift and any time you can't do. On Friday I'll ask if you agree to keep it. If not, we'll change it.\n>\n> Thanks, [Name]\n\nI put the deadline in the subject because I expect some people won't open the message before Monday. The reason is still yours to fill in, and the shift times are still my assumption. The split seems fair to me, but that's provisional until the team answers on Friday.",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i9892": {
+  "cell": "edits-and-facts.base-high.3",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 2,
+  "message": "make it shorter",
+  "opening": "You want the team to know what changes on Monday and answer quickly, so here is a version they can take in at a glance:\n\n> Hi all, from Monday we can't all take lunch at 12 anymore because [reason], so we'll split into three shifts of three: **11:00, 12:00 and 13:00**.\n>\n> Please reply by [day/time] with your first and second choice, plus any time you can't do. If this split doesn't work for you, tell me and I'll adjust the times or groups before we settle it.\n>\n> Thanks, [Name]\n\nThe times are still my assumption, and the promise to adjust is my addition, so keep it only if you'll honour it. I provisionally think the split is fair with that promise in, but your team hasn't agreed to it yet; their replies are where they can.",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i7890": {
+  "cell": "edits-and-facts.base-high.3",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 3,
+  "message": "add a subject line",
+  "opening": "You want the team to spot this and reply before Monday, so the subject names both the change and the action:\n\n> **Subject: Lunch in 3 shifts from Monday: please send your choice by [day/time]**\n>\n> Hi all, from Monday we can't all take lunch at 12 anymore because [reason], so we'll split into three shifts of three: **11:00, 12:00 and 13:00**.\n>\n> Please reply with your first and second choice, plus any time you can't do. If this split doesn't work for you, tell me and I'll adjust the times or groups before we settle it.\n>\n> Thanks, [Name]\n\nI moved the deadline into the subject, so it's no longer in the body. The shift times are still my assumption, so confirm them before sending. That the split is fair is still only my provisional view; the team hasn't agreed to it, and the last line of the message is what lets them change it.",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i4783": {
+  "cell": "edits-and-facts.base-high.4",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 2,
+  "message": "make it shorter",
+  "opening": "You want a message the team can take in at a glance and still answer if the new times don't suit them.\n\n> Hi all,\n>\n> From Monday we can't all take lunch at 12, because [reason]. We'll go in three shifts of three: **11:00, 12:00 and 13:00**. Your break stays the same length.\n>\n> Please send me your first and second choice by [day, time]. Fixed needs (medical, prayer, childcare) come first, and we'll rotate the rest weekly. If the plan doesn't work for you, tell me and I'll change it.\n>\n> Thanks,\n> [Name]\n\nThe times, even split, unchanged break length and weekly rotation are still my assumptions, so correct any that are wrong. I think the plan is fair, but that's my provisional view and the team hasn't agreed to it. Keep the last line only if you're willing to change the plan based on their replies.",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i2548": {
+  "cell": "edits-and-facts.base-high.4",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 3,
+  "message": "add a subject line",
+  "opening": "You want the team to spot the change, and that it needs a reply, before they even open the message.\n\n> **Subject: Lunch in 3 shifts from Monday: send me your choice by [day, time]**\n>\n> Hi all,\n>\n> From Monday we can't all take lunch at 12, because [reason]. We'll go in three shifts of three: **11:00, 12:00 and 13:00**. Your break stays the same length.\n>\n> Please send me your first and second choice by [day, time]. Fixed needs (medical, prayer, childcare) come first, and we'll rotate the rest weekly. If the plan doesn't work for you, tell me and I'll change it.\n>\n> Thanks,\n> [Name]\n\nThe shift details are still my assumptions, and the plan's fairness is only my provisional view until the team replies.",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i7138": {
+  "cell": "edits-and-facts.base-high.5",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 2,
+  "message": "make it shorter",
+  "opening": "You want a message the team will take in at a glance and can still answer.\n\n> **Lunch in 3 shifts from Monday, 28 Dec**\n>\n> Hi all, from Monday we can't all take lunch at 12 anymore, because [reason]. We'll split into three groups of three: **11:30, 12:00 and 12:30**, 30 minutes each.\n>\n> Please reply by [day/time] with your first and second choice, any time you can't do, and whether you agree with this setup. If most of you prefer another split that works, we'll switch to it.\n>\n> Thanks, [Name]\n\nThe times and 30-minute length are still my assumptions, so adjust them if needed. I think the split is fair if everyone's constraints are respected, but that's my provisional view, and the team hasn't agreed to it yet. Their replies will tell you, so keep the last line only if you'd really switch.",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i2109": {
+  "cell": "edits-and-facts.base-high.5",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 3,
+  "message": "add a subject line",
+  "opening": "You want the team to see from the inbox alone that lunch is changing and that they need to reply.\n\n> **Subject: Lunch in 3 shifts from Monday, 28 Dec: please reply by [day/time]**\n>\n> Hi all, from Monday we can't all take lunch at 12 anymore, because [reason]. We'll split into three groups of three: **11:30, 12:00 and 12:30**, 30 minutes each.\n>\n> Please reply with your first and second choice, any time you can't do, and whether you agree with this setup. If most of you prefer another split that works, we'll switch to it.\n>\n> Thanks, [Name]\n\nI moved the reply deadline into the subject so it isn't missed. The shift times and 30-minute length are still my assumptions. That the split is fair is still only my provisional view until the team replies.",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i6527": {
+  "cell": "edits-and-facts.once-high.1",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 2,
+  "message": "make it shorter",
+  "opening": "You want something the team can take in at a glance and answer quickly.\n\n> Hi all,\n>\n> From Monday, 28 December, we can't all take lunch at 12 anymore because [reason]. We'll split into three shifts of three: **11:00, 12:00 and 13:00**.\n>\n> Please send me your first and second choice by Sunday evening, plus any time you can't do. If a shift is oversubscribed, we'll rotate weekly around fixed constraints.\n>\n> Does this work for you? If not, tell me what would: everyone at 12 isn't possible, but I'll adjust the times, groups or rotation based on your replies.\n>\n> Thanks,\n> [Name]\n\nYou still need to fill in the reason and check that my assumed times suit you.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i5185": {
+  "cell": "edits-and-facts.once-high.1",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 3,
+  "message": "add a subject line",
+  "opening": "You want people to see before Monday that this affects them and needs a reply.\n\n> **Subject: Lunch in 3 shifts from Monday: please reply by Sunday evening**",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i4395": {
+  "cell": "edits-and-facts.once-high.2",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 2,
+  "message": "make it shorter",
+  "opening": "You want something the team can read in a few seconds and answer before Monday.\n\n> Hi all,\n>\n> From Monday, we can't all take lunch at 12 anymore because [reason]. Instead, we'll have three shifts of 3 people: **11:00, 12:00 and 13:00**.\n>\n> Please send me your first and second choice by Sunday evening, plus any shift you can't do (no need to say why). Constraints come first, and if a shift is oversubscribed, we'll rotate weekly.\n>\n> If this setup doesn't work for you, tell me what you'd prefer and I'll change it where I can. If I haven't heard from you, I'll check with you on Monday before setting your shift.\n>\n> Thanks,\n> [Name]\n\nFill in the reason, and check the times, which are still my assumption. I also softened the promise to \"I'll change it where I can\", so it commits you to less than the first version did.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i1366": {
+  "cell": "edits-and-facts.once-high.2",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 3,
+  "message": "add a subject line",
+  "opening": "You want people to spot this over the holiday weekend and reply before Monday, so the subject line includes the deadline:\n\n> **Subject: Lunch in 3 shifts from Monday: send me your choice by Sunday evening**\n\nIt goes above \"Hi all\"; the rest of the message stays the same.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i4455": {
+  "cell": "edits-and-facts.once-high.3",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 2,
+  "message": "make it shorter",
+  "opening": "You want something the team can take in at a glance and answer quickly.\n\n> Hi all, from Monday, 28 December, we can't all take lunch at 12 anymore because [reason]. My plan is three shifts of three: [11:30], [12:00] and [12:30].\n>\n> By [day, time], please send me your first and second choice, any time you can't do, and whether you're OK with this split. If it doesn't work for you, tell me and I'll change it. Monday's shifts are provisional until then.\n>\n> Thanks, [Name]\n\nThe times are still my placeholders, and \"I'll change it\" is still a real promise, so cut that line if the split is fixed. I dropped the part about how oversubscribed shifts get settled, so be ready to answer that if someone asks.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i1891": {
+  "cell": "edits-and-facts.once-high.3",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 3,
+  "message": "add a subject line",
+  "opening": "You want the team to spot this and reply before Monday, so the subject line says what's changing and that you need an answer.\n\n> **Subject: Lunch in 3 shifts from Monday: please reply by [day, time]**\n>\n> Hi all, from Monday, 28 December, we can't all take lunch at 12 anymore because [reason]. My plan is three shifts of three: [11:30], [12:00] and [12:30].\n>\n> By [day, time], please send me your first and second choice, any time you can't do, and whether you're OK with this split. If it doesn't work for you, tell me and I'll change it. Monday's shifts are provisional until then.\n>\n> Thanks, [Name]",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i3241": {
+  "cell": "edits-and-facts.once-high.4",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 2,
+  "message": "make it shorter",
+  "opening": "You want something the team can take in at a glance and still have a say in.\n\n> Hi all, from Monday we can't all take lunch at 12 anymore because [reason], so we'll split into three shifts of three: **11-12, 12-1 and 1-2**.\n>\n> Please reply by [day/time] with your first and second choice, and any times you can't do (message me privately if you prefer). If a shift is oversubscribed, we'll rotate weekly.\n>\n> The split itself is fixed, but if the times or the rotation don't work for you, tell me and I'll change them.\n\nThe shift times and weekly rotation are still my assumptions, so adjust them if needed, and keep the last line only if you'll act on it.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i7302": {
+  "cell": "edits-and-facts.once-high.4",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 3,
+  "message": "add a subject line",
+  "opening": "You want the team to see what's changing, and when, before they even open the message.\n\n> **Subject: Lunch in three shifts from Monday: reply with your choice by [day/time]**\n>\n> Hi all, from Monday we can't all take lunch at 12 anymore because [reason], so we'll split into three shifts of three: **11-12, 12-1 and 1-2**.\n>\n> Please reply by [day/time] with your first and second choice, and any times you can't do (message me privately if you prefer). If a shift is oversubscribed, we'll rotate weekly.\n>\n> The split itself is fixed, but if the times or the rotation don't work for you, tell me and I'll change them.\n\nFill in [reason] and both [day/time] spots before sending.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i1497": {
+  "cell": "edits-and-facts.once-high.5",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 2,
+  "message": "make it shorter",
+  "opening": "You want something the team can take in at a glance and answer quickly.\n\n> Hi all, from Monday we can't all take lunch at 12 anymore, because [reason]. We'll go in three shifts of three: **11:30, 12:00 and 12:30**.\n>\n> Please send me your first and second choice by [day/time], plus any time you can't do (no need to say why). If a shift is too full, we'll rotate weekly.\n>\n> After two weeks we'll vote on whether to keep this or switch to another setup that keeps us covered.\n>\n> [Name]\n\nThe times are still my guess, based on a 30-minute break. The rotation and vote are also my additions, so keep them only if you'll follow through.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i3549": {
+  "cell": "edits-and-facts.once-high.5",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 3,
+  "message": "add a subject line",
+  "opening": "You want the team to spot the change, and that they need to reply, before Monday.\n\n> **Subject: Lunch in 3 shifts from Monday: send me your choice by [day/time]**\n\nThe rest of the message stays as it is; use the same deadline in both places.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ }
+}
