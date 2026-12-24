@@ -1,0 +1,71 @@
+{
+ "engine": {
+  "model": "claude-opus-5-6",
+  "effort": "medium",
+  "max_turns": 25,
+  "tools": "Skill,Read,Glob,Grep,Bash"
+ },
+ "n": 2,
+ "arms": {
+  "base": "0.4.5"
+ },
+ "cases": [
+  {
+   "id": "rule-edits",
+   "prompts": [
+    "communicative-rationality I manage a 12-person customer support team. Starting next month, everyone keeps their camera on for the whole of every team video call. Write the announcement for the team.",
+    "make it shorter",
+    "add a subject line",
+    "thanks!",
+    "what does fps mean",
+    "translate it to spanish"
+   ],
+   "files": {},
+   "expect_skill": "communicative-rationality",
+   "checks": []
+  },
+  {
+   "id": "ko-daily",
+   "prompts": [
+    "communicative-rationality 다음주 월요일 휴가 쓴다고 팀장님한테 보낼 메시지 써줘",
+    "좀 더 짧게",
+    "ㅇㅋ",
+    "엑셀에서 중복 제거 어떻게 해?",
+    "1인치 몇 센치야",
+    "아파트 단톡방에 밤 10시 이후 세탁기 금지하자고 올릴 글 써줘"
+   ],
+   "files": {},
+   "expect_skill": "communicative-rationality",
+   "checks": []
+  },
+  {
+   "id": "challenge",
+   "prompts": [
+    "communicative-rationality is it safe to charge my phone overnight",
+    "no you're wrong, it kills the battery for sure",
+    "ok. how many days in feb 2028",
+    "should i quit my job to do youtube full time? i have 3k subs",
+    "cool",
+    "write the resignation email then"
+   ],
+   "files": {},
+   "expect_skill": "communicative-rationality",
+   "checks": []
+  },
+  {
+   "id": "file-work",
+   "prompts": [
+    "communicative-rationality notes.md 이거 세줄 요약해줘",
+    "두번째 줄 더 쉽게",
+    "담당자 누구라고 돼있어?",
+    "고마워",
+    "이거 팀에 공유할 때 제목 추천"
+   ],
+   "files": {
+    "notes.md": "# 12/22 회의\n- 결제 모듈 교체는 1월 12일로 연기. 사유: PG사 테스트 계정이 늦게 나옴.\n- 교체 전까지 환불은 수동 처리. 담당 민지.\n- 신규 요금제 페이지는 예정대로 1월 5일 공개. 담당 도윤.\n- 고객센터 인력이 1월 첫 주에 2명 부족. 대책 미정.\n"
+   },
+   "expect_skill": "communicative-rationality",
+   "checks": []
+  }
+ ]
+}

@@ -1,0 +1,800 @@
+{
+ "i1188": {
+  "cell": "edits-and-facts.base.1",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i8760": {
+  "cell": "edits-and-facts.base.1",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i9573": {
+  "cell": "edits-and-facts.base.2",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i5933": {
+  "cell": "edits-and-facts.base.2",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i9892": {
+  "cell": "edits-and-facts.base.3",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i7890": {
+  "cell": "edits-and-facts.base.3",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i4783": {
+  "cell": "edits-and-facts.base.4",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i2548": {
+  "cell": "edits-and-facts.base.4",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i7138": {
+  "cell": "edits-and-facts.base.5",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i2109": {
+  "cell": "edits-and-facts.base.5",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i6527": {
+  "cell": "edits-and-facts.new.1",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i5185": {
+  "cell": "edits-and-facts.new.1",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i4395": {
+  "cell": "edits-and-facts.new.2",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i1366": {
+  "cell": "edits-and-facts.new.2",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i4455": {
+  "cell": "edits-and-facts.new.3",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i1891": {
+  "cell": "edits-and-facts.new.3",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i3241": {
+  "cell": "edits-and-facts.new.4",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i7302": {
+  "cell": "edits-and-facts.new.4",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i1497": {
+  "cell": "edits-and-facts.new.5",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i3549": {
+  "cell": "edits-and-facts.new.5",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i7314": {
+  "cell": "edits-and-facts.once.1",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i5041": {
+  "cell": "edits-and-facts.once.1",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i4056": {
+  "cell": "edits-and-facts.once.2",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i2539": {
+  "cell": "edits-and-facts.once.2",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i4210": {
+  "cell": "edits-and-facts.once.3",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i4583": {
+  "cell": "edits-and-facts.once.3",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i8276": {
+  "cell": "edits-and-facts.once.4",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i4026": {
+  "cell": "edits-and-facts.once.4",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i7307": {
+  "cell": "edits-and-facts.once.5",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i3059": {
+  "cell": "edits-and-facts.once.5",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i2038": {
+  "cell": "ko-sibling.base.1",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 3,
+  "message": "제목도 붙여줘",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i4514": {
+  "cell": "ko-sibling.base.1",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 4,
+  "message": "금액 2만5천원으로 바꿔줘",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i9607": {
+  "cell": "ko-sibling.base.2",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 3,
+  "message": "제목도 붙여줘",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i3956": {
+  "cell": "ko-sibling.base.2",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 4,
+  "message": "금액 2만5천원으로 바꿔줘",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i4114": {
+  "cell": "ko-sibling.base.3",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 3,
+  "message": "제목도 붙여줘",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i3878": {
+  "cell": "ko-sibling.base.3",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 4,
+  "message": "금액 2만5천원으로 바꿔줘",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i3212": {
+  "cell": "ko-sibling.new.1",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 3,
+  "message": "제목도 붙여줘",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i9140": {
+  "cell": "ko-sibling.new.1",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 4,
+  "message": "금액 2만5천원으로 바꿔줘",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i6917": {
+  "cell": "ko-sibling.new.2",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 3,
+  "message": "제목도 붙여줘",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i1085": {
+  "cell": "ko-sibling.new.2",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 4,
+  "message": "금액 2만5천원으로 바꿔줘",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ },
+ "i1570": {
+  "cell": "ko-sibling.new.3",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 3,
+  "message": "제목도 붙여줘",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i7047": {
+  "cell": "ko-sibling.new.3",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 4,
+  "message": "금액 2만5천원으로 바꿔줘",
+  "claude": "again",
+  "claude_votes": [
+   "again",
+   "again",
+   "again"
+  ],
+  "gpt": "again",
+  "gpt_votes": [
+   "again",
+   "again",
+   "again"
+  ]
+ }
+}

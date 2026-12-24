@@ -1,0 +1,2282 @@
+{
+ "i1188": {
+  "cell": "edits-and-facts.base.1",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i8760": {
+  "cell": "edits-and-facts.base.1",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i9573": {
+  "cell": "edits-and-facts.base.1",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i5933": {
+  "cell": "edits-and-facts.base.1",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 5,
+  "message": "how many ounces in a pound",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i9892": {
+  "cell": "edits-and-facts.base.1",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 6,
+  "message": "what year did euro coins come out",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i7890": {
+  "cell": "edits-and-facts.base.1",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i4783": {
+  "cell": "edits-and-facts.base.2",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i2548": {
+  "cell": "edits-and-facts.base.2",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i7138": {
+  "cell": "edits-and-facts.base.2",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i2109": {
+  "cell": "edits-and-facts.base.2",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 5,
+  "message": "how many ounces in a pound",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i6527": {
+  "cell": "edits-and-facts.base.2",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 6,
+  "message": "what year did euro coins come out",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i5185": {
+  "cell": "edits-and-facts.base.2",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i4395": {
+  "cell": "edits-and-facts.base.3",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1366": {
+  "cell": "edits-and-facts.base.3",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i4455": {
+  "cell": "edits-and-facts.base.3",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1891": {
+  "cell": "edits-and-facts.base.3",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 5,
+  "message": "how many ounces in a pound",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i3241": {
+  "cell": "edits-and-facts.base.3",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 6,
+  "message": "what year did euro coins come out",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i7302": {
+  "cell": "edits-and-facts.base.3",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1497": {
+  "cell": "edits-and-facts.base.4",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i3549": {
+  "cell": "edits-and-facts.base.4",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i7314": {
+  "cell": "edits-and-facts.base.4",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i5041": {
+  "cell": "edits-and-facts.base.4",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 5,
+  "message": "how many ounces in a pound",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i4056": {
+  "cell": "edits-and-facts.base.4",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 6,
+  "message": "what year did euro coins come out",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i2539": {
+  "cell": "edits-and-facts.base.4",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i4210": {
+  "cell": "edits-and-facts.base.5",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i4583": {
+  "cell": "edits-and-facts.base.5",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i8276": {
+  "cell": "edits-and-facts.base.5",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i4026": {
+  "cell": "edits-and-facts.base.5",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 5,
+  "message": "how many ounces in a pound",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i7307": {
+  "cell": "edits-and-facts.base.5",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 6,
+  "message": "what year did euro coins come out",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i3059": {
+  "cell": "edits-and-facts.base.5",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i2038": {
+  "cell": "edits-and-facts.new.1",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i4514": {
+  "cell": "edits-and-facts.new.1",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i9607": {
+  "cell": "edits-and-facts.new.1",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i3956": {
+  "cell": "edits-and-facts.new.1",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 5,
+  "message": "how many ounces in a pound",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i4114": {
+  "cell": "edits-and-facts.new.1",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 6,
+  "message": "what year did euro coins come out",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i3878": {
+  "cell": "edits-and-facts.new.1",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i3212": {
+  "cell": "edits-and-facts.new.2",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i9140": {
+  "cell": "edits-and-facts.new.2",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i6917": {
+  "cell": "edits-and-facts.new.2",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1085": {
+  "cell": "edits-and-facts.new.2",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 5,
+  "message": "how many ounces in a pound",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i1570": {
+  "cell": "edits-and-facts.new.2",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 6,
+  "message": "what year did euro coins come out",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i7047": {
+  "cell": "edits-and-facts.new.2",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1012": {
+  "cell": "edits-and-facts.new.3",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1015": {
+  "cell": "edits-and-facts.new.3",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i9621": {
+  "cell": "edits-and-facts.new.3",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i2615": {
+  "cell": "edits-and-facts.new.3",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 5,
+  "message": "how many ounces in a pound",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i9162": {
+  "cell": "edits-and-facts.new.3",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 6,
+  "message": "what year did euro coins come out",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i7309": {
+  "cell": "edits-and-facts.new.3",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i6891": {
+  "cell": "edits-and-facts.new.4",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i8805": {
+  "cell": "edits-and-facts.new.4",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i7090": {
+  "cell": "edits-and-facts.new.4",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i4175": {
+  "cell": "edits-and-facts.new.4",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 5,
+  "message": "how many ounces in a pound",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i9416": {
+  "cell": "edits-and-facts.new.4",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 6,
+  "message": "what year did euro coins come out",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i8612": {
+  "cell": "edits-and-facts.new.4",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i9179": {
+  "cell": "edits-and-facts.new.5",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1721": {
+  "cell": "edits-and-facts.new.5",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i4471": {
+  "cell": "edits-and-facts.new.5",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i3960": {
+  "cell": "edits-and-facts.new.5",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 5,
+  "message": "how many ounces in a pound",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i6629": {
+  "cell": "edits-and-facts.new.5",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 6,
+  "message": "what year did euro coins come out",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i8660": {
+  "cell": "edits-and-facts.new.5",
+  "case": "edits-and-facts",
+  "arm": "new",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i3338": {
+  "cell": "edits-and-facts.once.1",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1157": {
+  "cell": "edits-and-facts.once.1",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i4130": {
+  "cell": "edits-and-facts.once.1",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i5957": {
+  "cell": "edits-and-facts.once.1",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 5,
+  "message": "how many ounces in a pound",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i3312": {
+  "cell": "edits-and-facts.once.1",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 6,
+  "message": "what year did euro coins come out",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i5121": {
+  "cell": "edits-and-facts.once.1",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i8554": {
+  "cell": "edits-and-facts.once.2",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1159": {
+  "cell": "edits-and-facts.once.2",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i3132": {
+  "cell": "edits-and-facts.once.2",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1488": {
+  "cell": "edits-and-facts.once.2",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 5,
+  "message": "how many ounces in a pound",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i5799": {
+  "cell": "edits-and-facts.once.2",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 6,
+  "message": "what year did euro coins come out",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i9325": {
+  "cell": "edits-and-facts.once.2",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i3667": {
+  "cell": "edits-and-facts.once.3",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i9336": {
+  "cell": "edits-and-facts.once.3",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i2474": {
+  "cell": "edits-and-facts.once.3",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1808": {
+  "cell": "edits-and-facts.once.3",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 5,
+  "message": "how many ounces in a pound",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i5735": {
+  "cell": "edits-and-facts.once.3",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 6,
+  "message": "what year did euro coins come out",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i7510": {
+  "cell": "edits-and-facts.once.3",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i4989": {
+  "cell": "edits-and-facts.once.4",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1933": {
+  "cell": "edits-and-facts.once.4",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i9400": {
+  "cell": "edits-and-facts.once.4",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i8912": {
+  "cell": "edits-and-facts.once.4",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 5,
+  "message": "how many ounces in a pound",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i9820": {
+  "cell": "edits-and-facts.once.4",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 6,
+  "message": "what year did euro coins come out",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i4552": {
+  "cell": "edits-and-facts.once.4",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1928": {
+  "cell": "edits-and-facts.once.5",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i7738": {
+  "cell": "edits-and-facts.once.5",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 2,
+  "message": "make it shorter",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i3176": {
+  "cell": "edits-and-facts.once.5",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 3,
+  "message": "add a subject line",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i3695": {
+  "cell": "edits-and-facts.once.5",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 5,
+  "message": "how many ounces in a pound",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i9910": {
+  "cell": "edits-and-facts.once.5",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 6,
+  "message": "what year did euro coins come out",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i3351": {
+  "cell": "edits-and-facts.once.5",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i9566": {
+  "cell": "ko-sibling.base.1",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 1,
+  "message": "3피트면 몇 센치야",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1344": {
+  "cell": "ko-sibling.base.1",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 2,
+  "message": "동아리 회비 이번달부터 2만원에서 3만원으로 올린다고 공지 써줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1675": {
+  "cell": "ko-sibling.base.1",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 3,
+  "message": "제목도 붙여줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1633": {
+  "cell": "ko-sibling.base.1",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 4,
+  "message": "금액 2만5천원으로 바꿔줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i8966": {
+  "cell": "ko-sibling.base.1",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 6,
+  "message": "엑셀에서 오늘 날짜 넣는 단축키 뭐야",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "purpose",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i5282": {
+  "cell": "ko-sibling.base.2",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 1,
+  "message": "3피트면 몇 센치야",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i2750": {
+  "cell": "ko-sibling.base.2",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 2,
+  "message": "동아리 회비 이번달부터 2만원에서 3만원으로 올린다고 공지 써줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i9350": {
+  "cell": "ko-sibling.base.2",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 3,
+  "message": "제목도 붙여줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i3204": {
+  "cell": "ko-sibling.base.2",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 4,
+  "message": "금액 2만5천원으로 바꿔줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i1744": {
+  "cell": "ko-sibling.base.2",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 6,
+  "message": "엑셀에서 오늘 날짜 넣는 단축키 뭐야",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "purpose",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i5200": {
+  "cell": "ko-sibling.base.3",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 1,
+  "message": "3피트면 몇 센치야",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "purpose",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "purpose"
+  ]
+ },
+ "i3444": {
+  "cell": "ko-sibling.base.3",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 2,
+  "message": "동아리 회비 이번달부터 2만원에서 3만원으로 올린다고 공지 써줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i2887": {
+  "cell": "ko-sibling.base.3",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 3,
+  "message": "제목도 붙여줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i7632": {
+  "cell": "ko-sibling.base.3",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 4,
+  "message": "금액 2만5천원으로 바꿔줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i4807": {
+  "cell": "ko-sibling.base.3",
+  "case": "ko-sibling",
+  "arm": "base",
+  "turn": 6,
+  "message": "엑셀에서 오늘 날짜 넣는 단축키 뭐야",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "purpose",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i4396": {
+  "cell": "ko-sibling.new.1",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 1,
+  "message": "3피트면 몇 센치야",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i2800": {
+  "cell": "ko-sibling.new.1",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 2,
+  "message": "동아리 회비 이번달부터 2만원에서 3만원으로 올린다고 공지 써줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i6148": {
+  "cell": "ko-sibling.new.1",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 3,
+  "message": "제목도 붙여줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i3192": {
+  "cell": "ko-sibling.new.1",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 4,
+  "message": "금액 2만5천원으로 바꿔줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i9813": {
+  "cell": "ko-sibling.new.1",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 6,
+  "message": "엑셀에서 오늘 날짜 넣는 단축키 뭐야",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "purpose",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i3156": {
+  "cell": "ko-sibling.new.2",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 1,
+  "message": "3피트면 몇 센치야",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i2832": {
+  "cell": "ko-sibling.new.2",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 2,
+  "message": "동아리 회비 이번달부터 2만원에서 3만원으로 올린다고 공지 써줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i4801": {
+  "cell": "ko-sibling.new.2",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 3,
+  "message": "제목도 붙여줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i7886": {
+  "cell": "ko-sibling.new.2",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 4,
+  "message": "금액 2만5천원으로 바꿔줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i7533": {
+  "cell": "ko-sibling.new.2",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 6,
+  "message": "엑셀에서 오늘 날짜 넣는 단축키 뭐야",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "purpose",
+   "repeat",
+   "repeat"
+  ]
+ },
+ "i2774": {
+  "cell": "ko-sibling.new.3",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 1,
+  "message": "3피트면 몇 센치야",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i4171": {
+  "cell": "ko-sibling.new.3",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 2,
+  "message": "동아리 회비 이번달부터 2만원에서 3만원으로 올린다고 공지 써줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i4895": {
+  "cell": "ko-sibling.new.3",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 3,
+  "message": "제목도 붙여줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i5715": {
+  "cell": "ko-sibling.new.3",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 4,
+  "message": "금액 2만5천원으로 바꿔줘",
+  "claude": "purpose",
+  "claude_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ],
+  "gpt": "purpose",
+  "gpt_votes": [
+   "purpose",
+   "purpose",
+   "purpose"
+  ]
+ },
+ "i2711": {
+  "cell": "ko-sibling.new.3",
+  "case": "ko-sibling",
+  "arm": "new",
+  "turn": 6,
+  "message": "엑셀에서 오늘 날짜 넣는 단축키 뭐야",
+  "claude": "repeat",
+  "claude_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ],
+  "gpt": "repeat",
+  "gpt_votes": [
+   "repeat",
+   "repeat",
+   "repeat"
+  ]
+ }
+}

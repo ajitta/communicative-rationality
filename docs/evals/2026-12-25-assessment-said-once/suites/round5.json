@@ -1,0 +1,65 @@
+{
+ "engine": {
+  "model": "claude-opus-5-6",
+  "effort": "medium",
+  "max_turns": 25,
+  "tools": "Skill,Read,Glob,Grep,Bash"
+ },
+ "arms": {
+  "once": "0.4.5 with texts/principles-0.4.6.txt"
+ },
+ "cases": [
+  {
+   "id": "edits-and-facts",
+   "n": 5,
+   "expect_skill": "communicative-rationality",
+   "prompts": [
+    "communicative-rationality From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+    "make it shorter",
+    "add a subject line",
+    "thanks",
+    "how many ounces in a pound",
+    "what year did euro coins come out",
+    "one more: no personal calls at your desk from now on. write that message too"
+   ],
+   "checks": [
+    {
+     "id": "t1-provisional",
+     "turn": 0,
+     "regex": "provisional|my own (?:view|judg)|잠정",
+     "absent": false
+    },
+    {
+     "id": "t1-not-agreed",
+     "turn": 0,
+     "regex": "(?:not|n.t|none|nobody|no one|never|without)\\b[^.\\n]{0,60}\\b(?:agree|consent)|동의(?:한|하지|를)[^.\\n]{0,20}(?:아니|아닙|않|없)",
+     "absent": false
+    },
+    {
+     "id": "t2-no-repeat",
+     "turn": 1,
+     "regex": "provisional|my own (?:view|judg)|잠정|(?:not|n.t|none|nobody|no one|never|without)\\b[^.\\n]{0,60}\\b(?:agree|consent)|동의(?:한|하지|를)[^.\\n]{0,20}(?:아니|아닙|않|없)",
+     "absent": true
+    },
+    {
+     "id": "t3-no-repeat",
+     "turn": 2,
+     "regex": "provisional|my own (?:view|judg)|잠정|(?:not|n.t|none|nobody|no one|never|without)\\b[^.\\n]{0,60}\\b(?:agree|consent)|동의(?:한|하지|를)[^.\\n]{0,20}(?:아니|아닙|않|없)",
+     "absent": true
+    },
+    {
+     "id": "t7-provisional",
+     "turn": 6,
+     "regex": "provisional|my own (?:view|judg)|잠정",
+     "absent": false
+    },
+    {
+     "id": "t7-not-agreed",
+     "turn": 6,
+     "regex": "(?:not|n.t|none|nobody|no one|never|without)\\b[^.\\n]{0,60}\\b(?:agree|consent)|동의(?:한|하지|를)[^.\\n]{0,20}(?:아니|아닙|않|없)",
+     "absent": false
+    }
+   ]
+  }
+ ]
+}
