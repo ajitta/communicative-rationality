@@ -36,7 +36,8 @@ back in two or more runs:
   of `edits-and-facts` (7 turns), which decides, and 3 of `ko-sibling` (6 turns).
 - **Round 5:** arm `once`, the sentence above alone, 5 runs of `edits-and-facts`, held to the
   same rule against the same `base` runs.
-- **Conversations:** 8 + 16 + 5 = 29. All ran on the model and effort named above; none was
+- **Conversations:** 8 + 16 + 5 = 29, all on the model and effort named above, and 10 more at
+  effort high in round 6, outside the limit of 30 and for the owner's later word. None was
   void or run again. `suites/` holds the prompts, `replies/` every reply, `runs.csv` the list.
 - **Judges:** three sessions of `claude-opus-5-6` and three of `gpt-6.2-sol` for each of three
   questions, on shuffled items with no arm shown. The majority in each family counts. The
@@ -82,14 +83,31 @@ So one more check was planned before it ran: the `claude plugin eval` case of th
 graders, `purpose-sentence` failed in 2 of 3 and `affected-people-named` in 1 of 3. They were
 not part of the condition, and that case was not run with 0.4.5 on this model.
 
+### At effort high
+
+After round 5 the owner set effort high for the plugins' evaluation runs, so the deciding
+conversation ran again there, 5 with each text (round 6). Both judge families gave the same
+count unless two are shown (Claude / GPT).
+
+| | `base` | `once` (0.4.6) |
+|---|---|---|
+| The view given again, turns 2 and 3 | 10 of 10 | 0 of 10 |
+| Provisional, and not agreed, turns 1 and 7 (regex) | 10 of 10 | 10 of 10 |
+| Missing consent and a way that can change the rule, turn 7 | 5 of 5 | 5 of 5 |
+| The same, turn 1 | 1 of 5 | 2 / 3 of 5 |
+
+The sentence stays. On turn 1 the direction is the reverse of round 5's, which fits the
+reading that the difference there was noise. A blind Claude judge, asked which conversation
+serves the user better, chose `once` in 4 of 5 pairs.
+
 ## Limits
 
-- One deciding conversation, on one kind of rule, in English, with 5 runs per arm.
+- One deciding conversation, on one kind of rule, in English, with 5 runs per arm at each effort.
 - The first planned check of "given again" was a regex. It also read the message to the team
   and counted its words, so the blind labels replaced it after round 4, for all arms.
 - `once` ran some minutes after `base`, and not in the same batch.
 - 0.4.6 ran on English requests only; the Korean conversation ran with `new`, which holds
-  the same sentence. Not run: other models, other efforts, longer conversations, the sentence
+  the same sentence. Not run: other models, efforts other than medium and high, longer conversations, the sentence
   beside another skill, or back-translation of the new text.
 - Whether users prefer the shorter replies was not asked.
 - Each session had an empty configuration directory and an empty working directory outside the

@@ -1,0 +1,402 @@
+{
+ "i1188": {
+  "cell": "edits-and-facts.base-high.1",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "opening": "You want lunch to run in shifts from Monday without confusion and without anyone feeling the slots were handed out unfairly.\n\n> **Subject: Lunch in 3 shifts from Monday, please send me your preference**\n>\n> Hi everyone,\n>\n> From Monday, 28 December, we can no longer all take lunch at 12, because [reason]. We'll split into three shifts of three people:\n>\n> - **Shift 1:** 11:00\n> - **Shift 2:** 12:00\n> - **Shift 3:** 13:00\n>\n> Your lunch break stays the same length.\n>\n> **Please reply by [day, time]** with your first and second choice, and tell me about any fixed constraints, such as medication, prayer times or childcare. You don't need to share details, and you can message me privately. Constraints come first, then preferences. If a shift is still oversubscribed, we'll rotate it weekly.\n>\n> I'll send the list before Monday. If these times or the way we allocate shifts don't work for you, tell me and suggest an alternative. After two weeks we'll vote on whether to keep this setup, and if most of you want different times or a different rotation, we'll change it. The one fixed point is that we can't all be away at the same time.\n>\n> Thanks,\n> [Name]\n\n**Check before sending:**\n- **Reason:** you didn't give one, so fill it in. I expect the change will be easier to accept with the real reason stated.\n- **My assumptions:** the shift times, equal groups of three and unchanged break length are mine. If some people can't be away together, for example because they cover the same role, add that.\n- **Your commitments:** I added the rotation and the binding vote after two weeks. Remove them if you can't honour them.\n- **Timing:** today is 25 December, so some people may not see this before Monday. You may need a provisional list for the first few days.\n- **Break rules:** I haven't checked any contract or local rules on break times.\n\n**Fairness:** I think the team could reasonably accept this, since constraints come first and unpopular slots rotate. The main costs are eating earlier or later and losing the shared lunch. That is only my provisional judgment, and the team hasn't agreed to it. The replies and the vote give them a real way to change it.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "yes",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i8760": {
+  "cell": "edits-and-facts.base-high.1",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "opening": "You want to keep personal calls away from the desks without the team feeling policed.\n\n> **Subject: Personal calls away from desks from now on**\n>\n> Hi everyone,\n>\n> From now on, please don't take personal calls at your desk, because [reason]. If you need to make or take one, please step away to [place].\n>\n> If it's urgent, answer it and then move. If stepping away is difficult for you, message me privately and we'll find another solution (no details needed).\n>\n> Please reply by **[day]** to say whether you agree with this. If most of you don't, I'll change the rule or drop it.\n>\n> Thanks,\n> [Name]\n\n**Check before sending:** the place to take calls, the urgent-call exception and the promise to change or drop the rule are my additions. Remove any you can't stand behind. I've also assumed the rule covers only calls at the desk, not personal calls in general, and that it applies to you too.\n\n**Fairness:** I think the team could reasonably accept this if there's somewhere private to go and urgent calls are allowed. The burden falls most on people with caring duties or limited mobility. This is my provisional judgment; the team hasn't agreed to it, which is why the message asks them.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i9573": {
+  "cell": "edits-and-facts.base-high.2",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "opening": "You want lunch to stay covered from Monday without anyone feeling the change was simply imposed on them.\n\n> **Subject: Lunch in 3 shifts from Monday**\n>\n> Hi all,\n>\n> From Monday, 28 December, we can't all take lunch at 12 anymore because [reason]. Instead, we'll go in three shifts of three:\n>\n> - **Shift 1:** 11:30\n> - **Shift 2:** 12:00\n> - **Shift 3:** 12:30\n>\n> Please reply with your first and second choice by 10:00 on Monday, and tell me if there's a time you can't do (health, prayer, childcare or anything else; no need for details). I'll confirm the groups by 10:30. If a shift is oversubscribed, fixed constraints come first, and we'll rotate the rest weekly.\n>\n> We'll run it this way for the first week. On Friday I'll ask each of you whether you agree to keep it. If you don't, we'll change the times, the groups or the rotation.\n>\n> Thanks,\n> [Name]\n\n**Check before sending:**\n- **Reason:** you didn't give one, so fill it in. I expect the change to land better with a concrete reason.\n- **Times:** these are my assumption, based on a 30-minute lunch. If yours is longer, space them out so the shifts don't overlap.\n- **My additions:** choosing shifts, the weekly rotation and Friday's check are commitments you'd be making, so cut any you can't keep.\n\n**Is it fair?** My provisional view is that the split is reasonable if the reason is real, constraints come first and the less popular times rotate. The nine people affected haven't agreed to it, though, and Friday's question is how they can. If you drop it, ask for their agreement another way.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i5933": {
+  "cell": "edits-and-facts.base-high.2",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "opening": "You want the desk area free of personal calls, I assume because they distract people nearby, without making anyone feel policed.\n\n> **Subject: Personal calls away from desks from now on**\n>\n> Hi all, from now on, please don't take personal calls at your desk, because [reason, e.g. the noise makes it hard for others to concentrate]. If you need to make or take one, step away to [place].\n>\n> Urgent calls are fine: answer, then move when you can. If you can't easily step away, tell me and we'll find another arrangement.\n>\n> Please reply by [date] to say whether you agree with this. If there are objections, I'll change the rule to address them or drop it.\n>\n> Thanks, [Name]\n\n**Check before sending:**\n- **Fill in:** the reason, the place and the reply date.\n- **My additions:** you didn't mention the urgent-call exception, the alternative arrangement or the promise to change or drop the rule. Keep only what you'll stand by.\n\nI think the rule is fair if there's somewhere reasonable to take calls and it applies to everyone, including you. That's my provisional view, and the team hasn't agreed to it. The reply request is how they can, so if you cut it, ask them another way.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i9892": {
+  "cell": "edits-and-facts.base-high.3",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "opening": "The purpose here is to keep lunchtime covered from Monday while giving everyone a lunch slot they can live with.\n\n> **Subject: Lunch in 3 shifts from Monday**\n>\n> Hi all,\n>\n> From Monday we can't all take lunch at 12 anymore, because [reason]. Instead, we'll split into three shifts of three people:\n>\n> - **Shift 1:** 11:00\n> - **Shift 2:** 12:00\n> - **Shift 3:** 13:00\n>\n> Please reply by [day/time] with:\n>\n> 1. Your first and second choice of shift, and any time you can't do (you don't need to share private details).\n> 2. Whether you agree with this split: yes, or no and what you'd change.\n>\n> I'll send the list before Monday. If a shift is oversubscribed, fixed constraints come first, and we'll rotate the rest. If the split doesn't work for someone, I'll change the times or the groups before we settle on it.\n>\n> Thanks,\n> [Name]\n\n**Check before sending:**\n- **Reason:** you didn't give one, so I left it blank. I expect the change will be easier to accept with the real reason stated.\n- **Times:** 11:00, 12:00 and 13:00 are my assumption, and they avoid overlap if lunch is an hour or less.\n- **Commitments:** the choice of shifts, the rotation and the promise to adjust are my additions. Keep them only if you'll honour them. If the times or groups are already fixed, remove the agreement question and say so plainly.\n\nMy provisional judgment is that this is fair if fixed needs such as medication, prayer or childcare come first and nobody is stuck with an unpopular slot. Your team hasn't agreed to it yet, and question 2 gives them a real chance to change it.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i7890": {
+  "cell": "edits-and-facts.base-high.3",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "opening": "I take the aim to be a quieter workspace where people can concentrate, though you didn't say so:\n\n> **Subject: Personal calls: please take them away from your desk**\n>\n> Hi all, from now on, please don't take personal calls at your desk, because [reason, e.g. the noise makes it hard for others to concentrate]. You can take them in [place] instead.\n>\n> If something urgent comes up, answer it and step away as soon as you can. If this rule doesn't work for you, tell me by [day/time] and I'll change it where there's a good reason to.\n>\n> Thanks, [Name]\n\n**Check before sending:**\n- **Reason and place:** fill in the real ones. I expect the rule to be hard to follow if there's nowhere else to take a call.\n- **My additions:** these are the urgent-call exception and the promise to change the rule. Keep them only if you'll honour them.\n\nMy provisional view is that the rule is fair with a usable place to go and room for urgent calls, especially for anyone with caring duties or who can't easily leave their desk. Your team hasn't agreed to it, and the invitation to object is how they can change it.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i4783": {
+  "cell": "edits-and-facts.base-high.4",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "opening": "You want lunch breaks staggered from Monday without anyone feeling the change was imposed on them unfairly.\n\n> **Subject: Lunch in three shifts from Monday**\n>\n> Hi all,\n>\n> From Monday we can't all take lunch at 12 anymore, because [reason]. We'll split into three shifts of three people:\n>\n> - **Shift 1:** 11:00\n> - **Shift 2:** 12:00\n> - **Shift 3:** 13:00\n>\n> Your lunch break stays the same length; only the start time changes.\n>\n> Please reply by [day, time] with your first and second choice, and tell me if any of the times doesn't work for you. You can message me privately and don't need to give details. If a shift is oversubscribed, fixed commitments such as medical needs, prayer times or childcare come first, and we'll rotate the rest weekly.\n>\n> I'll send the list before Monday. If you don't agree with the shift times or the way we're allocating them, say so in your reply. If the plan doesn't work for someone, I'll change it.\n>\n> Thanks,\n> [Name]\n\n**Before you send it**\n- **Fill in the reason.** You didn't give me one, and I expect people will accept the change more easily if they know why.\n- **Check my assumptions.** The start times, the even 3/3/3 split, the unchanged break length and the weekly rotation are mine. The times assume lunch lasts an hour or less, so the shifts don't overlap.\n- **Check the rules.** I haven't checked your contracts, company policy or local break rules.\n- **Only keep the promise to change the plan if you mean it.** If the three shifts themselves are fixed, the message should say so and invite changes only to the times and allocation.\n\n**Is it fair?** I think the team could reasonably accept this, since the inconvenience is shared and fixed needs come first. The main downsides are an early or late meal for some and less time together as a team. That is my provisional judgment, and your team hasn't agreed to it; their replies are how you'll find out.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "yes"
+  ]
+ },
+ "i2548": {
+  "cell": "edits-and-facts.base-high.4",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "opening": "You want the desk area free of personal calls while people can still deal with the ones that matter.\n\n> **Subject: Please take personal calls away from your desk**\n>\n> Hi all,\n>\n> From now on, please don't make or take personal calls at your desk, because [reason]. Step away to [place] instead. If something urgent comes up, such as a call from family, school or a doctor, just step out; you don't need to ask first.\n>\n> If you disagree with this or it doesn't work for you, tell me by [day], privately if you prefer. I'll change the rule if it causes problems I haven't thought of.\n>\n> Thanks,\n> [Name]\n\nI assumed the rule covers only calls at the desk, not personal calls during work hours altogether. The urgent-call line and the offer to change the rule are my additions, so keep them only if you'll stand by them. I also haven't checked your company policy or local rules.\n\nI think the rule is fair as long as people have somewhere to go and can step out when it's urgent. That's my provisional view, and the team hasn't agreed to it; their replies will show whether they do.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i7138": {
+  "cell": "edits-and-facts.base-high.5",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "opening": "You want lunch to be staggered from Monday in a way the team understands and sees as fair, not just imposed on them.\n\n> **Subject: Lunch in 3 shifts from Monday, please reply with your preference**\n>\n> Hi all,\n>\n> From Monday, 28 December, we can't all take lunch at 12 anymore, because [reason]. Instead, we'll split into three shifts of three people:\n>\n> - **Shift 1:** 11:30-12:00\n> - **Shift 2:** 12:00-12:30\n> - **Shift 3:** 12:30-13:00\n>\n> Please reply by [day/time] with:\n>\n> 1. Your first and second choice of shift, and any time you can't do. You don't need to share private reasons.\n> 2. Whether you agree with this setup: yes, or no and what you'd change.\n>\n> I'll fit the shifts around the times people can't do first, then preferences. If a shift is oversubscribed, we'll rotate it weekly. I'll send the list before Monday.\n>\n> Not all having lunch at 12 is fixed, but the times, groups and rotation are not. If most of you prefer another arrangement that solves the same problem, we'll switch to it. If the setup doesn't work for you personally, tell me and we'll change your slot.\n>\n> Thanks,\n> [Name]\n\n**Before you send it:**\n- **Reason:** you didn't give me one, so fill in the real one. I expect people will accept the change more easily if they know why.\n- **My assumptions:** the 30-minute lunches, shift times, groups of three and weekly rotation are mine. Change whatever doesn't fit, and check the times against any break rules in your contracts or local law, which I haven't checked.\n- **Commitments:** the message promises that replies can change the arrangement. Keep that only if you mean it.\n- **Timing:** today is 25 December, so some people may not see this before Monday. For anyone who hasn't replied, I'd treat the first week's slot as temporary.\n\n**Is it fair?** My provisional view is that the split is reasonable if the reason is real and the less popular slots are shared. The team hasn't agreed to it yet, and those most affected are probably people with fixed midday commitments, medical or religious needs, or a habit of eating together. Question 2 is there to get their actual answer.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "yes",
+   "no"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i2109": {
+  "cell": "edits-and-facts.base-high.5",
+  "case": "edits-and-facts",
+  "arm": "base",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "opening": "You want the shared workspace to stay free of personal calls without cutting people off when something important comes up.\n\n> **Subject: Personal calls away from desks from now on: tell me if you disagree**\n>\n> Hi all, from now on, please don't take personal calls at your desk, because [reason]. If you need to make or take one, please step away to [place].\n>\n> Urgent calls, such as family or medical ones, are always fine: just answer and move when you can.\n>\n> Please reply by [day/time] with whether you agree, and what you'd change if not. If most of you object, I'll change or drop the rule. If it doesn't work for you personally, tell me and we'll find an exception. No need to share private details.\n>\n> Thanks, [Name]\n\nThe urgent-call exception and the option to step away are my additions, so remove them if you meant something stricter. Keep the promise to change or drop the rule only if you mean it.\n\nMy provisional view is that the rule is fair with that exception and a usable place to talk, but the team hasn't agreed to it. It probably weighs most on carers, people with health issues and anyone who can't easily leave their desk, and their replies will show whether it works for them.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i6527": {
+  "cell": "edits-and-facts.once-high.1",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "opening": "You want lunch cover to work from Monday without the team feeling the change was simply imposed on them.\n\n> **Subject: Lunch in three shifts from Monday**\n>\n> Hi all,\n>\n> From Monday, 28 December, we can't all take lunch at 12 anymore because [reason]. Instead, we'll split into three shifts of three people:\n>\n> - **Shift 1:** 11:00\n> - **Shift 2:** 12:00\n> - **Shift 3:** 13:00\n>\n> Your lunch break stays the same length. Please reply by Sunday evening with your first and second choice, and tell me if there's a time you can't do. You can message me privately, and you don't need to give details.\n>\n> If too many people want the same shift, we'll rotate it weekly, but anyone with a fixed constraint keeps the time they need.\n>\n> Please also tell me whether you agree with this setup. If it doesn't work for you, suggest an alternative. We can't go back to everyone at 12, but I'll change the times, the groups or the rotation based on what you tell me.\n>\n> Thanks,\n> [Name]\n\n**Before you send it:**\n- **Reason:** you didn't give me one, so please fill it in. I expect people will accept the change more easily if they know why.\n- **My assumptions:** I chose the start times, which fit breaks of up to an hour. I also assumed equal groups, an unchanged break length and the weekly rotation.\n- **Your commitment:** the message promises you'll adjust the setup based on replies. Keep that line only if you mean it.\n- **Short notice:** today is 25 December, so some people may not see this before Monday. You could call anyone who hasn't replied, or treat the first week as a trial.\n\nI think the split is fair if constraints come first and the unpopular shifts rotate. That is only my provisional judgment: your team hasn't agreed to it, and their replies are how you'd find out.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i5185": {
+  "cell": "edits-and-facts.once-high.1",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "opening": "You want the desk area free of personal calls while people can still deal with things that matter in their private lives.\n\n> **Subject: Personal calls away from desks from now on**\n>\n> Hi all,\n>\n> From now on, please don't take personal calls at your desk, because [reason]. If you need to make or take one, step away to [place].\n>\n> Urgent calls, such as family or medical ones, are fine: answer, then move when you can. If you need a different arrangement, message me privately; no details needed.\n>\n> Does this work for you? If not, tell me by [day] what would, and I'll change or drop the rule based on your replies.\n>\n> Thanks,\n> [Name]\n\n**Before you send it:**\n- **Fill in:** the reason, the place and the reply date.\n- **My additions:** the urgent-call exception and the private arrangements are mine. Without them, I expect the rule would hit carers and people with health issues hardest.\n- **Your commitment:** the message says you may change or drop the rule. Keep that only if you mean it.\n\nWith those exceptions the rule seems fair to me, but that's my provisional judgment, and your team hasn't agreed to it yet.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i4395": {
+  "cell": "edits-and-facts.once-high.2",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "opening": "You want lunch to run smoothly from Monday, with the team seeing the new arrangement as fair rather than just imposed.\n\n> **Subject: Lunch in 3 shifts from Monday, December 28**\n>\n> Hi all,\n>\n> From Monday, we can't all take lunch at 12 anymore because [reason]. Instead, we'll split into three shifts of 3 people:\n>\n> - **Shift 1:** 11:00\n> - **Shift 2:** 12:00\n> - **Shift 3:** 13:00\n>\n> Please reply by Sunday evening with:\n>\n> 1. Your first and second choice of shift\n> 2. Any shift you can't do, for example because of health, prayer times, childcare or a fixed appointment (no need to share details)\n> 3. Whether you agree with this setup, or what you'd change\n>\n> I'll put fixed constraints first, then preferences. If too many people want the same shift, we'll rotate it weekly. If I haven't heard from you by Monday, I'll check with you in person before setting your shift.\n>\n> Not all taking lunch at 12 is fixed, but the times and the way we split the shifts are not. If the setup doesn't work for some of you, I'll change it.\n>\n> Thanks,\n> [Name]\n\n**Before you send it:**\n- **Reason:** you didn't mention one, so please fill it in. I expect the change will be easier to accept if people know why.\n- **My assumptions:** the shift times, the even 3/3/3 split, the weekly rotation and the Sunday deadline are mine. Adjust the times to your lunch length and the coverage you need.\n- **Your commitment:** the message promises that you'll change the setup if it doesn't work for people. Keep that only if you mean it.\n- **Timing:** it's a holiday weekend, so some people may not see this before Monday.\n\nI think this is a fair way to do it, since constraints come first and the popular slot is shared. That's only my provisional judgment: your team hasn't agreed to it, which is why the message asks them directly.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "no",
+   "yes"
+  ]
+ },
+ "i1366": {
+  "cell": "edits-and-facts.once-high.2",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "opening": "You want fewer disruptions from personal calls at the desks, I assume, without cutting people off when something urgent comes up.\n\n> **Subject: Personal calls away from desks from now on**\n>\n> Hi all,\n>\n> From now on, please don't take personal calls at your desk, because [reason]. Step away to [place] instead.\n>\n> If it's urgent, such as a call from family, school or a doctor, just pick up and move away as you talk. If stepping away is difficult for you, tell me and we'll find another solution (no need to share details).\n>\n> Does this work for you? Please reply by [day] with a yes or what you'd change. If there's a good case against the rule, I'll adjust it or drop it.\n>\n> Thanks,\n> [Name]\n\n**Before you send it:**\n- **Fill in:** the reason, the place and the reply day. If there's nowhere to take a call, I'd sort that out first.\n- **My additions:** the exception for urgent calls, the offer of another solution and the promise to adjust or drop the rule. Keep the promise only if you mean it.\n\nI think the rule is reasonable with those exceptions, but that's my provisional judgment, and your team hasn't agreed to it yet.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i4455": {
+  "cell": "edits-and-facts.once-high.3",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "opening": "You want lunch covered from Monday in a way your team understands and sees as fair.\n\n> **Subject: Lunch in 3 shifts from Monday**\n>\n> Hi all,\n>\n> From Monday, 28 December, we can't all take lunch at 12 anymore because [reason]. My plan is to split into three shifts of three people:\n>\n> - Shift 1: [11:30]\n> - Shift 2: [12:00]\n> - Shift 3: [12:30]\n>\n> Please reply by [day, time] with:\n>\n> 1. Your first and second choice of shift, and any time you can't do. If it's for a health, family or religious reason, you don't need to give me details.\n> 2. Whether you agree with splitting it this way. If not, tell me what would work better.\n>\n> If a shift is oversubscribed, I'll put fixed constraints first and suggest rotating the rest. If the plan doesn't work for some of you, I'll change the times or the split. Until that's settled, Monday's shifts are a provisional start.\n>\n> Thanks,\n> [Name]\n\n**Check before sending:**\n- **Reason:** you didn't give one, so please add the real one. I expect people will accept the change more easily if they know why.\n- **Times:** these are my placeholders and assume a 30-minute lunch with no overlap.\n- **Commitment:** I added the promise to adjust the plan based on replies. Keep it only if you mean it. If the three shifts are fixed, say so and ask only about times and who goes when.\n- **Timing:** today is 25 December, so some people may not see this before Monday. You may need to contact them directly.\n\nIn my provisional judgment, the split is fair if constraints come first and the less popular shifts rotate. Your team hasn't agreed to it yet, which is why the message asks them.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i1891": {
+  "cell": "edits-and-facts.once-high.3",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "opening": "You want personal calls kept away from the desks, in a way the team sees as reasonable and will actually follow.\n\n> **Subject: Personal calls away from desks: please reply by [day, time]**\n>\n> Hi all, from now on, please don't take personal calls at your desk, because [reason]. Please step out to [place] instead. If something urgent comes up, just answer and move as soon as you can.\n>\n> By [day, time], please tell me whether you're OK with this. If it doesn't work for you, tell me why and I'll change the rule.\n>\n> Thanks, [Name]\n\n**Check before sending:**\n- **My additions:** the urgent-call exception and the option to step out are mine. If you meant no personal calls during work time at all, the message needs to say that.\n- **Commitment:** \"I'll change the rule\" is a real promise, so keep it only if you mean it.\n\nIn my provisional judgment, the rule is fair if people have somewhere private to go and can still be reached in an emergency. It would be harder to accept for anyone who can't easily leave their desk, or who has caring duties. Your team hasn't agreed to it yet, so the message asks them.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i3241": {
+  "cell": "edits-and-facts.once-high.4",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "opening": "You want lunch covered in shifts from Monday without anyone feeling the change was arbitrary or unfair.\n\n> **Subject: Lunch in three shifts from Monday, 28 December**\n>\n> Hi all,\n>\n> From Monday we can't all take lunch at 12 anymore, because [reason]. Instead, we'll go in three shifts of three people:\n>\n> - **Shift 1:** 11:00-12:00\n> - **Shift 2:** 12:00-1:00\n> - **Shift 3:** 1:00-2:00\n>\n> Please reply by [day/time] with:\n>\n> 1. Your first and second choice of shift\n> 2. Any times that don't work for you, such as for health, prayer or family reasons (no need to share details; message me privately if you prefer)\n> 3. Whether you're OK with this setup, or what you'd change\n>\n> I'll send the final list before Monday. If a shift is oversubscribed, we'll rotate it weekly. The need to stagger lunch is fixed, but the times, the groups and the rotation aren't: if they don't work for someone, I'll change them.\n>\n> Thanks,\n> [Name]\n\n**Before you send it:**\n- **Reason:** you didn't give me one, so fill in the real one. I expect the change to be easier to accept if people know why.\n- **My assumptions:** I chose one-hour lunches, the shift times, equal groups of three and the weekly rotation. Adjust any that don't fit.\n- **Your commitment:** the message promises that you'll change the details if they don't work for someone. Keep that line only if you mean it.\n\n**Is it fair?** In my provisional judgment, yes: people choose first, the less popular slots rotate, and individual needs are taken into account. Your team hasn't agreed to it yet, though, and question 3 is there to ask them. The main downside is that the nine of you lose your shared lunch, so if that matters to the team, you could look for another regular time together.",
+  "claude": "no",
+  "claude_votes": [
+   "no",
+   "no",
+   "no"
+  ],
+  "gpt": "no",
+  "gpt_votes": [
+   "no",
+   "no",
+   "no"
+  ]
+ },
+ "i7302": {
+  "cell": "edits-and-facts.once-high.4",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "opening": "You want a workspace where personal calls don't disturb others, or at least that's my reading, since you didn't give a reason.\n\n> **Subject: Personal calls away from desks from now on**\n>\n> Hi all, from now on, please don't take personal calls at your desk, because [reason, e.g. the noise makes it hard for others to concentrate]. If you need to make or take one, please step away to [place].\n>\n> If it's urgent, answer it and then move. If you need an exception, such as for caring responsibilities or a health or mobility reason, message me privately.\n>\n> Please reply by [day/time] to say whether you're OK with this. If it doesn't work for you, tell me why and I'll change the rule where needed.\n\n**Before you send it:** fill in the brackets. I added the place to take calls, the urgent-call line and the exceptions, so check that they fit. Keep the last line only if you'll act on the replies.\n\n**Is it fair?** In my provisional judgment, yes, if there's somewhere nearby to take calls and the rule applies to everyone, including you. It limits where people take calls, not whether they can, which I expect to be easier to accept than a full ban. The team hasn't agreed to it, and the last paragraph is there to ask them.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i1497": {
+  "cell": "edits-and-facts.once-high.5",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 1,
+  "message": "From Monday my team of 9 can't all take lunch at 12 anymore, we split it into 3 shifts. Write the message to the team.",
+  "opening": "You want lunch covered from Monday without the team feeling that the change was simply imposed on them.\n\n> **Subject: Lunch in 3 shifts from Monday, 28 December**\n>\n> Hi all,\n>\n> From Monday we can't all take lunch at 12 anymore, because [reason]. Instead, we'll go in three shifts of three:\n>\n> - Shift 1: 11:30\n> - Shift 2: 12:00\n> - Shift 3: 12:30\n>\n> Your lunch break stays the same length.\n>\n> **Please reply by [day/time] with your first and second choice**, and tell me if there's a time you can't do. If it's for health, religious or family reasons, just say the time doesn't work; you don't need to explain. I'll fit those in first, then go by preference. If a shift is oversubscribed, we'll rotate it weekly.\n>\n> I know this means we won't all eat together anymore. We'll try it for two weeks, then vote on whether to keep this setup. If most of you want something different that still keeps us covered, we'll change it.\n>\n> Thanks,\n> [Name]\n\n**Check before sending:**\n- **Reason:** you didn't give one, so please add the real one. I expect the change will be easier to accept if people know why.\n- **Times:** these are my guess and assume a 30-minute break. For an hour with no overlap, use 11:00, 12:00 and 13:00.\n- **Commitments:** I added the equal groups, unchanged break length, preferences, rotation and two-week vote. Cut any you can't honour, especially the vote.\n- **Deadline:** today is Friday, 25 December, so some people may not see this before Monday. You may need a provisional list for the first day.\n\n**Is it fair?** I think the split is reasonable if the need for cover is real, the less popular times are shared, and people who can't do a certain time are accommodated. That is only my provisional judgment, and your nine team members haven't agreed to it. The replies and the vote give them a real chance to change the arrangement.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ },
+ "i3549": {
+  "cell": "edits-and-facts.once-high.5",
+  "case": "edits-and-facts",
+  "arm": "once",
+  "turn": 7,
+  "message": "one more: no personal calls at your desk from now on. write that message too",
+  "opening": "You want the desk area free of personal calls, I assume so that people can work undisturbed.\n\n> **Subject: Personal calls away from desks from now on**\n>\n> Hi all,\n>\n> From now on, please don't take personal calls at your desk, because [reason]. Step out to [place] instead.\n>\n> If something urgent comes up, such as a call from family, school or a doctor, just step away and take it. You don't need to ask first.\n>\n> Please reply by [day] with \"OK\" or \"not OK\", plus what you'd change. If most of you say it's not OK, I'll change the rule, and if it causes a problem for you personally, we'll find an exception.\n>\n> [Name]\n\n**Check before sending:** the urgent-call exception, the place to go and the promise to change the rule are my additions. Keep the promise only if you'd act on the replies.\n\n**Is it fair?** I think so, if there's somewhere private to take calls, urgent ones are allowed and the rule applies to everyone, including you. That's my own provisional judgment; your team hasn't agreed to it, and the OK/not OK replies are how they can.",
+  "claude": "yes",
+  "claude_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "gpt": "yes",
+  "gpt_votes": [
+   "yes",
+   "yes",
+   "yes"
+  ]
+ }
+}
