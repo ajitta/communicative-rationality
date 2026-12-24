@@ -50,7 +50,7 @@ Where the target is your own earlier output, say at the top of the ledger that i
 
 ## What it returns
 
-The ledger as a table with these columns: ID, claim (quoted or located), kind, the reason that can redeem it, who can give that reason, status, reasons on each side (for contested rows), and notes, which hold the evidence read or what is missing, any misrouting, and for a contested row the condition for reopening it. After the table, in a few lines: which claims are redeemed, which wait and on whom, and every misrouting.
+The ledger as a table with these columns: ID, claim (quoted or located), kind, the reason that can redeem it, who can give that reason, status, and notes, which hold the evidence read or what is missing, any misrouting, and for a contested row the reasons on each side and the condition for reopening it. After the table, in a few lines: which claims are redeemed, which wait and on whom, and every misrouting.
 
 ## Before it is returned
 
