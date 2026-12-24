@@ -10,6 +10,9 @@ bash docs/plugin-evals/run.sh claim-routing
 bash docs/plugin-evals/run.sh communicative-rationality
 ```
 
+The runs use the model and effort level in [`engine.env`](engine.env). A `--model` after
+the plugin's name replaces that model for one call.
+
 Each case calls one skill by name and checks whether the call expands as the skill's text
 says: whether the Skill tool loaded that skill, and whether the reply has the parts the
 text names. No case checks whether a reply is better than one without the skill. The

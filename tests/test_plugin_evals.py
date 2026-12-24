@@ -7,7 +7,11 @@ another eval case, add its directory; the code stays as it is. `llm` graders nee
 and are not checked here.
 """
 import json
+import os
 import re
+import shutil
+import subprocess
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -76,6 +80,33 @@ class RegexGraderTests(unittest.TestCase):
             with self.subTest(case=case):
                 self.assertEqual({name for row in rows for name in row['fails']},
                                  set(regex_graders(case)))
+
+
+@unittest.skipUnless(shutil.which('bash'), 'bash is not installed')
+class EngineTests(unittest.TestCase):
+    def call(self, *options):
+        """What run.sh gives `claude`: its arguments and the effort level it sets."""
+        with tempfile.TemporaryDirectory() as temp:
+            stub = Path(temp) / 'claude'
+            stub.write_text('#!/bin/sh\necho "effort=$CLAUDE_CODE_EFFORT_LEVEL"\nprintf "%s\\n" "$@"\n',
+                            encoding='utf-8')
+            stub.chmod(0o755)
+            env = {**os.environ, 'PATH': f'{temp}{os.pathsep}{os.environ["PATH"]}', 'TMPDIR': temp}
+            env.pop('CLAUDE_CODE_EFFORT_LEVEL', None)
+            done = subprocess.run(['bash', str(SUITES / 'run.sh'), 'claim-routing', *options],
+                                  env=env, capture_output=True, encoding='utf-8', check=True)
+            return done.stdout.splitlines()
+
+    def test_the_suites_run_on_the_engine_of_the_data_file(self):
+        rows = (SUITES / 'engine.env').read_text(encoding='utf-8').splitlines()
+        engine = dict(row.split('=', 1) for row in rows if row and not row.startswith('#'))
+        given = self.call()
+        self.assertEqual(given[given.index('--model') + 1], engine['EVAL_ENGINE_MODEL'])
+        self.assertIn(f"effort={engine['EVAL_ENGINE_EFFORT']}", given)
+
+    def test_an_option_of_the_caller_comes_after_the_engine(self):
+        given = self.call('--model', 'other')
+        self.assertEqual([given[i + 1] for i, arg in enumerate(given) if arg == '--model'][-1], 'other')
 
 
 if __name__ == '__main__':
