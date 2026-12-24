@@ -9,10 +9,12 @@ set -euo pipefail
 plugin="${1:?usage: run.sh <plugin> [claude plugin eval options...]}"; shift
 root="$(cd "$(dirname "$0")/../.." && pwd)"
 [ -d "$root/plugins/$plugin" ] || { echo "no plugin: $plugin" >&2; exit 1; }
+. "$root/docs/plugin-evals/engine.env"
+export CLAUDE_CODE_EFFORT_LEVEL="$EVAL_ENGINE_EFFORT"
 work="$(mktemp -d "${TMPDIR:-/tmp}/plugin-eval-$plugin.XXXXXX")"
 cp -r "$root/plugins/$plugin" "$work/$plugin"
 cp -r "$root/docs/plugin-evals/$plugin/evals" "$work/$plugin/evals"
 echo "work dir: $work"
 cd "$work"
-claude plugin eval "$work/$plugin" --no-publish --trust-plugin \
+claude plugin eval "$work/$plugin" --no-publish --trust-plugin --model "$EVAL_ENGINE_MODEL" \
   --report "$work/report.html" --json "$work/result.json" "$@"
