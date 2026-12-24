@@ -1,8 +1,8 @@
 {
   "skill": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
   "principles": {
-    "source": "docs/evals/2026-12-16-principles-0.4.4/texts/principles-0.4.4.txt",
-    "eval": "docs/evals/2026-12-16-principles-0.4.4/README.md"
+    "source": "docs/evals/2026-12-25-assessment-said-once/texts/principles-0.4.6.txt",
+    "eval": "docs/evals/2026-12-25-assessment-said-once/README.md"
   },
   "distribution_forms": [
     {
@@ -99,6 +99,13 @@
       "version": "0.4.5",
       "date": "2026-12-22",
       "change": "The plugin README says that the description asks for calls by name and that no setting enforces it, in place of \"It does not load on its own\". The skill text is unchanged."
+    },
+    {
+      "version": "0.4.6",
+      "date": "2026-12-25",
+      "change": "Item 2: the reply says once for each rule or action that its assessment is provisional and that the affected parties have not agreed, and again only when the rule or the assessment changes. Changed at the owner's explicit request, on the evidence of its record.",
+      "principles": "docs/evals/2026-12-25-assessment-said-once/texts/principles-0.4.6.txt",
+      "record": "docs/evals/2026-12-25-assessment-said-once/README.md"
     }
   ]
 }

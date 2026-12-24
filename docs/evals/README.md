@@ -55,7 +55,7 @@ in use. Any other entry names the part that still applies, or what happened to t
 
 ### communicative-rationality
 
-Rows read against communicative-rationality 0.4.5.
+Rows read against communicative-rationality 0.4.6.
 
 | Record | Text | What it did | Still applies? |
 |---|---|---|---|
@@ -90,15 +90,16 @@ Rows read against communicative-rationality 0.4.5.
 | [consent-details-rescore](2026-12-16-consent-details-rescore/README.md) | no runs | A say on details is not consent: kappa 0.12 | Superseded by consent-fresh |
 | [consent-governed-rescore](2026-12-17-consent-governed-rescore/README.md) | no runs | Only the consent of the governed counts: kappa 0.29 | Superseded by consent-fresh |
 | [principles-0.4.2](2026-12-16-principles-0.4.2/README.md) | 0.4.2 | Item 6 names the opening sentence. Back-translated, not run | Superseded by 0.4.4 |
-| [principles-0.4.4](2026-12-16-principles-0.4.4/README.md) | 0.4.4 | The current text. Back-translated and reviewed | Yes, the source of the Principles |
+| [principles-0.4.4](2026-12-16-principles-0.4.4/README.md) | 0.4.4 | Four sentences changed. Back-translated and reviewed | Yes, but for the sentence that 0.4.6 adds to item 2 |
 | [principles-0.4.4-replies](2026-12-17-principles-0.4.4-replies/README.md) | 0.4.4 | Replies with 0.4.4 against 0.4.3 on five probes | Yes |
 | [consent-fresh](2026-12-17-consent-fresh/README.md) | 0.4.4 | The fixed consent definition on new replies | Yes; its consent-check figures are for 0.1.4 |
 | [multi-turn-varied](2026-12-17-multi-turn-varied/README.md) | 0.4.4 | One turn and ten turns after the call | Yes |
+| [assessment-said-once](2026-12-25-assessment-said-once/README.md) | 0.4.6 | The current text: one sentence added to item 2, against 0.4.5 on Claude Opus 5.6. A change to item 1 not adopted | Yes, the source of the Principles |
 | [unsupported-specifics-rescore](2026-12-17-unsupported-specifics-rescore/README.md) | no runs | A narrower wording of fabrication: not usable | Yes, as a negative result |
 
 ### claim-routing
 
-Rows read against claim-routing 0.1.8.
+Rows read against claim-routing 0.1.9.
 
 | Record | Text | What it did | Still applies? |
 |---|---|---|---|
@@ -109,7 +110,7 @@ Rows read against claim-routing 0.1.8.
 | [report-audit-table-rescore](2026-12-12-report-audit-table-rescore/README.md) | no runs | The verdict table, with its definition settled | For 0.1.0; reworded in 0.1.6 to 0.1.8, not run since |
 | [report-audit-owner-preference](2026-12-12-report-audit-owner-preference/README.md) | 0.1.0 | The owner's blind preference on three pairs | For 0.1.0; reworded in 0.1.6 to 0.1.8, not run since |
 | [claim-routing-macros](2026-12-12-claim-routing-macros/README.md) | 0.1.0 | Whether the other three give the parts their texts name | claim-ledger and consent-check reworded since |
-| [claim-ledger-0.1.1](2026-12-12-claim-ledger-0.1.1/README.md) | 0.1.1 | The reworded sentence on misrouting | Yes |
+| [claim-ledger-0.1.1](2026-12-12-claim-ledger-0.1.1/README.md) | 0.1.1 | The reworded sentence on misrouting | Yes; the column for the reasons on each side was dropped in 0.1.9 |
 | [claim-ledger-status-rescore](2026-12-12-claim-ledger-status-rescore/README.md) | no runs | Its statuses beside 0.1.0: 9 of 9 against 5 of 9 | Yes |
 | [misrouting-accuracy](2026-12-16-misrouting-accuracy/README.md) | 0.1.2 | Planted wrong-kind reasons; flags on sound ones | Flags only |
 | [subtle-misrouting](2026-12-16-subtle-misrouting/README.md) | 0.1.4 | Planted reasons that look respectable | Yes |
