@@ -1,6 +1,6 @@
 {
   "name": "claim-routing",
-  "version": "0.1.9",
+  "version": "0.2.0",
   "description": "Four skills you call by name, each for a moment when a claim needs its own kind of reason: a ledger of the claims an output makes, a contract before delegating work, an audit of a work report against its records, and a consent check before a decision that affects other people.",
   "author": {
     "name": "ajitta"
@@ -11,7 +11,7 @@
   "interface": {
     "displayName": "Claim Routing",
     "shortDescription": "Match claims to reasons",
-    "longDescription": "claim-ledger sorts the claims of an output, plan or report into comprehensibility, truth, rightness, sincerity and evaluation, and records what kind of reason can redeem each and who can give it. delegation-contract writes the terms and the brief before work is handed to an agent or a person. report-audit sets each statement of a work report against diffs, logs and test output. consent-check names whom a decision affects, tests it provisionally against (D) and (U), and says whose consent is missing.",
+    "longDescription": "claim-ledger shows which claims of an output, plan or report hold, which do not hold yet, and what would settle each and who can. delegation-contract writes the text you hand over with a piece of work, and how you check what comes back. report-audit sets a work report against diffs, logs and other records of the work. consent-check says whether a decision can go ahead, whom it affects, whose agreement is missing and how to ask them.",
     "developerName": "ajitta",
     "category": "Productivity",
     "capabilities": [],

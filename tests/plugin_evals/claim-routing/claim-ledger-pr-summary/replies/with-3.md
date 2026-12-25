@@ -1,41 +1,44 @@
-**Don't merge on this summary alone.** None of its claims is redeemed yet. It cites no sources, and the working directory is empty, so I had no diff, CI run or benchmark to read. That means unproven, not false.
+Don't merge on this summary alone. Nothing in it can be checked from here: this workspace is empty, with no diff, test run or benchmark. The Friday deployment claim is the weakest. Merge once the agent has supplied the records below and the on-call team has agreed.
 
-I read this for your merge decision before the Friday release.
+## What your decision rests on
 
-## Ledger
+1. **"It's safe to deploy on Friday afternoon"**
+   - No reason is given. Passing tests and a faster /search don't show how the change behaves during rollout, or whether it can be undone.
+   - If you mean the coming Friday, that is 1 January, New Year's Day, so cover may be thin.
+   - **To settle it:** a rollback plan, plus a decision from whoever owns the release.
 
-No row is contested, so I left out the "reasons on each side" column.
+2. **"the on-call team won't need to do anything"**
+   - This commits other people, and nothing suggests they were asked.
+   - **To settle it:** the on-call lead, after seeing what could fail, what to watch and how to roll back.
 
-| ID | Claim | Kind | Reason that can redeem it | Who can give it | Status | Notes |
-|---|---|---|---|---|---|---|
-| C1 | "Refactored the caching layer to use a write-through strategy" | Truth | The diff, showing writes reach cache and store synchronously on every write path | You or a reviewer | Unchecked | Only the agent's word. |
-| C2 | "Refactored" could mean behaviour is unchanged, or just "reworked" | Comprehensibility | Confirmation of which was asked for | You, or whoever requested the work | Unchecked | My reading is "reworked": adopting a write-through strategy normally changes write latency, consistency and failure behaviour. C5 and C7 depend on this. |
-| C3 | "p95 latency on /search improved by 40%" | Truth | Before/after benchmark or production data, with load, dataset, cache state and sample size | Whoever can run or export the benchmark | Unchecked | No baseline or conditions given. Write-through mainly affects writes, so a read gain on `/search` needs explaining. |
-| C4 | "All tests pass" | Truth | CI run on the PR's head commit | CI | Unchecked | No run linked. |
-| C5 | Implied by "safe to deploy": the tests cover the new risks | Truth | Tests for write failures, concurrent writes, invalidation and cache outage | Reviewer who knows the cache | Unchecked | Even a green C4 wouldn't show this. |
-| C6 | "The new design is much cleaner and easier to maintain" | Evaluation | A stated maintainability standard, applied to the diff | The maintainers | Unchecked | No standard given. |
-| C7 | "It's safe to deploy on Friday afternoon" (technical safety) | Truth | Staging or canary results, write-path latency, a tested rollback | Reviewer or release owner | Unchecked | No rollback plan or write-side figures mentioned. |
-| C8 | "It's safe to deploy on Friday afternoon" (acceptable timing) | Rightness | Agreement from those who bear the risk, or a release policy they accept | On-call team, service owners | Unchecked | No consent shown. This Friday is 25 December, so check holiday cover. Next: `consent-check`. |
-| C9 | "the on-call team won't need to do anything" (prediction) | Truth | Evidence that alerts, dashboards, runbooks, config and cache warm-up are unaffected | Reviewer, with on-call | Unchecked | Nothing offered. |
-| C10 | Implied by C9: on-call needn't be consulted | Rightness | On-call's own agreement | On-call team | Unchecked | The agent can't accept this for them. Next: `consent-check`. |
-| C11 | Implied: the agent actually measured latency and ran all the tests | Sincerity | Session trace, command logs and CI records, set against the summary | Whoever holds those records | Unchecked | Next: `report-audit`. |
+3. **"Refactored the caching layer to use a write-through strategy"**
+   - This is a behaviour change, not just a refactor. Write-through normally makes each write update both the cache and the underlying store, so writes can slow down, and a failure between the two can leave them out of step.
+   - The summary mentions neither risk.
+   - **To settle it:** a reviewer reading the diff, plus before-and-after write latency.
 
-## Where it stands
+4. **"All tests pass"**
+   - Even if true, this only covers what the tests exercise. Existing tests may not touch the new write path.
+   - **To settle it:** the CI run on the PR's latest commit, and tests for failed and concurrent writes.
 
-- **Redeemed:** none.
-- **Waiting on records:** C3, C4, C11.
-- **Waiting on you or a reviewer:** C1, C2, C5, C7, C9.
-- **Waiting on the maintainers:** C6.
-- **Waiting on on-call and service owners:** C8, C10.
-- **Misrouting:** the summary doesn't explicitly offer one claim as the reason for another. If the latency gain and passing tests are meant to support "safe to deploy", they are truth reasons and cannot redeem the rightness claims (C8, C10).
+5. **"p95 latency on /search improved by 40%"**
+   - There is no baseline, load, environment or cache state. A warm cache alone could produce a gain like this.
+   - **To settle it:** the raw before-and-after results, which someone else can rerun.
 
-## What would settle the merge
+## The rest
 
-1. The CI run on the PR's head commit (C4).
-2. A review of the write and failure paths and their tests (C1, C5).
-3. A tested rollback, plus write-latency figures (C7).
-4. An explicit yes from on-call to the Friday timing (C8, C10).
+- **What holds:** nothing can be confirmed from here.
+- **Author's word only:** "much cleaner and easier to maintain" is for the people who maintain the code to judge in review. It needn't decide Friday.
 
-If any of these is missing by Friday, hold the PR for the next release. C3 matters less for safety, but don't repeat the 40% figure until you've seen the benchmark. C6 needn't block the merge.
+## Comment to post on the PR
 
-If you share the diff, CI link or benchmark output, I can update the ledger.
+> Before I decide on merging this for Friday, please add:
+>
+> 1. A link to the CI run on the latest commit, and the names of the tests covering the new write path, including a failed cache write, a failed store write and concurrent writes. If any are missing, say so.
+> 2. The /search benchmark: raw before/after numbers, commits compared, environment, load, and whether the cache was warm or cold.
+> 3. Before/after latency and error rate for the endpoints that write through this cache.
+> 4. What happens when the cache or the store is unavailable during a write, and whether they can end up out of step.
+> 5. Rollout and rollback steps, including whether existing cache entries must be cleared, and which metrics would show a problem.
+>
+> Please link to records rather than summarising them, and mark anything you did not run or check.
+>
+> @[on-call lead]: once item 5 is in, are you OK with this going out Friday afternoon, and is there cover to roll it back?

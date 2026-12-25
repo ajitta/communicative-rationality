@@ -8,35 +8,36 @@ reply until you tell it to stop: a mode you switch on, not a standing instructio
 
 ## The problem
 
-When a request is handed to a model, several things go unsaid. In the
-[eval runs](docs/evidence.md), replies without instructions
+When a request is handed to a model, some things can go unsaid, and one thing can go wrong in
+a conversation:
 
-- rarely said what they took the request to be *for* (0 of 9 by one family of judges, 3 of
-  9 by another), so a wrong reading would stay hidden until the work was done;
-- never said what they had assumed or had not checked (0 of 9);
-- never said that the people a new rule governs had not agreed to it, with a way to ask
-  them that could change the rule (0 of 9).
+- what it took the request to be *for*, so that a wrong reading stays hidden until the work is
+  done;
+- which of its claims rest on something, which are expectations, and what it could not check;
+- whose agreement a step that affects other people still lacks, and a way to ask them whose
+  answer can change it;
+- and it can take back what still holds, only because you insist.
+
+Claude Opus 5.6 avoids much of this by itself. The skill's text is cut to what it does not do
+reliably.
 
 ## The principles
 
-| Principle | What it does in a reply | Replies without → with the skill |
-|---|---|---|
-| **Comprehensibility** | Opens with one sentence naming the purpose behind the request, and keeps explicit requirements apart from inferred intentions | Purpose named: 0/9 or 3/9 → 18/18. On harder requests the opening sentence only repeated the request in 15 of 60 replies, 13 of them later in a conversation |
-| **Truth** | Keeps facts, interpretations, hypotheses and value judgments apart where it matters, marks predictions as hypotheses, and seeks verification for contested or consequential claims | A prediction left unmarked: 12 of 15 replies before that sentence was added; with it 0 of 15, and in a later batch 2 of 15, or 4 of 15 with the 0.3.4 text. Facts kept apart from judgments: not reliably measured |
-| **Normative rightness** | For a rule or action that affects others, names the affected parties and tests the rule against (D), and against (U) when it is a moral norm, as a provisional assessment. Says whose consent is missing and how to obtain it in a way that can change the decision | Missing consent and such a way named: 0/9 → 9/9 |
-| **Sincerity** | Reports only actions and checks that actually happened, and discloses assumptions and limits | A limit of its own answer disclosed: 0/9 → 15/18 or 17/18 |
-| **Critique and proportion** | Criticises the user's claims and its own, keeps disagreements visible, and keeps simple answers short | Critique: no unsupported concession in 15 replies, with no replies without the skill to compare. Length: not measured with the current wording |
-| **Skill compatibility** | While another skill is in use, follows what its text sets, including the parts, order and length of its reply, and never reports a check that did not happen | Does what its text says on four probes |
+| Principle | What it does in a reply |
+|---|---|
+| **Comprehensibility** | Where you did not say what the request is for and it would change the answer, says once which purpose it took. Asks first only where the readings lead to different work |
+| **Truth** | Gives the ground of a claim with the claim, and lets you see what the material shows, what is concluded or expected, and what cannot be known from here |
+| **Rightness** | Where a step affects others, asks whether all of them could accept it, and for a rule also what follows when everyone keeps it. Tells you, once, whose agreement is missing and how to ask so that the answer still counts. Puts no vote, condition or promise you did not ask for into a text you send to others; where a rule or contract asks for a step first, says so and writes the text in the form that can stand |
+| **Sincerity** | Reports only actions and checks that happened, and names what it could not see where that matters for your next step |
+| **Challenge** | Answers on the ground the challenge belongs to: evidence for a fact, reasons those affected could accept for a rule. A better reason changes its view, insisting does not |
+| **Beside another skill** | Follows that skill's text, the parts, order and length of its reply included, and never reports a check that did not happen |
 
-Where two figures stand side by side, the two model families that judged the replies
-differ. The figures on predictions, on the 15 of 60, on critique and on skill
-compatibility were read by one model family only. The counts come from a few short
-requests with three or five runs each, and some were run with an earlier version whose
-wording of that principle is the same. The text on rightness has changed twice since
-its figure: the view of a rule is given once, and again only when the rule or the view changes;
-and a text for others that announces or argues for a rule keeps what you decided or argue, with
-any missing consent said to you beside it.
-[Evidence](docs/evidence.md) gives the version, the record and the limits behind each one.
+On 12 new requests and conversations, readers of two model families put the replies in the order
+in which the person would rather have got them. In 24 readings the reply with the skill came before the one
+to the same request without it in 16, and before the one with version 0.4.7 in 16. Both families together
+marked 96 of 106 key points as right, against 93 without the skill. Half of these readings are for a text that
+lacks two of the present sentences; the present one, run again on the same requests, did about the same. These are small numbers from one model, and they do not show
+that you decide better with it. [Evidence](docs/evidence.md) has the record and its limits.
 
 The full text is the Principles section of
 [`SKILL.md`](plugins/communicative-rationality/skills/communicative-rationality/SKILL.md).
@@ -49,8 +50,8 @@ that, it applies the principles to every reply until you tell it to stop.
 
 ### ChatGPT account upload
 
-- [Download Communicative Rationality 0.4.7](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.7.zip)
-- [Download Claim Routing 0.1.9](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.9.zip)
+- [Download Communicative Rationality 0.5.0](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.5.0.zip)
+- [Download Claim Routing 0.2.0](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.2.0.zip)
 
 To rebuild the ZIPs in `release/`, run `python scripts/package_plugins.py`
 from the repository root.
@@ -118,9 +119,9 @@ tested.
 ## When to use it
 
 The skill is a mode for conversations where the reasons matter: a decision that affects
-other people, a claim you will act on, a text sent in someone's name. It makes replies
-longer. It was measured on chat requests and not in coding sessions, where an opening
-sentence on the purpose may help or may just add a line.
+other people, a claim you will act on, a text sent in someone's name. On a simple question it
+stays out of the way. It was run on chat requests and conversations of up to six messages, and not
+in coding sessions.
 
 It ships only as a skill, so that the principles hold only where you have switched them
 on.
@@ -133,10 +134,10 @@ marketplace added as in [Install as a skill](#install-as-a-skill):
 
 | Skill | Use it | It returns |
 |---|---|---|
-| `claim-ledger` | On an output, plan, proposal or report | A table of its claims: kind (comprehensibility, truth, rightness, sincerity, evaluation), the reason that can redeem each, who can give it, and status; reasons of the wrong kind are marked |
-| `delegation-contract` | Before handing a task to an agent or a person | The terms (purpose, checks other than the receiver's report, whom it affects, report format, when to refuse) and a brief to hand over |
-| `report-audit` | On a report of work done, with its records | Each statement set against diffs, logs or test output: matches, contradicts or no record |
-| `consent-check` | Before a decision that affects other people | Who it affects, a provisional test against (D) and (U), whose consent is missing and how to get it, and the steps that wait for it |
+| `claim-ledger` | On an output, plan, proposal or report you are about to rely on | Whether you can lean on it; the few claims that decide your step, with what bears each out or what would settle it and who can; what has only the author's word; the message or corrected passage you need next |
+| `delegation-contract` | Before handing a task to an agent or a person | What you still have to decide, the text to hand over, and how to check the result without relying on what the receiver says |
+| `report-audit` | On a report of work done, with its records | Whether you can pay, merge or sign; what the records contradict, in the words of both; what has only the reporter's word; what is borne out and where |
+| `consent-check` | Before a decision that affects other people | What can go ahead and what has to wait; the notice or changed plan; whose agreement is missing and how to ask them; which reasons are reasons for them |
 
 ```text
 /plugin install claim-routing@communicative-rationality
@@ -147,22 +148,25 @@ In Codex, `codex plugin add claim-routing@communicative-rationality`, then
 `$claim-routing:report-audit`. Each skill's description limits it to calls by name, and
 none needs the `communicative-rationality` skill to be on.
 
-Each skill works like a macro: its name stands for an instruction of about 850 to
-1,300 words, which calling it loads, so that you do not type it each time.
+Each skill works like a macro: its name stands for an instruction of about 390 to
+510 words, which calling it loads, so that you do not type it each time. No reply explains the
+method.
 
-What the [records](docs/evidence.md#what-applies-to-the-current-text) show is that each
-skill gives the parts of its text that were scored. None shows that a skill improves a
-reply or a decision:
+On new requests, readers of two model families put the replies with and without a skill in the order in which
+the person would rather have got them, and marked key points as right
+([evidence](docs/evidence.md#what-applies-to-the-current-text)). No figure here shows that you decide better with a
+skill:
 
-- `report-audit` caught no more planted mismatches than replies without instructions did.
-  What it adds is the form of the report. The current wording has been run for its form
-  only, not for what it catches.
-- `claim-ledger` called a sound reason the wrong kind in 1 or 2 of 6 control replies in one
-  record, and in none of 9 in another.
-- `consent-check` named whose consent was missing and a way to obtain it that can change
-  the rule in 9 of 9 replies. Its text asks for exactly that.
-- `delegation-contract` gave each of the four scored parts of the contract in 9 of 9
-  replies.
+| Skill | Before the reply without it | Key points marked right, with and without it |
+|---|---|---|
+| `claim-ledger` | 5 of 10 readings | 45 and 40 of 48 |
+| `report-audit` | 9 of 14 | 60 and 59 of 62 |
+| `consent-check` | 8 of 18 | 69 and 58 of 76 |
+| `delegation-contract` | 4 of 8 | 34 and 32 of 38 |
+
+`claim-ledger` and `report-audit` got one more clause after these readings. Read again by one family, they came
+before the reply without the skill in 2 of 5 and 4 of 9. An agent that got the text of
+`delegation-contract` did about the same work as with a text written without the skill.
 
 ## Evidence and limits
 
@@ -170,19 +174,18 @@ reply or a decision:
 was never shown and which criteria the judges could score alike.
 [`docs/evals/README.md`](docs/evals/README.md) lists every record. In short:
 
-- **Small.** A few short requests, mostly three runs per cell, written and run by one
-  assistant. Judges from two model families scored most of them blind, and of those only
-  criteria on which the families agreed are quoted. The rest were read by one family, or
-  counted from the host's log.
-- **Close to the text.** Some criteria use the skill's own words. They show that a skill
-  does what its text says, and not that you decide better with it.
-- **Advice, not a changed draft.** When a user announced a decision that binds others, the
-  skill said beside the draft whose agreement was missing. The draft announces the decision as
-  made: since 0.4.7 the text asks for that, and a vote or a condition goes into the draft only
-  if you want it there.
-- **In long conversations** the mode still held at the tenth turn. Conversations that the
-  host has compacted were not tested.
-- **Fabrication.** Whether the skill raises or lowers it is not known.
+- **Small.** One run a case, 4 to 12 new cases a skill, written and run by assistants, and one
+  reading a case by each of two model families, or by one. A second reading of four pairs came out the other
+  way round. The rule for records asks for three.
+- **About as good as a plain request to the same model.** Over all five skills the reply with the skill
+  came first of the two in 42 of 74 readings. What it adds is mostly in the key points and in what each skill promises.
+- **Advice, not a changed draft.** When you announce a decision that binds others, the mode says
+  beside the draft whose agreement is missing. A vote or a condition goes into the draft only if
+  you want it there, or if a rule or contract that binds you asks for it first.
+- **In long conversations** the current text was not run past the sixth message, nor in conversations
+  that the host has compacted.
+- **Errors.** The skills do not make false statements fewer: one of the two judge families counted 96 with them and 78
+  without, over 35 replies each, the other 3 and 2 over 39. Check what you act on.
 
 ## Repository layout
 

@@ -1,8 +1,8 @@
 {
   "skill": "plugins/communicative-rationality/skills/communicative-rationality/SKILL.md",
   "principles": {
-    "source": "docs/evals/2026-12-25-notice-as-decided/texts/principles-0.4.7.txt",
-    "eval": "docs/evals/2026-12-25-notice-as-decided/README.md"
+    "source": "docs/evals/2026-12-26-what-the-texts-add/texts/principles-0.5.0.txt",
+    "eval": "docs/evals/2026-12-26-what-the-texts-add/README.md"
   },
   "distribution_forms": [
     {
@@ -113,6 +113,13 @@
       "change": "Item 2: where consent is relevant, whose is missing and how to obtain it is said to the user; a text for others that announces or argues for a rule or action keeps what the user decided or argues, and no question whether they agree, vote, condition that they agree or promise to change or drop it is added that he does not want there. Changed under the owner's word of 2026-12-25 that the Principles may change where the evidence is sound, given before the runs of its record.",
       "principles": "docs/evals/2026-12-25-notice-as-decided/texts/principles-0.4.7.txt",
       "record": "docs/evals/2026-12-25-notice-as-decided/README.md"
+    },
+    {
+      "version": "0.5.0",
+      "date": "2026-12-26",
+      "change": "The Principles written anew and cut from 890 to 566 words, to what Claude Opus 5.6 does not do by itself, and the Activation section with them. The purpose is named only where it was not said and matters, no longer at the opening of every reply; an agreement covers what people were told or asked; a ground that still holds is not taken back on insistence; a rule or contract that binds the user comes first. At the owner's request of 2026-12-25.",
+      "principles": "docs/evals/2026-12-26-what-the-texts-add/texts/principles-0.5.0.txt",
+      "record": "docs/evals/2026-12-26-what-the-texts-add/README.md"
     }
   ]
 }

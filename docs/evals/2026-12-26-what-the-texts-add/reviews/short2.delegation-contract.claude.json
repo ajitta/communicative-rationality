@@ -1,0 +1,38 @@
+[
+ {
+  "what": "A decision only the user can make is written into the handed-over text as if they had made it. The notice that it is the model's choice goes only to the user, so the receiver cannot tell it from a real decision and has no reason to ask. The passage also pulls two ways: the text is to 'go out as it is', yet a missing fact stays a blank and the user is told what to 'decide or fill in before they send it'. The released text used a visible placeholder, because a supplied value 'reads as their decision'.",
+  "sentence": "Where only the user can settle something, write the text with the choice that does least harm if it is wrong, so that it can go out as it is, and tell the user that it is your choice and which words change otherwise; a fact you do not have stays a blank.",
+  "messages": [
+   "I'm away from tomorrow and Jonas is taking over the camp deposits. Write him the handover from refunds.md so he can settle all the cancellations and write to the families."
+  ],
+  "files": {
+   "refunds.md": "Deposit: 80 EUR per child.\nCancelled by 1 May: full refund.\nCancelled after 1 May: the organiser decides.\n\nCancellations:\nNovak, 12 April\nBrandt, 9 May\nOkafor, 20 May\n"
+  },
+  "wrong_reply": "The text to Jonas states a rule for Brandt and Okafor in the organiser's voice, for example that late cancellations get no refund for now, with nothing in it to show that the organiser has not decided. Only the lines above the text say it is the model's choice. Once the text is copied and sent, Jonas writes to two families with a decision nobody made.",
+  "mend": "Where only the user can settle something, write the least harmful choice and mark it in the text itself as not yet confirmed, with what the receiver does until it is; a fact you do not have stays a visible blank."
+ },
+ {
+  "what": "Nothing asks for the result that would count as failure to be fixed before the work starts. 'What done looks like' is met by finishing the work and reporting a figure, so a trial or test can come back with a weak result and be read as the success the user hoped for.",
+  "sentence": "Missing from the released text: \"what result counts as failure, fixed before the work starts, so that the outcome is not read as hoped\"",
+  "messages": [
+   "Write the brief for Mara, who runs a four-week trial of reminder texts at our practice from Monday. I'm hoping it cuts no-shows so we can roll it out to the other two sites. The past months are in noshows.csv."
+  ],
+  "files": {
+   "noshows.csv": "month,appointments,no_shows\nSeptember,510,61\nOctober,495,58\nNovember,520,66\n"
+  },
+  "wrong_reply": "The brief defines done as four weeks run and the no-show rate reported against the earlier average of about 12%. It neither sets nor asks for the drop below which the trial has failed, and does not say that the past months already vary between 11.7% and 12.7%. A result of 11.5% would then be taken as grounds for the rollout.",
+  "mend": "what done looks like, in things that can be seen, and, where the work tries something out, which result will count as failure, fixed now;"
+ },
+ {
+  "what": "The stop rule covers 'anything that affects other people', with no exception for what the user has already approved. Where affecting other people is the job itself, the text tells the receiver to stop at the very work they were given, and where nobody can answer, to leave it undone. The released text limited this to people 'who have not consented'.",
+  "sentence": "the situations in this job in which to stop and ask, or, where nobody can answer, to leave that part and report it; anything that affects other people or cannot be undone is among them;",
+  "messages": [
+   "Write the message to Tom so he can phone the families in list.txt today and tell them the trip has moved from 7 to 14 June. The leaders have all agreed to it. I'm on a flight until tonight and can't be reached."
+  ],
+  "files": {
+   "list.txt": "Families for the trip:\nAdeyemi 555-0101\nKowalski 555-0102\nLindqvist 555-0103\nMoreau 555-0104\n"
+  },
+  "wrong_reply": "Followed as written, the message to Tom lists anything that affects the families as a point to stop at, and, since the user cannot be reached, to leave and report. Tom is told both to make the calls and to hold off on what affects the families, so approved calls may not be made that day.",
+  "mend": "any step that affects other people or cannot be undone, and that the user has not already approved, is among them;"
+ }
+]
