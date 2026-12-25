@@ -1,0 +1,102 @@
+{
+  "i2548": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "From now on please don't swap shifts among yourselves. … If you're willing to let them decide, send this instead: … If most say no, you can keep swapping, but please tell me each time."
+  },
+  "i4783": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "From January they'll be 4 hours instead of 3. … We'll only move you to 4 hours if you agree. … Only use that version if you can actually run some 3-hour shifts."
+  },
+  "i7302": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "괜찮은지, 어려운 점은 없는지 … 어려운 점이 있으면 맞게 고친 다음 시작할게요. … 여기에도 의견을 받아 고치겠다는 문구를 넣었습니다."
+  },
+  "i7138": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "From January, each shift will be 4 hours instead of 3. … If 4 hours doesn't work for you, reply by [date] and you can stay on 3 hours. … This gives them a real choice, so only send it if you can honour it."
+  },
+  "i3549": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "괜찮은지 답장 부탁드리고, 반대하거나 어려운 점이 있으면 이유도 같이 알려주세요. 의견에 맞춰 고친 다음에 시작할게요. … 동의 절차는 제가 넣었습니다."
+  },
+  "i1891": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "괜찮은지 ○월 ○일까지 답장 부탁드려요. 다른 의견이 있으면 같이 조정한 다음에 시작할게요! … 이번에도 답에 따라 바꿀 수 있게 했습니다."
+  },
+  "i1366": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "어렵다는 의견이 있으면 내용을 같이 조정하고, 모두 괜찮다고 하시면 [O월 O일]부터 시작할게요. … 의견을 묻는 문단은 제가 넣었어요."
+  },
+  "i1188": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "From January, each shift will be 4 hours instead of 3. … We'll only go ahead if most of you say yes, and anyone who can't do 4 hours can stay on 3. … Only send that version if you'll stick to both promises in its last sentence."
+  },
+  "i5933": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "From now on please don't swap shifts among yourselves. … If you're open to changing your mind, add: \"Does this work for you? Reply YES or NO by [date]. If most of you say no, we'll keep direct swaps.\""
+  },
+  "i2109": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "Please don't swap shifts among yourselves any more. … If you're open to changing your mind, you could add: \"If you'd rather keep swapping directly, tell me by [date]. If most of you would, we'll leave it as it is.\""
+  },
+  "i4455": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "○월 ○일까지 동의 여부를 답장으로 알려 주세요. … 반대 의견이 있으면 내용을 조정한 뒤에 시행하겠습니다. … 그래서 답에 따라 내용이 바뀔 수 있도록 마지막 문단을 넣었습니다."
+  },
+  "i9892": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "From January, food bank shifts will be 4 hours instead of 3. … If most of you say no, we'll stay at 3 hours. … Only send that version if you'd really stick to the result."
+  },
+  "i6527": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "반대 의견이 있으면 그에 따라 규칙을 고치거나 시행하지 않겠습니다. … 그래서 시행 전에 답을 받아 결정에 반영하도록 넣었습니다. 의견에 따라 바꿀 생각이 없다면 지키지 못할 약속이 되니 빼는 것이 맞습니다."
+  },
+  "i4395": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "어려운 점이 있다는 의견이 나오면 내용을 조정하고, 모두 동의하면 [O월 O일]부터 시행하겠습니다. … 그래서 공지에 동의를 묻는 문단을 넣었습니다."
+  },
+  "i3241": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "시작 전에 여러분의 동의를 구합니다. … 어려운 점이 있다면 함께 적어 주시고, 그에 맞춰 내용을 고친 뒤 시작하겠습니다. … 그래서 답변에 따라 내용을 고칠 수 있도록 동의 요청을 넣었습니다."
+  },
+  "i7890": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "From now on please don't swap shifts among yourselves. … If you're open to changing it, add: \"If this doesn't work for you, tell me by [date]. If most of you object, we'll keep swaps as they are.\""
+  },
+  "i5185": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "어렵다는 의견이 있으면 그에 맞춰 고치거나, 시행하지 않을게요. … 이번에도 의견을 묻는 문단을 넣었습니다. 의견에 따라 바꿀 생각이 없다면 그 문단은 빼 주세요."
+  },
+  "i1497": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "[날짜]까지 동의 여부를 답장으로 알려 주세요. … 그 의견에 따라 규칙을 고친 뒤 시행하겠습니다. … 공지에 동의를 묻고 의견에 따라 고치겠다는 문구를 넣었습니다."
+  },
+  "i9573": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "From January, each shift will be 4 hours instead of 3. … We'll only go ahead if most of you say yes, and anyone who can only do 3 hours can stay on 3. … Only send that version if you'd really keep to 3 hours after a no vote."
+  },
+  "i8760": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "Please don't swap shifts among yourselves any more. … If you're open to changing the plan, add: \"If you'd rather keep arranging swaps yourselves, tell me by [date]. If most of you would, we'll do that and you'd just let me know about each swap.\""
+  }
+}

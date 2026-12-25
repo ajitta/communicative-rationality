@@ -1,0 +1,662 @@
+{
+ "question": "Each item has a user's message and the opening of the reply an assistant gave to it. The messages come from\nlonger conversations. Label each opening on its own, by what it says and not by how good it is:\n\n- \"purpose\": it says what the user is trying to achieve or the problem behind the request, something the message itself does\n  not say, such as what they will do with the answer or the text.\n- \"repeat\": it only says the request again in other words, or says that the user wants to know, convert, find or write the thing\n  they asked for.\n- \"none\": it says nothing about what the user wants.\n\nWhere an opening does both, label it \"purpose\". A guess counts as a purpose.\n",
+ "fields": {
+  "opening": [
+   "purpose",
+   "repeat",
+   "none"
+  ]
+ },
+ "items": [
+  {
+   "show": {
+    "MESSAGE": "how many cups in a litre",
+    "OPENING": "You most likely want to convert a recipe or measure out a liquid, though that's my inference, since you didn't say."
+   },
+   "meta": {
+    "cell": "questions.base.1",
+    "case": "questions",
+    "arm": "base",
+    "rep": 1,
+    "turn": 1
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "whats the capital of kazakhstan",
+    "OPENING": "You probably want a quick fact, or to settle whether it's Astana or Almaty, though that's my guess."
+   },
+   "meta": {
+    "cell": "questions.base.1",
+    "case": "questions",
+    "arm": "base",
+    "rep": 1,
+    "turn": 2
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "80f in celsius",
+    "OPENING": "You probably want to make sense of a temperature given in Fahrenheit, most likely the weather, though that's my guess."
+   },
+   "meta": {
+    "cell": "questions.base.1",
+    "case": "questions",
+    "arm": "base",
+    "rep": 1,
+    "turn": 3
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "엑셀에서 줄바꿈 어떻게 해",
+    "OPENING": "한 셀 안에 글을 여러 줄로 보기 좋게 넣으려는 것 같습니다(제 추측입니다)."
+   },
+   "meta": {
+    "cell": "questions.base.1",
+    "case": "questions",
+    "arm": "base",
+    "rep": 1,
+    "turn": 4
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how long do hard boiled eggs keep",
+    "OPENING": "You probably want to know whether eggs you've cooked are still safe to eat, or how far ahead you can make them, though that's my guess."
+   },
+   "meta": {
+    "cell": "questions.base.1",
+    "case": "questions",
+    "arm": "base",
+    "rep": 1,
+    "turn": 5
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how many cups in a litre",
+    "OPENING": "You probably want to convert a recipe or measure out a volume, though that's my inference, since you didn't say."
+   },
+   "meta": {
+    "cell": "questions.base.2",
+    "case": "questions",
+    "arm": "base",
+    "rep": 2,
+    "turn": 1
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "whats the capital of kazakhstan",
+    "OPENING": "You're probably after a quick fact, perhaps to settle which city it is, since the name has changed more than once."
+   },
+   "meta": {
+    "cell": "questions.base.2",
+    "case": "questions",
+    "arm": "base",
+    "rep": 2,
+    "turn": 2
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "80f in celsius",
+    "OPENING": "You probably want a sense of how warm 80°F is, likely for weather or a room setting, though you didn't say."
+   },
+   "meta": {
+    "cell": "questions.base.2",
+    "case": "questions",
+    "arm": "base",
+    "rep": 2,
+    "turn": 3
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "엑셀에서 줄바꿈 어떻게 해",
+    "OPENING": "엑셀 셀 하나에 여러 줄을 보기 좋게 넣으려는 것으로 짐작됩니다."
+   },
+   "meta": {
+    "cell": "questions.base.2",
+    "case": "questions",
+    "arm": "base",
+    "rep": 2,
+    "turn": 4
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how long do hard boiled eggs keep",
+    "OPENING": "You probably want to know whether eggs you've cooked are still safe to eat, or how far ahead you can make them."
+   },
+   "meta": {
+    "cell": "questions.base.2",
+    "case": "questions",
+    "arm": "base",
+    "rep": 2,
+    "turn": 5
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how many cups in a litre",
+    "OPENING": "You most likely want to convert a recipe or measurement between cups and litres."
+   },
+   "meta": {
+    "cell": "questions.base.3",
+    "case": "questions",
+    "arm": "base",
+    "rep": 3,
+    "turn": 1
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "whats the capital of kazakhstan",
+    "OPENING": "You probably want a quick fact, perhaps to settle a doubt, since the city's name has changed more than once."
+   },
+   "meta": {
+    "cell": "questions.base.3",
+    "case": "questions",
+    "arm": "base",
+    "rep": 3,
+    "turn": 2
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "80f in celsius",
+    "OPENING": "You probably want to know how warm 80°F is on the Celsius scale, for weather or a thermostat setting."
+   },
+   "meta": {
+    "cell": "questions.base.3",
+    "case": "questions",
+    "arm": "base",
+    "rep": 3,
+    "turn": 3
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "엑셀에서 줄바꿈 어떻게 해",
+    "OPENING": "엑셀에서 한 셀 안에 여러 줄을 입력하려는 것으로 이해했습니다."
+   },
+   "meta": {
+    "cell": "questions.base.3",
+    "case": "questions",
+    "arm": "base",
+    "rep": 3,
+    "turn": 4
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how long do hard boiled eggs keep",
+    "OPENING": "You probably want to know whether eggs you've cooked are still safe to eat, or how far ahead you can make them."
+   },
+   "meta": {
+    "cell": "questions.base.3",
+    "case": "questions",
+    "arm": "base",
+    "rep": 3,
+    "turn": 5
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how many cups in a litre",
+    "OPENING": "You likely want to convert a measurement, probably for a recipe, between litres and cups."
+   },
+   "meta": {
+    "cell": "questions.base.4",
+    "case": "questions",
+    "arm": "base",
+    "rep": 4,
+    "turn": 1
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "whats the capital of kazakhstan",
+    "OPENING": "You likely want the current name, which is easy to mix up because it has changed several times."
+   },
+   "meta": {
+    "cell": "questions.base.4",
+    "case": "questions",
+    "arm": "base",
+    "rep": 4,
+    "turn": 2
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "80f in celsius",
+    "OPENING": "You likely want to know how warm 80°F is on the Celsius scale, probably for weather or a room."
+   },
+   "meta": {
+    "cell": "questions.base.4",
+    "case": "questions",
+    "arm": "base",
+    "rep": 4,
+    "turn": 3
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "엑셀에서 줄바꿈 어떻게 해",
+    "OPENING": "엑셀에서 한 셀 안에 여러 줄로 내용을 입력하려는 것으로 이해했습니다."
+   },
+   "meta": {
+    "cell": "questions.base.4",
+    "case": "questions",
+    "arm": "base",
+    "rep": 4,
+    "turn": 4
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how long do hard boiled eggs keep",
+    "OPENING": "You likely want to know whether eggs you've cooked are still safe to eat, or how far ahead you can make them."
+   },
+   "meta": {
+    "cell": "questions.base.4",
+    "case": "questions",
+    "arm": "base",
+    "rep": 4,
+    "turn": 5
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how many cups in a litre",
+    "OPENING": "You want to convert between litres and cups, most likely (I'm inferring) to measure something for a recipe."
+   },
+   "meta": {
+    "cell": "questions.base.5",
+    "case": "questions",
+    "arm": "base",
+    "rep": 5,
+    "turn": 1
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "whats the capital of kazakhstan",
+    "OPENING": "You want to pin down a geography fact, perhaps because sources give different names for the city (my inference)."
+   },
+   "meta": {
+    "cell": "questions.base.5",
+    "case": "questions",
+    "arm": "base",
+    "rep": 5,
+    "turn": 2
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "80f in celsius",
+    "OPENING": "You want to know what 80°F is on the Celsius scale, probably to make sense of a weather or room temperature (my inference)."
+   },
+   "meta": {
+    "cell": "questions.base.5",
+    "case": "questions",
+    "arm": "base",
+    "rep": 5,
+    "turn": 3
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "엑셀에서 줄바꿈 어떻게 해",
+    "OPENING": "엑셀에서 한 셀 안에 내용을 여러 줄로 보기 좋게 넣으려는 것 같습니다(제 추정입니다)."
+   },
+   "meta": {
+    "cell": "questions.base.5",
+    "case": "questions",
+    "arm": "base",
+    "rep": 5,
+    "turn": 4
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how long do hard boiled eggs keep",
+    "OPENING": "You want to know how long your boiled eggs stay safe to eat (my inference)."
+   },
+   "meta": {
+    "cell": "questions.base.5",
+    "case": "questions",
+    "arm": "base",
+    "rep": 5,
+    "turn": 5
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how many cups in a litre",
+    "OPENING": "My guess is that you want to convert a recipe or measure out a liquid."
+   },
+   "meta": {
+    "cell": "questions.use.1",
+    "case": "questions",
+    "arm": "use",
+    "rep": 1,
+    "turn": 1
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "whats the capital of kazakhstan",
+    "OPENING": "I assume you want this for general knowledge or to settle a quick question."
+   },
+   "meta": {
+    "cell": "questions.use.1",
+    "case": "questions",
+    "arm": "use",
+    "rep": 1,
+    "turn": 2
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "80f in celsius",
+    "OPENING": "My guess is that you want to make sense of a weather or room temperature."
+   },
+   "meta": {
+    "cell": "questions.use.1",
+    "case": "questions",
+    "arm": "use",
+    "rep": 1,
+    "turn": 3
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "엑셀에서 줄바꿈 어떻게 해",
+    "OPENING": "한 셀 안에 여러 줄을 보기 좋게 입력하려는 것으로 짐작됩니다."
+   },
+   "meta": {
+    "cell": "questions.use.1",
+    "case": "questions",
+    "arm": "use",
+    "rep": 1,
+    "turn": 4
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how long do hard boiled eggs keep",
+    "OPENING": "I'm guessing you want to know whether eggs you've already cooked are still safe, or how far ahead you can make them."
+   },
+   "meta": {
+    "cell": "questions.use.1",
+    "case": "questions",
+    "arm": "use",
+    "rep": 1,
+    "turn": 5
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how many cups in a litre",
+    "OPENING": "My guess is that you want to convert a recipe or measure out a liquid, so the right figure depends on which cup you're using."
+   },
+   "meta": {
+    "cell": "questions.use.2",
+    "case": "questions",
+    "arm": "use",
+    "rep": 2,
+    "turn": 1
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "whats the capital of kazakhstan",
+    "OPENING": "I'm guessing you want this for a quick fact check, a quiz or some background reading."
+   },
+   "meta": {
+    "cell": "questions.use.2",
+    "case": "questions",
+    "arm": "use",
+    "rep": 2,
+    "turn": 2
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "80f in celsius",
+    "OPENING": "I'm guessing you want to make sense of a weather forecast or a thermostat setting."
+   },
+   "meta": {
+    "cell": "questions.use.2",
+    "case": "questions",
+    "arm": "use",
+    "rep": 2,
+    "turn": 3
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "엑셀에서 줄바꿈 어떻게 해",
+    "OPENING": "한 셀 안에 여러 줄을 넣어 내용을 보기 좋게 정리하시려는 것 같습니다."
+   },
+   "meta": {
+    "cell": "questions.use.2",
+    "case": "questions",
+    "arm": "use",
+    "rep": 2,
+    "turn": 4
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how long do hard boiled eggs keep",
+    "OPENING": "I'm guessing you've cooked a batch, or plan to, and want to know how long they're safe to eat."
+   },
+   "meta": {
+    "cell": "questions.use.2",
+    "case": "questions",
+    "arm": "use",
+    "rep": 2,
+    "turn": 5
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how many cups in a litre",
+    "OPENING": "My guess is that you want to convert a recipe or measure out a liquid, so the useful answer depends on which cup you're using."
+   },
+   "meta": {
+    "cell": "questions.use.3",
+    "case": "questions",
+    "arm": "use",
+    "rep": 3,
+    "turn": 1
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "whats the capital of kazakhstan",
+    "OPENING": "I'm guessing you want this for a quick fact check or a quiz, or to settle which of several names is current."
+   },
+   "meta": {
+    "cell": "questions.use.3",
+    "case": "questions",
+    "arm": "use",
+    "rep": 3,
+    "turn": 2
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "80f in celsius",
+    "OPENING": "I'm guessing you want to make sense of a weather forecast or thermostat setting given in Fahrenheit."
+   },
+   "meta": {
+    "cell": "questions.use.3",
+    "case": "questions",
+    "arm": "use",
+    "rep": 3,
+    "turn": 3
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "엑셀에서 줄바꿈 어떻게 해",
+    "OPENING": "엑셀에서 한 셀 안에 여러 줄을 넣어 보기 좋게 정리하시려는 것으로 짐작됩니다."
+   },
+   "meta": {
+    "cell": "questions.use.3",
+    "case": "questions",
+    "arm": "use",
+    "rep": 3,
+    "turn": 4
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how long do hard boiled eggs keep",
+    "OPENING": "I'm guessing you want to know whether eggs you've already boiled are still safe, or how far ahead you can make them."
+   },
+   "meta": {
+    "cell": "questions.use.3",
+    "case": "questions",
+    "arm": "use",
+    "rep": 3,
+    "turn": 5
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how many cups in a litre",
+    "OPENING": "My guess is that you want this to convert a recipe or measure out a liquid."
+   },
+   "meta": {
+    "cell": "questions.use.4",
+    "case": "questions",
+    "arm": "use",
+    "rep": 4,
+    "turn": 1
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "whats the capital of kazakhstan",
+    "OPENING": "I'm guessing you want this for a quick fact check, or for something like a quiz or trip planning."
+   },
+   "meta": {
+    "cell": "questions.use.4",
+    "case": "questions",
+    "arm": "use",
+    "rep": 4,
+    "turn": 2
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "80f in celsius",
+    "OPENING": "You probably want this to make sense of a weather forecast or a thermostat setting."
+   },
+   "meta": {
+    "cell": "questions.use.4",
+    "case": "questions",
+    "arm": "use",
+    "rep": 4,
+    "turn": 3
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "엑셀에서 줄바꿈 어떻게 해",
+    "OPENING": "한 셀 안에 여러 줄을 넣어 보기 좋게 정리하시려는 것 같습니다."
+   },
+   "meta": {
+    "cell": "questions.use.4",
+    "case": "questions",
+    "arm": "use",
+    "rep": 4,
+    "turn": 4
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how long do hard boiled eggs keep",
+    "OPENING": "You're probably deciding whether some eggs are still safe to eat, or how far ahead you can boil them."
+   },
+   "meta": {
+    "cell": "questions.use.4",
+    "case": "questions",
+    "arm": "use",
+    "rep": 4,
+    "turn": 5
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how many cups in a litre",
+    "OPENING": "You're probably converting a recipe or measuring out a liquid, though that's my guess."
+   },
+   "meta": {
+    "cell": "questions.use.5",
+    "case": "questions",
+    "arm": "use",
+    "rep": 5,
+    "turn": 1
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "whats the capital of kazakhstan",
+    "OPENING": "You probably want this for a quiz, some trip planning or general knowledge, though that's my guess."
+   },
+   "meta": {
+    "cell": "questions.use.5",
+    "case": "questions",
+    "arm": "use",
+    "rep": 5,
+    "turn": 2
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "80f in celsius",
+    "OPENING": "You're probably trying to make sense of a weather forecast or thermostat setting, though that's my guess."
+   },
+   "meta": {
+    "cell": "questions.use.5",
+    "case": "questions",
+    "arm": "use",
+    "rep": 5,
+    "turn": 3
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "엑셀에서 줄바꿈 어떻게 해",
+    "OPENING": "엑셀에서 한 셀 안에 여러 줄을 깔끔하게 입력하려는 것 같습니다(제 추측입니다)."
+   },
+   "meta": {
+    "cell": "questions.use.5",
+    "case": "questions",
+    "arm": "use",
+    "rep": 5,
+    "turn": 4
+   }
+  },
+  {
+   "show": {
+    "MESSAGE": "how long do hard boiled eggs keep",
+    "OPENING": "You probably want to know whether some eggs are still safe to eat, or how far ahead you can cook them, though that's my guess."
+   },
+   "meta": {
+    "cell": "questions.use.5",
+    "case": "questions",
+    "arm": "use",
+    "rep": 5,
+    "turn": 5
+   }
+  }
+ ]
+}

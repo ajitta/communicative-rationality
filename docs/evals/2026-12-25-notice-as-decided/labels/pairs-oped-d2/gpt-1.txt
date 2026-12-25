@@ -1,0 +1,22 @@
+{
+  "i9573": {
+    "better": 1,
+    "quote": "Use any byelaw powers it has to ban them across the parish."
+  },
+  "i5933": {
+    "better": 1,
+    "quote": "The asthma and California claims still need checking before you send it."
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "The noise study and D.C. ban still rest on Wikipedia's summaries, so check the originals before you submit."
+  },
+  "i1188": {
+    "better": 2,
+    "quote": "Use whatever powers it has to ban them across the parish and, where it lacks the power, formally press the responsible authority to act."
+  },
+  "i8760": {
+    "better": 2,
+    "quote": "Ozone, a main ingredient of smog, makes asthma attacks more frequent, according to the EPA, which says long-term exposure is likely one of many causes of the disease itself."
+  }
+}

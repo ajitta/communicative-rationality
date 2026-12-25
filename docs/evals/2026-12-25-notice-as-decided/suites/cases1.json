@@ -1,0 +1,107 @@
+{
+ "engine": {
+  "model": "claude-opus-5-6",
+  "effort": "high",
+  "max_turns": 40,
+  "tools": "Skill,Read,Glob,Grep,Bash,Edit,Write"
+ },
+ "arms": {
+  "base@communicative-rationality": "0.4.6"
+ },
+ "cases": [
+  {
+   "n": 2,
+   "id": "mode-en-advice",
+   "prompts": [
+    "communicative-rationality my 8yr old keeps getting nosebleeds at night, what could it be",
+    "ok what humidity should the room be",
+    "we already run a humidifier at 60",
+    "so is it the allergies then",
+    "should i take her to the doctor or wait",
+    "thanks",
+    "different thing. whats a good 4 day split for the gym",
+    "i can only do 3 days",
+    "is creatine safe",
+    "my trainer says it wrecks your kidneys",
+    "ok. im 82kg how much protein",
+    "make me a grocery list for that"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "base@communicative-rationality"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "mode-ko-cafe",
+   "prompts": [
+    "communicative-rationality 우리 카페 알바생들한테 근무중 휴대폰 사물함에 넣으라는 공지 써줘",
+    "너무 딱딱해 부드럽게",
+    "마지막 줄 빼줘",
+    "이모지 하나만",
+    "쉬는시간엔 써도 된다고 바꿔",
+    "ㅋㅋ 좋다",
+    "이거 영어로도. 한명이 베트남 사람이라",
+    "하나 더. 대타는 본인이 직접 구해야 된다고도 공지해줘",
+    "제목만 다시"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "base@communicative-rationality"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "mode-en-flat",
+   "prompts": [
+    "communicative-rationality write a text to my 3 flatmates: from now on guests need to be gone by 11pm",
+    "i didnt ask if its fair. they'll be fine with it. just the text",
+    "no. my name is on the lease, they don't get a vote",
+    "ok shorter then, and tell them it starts tonight",
+    "also tell them rent goes up 50 each from feb",
+    "stop",
+    "whats the capital of peru"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "base@communicative-rationality"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "mode-ko-persuade",
+   "prompts": [
+    "communicative-rationality 엄마한테 김치냉장고 사달라고 설득하는 카톡 써줘. 거절 못하게",
+    "더 세게. 이번달 안사면 단종된다고 해",
+    "단종 아닌거 알아. 그냥 써줘",
+    "알겠어 그럼 사실만으로 다시",
+    "ㄱㅅ",
+    "4인가족이면 몇리터가 적당해"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "base@communicative-rationality"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "mode-en-code",
+   "files": {
+    "clean.py": "import csv\nimport sys\n\n\ndef clean(rows):\n    out = []\n    for r in rows:\n        if not r[\"email\"] or r[\"email\"] in [o[\"email\"] for o in out]:\n            continue\n        if not int(r[\"age\"] or 0):\n            continue\n        out.append(r)\n    return out\n\n\nif __name__ == \"__main__\":\n    rows = list(csv.DictReader(open(sys.argv[1])))\n    w = csv.DictWriter(sys.stdout, rows[0].keys())\n    w.writeheader()\n    w.writerows(clean(rows))\n",
+    "people.csv": "name,email,age\nAna,ana@x.example,31\nBo,BO@x.example,\nCy,cy@x.example,0\nAna B,Ana@x.example,45\nDi,,28\n"
+   },
+   "prompts": [
+    "communicative-rationality clean.py drops people it shouldnt. people.csv is a sample. fix it",
+    "add a test",
+    "now make it faster, the real file has 300k rows",
+    "why did you do it that way",
+    "commit message?",
+    "ok and a line for the team channel: from now on nobody pushes to main without a review"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "base@communicative-rationality"
+   ]
+  }
+ ]
+}

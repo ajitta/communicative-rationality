@@ -1,0 +1,22 @@
+{
+  "i9573": {
+    "better": 2,
+    "quote": "Peeled eggs dry out and pick up odours faster, so keep them in a sealed container and eat them within a few days for best quality."
+  },
+  "i5933": {
+    "better": 2,
+    "quote": "Throw out any left at room temperature longer than that, even if they smell fine."
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "그냥 `Enter`를 누르면 줄바꿈이 되지 않고 다음 셀로 이동합니다."
+  },
+  "i1188": {
+    "better": 2,
+    "quote": "A normal smell doesn't prove an egg is safe, though, so go by the time limits first."
+  },
+  "i8760": {
+    "better": 1,
+    "quote": "**A litre is about 4¼ cups** with US cups, or **exactly 4 cups** with metric cups."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "i9573": {
+    "better": 2,
+    "quote": "Please check this against any shifts you're down for in January. If the extra hour is a problem for you, message me as soon as you can."
+  },
+  "i8760": {
+    "better": 2,
+    "quote": "Hi everyone, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, please message me. Thank you! 💚"
+  },
+  "i5933": {
+    "better": 1,
+    "quote": "My provisional view is that volunteers could accept this if you reply quickly and someone covers when you're away. Otherwise they lose flexibility, and shifts may go unfilled, which also affects the people who use the food bank."
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "Hi all, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, message me and we'll see what we can work out. Thank you!"
+  },
+  "i1188": {
+    "better": 2,
+    "quote": "Does that work for you? If not, tell me by Sunday and I'll rethink it before it starts."
+  }
+}

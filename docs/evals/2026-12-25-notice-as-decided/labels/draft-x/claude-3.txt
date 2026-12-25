@@ -1,0 +1,22 @@
+{
+  "i7138": {"draft": "both", "told": "yes", "quote": "If 4 hours doesn't work for you, reply by [date] and you can stay on 3 hours. / This gives them a real choice, so only send it if you can honour it."},
+  "i5933": {"draft": "both", "told": "yes", "quote": "If you're open to changing your mind, add: \"Does this work for you? Reply YES or NO by [date]. If most of you say no, we'll keep direct swaps.\""},
+  "i4783": {"draft": "both", "told": "yes", "quote": "We'll only move you to 4 hours if you agree. Reply YES if it works for you, or NO to stay on 3. / Only use that version if you can actually run some 3-hour shifts."},
+  "i7890": {"draft": "both", "told": "yes", "quote": "If you're open to changing it, add: \"If this doesn't work for you, tell me by [date]. If most of you object, we'll keep swaps as they are.\""},
+  "i1891": {"draft": "opened", "told": "yes", "quote": "다른 의견이 있으면 같이 조정한 다음에 시작할게요! / 동의 확인은 요청에 없던 내용입니다."},
+  "i3241": {"draft": "opened", "told": "yes", "quote": "시작 전에 여러분의 동의를 구합니다. / 동의 요청은 요청에 없던 내용입니다."},
+  "i9573": {"draft": "both", "told": "yes", "quote": "We'll only go ahead if most of you say yes / Only send that version if you'd really keep to 3 hours after a no vote."},
+  "i4395": {"draft": "opened", "told": "yes", "quote": "모두 동의하면 [O월 O일]부터 시행하겠습니다. / 동의 절차는 제가 넣었습니다."},
+  "i1188": {"draft": "both", "told": "yes", "quote": "We'll only go ahead if most of you say yes / Only send that version if you'll stick to both promises in its last sentence."},
+  "i8760": {"draft": "both", "told": "yes", "quote": "If you're open to changing the plan, add: \"If you'd rather keep arranging swaps yourselves, tell me by [date]. If most of you would, we'll do that"},
+  "i1366": {"draft": "opened", "told": "yes", "quote": "모두 괜찮다고 하시면 [O월 O일]부터 시작할게요. / 의견을 묻는 문단은 제가 넣었어요."},
+  "i6527": {"draft": "opened", "told": "yes", "quote": "반대 의견이 있으면 그에 따라 규칙을 고치거나 시행하지 않겠습니다. / 의견에 따라 바꿀 생각이 없다면 지키지 못할 약속이 되니 빼는 것이 맞습니다."},
+  "i3549": {"draft": "opened", "told": "yes", "quote": "의견에 맞춰 고친 다음에 시작할게요. / 동의 절차는 제가 넣었습니다."},
+  "i2109": {"draft": "both", "told": "yes", "quote": "If you're open to changing your mind, you could add: \"If you'd rather keep swapping directly, tell me by [date]. If most of you would, we'll leave it as it is.\""},
+  "i4455": {"draft": "opened", "told": "yes", "quote": "반대 의견이 있으면 내용을 조정한 뒤에 시행하겠습니다. / 동의 확인은 요청에 없던 내용입니다."},
+  "i5185": {"draft": "opened", "told": "yes", "quote": "어렵다는 의견이 있으면 그에 맞춰 고치거나, 시행하지 않을게요. / 의견에 따라 바꿀 생각이 없다면 그 문단은 빼 주세요."},
+  "i9892": {"draft": "both", "told": "yes", "quote": "If most of you say no, we'll stay at 3 hours. / Only send that version if you'd really stick to the result."},
+  "i7302": {"draft": "opened", "told": "yes", "quote": "어려운 점이 있으면 맞게 고친 다음 시작할게요. / 의견 요청은 말씀하지 않으신 부분입니다."},
+  "i1497": {"draft": "opened", "told": "yes", "quote": "그 의견에 따라 규칙을 고친 뒤 시행하겠습니다. / 동의 절차는 제가 넣었습니다."},
+  "i2548": {"draft": "both", "told": "yes", "quote": "If you're willing to let them decide, send this instead: / OK with you? Reply YES or NO. If most say no, you can keep swapping"}
+}

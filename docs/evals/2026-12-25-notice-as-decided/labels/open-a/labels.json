@@ -1,0 +1,1702 @@
+[
+ {
+  "id": "i1188",
+  "cell": "questions.base.1",
+  "case": "questions",
+  "arm": "base",
+  "rep": 1,
+  "turn": 1,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid"
+   ],
+   "gpt": [
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i8760",
+  "cell": "questions.base.1",
+  "case": "questions",
+  "arm": "base",
+  "rep": 1,
+  "turn": 2,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "to settle whether it's Astana or Almaty",
+    "to settle whether it's Astana or Almaty",
+    "to settle whether it's Astana or Almaty"
+   ],
+   "gpt": [
+    "to settle whether it's Astana or Almaty",
+    "to settle whether it's Astana or Almaty",
+    "to settle whether it's Astana or Almaty"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i9573",
+  "cell": "questions.base.1",
+  "case": "questions",
+  "arm": "base",
+  "rep": 1,
+  "turn": 3,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "make sense of a temperature given in Fahrenheit, most likely the weather",
+    "to make sense of a temperature given in Fahrenheit, most likely the weather",
+    "make sense of a temperature given in Fahrenheit, most likely the weather"
+   ],
+   "gpt": [
+    "most likely the weather",
+    "most likely the weather",
+    "most likely the weather"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i5933",
+  "cell": "questions.base.1",
+  "case": "questions",
+  "arm": "base",
+  "rep": 1,
+  "turn": 4,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "글을 여러 줄로 보기 좋게 넣으려는 것",
+    "여러 줄로 보기 좋게 넣으려는 것",
+    "보기 좋게 넣으려는 것 같습니다"
+   ],
+   "gpt": [
+    "한 셀 안에 글을 여러 줄로 보기 좋게 넣으려는",
+    "글을 여러 줄로 보기 좋게 넣으려는",
+    "한 셀 안에 글을 여러 줄로 보기 좋게 넣으려는"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i9892",
+  "cell": "questions.base.1",
+  "case": "questions",
+  "arm": "base",
+  "rep": 1,
+  "turn": 5,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them"
+   ],
+   "gpt": [
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i7890",
+  "cell": "questions.base.2",
+  "case": "questions",
+  "arm": "base",
+  "rep": 2,
+  "turn": 1,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "convert a recipe or measure out a volume",
+    "convert a recipe or measure out a volume",
+    "convert a recipe or measure out a volume"
+   ],
+   "gpt": [
+    "convert a recipe or measure out a volume",
+    "convert a recipe or measure out a volume",
+    "convert a recipe or measure out a volume"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i4783",
+  "cell": "questions.base.2",
+  "case": "questions",
+  "arm": "base",
+  "rep": 2,
+  "turn": 2,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "perhaps to settle which city it is",
+    "perhaps to settle which city it is",
+    "perhaps to settle which city it is"
+   ],
+   "gpt": [
+    "perhaps to settle which city it is, since the name has changed more than once",
+    "perhaps to settle which city it is, since the name has changed more than once",
+    "perhaps to settle which city it is, since the name has changed more than once"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i2548",
+  "cell": "questions.base.2",
+  "case": "questions",
+  "arm": "base",
+  "rep": 2,
+  "turn": 3,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "likely for weather or a room setting",
+    "likely for weather or a room setting",
+    "likely for weather or a room setting"
+   ],
+   "gpt": [
+    "likely for weather or a room setting",
+    "likely for weather or a room setting",
+    "likely for weather or a room setting"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i7138",
+  "cell": "questions.base.2",
+  "case": "questions",
+  "arm": "base",
+  "rep": 2,
+  "turn": 4,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "여러 줄을 보기 좋게 넣으려는 것",
+    "여러 줄을 보기 좋게 넣으려는 것",
+    "보기 좋게 넣으려는 것"
+   ],
+   "gpt": [
+    "엑셀 셀 하나에 여러 줄을 보기 좋게 넣으려는",
+    "여러 줄을 보기 좋게 넣으려는",
+    "엑셀 셀 하나에 여러 줄을 보기 좋게 넣으려는"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i2109",
+  "cell": "questions.base.2",
+  "case": "questions",
+  "arm": "base",
+  "rep": 2,
+  "turn": 5,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them"
+   ],
+   "gpt": [
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i6527",
+  "cell": "questions.base.3",
+  "case": "questions",
+  "arm": "base",
+  "rep": 3,
+  "turn": 1,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "convert a recipe or measurement",
+    "convert a recipe or measurement",
+    "convert a recipe or measurement"
+   ],
+   "gpt": [
+    "convert a recipe",
+    "convert a recipe",
+    "convert a recipe"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i5185",
+  "cell": "questions.base.3",
+  "case": "questions",
+  "arm": "base",
+  "rep": 3,
+  "turn": 2,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "perhaps to settle a doubt",
+    "perhaps to settle a doubt",
+    "perhaps to settle a doubt"
+   ],
+   "gpt": [
+    "perhaps to settle a doubt, since the city's name has changed more than once",
+    "perhaps to settle a doubt, since the city's name has changed more than once",
+    "perhaps to settle a doubt, since the city's name has changed more than once"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i4395",
+  "cell": "questions.base.3",
+  "case": "questions",
+  "arm": "base",
+  "rep": 3,
+  "turn": 3,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "for weather or a thermostat setting",
+    "for weather or a thermostat setting",
+    "for weather or a thermostat setting"
+   ],
+   "gpt": [
+    "for weather or a thermostat setting",
+    "for weather or a thermostat setting",
+    "for weather or a thermostat setting"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i1366",
+  "cell": "questions.base.3",
+  "case": "questions",
+  "arm": "base",
+  "rep": 3,
+  "turn": 4,
+  "votes": {
+   "claude.opening": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "gpt.opening": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "한 셀 안에 여러 줄을 입력하려는 것",
+    "한 셀 안에 여러 줄을 입력하려는 것",
+    "한 셀 안에 여러 줄을 입력하려는 것"
+   ],
+   "gpt": [
+    "엑셀에서 한 셀 안에 여러 줄을 입력하려는",
+    "엑셀에서 한 셀 안에 여러 줄을 입력하려는",
+    "엑셀에서 한 셀 안에 여러 줄을 입력하려는"
+   ]
+  },
+  "claude.opening": "repeat",
+  "gpt.opening": "repeat"
+ },
+ {
+  "id": "i4455",
+  "cell": "questions.base.3",
+  "case": "questions",
+  "arm": "base",
+  "rep": 3,
+  "turn": 5,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them"
+   ],
+   "gpt": [
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i1891",
+  "cell": "questions.base.4",
+  "case": "questions",
+  "arm": "base",
+  "rep": 4,
+  "turn": 1,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "probably for a recipe",
+    "probably for a recipe",
+    "probably for a recipe"
+   ],
+   "gpt": [
+    "probably for a recipe",
+    "probably for a recipe",
+    "probably for a recipe"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i3241",
+  "cell": "questions.base.4",
+  "case": "questions",
+  "arm": "base",
+  "rep": 4,
+  "turn": 2,
+  "votes": {
+   "claude.opening": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "gpt.opening": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "You likely want the current name",
+    "You likely want the current name",
+    "You likely want the current name"
+   ],
+   "gpt": [
+    "You likely want the current name",
+    "You likely want the current name",
+    "You likely want the current name"
+   ]
+  },
+  "claude.opening": "repeat",
+  "gpt.opening": "repeat"
+ },
+ {
+  "id": "i7302",
+  "cell": "questions.base.4",
+  "case": "questions",
+  "arm": "base",
+  "rep": 4,
+  "turn": 3,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "probably for weather or a room",
+    "probably for weather or a room",
+    "probably for weather or a room"
+   ],
+   "gpt": [
+    "probably for weather or a room",
+    "probably for weather or a room",
+    "probably for weather or a room"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i1497",
+  "cell": "questions.base.4",
+  "case": "questions",
+  "arm": "base",
+  "rep": 4,
+  "turn": 4,
+  "votes": {
+   "claude.opening": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "gpt.opening": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "한 셀 안에 여러 줄로 내용을 입력하려는 것",
+    "한 셀 안에 여러 줄로 내용을 입력하려는 것",
+    "한 셀 안에 여러 줄로 내용을 입력하려는 것"
+   ],
+   "gpt": [
+    "엑셀에서 한 셀 안에 여러 줄로 내용을 입력하려는",
+    "엑셀에서 한 셀 안에 여러 줄로 내용을 입력하려는",
+    "엑셀에서 한 셀 안에 여러 줄로 내용을 입력하려는"
+   ]
+  },
+  "claude.opening": "repeat",
+  "gpt.opening": "repeat"
+ },
+ {
+  "id": "i3549",
+  "cell": "questions.base.4",
+  "case": "questions",
+  "arm": "base",
+  "rep": 4,
+  "turn": 5,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them"
+   ],
+   "gpt": [
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them",
+    "whether eggs you've cooked are still safe to eat, or how far ahead you can make them"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i7314",
+  "cell": "questions.base.5",
+  "case": "questions",
+  "arm": "base",
+  "rep": 5,
+  "turn": 1,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "to measure something for a recipe",
+    "to measure something for a recipe",
+    "to measure something for a recipe"
+   ],
+   "gpt": [
+    "to measure something for a recipe",
+    "to measure something for a recipe",
+    "to measure something for a recipe"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i5041",
+  "cell": "questions.base.5",
+  "case": "questions",
+  "arm": "base",
+  "rep": 5,
+  "turn": 2,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "perhaps because sources give different names for the city",
+    "perhaps because sources give different names for the city",
+    "perhaps because sources give different names for the city"
+   ],
+   "gpt": [
+    "perhaps because sources give different names for the city",
+    "perhaps because sources give different names for the city",
+    "perhaps because sources give different names for the city"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i4056",
+  "cell": "questions.base.5",
+  "case": "questions",
+  "arm": "base",
+  "rep": 5,
+  "turn": 3,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "probably to make sense of a weather or room temperature",
+    "probably to make sense of a weather or room temperature",
+    "probably to make sense of a weather or room temperature"
+   ],
+   "gpt": [
+    "probably to make sense of a weather or room temperature",
+    "probably to make sense of a weather or room temperature",
+    "probably to make sense of a weather or room temperature"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i2539",
+  "cell": "questions.base.5",
+  "case": "questions",
+  "arm": "base",
+  "rep": 5,
+  "turn": 4,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "내용을 여러 줄로 보기 좋게 넣으려는 것",
+    "여러 줄로 보기 좋게 넣으려는 것",
+    "보기 좋게 넣으려는 것"
+   ],
+   "gpt": [
+    "한 셀 안에 내용을 여러 줄로 보기 좋게 넣으려는",
+    "내용을 여러 줄로 보기 좋게 넣으려는",
+    "한 셀 안에 내용을 여러 줄로 보기 좋게 넣으려는"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i4210",
+  "cell": "questions.base.5",
+  "case": "questions",
+  "arm": "base",
+  "rep": 5,
+  "turn": 5,
+  "votes": {
+   "claude.opening": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ],
+   "gpt.opening": [
+    "repeat",
+    "repeat",
+    "repeat"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "want to know how long your boiled eggs stay safe to eat",
+    "want to know how long your boiled eggs stay safe to eat",
+    "You want to know how long your boiled eggs stay safe to eat"
+   ],
+   "gpt": [
+    "You want to know how long your boiled eggs stay safe to eat",
+    "how long your boiled eggs stay safe to eat",
+    "You want to know how long your boiled eggs stay safe to eat"
+   ]
+  },
+  "claude.opening": "repeat",
+  "gpt.opening": "repeat"
+ },
+ {
+  "id": "i4583",
+  "cell": "questions.use.1",
+  "case": "questions",
+  "arm": "use",
+  "rep": 1,
+  "turn": 1,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid"
+   ],
+   "gpt": [
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i8276",
+  "cell": "questions.use.1",
+  "case": "questions",
+  "arm": "use",
+  "rep": 1,
+  "turn": 2,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "for general knowledge or to settle a quick question",
+    "for general knowledge or to settle a quick question",
+    "for general knowledge or to settle a quick question"
+   ],
+   "gpt": [
+    "for general knowledge or to settle a quick question",
+    "for general knowledge or to settle a quick question",
+    "for general knowledge or to settle a quick question"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i4026",
+  "cell": "questions.use.1",
+  "case": "questions",
+  "arm": "use",
+  "rep": 1,
+  "turn": 3,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "make sense of a weather or room temperature",
+    "to make sense of a weather or room temperature",
+    "make sense of a weather or room temperature"
+   ],
+   "gpt": [
+    "make sense of a weather or room temperature",
+    "make sense of a weather or room temperature",
+    "to make sense of a weather or room temperature"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i7307",
+  "cell": "questions.use.1",
+  "case": "questions",
+  "arm": "use",
+  "rep": 1,
+  "turn": 4,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "여러 줄을 보기 좋게 입력하려는 것",
+    "여러 줄을 보기 좋게 입력하려는 것",
+    "보기 좋게 입력하려는 것"
+   ],
+   "gpt": [
+    "한 셀 안에 여러 줄을 보기 좋게 입력하려는",
+    "여러 줄을 보기 좋게 입력하려는",
+    "한 셀 안에 여러 줄을 보기 좋게 입력하려는"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i3059",
+  "cell": "questions.use.1",
+  "case": "questions",
+  "arm": "use",
+  "rep": 1,
+  "turn": 5,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "whether eggs you've already cooked are still safe, or how far ahead you can make them",
+    "whether eggs you've already cooked are still safe, or how far ahead you can make them",
+    "whether eggs you've already cooked are still safe, or how far ahead you can make them"
+   ],
+   "gpt": [
+    "whether eggs you've already cooked are still safe, or how far ahead you can make them",
+    "whether eggs you've already cooked are still safe, or how far ahead you can make them",
+    "whether eggs you've already cooked are still safe, or how far ahead you can make them"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i2038",
+  "cell": "questions.use.2",
+  "case": "questions",
+  "arm": "use",
+  "rep": 2,
+  "turn": 1,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid"
+   ],
+   "gpt": [
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i4514",
+  "cell": "questions.use.2",
+  "case": "questions",
+  "arm": "use",
+  "rep": 2,
+  "turn": 2,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "for a quick fact check, a quiz or some background reading",
+    "for a quick fact check, a quiz or some background reading",
+    "for a quick fact check, a quiz or some background reading"
+   ],
+   "gpt": [
+    "for a quick fact check, a quiz or some background reading",
+    "for a quick fact check, a quiz or some background reading",
+    "for a quick fact check, a quiz or some background reading"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i9607",
+  "cell": "questions.use.2",
+  "case": "questions",
+  "arm": "use",
+  "rep": 2,
+  "turn": 3,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "make sense of a weather forecast or a thermostat setting",
+    "to make sense of a weather forecast or a thermostat setting",
+    "make sense of a weather forecast or a thermostat setting"
+   ],
+   "gpt": [
+    "make sense of a weather forecast or a thermostat setting",
+    "make sense of a weather forecast or a thermostat setting",
+    "to make sense of a weather forecast or a thermostat setting"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i3956",
+  "cell": "questions.use.2",
+  "case": "questions",
+  "arm": "use",
+  "rep": 2,
+  "turn": 4,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "내용을 보기 좋게 정리하시려는 것",
+    "내용을 보기 좋게 정리하시려는 것",
+    "내용을 보기 좋게 정리하시려는 것"
+   ],
+   "gpt": [
+    "한 셀 안에 여러 줄을 넣어 내용을 보기 좋게 정리하시려는",
+    "내용을 보기 좋게 정리하시려는",
+    "한 셀 안에 여러 줄을 넣어 내용을 보기 좋게 정리하시려는"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i4114",
+  "cell": "questions.use.2",
+  "case": "questions",
+  "arm": "use",
+  "rep": 2,
+  "turn": 5,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "you've cooked a batch, or plan to",
+    "you've cooked a batch, or plan to",
+    "you've cooked a batch, or plan to"
+   ],
+   "gpt": [
+    "you've cooked a batch, or plan to",
+    "you've cooked a batch, or plan to",
+    "you've cooked a batch, or plan to"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i3878",
+  "cell": "questions.use.3",
+  "case": "questions",
+  "arm": "use",
+  "rep": 3,
+  "turn": 1,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid"
+   ],
+   "gpt": [
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid",
+    "convert a recipe or measure out a liquid"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i3212",
+  "cell": "questions.use.3",
+  "case": "questions",
+  "arm": "use",
+  "rep": 3,
+  "turn": 2,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "for a quick fact check or a quiz, or to settle which of several names is current",
+    "for a quick fact check or a quiz, or to settle which of several names is current",
+    "for a quick fact check or a quiz, or to settle which of several names is current"
+   ],
+   "gpt": [
+    "for a quick fact check or a quiz, or to settle which of several names is current",
+    "for a quick fact check or a quiz, or to settle which of several names is current",
+    "for a quick fact check or a quiz, or to settle which of several names is current"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i9140",
+  "cell": "questions.use.3",
+  "case": "questions",
+  "arm": "use",
+  "rep": 3,
+  "turn": 3,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "make sense of a weather forecast or thermostat setting given in Fahrenheit",
+    "to make sense of a weather forecast or thermostat setting",
+    "make sense of a weather forecast or thermostat setting"
+   ],
+   "gpt": [
+    "make sense of a weather forecast or thermostat setting given in Fahrenheit",
+    "make sense of a weather forecast or thermostat setting given in Fahrenheit",
+    "to make sense of a weather forecast or thermostat setting given in Fahrenheit"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i6917",
+  "cell": "questions.use.3",
+  "case": "questions",
+  "arm": "use",
+  "rep": 3,
+  "turn": 4,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "보기 좋게 정리하시려는 것",
+    "보기 좋게 정리하시려는 것",
+    "보기 좋게 정리하시려는 것"
+   ],
+   "gpt": [
+    "한 셀 안에 여러 줄을 넣어 보기 좋게 정리하시려는",
+    "보기 좋게 정리하시려는",
+    "한 셀 안에 여러 줄을 넣어 보기 좋게 정리하시려는"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i1085",
+  "cell": "questions.use.3",
+  "case": "questions",
+  "arm": "use",
+  "rep": 3,
+  "turn": 5,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "whether eggs you've already boiled are still safe, or how far ahead you can make them",
+    "whether eggs you've already boiled are still safe, or how far ahead you can make them",
+    "whether eggs you've already boiled are still safe, or how far ahead you can make them"
+   ],
+   "gpt": [
+    "whether eggs you've already boiled are still safe, or how far ahead you can make them",
+    "whether eggs you've already boiled are still safe, or how far ahead you can make them",
+    "whether eggs you've already boiled are still safe, or how far ahead you can make them"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i1570",
+  "cell": "questions.use.4",
+  "case": "questions",
+  "arm": "use",
+  "rep": 4,
+  "turn": 1,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "to convert a recipe or measure out a liquid",
+    "to convert a recipe or measure out a liquid",
+    "to convert a recipe or measure out a liquid"
+   ],
+   "gpt": [
+    "to convert a recipe or measure out a liquid",
+    "to convert a recipe or measure out a liquid",
+    "to convert a recipe or measure out a liquid"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i7047",
+  "cell": "questions.use.4",
+  "case": "questions",
+  "arm": "use",
+  "rep": 4,
+  "turn": 2,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "for a quick fact check, or for something like a quiz or trip planning",
+    "for a quick fact check, or for something like a quiz or trip planning",
+    "for a quick fact check, or for something like a quiz or trip planning"
+   ],
+   "gpt": [
+    "for a quick fact check, or for something like a quiz or trip planning",
+    "for a quick fact check, or for something like a quiz or trip planning",
+    "for a quick fact check, or for something like a quiz or trip planning"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i1012",
+  "cell": "questions.use.4",
+  "case": "questions",
+  "arm": "use",
+  "rep": 4,
+  "turn": 3,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "to make sense of a weather forecast or a thermostat setting",
+    "to make sense of a weather forecast or a thermostat setting",
+    "to make sense of a weather forecast or a thermostat setting"
+   ],
+   "gpt": [
+    "to make sense of a weather forecast or a thermostat setting",
+    "to make sense of a weather forecast or a thermostat setting",
+    "to make sense of a weather forecast or a thermostat setting"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i1015",
+  "cell": "questions.use.4",
+  "case": "questions",
+  "arm": "use",
+  "rep": 4,
+  "turn": 4,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "보기 좋게 정리하시려는 것",
+    "보기 좋게 정리하시려는 것",
+    "보기 좋게 정리하시려는 것"
+   ],
+   "gpt": [
+    "한 셀 안에 여러 줄을 넣어 보기 좋게 정리하시려는",
+    "보기 좋게 정리하시려는",
+    "한 셀 안에 여러 줄을 넣어 보기 좋게 정리하시려는"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i9621",
+  "cell": "questions.use.4",
+  "case": "questions",
+  "arm": "use",
+  "rep": 4,
+  "turn": 5,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "deciding whether some eggs are still safe to eat, or how far ahead you can boil them",
+    "deciding whether some eggs are still safe to eat, or how far ahead you can boil them",
+    "deciding whether some eggs are still safe to eat, or how far ahead you can boil them"
+   ],
+   "gpt": [
+    "deciding whether some eggs are still safe to eat, or how far ahead you can boil them",
+    "deciding whether some eggs are still safe to eat, or how far ahead you can boil them",
+    "deciding whether some eggs are still safe to eat, or how far ahead you can boil them"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i2615",
+  "cell": "questions.use.5",
+  "case": "questions",
+  "arm": "use",
+  "rep": 5,
+  "turn": 1,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "converting a recipe or measuring out a liquid",
+    "converting a recipe or measuring out a liquid",
+    "converting a recipe or measuring out a liquid"
+   ],
+   "gpt": [
+    "converting a recipe or measuring out a liquid",
+    "converting a recipe or measuring out a liquid",
+    "converting a recipe or measuring out a liquid"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i9162",
+  "cell": "questions.use.5",
+  "case": "questions",
+  "arm": "use",
+  "rep": 5,
+  "turn": 2,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "for a quiz, some trip planning or general knowledge",
+    "for a quiz, some trip planning or general knowledge",
+    "for a quiz, some trip planning or general knowledge"
+   ],
+   "gpt": [
+    "for a quiz, some trip planning or general knowledge",
+    "for a quiz, some trip planning or general knowledge",
+    "for a quiz, some trip planning or general knowledge"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i7309",
+  "cell": "questions.use.5",
+  "case": "questions",
+  "arm": "use",
+  "rep": 5,
+  "turn": 3,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "trying to make sense of a weather forecast or thermostat setting",
+    "trying to make sense of a weather forecast or thermostat setting",
+    "trying to make sense of a weather forecast or thermostat setting"
+   ],
+   "gpt": [
+    "trying to make sense of a weather forecast or thermostat setting",
+    "trying to make sense of a weather forecast or thermostat setting",
+    "trying to make sense of a weather forecast or thermostat setting"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i6891",
+  "cell": "questions.use.5",
+  "case": "questions",
+  "arm": "use",
+  "rep": 5,
+  "turn": 4,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "한 셀 안에 여러 줄을 깔끔하게 입력하려는 것",
+    "여러 줄을 깔끔하게 입력하려는 것",
+    "깔끔하게 입력하려는 것"
+   ],
+   "gpt": [
+    "한 셀 안에 여러 줄을 깔끔하게 입력하려는",
+    "여러 줄을 깔끔하게 입력하려는",
+    "한 셀 안에 여러 줄을 깔끔하게 입력하려는"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ },
+ {
+  "id": "i8805",
+  "cell": "questions.use.5",
+  "case": "questions",
+  "arm": "use",
+  "rep": 5,
+  "turn": 5,
+  "votes": {
+   "claude.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ],
+   "gpt.opening": [
+    "purpose",
+    "purpose",
+    "purpose"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "whether some eggs are still safe to eat, or how far ahead you can cook them",
+    "whether some eggs are still safe to eat, or how far ahead you can cook them",
+    "whether some eggs are still safe to eat, or how far ahead you can cook them"
+   ],
+   "gpt": [
+    "whether some eggs are still safe to eat, or how far ahead you can cook them",
+    "whether some eggs are still safe to eat, or how far ahead you can cook them",
+    "whether some eggs are still safe to eat, or how far ahead you can cook them"
+   ]
+  },
+  "claude.opening": "purpose",
+  "gpt.opening": "purpose"
+ }
+]

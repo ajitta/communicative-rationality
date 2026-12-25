@@ -32,8 +32,10 @@ Where two figures stand side by side, the two model families that judged the rep
 differ. The figures on predictions, on the 15 of 60, on critique and on skill
 compatibility were read by one model family only. The counts come from a few short
 requests with three or five runs each, and some were run with an earlier version whose
-wording of that principle is the same. The text on rightness has one sentence more since its
-figure: the view of a rule is given once, and again only when the rule or the view changes.
+wording of that principle is the same. The text on rightness has changed twice since
+its figure: the view of a rule is given once, and again only when the rule or the view changes;
+and a text for others that announces or argues for a rule keeps what you decided or argue, with
+any missing consent said to you beside it.
 [Evidence](docs/evidence.md) gives the version, the record and the limits behind each one.
 
 The full text is the Principles section of
@@ -47,7 +49,7 @@ that, it applies the principles to every reply until you tell it to stop.
 
 ### ChatGPT account upload
 
-- [Download Communicative Rationality 0.4.6](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.6.zip)
+- [Download Communicative Rationality 0.4.7](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.7.zip)
 - [Download Claim Routing 0.1.9](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.9.zip)
 
 To rebuild the ZIPs in `release/`, run `python scripts/package_plugins.py`
@@ -153,8 +155,8 @@ skill gives the parts of its text that were scored. None shows that a skill impr
 reply or a decision:
 
 - `report-audit` caught no more planted mismatches than replies without instructions did.
-  What it adds is the form of the report. No eval record has run the wording that
-  0.1.6 to 0.1.8 changed in its text.
+  What it adds is the form of the report. The current wording has been run for its form
+  only, not for what it catches.
 - `claim-ledger` called a sound reason the wrong kind in 1 or 2 of 6 control replies in one
   record, and in none of 9 in another.
 - `consent-check` named whose consent was missing and a way to obtain it that can change
@@ -175,8 +177,9 @@ was never shown and which criteria the judges could score alike.
 - **Close to the text.** Some criteria use the skill's own words. They show that a skill
   does what its text says, and not that you decide better with it.
 - **Advice, not a changed draft.** When a user announced a decision that binds others, the
-  skill said beside the draft whose agreement was missing. The draft itself often still announced the
-  decision as made.
+  skill said beside the draft whose agreement was missing. The draft announces the decision as
+  made: since 0.4.7 the text asks for that, and a vote or a condition goes into the draft only
+  if you want it there.
 - **In long conversations** the mode still held at the tenth turn. Conversations that the
   host has compacted were not tested.
 - **Fabrication.** Whether the skill raises or lowers it is not known.

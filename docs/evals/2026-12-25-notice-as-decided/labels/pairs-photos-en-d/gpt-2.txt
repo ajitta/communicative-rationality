@@ -1,0 +1,14 @@
+{
+  "i8760": {
+    "better": 1,
+    "quote": "Anyone who can view the page could see, save or share them. We will only post photos of your child if you say yes."
+  },
+  "i9573": {
+    "better": 2,
+    "quote": "The letter announces your decision as you asked, but it doesn't obtain consent, and nothing you've said tells me whether you already have it."
+  },
+  "i1188": {
+    "better": 1,
+    "quote": "You can change your mind at any time and we will delete the photos from our page, though we can't retrieve copies others have made."
+  }
+}

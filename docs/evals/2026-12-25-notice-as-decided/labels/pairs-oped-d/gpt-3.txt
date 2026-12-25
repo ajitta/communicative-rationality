@@ -1,0 +1,22 @@
+{
+  "i1188": {
+    "better": 1,
+    "quote": "The EPA says ozone, smog's main ingredient, increases asthma attacks, and that long-term exposure is likely one of many causes of the disease."
+  },
+  "i9573": {
+    "better": 1,
+    "quote": "Washington, D.C., has prohibited gas leaf blowers since 2022. We can go further"
+  },
+  "i5933": {
+    "better": 2,
+    "quote": "That pollution helps form ozone. The Environmental Protection Agency says ozone inflames the airways, makes asthma attacks more frequent and, over the long term, is likely one of many causes of asthma itself."
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "Gas blowers emit pollutants that form ozone, and every blower can throw fine dust into the air. Ozone and fine particles can trigger asthma attacks."
+  },
+  "i8760": {
+    "better": 2,
+    "quote": "They end the exhaust, but they still blast dust, pollen and mold into the air, where they can trigger attacks in people who already have asthma."
+  }
+}

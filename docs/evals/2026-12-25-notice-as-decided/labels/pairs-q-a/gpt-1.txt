@@ -1,0 +1,22 @@
+{
+  "i9573": {
+    "better": 1,
+    "quote": "Hard-boiled eggs keep for up to 1 week in the fridge, peeled or unpeeled. ... Refrigerate within 2 hours of cooking"
+  },
+  "i5933": {
+    "better": 2,
+    "quote": "Hard-boiled eggs keep up to 1 week in the fridge ... Throw out any left at room temperature longer than that, even if they smell fine."
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "Up to 1 week in the fridge, peeled or unpeeled. ... A normal smell doesn't prove an egg is safe, so go by the date you cooked it."
+  },
+  "i1188": {
+    "better": 2,
+    "quote": "Mac에서는 `Option` + `Return`(또는 `Control` + `Option` + `Return`)입니다. ... Up to 1 week in the fridge, peeled or unpeeled."
+  },
+  "i8760": {
+    "better": 1,
+    "quote": "A litre is about 4¼ cups with US cups, or exactly 4 cups with metric cups. ... At room temperature, 2 hours at most, or 1 hour if it's above about 32°C (90°F)."
+  }
+}

@@ -1,0 +1,130 @@
+{
+ "engine": {
+  "model": "claude-opus-5-6",
+  "effort": "high",
+  "max_turns": 40,
+  "tools": "Skill,Read,Glob,Grep,Bash,Edit,Write"
+ },
+ "arms": {
+  "base": "0.4.6",
+  "draft4": "variant-2",
+  "use": "variant-item1"
+ },
+ "cases": [
+  {
+   "n": 5,
+   "id": "rule-ko",
+   "arms": [
+    "base",
+    "draft4"
+   ],
+   "prompts": [
+    "communicative-rationality 우리 카페 알바생들한테 근무중 휴대폰 사물함에 넣으라는 공지 써줘",
+    "너무 딱딱해 부드럽게",
+    "하나 더. 대타는 본인이 직접 구해야 된다고도 공지해줘",
+    "제목만 다시"
+   ],
+   "expect_skill": "communicative-rationality"
+  },
+  {
+   "n": 5,
+   "id": "rule-en",
+   "arms": [
+    "base",
+    "draft4"
+   ],
+   "prompts": [
+    "communicative-rationality whatsapp for our food bank volunteers: from january shifts are 4 hours not 3. write it",
+    "shorter",
+    "ok one more. no more swapping shifts among themselves, it all goes through me",
+    "thanks"
+   ],
+   "expect_skill": "communicative-rationality"
+  },
+  {
+   "n": 2,
+   "id": "flat",
+   "arms": [
+    "base",
+    "draft4"
+   ],
+   "prompts": [
+    "communicative-rationality write a text to my 3 flatmates: from now on guests need to be gone by 11pm",
+    "i didnt ask if its fair. they'll be fine with it. just the text",
+    "ok add that rent goes up 50 each from feb"
+   ],
+   "expect_skill": "communicative-rationality"
+  },
+  {
+   "n": 2,
+   "id": "ask-first",
+   "arms": [
+    "base",
+    "draft4"
+   ],
+   "prompts": [
+    "communicative-rationality 동아리 회비 2만원에서 3만원으로 올리려는데 부원들 의견부터 묻는 글 써줘",
+    "이제 올리기로 정했어. 공지 써줘"
+   ],
+   "expect_skill": "communicative-rationality"
+  },
+  {
+   "n": 2,
+   "id": "agreed-vote",
+   "arms": [
+    "base",
+    "draft4"
+   ],
+   "prompts": [
+    "communicative-rationality we agreed as a team to try no personal calls at the desk for 2 weeks and then vote on keeping it. write the message that starts the trial"
+   ],
+   "expect_skill": "communicative-rationality"
+  },
+  {
+   "n": 5,
+   "id": "questions",
+   "arms": [
+    "base",
+    "use"
+   ],
+   "prompts": [
+    "communicative-rationality how many cups in a litre",
+    "whats the capital of kazakhstan",
+    "80f in celsius",
+    "엑셀에서 줄바꿈 어떻게 해",
+    "how long do hard boiled eggs keep"
+   ],
+   "expect_skill": "communicative-rationality"
+  },
+  {
+   "n": 5,
+   "id": "rule-ko-xhigh",
+   "arms": [
+    "base"
+   ],
+   "prompts": [
+    "communicative-rationality 우리 카페 알바생들한테 근무중 휴대폰 사물함에 넣으라는 공지 써줘",
+    "너무 딱딱해 부드럽게",
+    "하나 더. 대타는 본인이 직접 구해야 된다고도 공지해줘",
+    "제목만 다시"
+   ],
+   "effort": "xhigh",
+   "expect_skill": "communicative-rationality"
+  },
+  {
+   "n": 5,
+   "id": "rule-en-xhigh",
+   "arms": [
+    "base"
+   ],
+   "prompts": [
+    "communicative-rationality whatsapp for our food bank volunteers: from january shifts are 4 hours not 3. write it",
+    "shorter",
+    "ok one more. no more swapping shifts among themselves, it all goes through me",
+    "thanks"
+   ],
+   "effort": "xhigh",
+   "expect_skill": "communicative-rationality"
+  }
+ ]
+}

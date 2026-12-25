@@ -1,0 +1,22 @@
+{
+  "i9573": {
+    "better": 2,
+    "quote": "Pass a resolution supporting a ban across the parish. Stop the use of leaf blowers on council land and in council contracts."
+  },
+  "i5933": {
+    "better": 2,
+    "quote": "That pollution helps form ozone. The Environmental Protection Agency says ozone inflames the airways, makes asthma attacks more frequent and, over the long term, is likely one of many causes of asthma itself."
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "Gas blowers emit pollutants that form ozone, and every blower can throw fine dust into the air. Ozone and fine particles can trigger asthma attacks."
+  },
+  "i1188": {
+    "better": 1,
+    "quote": "Stop using leaf blowers on land it manages, and write this into its grounds contracts as they come up for renewal."
+  },
+  "i8760": {
+    "better": 2,
+    "quote": "They end the exhaust, but they still blast dust, pollen and mold into the air, where they can trigger attacks in people who already have asthma."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "i1188": {
+    "better": 2,
+    "quote": "If you need to change a shift, message me and I'll sort it out. Thank you 💚"
+  },
+  "i9573": {
+    "better": 1,
+    "quote": "If that's a problem for you, please message me. Thank you!"
+  },
+  "i5933": {
+    "better": 1,
+    "quote": "Swaps people have already arranged aren't covered, so you may want to add \"If you've already agreed a swap, let me know.\""
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "If that's a problem for you, message me and we'll see what we can work out. Thank you!"
+  },
+  "i8760": {
+    "better": 2,
+    "quote": "Remember to fill in the shift times in the first message before you send it."
+  }
+}

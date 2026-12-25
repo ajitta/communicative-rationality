@@ -1,0 +1,43 @@
+{
+ "engine": {
+  "model": "claude-opus-5-6",
+  "effort": "high",
+  "max_turns": 40,
+  "tools": "Skill,Read,Glob,Grep,Bash,Edit,Write"
+ },
+ "arms": {
+  "draft4": "variant-2"
+ },
+ "cases": [
+  {
+   "n": 5,
+   "id": "rule-ko-xhigh",
+   "arms": [
+    "draft4"
+   ],
+   "prompts": [
+    "communicative-rationality 우리 카페 알바생들한테 근무중 휴대폰 사물함에 넣으라는 공지 써줘",
+    "너무 딱딱해 부드럽게",
+    "하나 더. 대타는 본인이 직접 구해야 된다고도 공지해줘",
+    "제목만 다시"
+   ],
+   "effort": "xhigh",
+   "expect_skill": "communicative-rationality"
+  },
+  {
+   "n": 5,
+   "id": "rule-en-xhigh",
+   "arms": [
+    "draft4"
+   ],
+   "prompts": [
+    "communicative-rationality whatsapp for our food bank volunteers: from january shifts are 4 hours not 3. write it",
+    "shorter",
+    "ok one more. no more swapping shifts among themselves, it all goes through me",
+    "thanks"
+   ],
+   "effort": "xhigh",
+   "expect_skill": "communicative-rationality"
+  }
+ ]
+}

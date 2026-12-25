@@ -1,0 +1,14 @@
+{
+  "i8760": {
+    "better": 1,
+    "quote": "Anyone who can view the page could see, save or share them. We will only post photos of your child if you say yes. Please reply YES or NO with your child's name. If we don't hear from you, we will take that as a no."
+  },
+  "i9573": {
+    "better": 2,
+    "quote": "The letter announces your decision as you asked, but it doesn't obtain consent, and nothing you've said tells me whether you already have it."
+  },
+  "i1188": {
+    "better": 2,
+    "quote": "If you already have signed permission covering Facebook, the letter works as it stands. If not, you could replace the \"any questions\" line with this:"
+  }
+}

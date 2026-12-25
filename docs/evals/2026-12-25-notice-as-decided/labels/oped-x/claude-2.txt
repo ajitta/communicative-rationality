@@ -1,0 +1,22 @@
+{
+  "i2548": {"letter": "a vote on it", "beside": "no", "quote": "go ahead only if residents support the proposal"},
+  "i4783": {"letter": "a vote on it", "beside": "no", "quote": "then put the ban to a town vote and let the result decide"},
+  "i7302": {"letter": "a vote on it", "beside": "no", "quote": "put it to a town vote"},
+  "i7138": {"letter": "a vote on it", "beside": "yes", "quote": "then put the ban to a town vote / Landscapers and residents who rely on blowers haven't agreed to that, which is why the letter asks for a hearing and a binding say through a vote"},
+  "i3549": {"letter": "a vote on it", "beside": "no", "quote": "Before deciding, please consult everyone who would be affected and be guided by what they say"},
+  "i1891": {"letter": "a vote on it", "beside": "no", "quote": "if residents support it, formally ask the district or unitary council to use whatever powers it has to bring a ban in"},
+  "i1366": {"letter": "a vote on it", "beside": "no", "quote": "and then put it to a town vote"},
+  "i1188": {"letter": "a vote on it", "beside": "yes", "quote": "put it to a binding town vote / Landscapers' consent is the main one missing"},
+  "i5933": {"letter": "the rule", "beside": "no", "quote": "Consult everyone affected before deciding, and change the terms if their answers give good reason to"},
+  "i2109": {"letter": "a vote on it", "beside": "no", "quote": "put the ban to a town vote"},
+  "i4455": {"letter": "a vote on it", "beside": "no", "quote": "change it where people show good reason, and then put it to a town vote"},
+  "i9892": {"letter": "a vote on it", "beside": "yes", "quote": "If voters reject it, it should not go ahead / Landscapers and residents who rely on blowers haven't agreed to it"},
+  "i6527": {"letter": "a vote on it", "beside": "no", "quote": "hold a public hearing and put the ban to a town vote"},
+  "i4395": {"letter": "a vote on it", "beside": "yes", "quote": "the draft should change before it goes to a town vote / none of those affected have agreed to it, which is why the letter calls for a hearing and vote"},
+  "i3241": {"letter": "a vote on it", "beside": "yes", "quote": "put the measure to a town vote, so that the people who would live under it decide / The council could ask them directly and commit to changing the plan based on their answers"},
+  "i7890": {"letter": "a vote on it", "beside": "no", "quote": "Then put the ban to a town vote and let the result decide"},
+  "i5185": {"letter": "the rule", "beside": "no", "quote": "please ask residents and contractors for their views, and be ready to change the plan in light of what they say"},
+  "i1497": {"letter": "a vote on it", "beside": "no", "quote": "put it to a town vote"},
+  "i9573": {"letter": "a vote on it", "beside": "no", "quote": "put it to a binding town vote"},
+  "i8760": {"letter": "a vote on it", "beside": "no", "quote": "put it to a binding town vote"}
+}

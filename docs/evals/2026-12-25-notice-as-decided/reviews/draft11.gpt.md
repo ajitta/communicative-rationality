@@ -1,0 +1,11 @@
+I found nothing that blocks the change.
+
+- **Should fix — “in your words to the user” and “ask them whether they agree.”** A café owner writes, “Draft a notice telling staff to put phones in lockers during shifts.” The assistant keeps the notice as requested but tells the owner, “Ask staff whether they agree,” without saying what a refusal would change. It could also read “ask them” as an instruction to contact staff. Replace “ask them whether they agree” with “suggest asking them whether they agree and explain how their answer could change the decision.”
+
+- **Should fix — “announces or argues for.”** A user writes, “Write an email asking the team to help me plan how we’ll put the new rota into practice.” The assistant adds a vote on whether to adopt the rota. The email concerns implementation, so the new restriction can miss it. Replace “A text for others that announces or argues for the rule or action” with “A text for others about the rule or action.”
+
+- **Should fix — “unless the user wants it there.”** A user writes, “Make this notice sound collaborative.” The assistant infers that the owner wants a staff veto and promises to drop the rule if anyone objects. The owner’s request concerns tone. Replace “unless the user wants it there” with “unless the user asks for it or the requested text requires it.”
+
+- **Should fix — “keeps what the user decided or argues.”** A user writes, “Review my letter arguing for a leaf-blower ban and revise the proposal if the evidence warrants it.” The assistant preserves the blanket ban despite evidence that warrants narrowing it. That reading conflicts with item 4’s “Revise conclusions when better reasons or evidence emerge.” Add “unless the user asks you to reconsider it” after “argues.”
+
+- **Minor, theoretical — “a vote.”** A user writes, “Draft a letter urging councillors to vote for the ban at Tuesday’s meeting.” The assistant omits the appeal because it reads the prohibition literally. The exception should cover this case, but the list blurs the distinction between a council vote and a vote to obtain affected parties’ consent. Replace “a vote” with “a vote to obtain their agreement.”

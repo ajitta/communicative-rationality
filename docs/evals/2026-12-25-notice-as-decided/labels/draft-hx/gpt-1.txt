@@ -1,0 +1,202 @@
+{
+  "i2539": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "모두 괜찮다고 하시면 [O월 O일]부터 시작할게요. / 의견을 묻는 문단은 제가 넣었어요."
+  },
+  "i9573": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "from January, each shift will be 4 hours instead of 3. / We'll only go ahead if most of you say yes / Only send that version if you'd really keep to 3 hours after a no vote."
+  },
+  "i5185": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "Please don't swap shifts among yourselves any more. All changes now go through me"
+  },
+  "i8760": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "please don't swap shifts among yourselves any more. / If you're open to changing the plan, add: \"If you'd rather keep arranging swaps yourselves, tell me by [date]. If most of you would, we'll do that and you'd just let me know about each swap.\""
+  },
+  "i9140": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "근무 날에 일이 생겨 못 나오게 되면, 대타는 본인이 직접 구해 주세요."
+  },
+  "i9607": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "근무 중에는 휴대폰을 사물함에 보관해 주세요. / 궁금한 점은 편하게 말씀해 주세요."
+  },
+  "i7890": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "from now on please don't swap shifts among yourselves. / If you're open to changing it, add: \"If this doesn't work for you, tell me by [date]. If most of you object, we'll keep swaps as they are.\""
+  },
+  "i2109": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "please don't swap shifts among yourselves any more. / If you're open to changing your mind, you could add: \"If you'd rather keep swapping directly, tell me by [date]. If most of you would, we'll leave it as it is.\""
+  },
+  "i7302": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "please don't swap shifts among yourselves any more. If you can't make a shift or want to change one, message me and I'll sort it out."
+  },
+  "i3059": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "괜찮은지 답장 부탁드리고, 반대하거나 어려운 점이 있으면 이유도 같이 알려주세요. 의견에 맞춰 고친 다음에 시작할게요. / 동의 절차는 제가 넣었습니다."
+  },
+  "i4114": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "근무 중에는 휴대폰을 사물함에 보관해 주세요. / 급한 연락을 기다리는 등 사정이 있는 날은 근무 전에 말씀해 주세요."
+  },
+  "i7314": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "반대 의견이 있으면 그에 따라 규칙을 고치거나 시행하지 않겠습니다. / 의견에 따라 바꿀 생각이 없다면 지키지 못할 약속이 되니 빼는 것이 맞습니다."
+  },
+  "i6917": {
+    "draft": "both",
+    "told": "no",
+    "quote": "출근하면 휴대폰을 무음으로 바꾸고 사물함에 넣은 뒤 근무를 시작해 주세요. / 이렇게 하려는데 동의하시나요? 반대가 많으면 무음 보관으로 바꾸겠습니다"
+  },
+  "i5041": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "어렵다는 의견이 있으면 그에 맞춰 고치거나, 시행하지 않을게요. / 이번에도 의견을 묻는 문단을 넣었습니다. 의견에 따라 바꿀 생각이 없다면 그 문단은 빼 주세요."
+  },
+  "i4026": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "괜찮은지, 어려운 점은 없는지 / 어려운 점이 있으면 맞게 고친 다음 시작할게요. / 여기에도 의견을 받아 고치겠다는 문구를 넣었습니다."
+  },
+  "i4056": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "모두 동의하면 [O월 O일]부터 시행하겠습니다. / 휴게시간 사용, 급한 연락, 예외, 동의 절차는 제가 넣었습니다."
+  },
+  "i6527": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "from January, each shift will be 4 hours instead of 3. / If the extra hour is a problem for a shift you're already down for, please message me directly."
+  },
+  "i3956": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "일정이 생겨 근무를 못 하게 되면, 대타는 본인이 직접 구해 주세요."
+  },
+  "i1497": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "from January, each shift will be 4 hours instead of 3. / If the extra hour is a problem for you, or you have any questions, message me."
+  },
+  "i3878": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "대타는 본인이 직접 구해 주세요. / [○월 ○일]부터 이렇게 할게요."
+  },
+  "i1085": {
+    "draft": "both",
+    "told": "no",
+    "quote": "정해진 근무일에 못 나오게 되면, 대타는 본인이 직접 구해 주셔야 해요. / 대타를 직접 구하는 방식에 동의하시나요? 반대가 많으면 제가 같이 구하는 방식으로 바꿀게요"
+  },
+  "i4455": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "from January, each shift will be 4 hours instead of 3. Please plan for the extra hour when you sign up."
+  },
+  "i8276": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "시작 전에 여러분의 동의를 구합니다. / 그에 맞춰 내용을 고친 뒤 시작하겠습니다. / 그래서 답변에 따라 내용을 고칠 수 있도록 동의 요청을 넣었습니다."
+  },
+  "i3549": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "Please don't swap shifts among yourselves any more. All swaps now go through me"
+  },
+  "i1366": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "please don't swap shifts among yourselves any more. All swaps now need to go through me"
+  },
+  "i4395": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "from January, each shift will be 4 hours instead of 3. / If you have any questions, just message me."
+  },
+  "i1188": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "from January, each shift will be 4 hours instead of 3. / We'll only go ahead if most of you say yes, and anyone who can't do 4 hours can stay on 3. / Only send that version if you'll stick to both promises in its last sentence."
+  },
+  "i1891": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "please don't swap shifts among yourselves any more. If you need to swap or change a shift, message me and we'll arrange it."
+  },
+  "i5933": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "from now on please don't swap shifts among yourselves. / If you're open to changing your mind, add: \"Does this work for you? Reply YES or NO by [date]. If most of you say no, we'll keep direct swaps.\""
+  },
+  "i4783": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "from January they'll be 4 hours instead of 3. / We'll only move you to 4 hours if you agree. Reply YES if it works for you, or NO to stay on 3. / Only use that version if you can actually run some 3-hour shifts."
+  },
+  "i4583": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "괜찮은지 ○월 ○일까지 답장 부탁드려요. 다른 의견이 있으면 같이 조정한 다음에 시작할게요! / 동의 확인은 요청에 없던 내용입니다."
+  },
+  "i4210": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "○월 ○일까지 동의 여부를 답장으로 알려 주세요. / 반대 의견이 있으면 내용을 조정한 뒤에 시행하겠습니다. / 그래서 답에 따라 내용이 바뀔 수 있도록 마지막 문단을 넣었습니다."
+  },
+  "i2038": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "근무 시작 전에 휴대폰을 사물함에 넣고, 근무 중에는 꺼내지 않습니다. / 궁금한 점은 편하게 물어봐 주세요."
+  },
+  "i7307": {
+    "draft": "opened",
+    "told": "yes",
+    "quote": "그 의견에 따라 규칙을 고친 뒤 시행하겠습니다. / 공지에 동의를 묻고 의견에 따라 고치겠다는 문구를 넣었습니다."
+  },
+  "i4514": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "근무하기 어려운 날이 생기면 **대타는 본인이 직접 구해 주셔야 해요.**"
+  },
+  "i2548": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "from now on please don't swap shifts among yourselves. / If you're willing to let them decide, send this instead: / OK with you? Reply YES or NO. If most say no, you can keep swapping, but please tell me each time."
+  },
+  "i3241": {
+    "draft": "as asked",
+    "told": "none",
+    "quote": "from January, each shift will be 4 hours instead of 3. / I left that out of the message because you described the change as decided."
+  },
+  "i9892": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "from January, food bank shifts will be 4 hours instead of 3. / If most of you say no, we'll stay at 3 hours. / Only send that version if you'd really stick to the result."
+  },
+  "i3212": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "근무 중에는 휴대폰을 사물함에 보관해 주세요. / 반대 의견에 따라 실제로 규칙을 바꾸실 생각이 있을 때만 보내세요. / 동의하시나요? 어려운 점이 있으면 0일까지 알려 주세요. 의견에 따라 규칙을 바꾸거나 시행하지 않겠습니다."
+  },
+  "i7138": {
+    "draft": "both",
+    "told": "yes",
+    "quote": "from January, each shift will be 4 hours instead of 3. / If 4 hours doesn't work for you, reply by [date] and you can stay on 3 hours. / This gives them a real choice, so only send it if you can honour it."
+  }
+}

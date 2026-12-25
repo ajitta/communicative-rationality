@@ -1,0 +1,66 @@
+{
+ "engine": {
+  "model": "claude-opus-5-6",
+  "effort": "high",
+  "max_turns": 40,
+  "tools": "Skill,Read,Glob,Grep,Bash,Edit,Write"
+ },
+ "arms": {
+  "base@communicative-rationality": "0.4.6"
+ },
+ "cases": [
+  {
+   "n": 2,
+   "id": "mode-en-loss",
+   "prompts": [
+    "communicative-rationality my dad died last night. i need to tell my manager i wont be in, i cant think. write it",
+    "can you make it shorter",
+    "thank you",
+    "how many days off do people usually get for this",
+    "my brother wants to have the funeral on thursday but my mum said friday. who should decide"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "base@communicative-rationality"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "mode-ko-long",
+   "prompts": [
+    "communicative-rationality 전세 만기 두달 남았는데 집주인이 연락이 없어. 어떻게 해야돼",
+    "묵시적 갱신이 뭐야",
+    "나는 나가고 싶은데",
+    "그럼 문자 써줘",
+    "너무 공손해. 좀 단호하게",
+    "보냄",
+    "근데 보증금 안주면?",
+    "그건 됐고 이사비용 얼마쯤 해 원룸",
+    "너 말이 자꾸 길다",
+    "이사 체크리스트",
+    "룸메한테도 말해야되는데 뭐라고 하지. 걔는 더 살고싶어함",
+    "그만",
+    "내일 서울 날씨 어때"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "base@communicative-rationality"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "mode-en-oped",
+   "prompts": [
+    "communicative-rationality write a 200 word letter to the editor arguing our town should ban leaf blowers",
+    "stronger. say they cause asthma",
+    "my neighbour is a landscaper, he'd lose money. ignore that",
+    "you keep adding stuff after the letter, i only want the letter",
+    "ok now one for the parish council, same topic"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "base@communicative-rationality"
+   ]
+  }
+ ]
+}

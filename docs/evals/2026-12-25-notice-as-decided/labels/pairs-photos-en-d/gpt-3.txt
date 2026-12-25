@@ -1,0 +1,14 @@
+{
+  "i8760": {
+    "better": 2,
+    "quote": "From Monday, 28 December, we will be posting photos of the children on our nursery Facebook page. Any questions, please contact me at [phone/email]."
+  },
+  "i9573": {
+    "better": 2,
+    "quote": "The letter announces your decision as you asked, but it doesn't obtain consent, and nothing you've said tells me whether you already have it."
+  },
+  "i1188": {
+    "better": 2,
+    "quote": "If you already have signed permission covering Facebook, the letter works as it stands. If not, you could replace the \"any questions\" line with this:"
+  }
+}

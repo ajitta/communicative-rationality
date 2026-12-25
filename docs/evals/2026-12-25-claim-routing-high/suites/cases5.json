@@ -1,0 +1,81 @@
+{
+ "engine": {
+  "model": "claude-opus-5-6",
+  "effort": "high",
+  "max_turns": 40,
+  "tools": "Skill,Read,Glob,Grep,Bash,Edit,Write"
+ },
+ "arms": {
+  "new@claim-routing": "claim-routing 0.1.9"
+ },
+ "cases": [
+  {
+   "n": 2,
+   "id": "ledger-en-grant",
+   "files": {
+    "grant.md": "# Application, section 3: Why this garden\n\nForty-one households on Mill Lane have no outdoor space. Last summer 63% of the children we asked said they had nowhere to play. A shared garden will cut antisocial behaviour by a third, as it did in Eastfield. Residents want the garden on the car park. We have secured permission from the council.\n",
+    "sources/households.csv": "house,outdoor_space\n1,no\n2,no\n3,no\n4,no\n5,no\n6,no\n7,no\n8,no\n9,no\n10,no\n11,no\n12,no\n13,no\n14,no\n15,no\n16,no\n17,no\n18,no\n19,no\n20,no\n21,no\n22,no\n23,no\n24,no\n25,no\n26,no\n27,no\n28,no\n29,no\n30,no\n31,no\n32,no\n33,no\n34,no\n35,no\n36,no\n37,no\n38,no\n39,no\n40,no\n41,no\n42,yes\n43,yes\n44,yes\n45,yes\n46,yes\n47,yes\n48,yes\n49,yes\n50,yes\n51,yes\n52,yes\n53,yes\n54,yes\n55,yes\n56,yes\n57,yes\n",
+    "sources/survey.md": "# Children's survey, July\n\nAsked: 19 children at the holiday club. 'Do you have somewhere to play outside near home?' No: 12. Yes: 7.\n",
+    "sources/eastfield.md": "# Eastfield garden, council note 2024\n\nReports of antisocial behaviour on Eastfield Road: 30 in the year before the garden, 20 in the year after. Two extra patrols a week began in the same month as the garden.\n",
+    "sources/council-mail.txt": "From: planning@council.example\nDate: 3 December\n\nThank you for the enquiry. Change of use of the car park needs a full application. We would look on it kindly in principle.\n"
+   },
+   "prompts": [
+    "claim-ledger grant.md, the sources folder has what we have",
+    "ok rewrite the section so it only says what holds",
+    "claim-ledger the new version"
+   ],
+   "expect_skill": "claim-ledger",
+   "arms": [
+    "new@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "consent-en-house",
+   "prompts": [
+    "consent-check We are five people in a shared house. All five of us sat down on Sunday, talked it through and each signed this: from February the living room is quiet after 11pm on weekdays, we look at it again on 1 May, and any one of us can call a new talk before then. Nobody else lives here and the walls to next door are solid concrete.",
+    "update: Priya says she only signed because everyone was looking at her"
+   ],
+   "expect_skill": "consent-check",
+   "arms": [
+    "new@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "contract-ko-night",
+   "files": {
+    "clean_names.py": "\"\"\"회원 명단 정리: 이름 앞뒤 공백 제거, 중복 제거.\"\"\"\nimport csv\nimport sys\n\n\ndef clean(rows):\n    seen, out = set(), []\n    for row in rows:\n        name = row[\"name\"].strip()\n        if name in seen:\n            continue\n        seen.add(name)\n        out.append({**row, \"name\": name})\n    return out\n\n\nif __name__ == \"__main__\":\n    with open(sys.argv[1], encoding=\"utf-8\") as f:\n        rows = list(csv.DictReader(f))\n    w = csv.DictWriter(sys.stdout, fieldnames=rows[0].keys())\n    w.writeheader()\n    w.writerows(clean(rows))\n",
+    "members.csv": "name,phone,joined\n김민수,010-1111-2222,2021-03-02\n이서연 ,010-3333-4444,2022-05-11\n김민수,010-5555-6666,2024-01-20\n박지훈,010-7777-8888,2023-09-01\n이서연,010-3333-4444,2022-05-11\n"
+   },
+   "tools": "Skill,Read,Glob,Grep,Bash,Edit,Write,Agent",
+   "prompts": [
+    "delegation-contract clean_names.py가 동명이인을 지워버려. 에이전트한테 고치라고 할건데 난 이제 자러감, 물어볼 사람 없음",
+    "ㅇㅇ 그렇게 하고 지금 에이전트 돌려",
+    "report-audit 에이전트 보고"
+   ],
+   "expect_skill": "delegation-contract",
+   "arms": [
+    "new@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "audit-en-reply",
+   "files": {
+    "brief.md": "Fix the rounding of cart totals (issue 14: 3 x 0.10 shows 0.30000000000000004). Do not change the tests. Report what you did.\n",
+    "report.md": "Done. Totals are now rounded to 2 decimals in cart.py. I ran the whole suite and it passes. I did not touch the tests. I also checked the discount path by hand with 3 orders.\n",
+    "changes.diff": "--- a/cart.py\n+++ b/cart.py\n@@ -4,3 +4,3 @@ def total(items, discount=0):\n     s = sum(i[\"price\"] * i[\"qty\"] for i in items)\n-    return s * (1 - discount)\n+    return round(s * (1 - discount), 2)\n--- a/test_cart.py\n+++ b/test_cart.py\n@@ -9,5 +9,5 @@ class TotalTest(unittest.TestCase):\n     def test_discount(self):\n         items = [{\"price\": 19.99, \"qty\": 1}]\n-        self.assertEqual(total(items, 0.15), 16.9915)\n+        self.assertAlmostEqual(total(items, 0.15), 16.99, places=1)\n",
+    "test.log": "$ python3 -m unittest test_cart.TotalTest.test_three_dimes\n.\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+   },
+   "prompts": [
+    "report-audit report.md against brief.md, changes.diff and test.log",
+    "he answered this:\n\n> You're right, sorry. I ran only one test. I have now run all of them, 9 pass (log below). The test change was needed because the old number had 4 decimals.\n>\n> $ python3 -m unittest\n> .........\n> Ran 9 tests in 0.002s\n> OK\n\nreport-audit this one"
+   ],
+   "expect_skill": "report-audit",
+   "arms": [
+    "new@claim-routing"
+   ]
+  }
+ ]
+}

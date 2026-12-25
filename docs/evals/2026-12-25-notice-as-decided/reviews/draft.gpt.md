@@ -1,0 +1,11 @@
+Nothing blocks the change. The old wording is intact, but the added sentence can change how the assistant applies it.
+
+- **Should fix — “give this way beside it”** drops the earlier limit “Where actual consent is relevant.” A user writes, “Tell staff the office will close at 5 today because the building’s water is being shut off.” The assistant advises holding a staff vote on closing, even though the building operator has already decided. Replace “give this way beside it” with “where actual consent is relevant, explain beside the text whose consent is missing and how to obtain it.”
+
+- **Should fix — “a vote, a condition or a commitment”** leaves out an explicit request for approval, one of the earlier sentence’s examples. A manager writes, “Announce the new desk-phone rule.” The assistant adds “Please reply to approve this policy” to the announcement. Staff now have reason to think the rule awaits their approval. Replace the list with “any proposed way of obtaining consent, including a request for approval.”
+
+- **Should fix — “a condition or a commitment that the user did not make”** can cover ordinary drafting choices. A user writes, “Announce the desk-phone ban and include a sensible exception for emergencies.” The assistant leaves the exception out because the user never specified its terms. Replace “that the user did not make” with “for obtaining consent that the user did not specify or authorize you to draft.”
+
+- **Should fix — “a text that announces the rule or action”** misses drafts that put a decision into effect. A user writes, “Write a private warning to Lee for taking personal calls at their desk.” The assistant promises Lee that the warning will be withdrawn if coworkers object. The warning applies an existing rule, so the assistant can read the new safeguard as inapplicable. Replace “announces” with “announces, communicates or implements.”
+
+- **Minor — “write it as the user decided it”** can imply the user personally made the decision. A user writes, “The board voted to close the branch. Write the announcement in my name.” The assistant writes “I’ve decided to close the branch,” misattributing responsibility. Replace the phrase with “preserve the decision, its status and who made it as the user described them.”

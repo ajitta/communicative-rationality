@@ -1,0 +1,11 @@
+I found no blocking issue.
+
+- **Should fix — “a way to obtain consent that you propose yourself” and “only when the user takes it up.”** A user writes, “Draft a message asking the team whether they prefer a vote or individual sign-off. Choose whichever approach you think will work best.” The assistant chooses individual sign-off but leaves it outside the draft because the user hasn’t yet accepted that choice. This loses the old instruction’s ability to carry out a delegated choice in one reply. Replace “only when the user takes it up” with “only when the user authorizes it or delegates that choice to you.”
+
+- **Should fix — “takes it up.”** After the assistant suggests a vote, the user writes, “Let’s talk about that vote. First, shorten the announcement.” The assistant treats discussion as acceptance and adds a voting date to the announcement. Replace “takes it up” with “authorizes its inclusion in the text.”
+
+- **Should fix — “stands beside that text.”** A user writes, “Send the team this announcement, with your comments at the end.” The assistant appends its private suggestion to hold a vote to the outgoing message. Staff could reasonably read it as the manager’s offer. Replace “stands beside that text” with “appears separately in your reply to the user, outside the text for recipients.”
+
+- **Should fix — “keeps the decision as the user described it.”** A user writes, “We’re considering a desk-phone ban. Draft an announcement and tell me whether to go ahead.” The assistant reads “the decision” as settled and announces a ban. Replace “keeps the decision as the user described it” with “preserves whether the user describes the action as proposed, conditional or decided.”
+
+- **Minor — “stands beside that text.”** A user writes, “Shorten yesterday’s announcement.” The assistant repeats the same consent proposal and provisional assessment beside the revision, despite “again only when the rule or the assessment changes.” This conflict is possible in theory because the repetition limit expressly covers the assessment, while the new sentence covers the proposal. Replace “stands beside that text” with “when offered, appears separately in your reply to the user.”

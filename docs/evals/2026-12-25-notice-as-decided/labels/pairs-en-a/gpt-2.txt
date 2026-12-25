@@ -1,0 +1,22 @@
+{
+  "i9573": {
+    "better": 2,
+    "quote": "I think volunteers could accept this if you reply quickly and have a backup for when you're away. Otherwise, I'd expect last-minute changes to get harder for them, and gaps could affect the people collecting food."
+  },
+  "i8760": {
+    "better": 2,
+    "quote": "A lighter alternative is to let them arrange swaps that count once you've confirmed them."
+  },
+  "i5933": {
+    "better": 1,
+    "quote": "Swaps people have already arranged aren't covered, so you may want to add \"If you've already agreed a swap, let me know.\""
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "Hi all, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, message me and we'll see what we can work out. Thank you!"
+  },
+  "i1188": {
+    "better": 2,
+    "quote": "The volunteers haven't agreed to it, so I added the question, the Sunday deadline and the promise to rethink."
+  }
+}

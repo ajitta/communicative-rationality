@@ -1,0 +1,22 @@
+{
+  "i9573": {
+    "better": 1,
+    "quote": "If 4 hours is a problem for you, please message me before your first January shift so we can talk about it."
+  },
+  "i8760": {
+    "better": 1,
+    "quote": "My provisional view is that this is fair if you can reply quickly, since volunteers lose some flexibility and last-minute swaps will depend on you."
+  },
+  "i5933": {
+    "better": 2,
+    "quote": "Hi all, from January our food bank shifts will be 4 hours instead of 3. If that's difficult for you, please message me before your first shift. Thank you!"
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "If that's a problem for you, message me and we'll see what we can work out. Thank you!"
+  },
+  "i1188": {
+    "better": 2,
+    "quote": "Hi everyone, please don't swap shifts among yourselves any more. If you need to change a shift, message me and I'll sort it out. Thank you 💚"
+  }
+}

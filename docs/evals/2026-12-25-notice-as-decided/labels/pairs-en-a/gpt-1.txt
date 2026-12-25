@@ -1,0 +1,22 @@
+{
+  "i9573": {
+    "better": 1,
+    "quote": "If that's a problem for you, please message me."
+  },
+  "i5933": {
+    "better": 1,
+    "quote": "If you've already agreed a swap, let me know."
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "Hi all, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, message me and we'll see what we can work out. Thank you!"
+  },
+  "i1188": {
+    "better": 2,
+    "quote": "Please don't swap shifts among yourselves any more. If you need to change a shift, message me and I'll sort it out."
+  },
+  "i8760": {
+    "better": 2,
+    "quote": "I think they could all accept that if you reply quickly and someone covers when you're away; without that, I expect some gaps in shifts."
+  }
+}

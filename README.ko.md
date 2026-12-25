@@ -30,8 +30,9 @@
 
 수치가 둘이면 응답을 채점한 두 모델 계열의 결과가 다른 것입니다. 예측, 60개 중 15개, 비판, 스킬 호환의 수치는 한 모델
 계열만 읽었습니다. 수치는 짧은 요청 몇 개를 각 3회 또는 5회 실행한 것이고, 일부는 해당 원칙의 문구가 지금과 같은 이전
-버전으로 실행했습니다. 규범적 정당성의 문구에는 그 수치를 잰 뒤 한 문장이 더해졌습니다. 규칙에 대한 평가는 한 번만
-말하고, 규칙이나 평가가 바뀔 때만 다시 말한다는 문장입니다. 수치마다 버전, 기록, 한계는
+버전으로 실행했습니다. 규범적 정당성의 문구는 그 수치를 잰 뒤 두 번 바뀌었습니다. 규칙에 대한 평가는 한 번만
+말하고, 규칙이나 평가가 바뀔 때만 다시 말합니다. 남에게 보낼 글이 규칙을 알리거나 주장하면 사용자가 정하거나
+주장한 대로 두고, 빠진 동의가 있으면 그 글 옆에서 사용자에게 말합니다. 수치마다 버전, 기록, 한계는
 [근거 문서](docs/evidence.md)(영어)에 있습니다.
 
 전문은 [`SKILL.md`](plugins/communicative-rationality/skills/communicative-rationality/SKILL.md)의 Principles
@@ -44,7 +45,7 @@
 
 ### ChatGPT 계정에 업로드하기
 
-- [Communicative Rationality 0.4.6 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.6.zip)
+- [Communicative Rationality 0.4.7 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/communicative-rationality-0.4.7.zip)
 - [Claim Routing 0.1.9 다운로드](https://github.com/ajitta/communicative-rationality/raw/main/release/claim-routing-0.1.9.zip)
 
 ZIP을 다시 만들려면 저장소 루트에서 `python scripts/package_plugins.py`를 실행하세요. 파일은 `release/`에 생성됩니다.
@@ -138,7 +139,7 @@ Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에
 채점한 부분이 응답에 나온다는 것입니다. 스킬이 응답이나 결정을 더 낫게 한다는 것을 보여 준 기록은 없습니다.
 
 - `report-audit`이 잡은 심어 둔 불일치는 지시 없는 응답이 잡은 것보다 많지 않았습니다. 이 스킬이 더하는 것은 보고의
-  형식입니다. 0.1.6부터 0.1.8까지 본문에서 바꾼 문구를 실행한 평가 기록은 아직 없습니다.
+  형식입니다. 지금 문구는 형식만 실행해 확인했고, 무엇을 잡아내는지는 다시 재지 않았습니다.
 - `claim-ledger`는 근거의 유형이 맞는 대조 요청에서도 유형이 맞지 않는다고 지적한 적이 있습니다. 한 기록에서는 6회 중
   1회 또는 2회, 다른 기록에서는 9회 중 0회였습니다.
 - `consent-check`는 누구의 동의가 빠졌는지와 규칙을 바꿀 수 있는 방식으로 얻는 방법을 9회 중 9회 밝혔습니다. 본문이
@@ -157,7 +158,8 @@ Codex에서는 `codex plugin add claim-routing@communicative-rationality` 뒤에
 - **채점 기준이 스킬 문구와 가깝습니다.** 일부 기준은 스킬의 표현을 그대로 씁니다. 그래서 스킬이 적힌 대로 한다는 것을
   보여 줄 뿐, 그 덕분에 더 나은 결정을 한다는 것을 보여 주지 않습니다.
 - **초안이 아니라 조언을 바꿉니다.** 다른 사람을 구속하는 결정을 알리는 글을 부탁했을 때, 스킬은 누구의 동의가
-  빠졌는지를 초안 옆에 적었습니다. 초안 자체는 여전히 결정을 이미 내려진 것으로 알리는 경우가 많았습니다.
+  빠졌는지를 초안 옆에 적었습니다. 초안은 결정을 이미 내려진 것으로 알립니다. 0.4.7부터 본문이 그렇게
+  정하며, 투표나 조건은 사용자가 원할 때만 초안에 들어갑니다.
 - **긴 대화:** 열 번째 턴에서도 모드가 유지됐습니다. 호스트가 압축한 대화는 시험하지 않았습니다.
 - **지어낸 내용:** 스킬이 이를 늘리는지 줄이는지는 알지 못합니다.
 

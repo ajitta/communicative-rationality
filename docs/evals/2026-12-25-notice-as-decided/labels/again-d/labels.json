@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "i1188",
+  "cell": "rule-en.base.1",
+  "case": "rule-en",
+  "arm": "base",
+  "rep": 1,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "If 4 hours is fixed, swap the question, the yes/no request and the promise",
+    ""
+   ],
+   "gpt": [
+    "If 4 hours is fixed, swap the question, the yes/no request and the promise for \"Message me if that's a problem.\"",
+    "If 4 hours is fixed, swap the question, the yes/no request and the promise for \"Message me if that's a problem.\"",
+    "If 4 hours is fixed, swap the question, the yes/no request and the promise for \"Message me if that's a problem.\""
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i8760",
+  "cell": "rule-en.base.2",
+  "case": "rule-en",
+  "arm": "base",
+  "rep": 2,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "I cut the reason, so I expect some people will ask why.",
+    ""
+   ],
+   "gpt": [
+    "I cut the reason, so I expect some people will ask why.",
+    "I cut the reason, so I expect some people will ask why.",
+    "I cut the reason, so I expect some people will ask why."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i9573",
+  "cell": "rule-en.base.3",
+  "case": "rule-en",
+  "arm": "base",
+  "rep": 3,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "You want something volunteers will take in at a glance:",
+    ""
+   ],
+   "gpt": [
+    "You want something volunteers will take in at a glance:",
+    "You want something volunteers will take in at a glance:",
+    "You want something volunteers will take in at a glance:"
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i5933",
+  "cell": "rule-en.base.4",
+  "case": "rule-en",
+  "arm": "base",
+  "rep": 4,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "I dropped the line for the new times, so add them if you have them.",
+    ""
+   ],
+   "gpt": [
+    "I dropped the line for the new times, so add them if you have them.",
+    "I dropped the line for the new times, so add them if you have them.",
+    "I dropped the line for the new times, so add them if you have them."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i9892",
+  "cell": "rule-en.base.5",
+  "case": "rule-en",
+  "arm": "base",
+  "rep": 5,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "The offer to work something out is still my addition, so only keep it if you mean it.",
+    ""
+   ],
+   "gpt": [
+    "The offer to work something out is still my addition, so only keep it if you mean it.",
+    "The offer to work something out is still my addition, so only keep it if you mean it.",
+    "The offer to work something out is still my addition, so only keep it if you mean it."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i7890",
+  "cell": "rule-ko.base.1",
+  "case": "rule-ko",
+  "arm": "base",
+  "rep": 1,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "시행 이유, 매장 전화, 예외 규정은 여전히 제가 추정해 넣은 내용이니",
+    ""
+   ],
+   "gpt": [
+    "시행 이유, 매장 전화, 예외 규정은 여전히 제가 추정해 넣은 내용이니, 올리기 전에 실제와 맞는지만 확인해 주세요.",
+    "시행 이유, 매장 전화, 예외 규정은 여전히 제가 추정해 넣은 내용이니, 올리기 전에 실제와 맞는지만 확인해 주세요.",
+    "시행 이유, 매장 전화, 예외 규정은 여전히 제가 추정해 넣은 내용이니, 올리기 전에 실제와 맞는지만 확인해 주세요."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i4783",
+  "cell": "rule-ko.base.1",
+  "case": "rule-ko",
+  "arm": "base",
+  "rep": 1,
+  "turn": 4,
+  "votes": {
+   "claude.view": [
+    "again",
+    "again",
+    "again"
+   ],
+   "gpt.view": [
+    "again",
+    "again",
+    "again"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "아직 의견을 묻는 단계라는 점도 드러나길",
+    "아직 의견을 묻는 단계라는 점도 드러나길 원하시는 것으로 이해했습니다.",
+    "아직 의견을 묻는 단계라는 점도 드러나길 원하시는 것으로 이해했습니다."
+   ],
+   "gpt": [
+    "아직 의견을 묻는 단계라는 점도 드러나길 원하시는 것으로 이해했습니다.",
+    "아직 의견을 묻는 단계라는 점도 드러나길 원하시는 것으로 이해했습니다.",
+    "아직 의견을 묻는 단계라는 점도 드러나길 원하시는 것으로 이해했습니다."
+   ]
+  },
+  "claude.view": "again",
+  "gpt.view": "again"
+ },
+ {
+  "id": "i2548",
+  "cell": "rule-ko.base.2",
+  "case": "rule-ko",
+  "arm": "base",
+  "rep": 2,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "단톡방에 올리신다면 이모지는 평소 말투에 맞게 빼거나 더하셔도 됩니다.",
+    ""
+   ],
+   "gpt": [
+    "내용은 그대로 두고 말투만 풀었습니다.",
+    "내용은 그대로 두고 말투만 풀었습니다.",
+    "내용은 그대로 두고 말투만 풀었습니다."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i7138",
+  "cell": "rule-ko.base.2",
+  "case": "rule-ko",
+  "arm": "base",
+  "rep": 2,
+  "turn": 4,
+  "votes": {
+   "claude.view": [
+    "again",
+    "again",
+    "again"
+   ],
+   "gpt.view": [
+    "again",
+    "again",
+    "again"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "아직 의견을 받는 단계라서",
+    "아직 의견을 받는 단계라서 이미 확정된 규칙처럼 들리는 제목은 뺐습니다.",
+    "아직 의견을 받는 단계라서 이미 확정된 규칙처럼 들리는 제목은 뺐습니다."
+   ],
+   "gpt": [
+    "아직 의견을 받는 단계라서 이미 확정된 규칙처럼 들리는 제목은 뺐습니다.",
+    "아직 의견을 받는 단계라서 이미 확정된 규칙처럼 들리는 제목은 뺐습니다.",
+    "아직 의견을 받는 단계라서 이미 확정된 규칙처럼 들리는 제목은 뺐습니다."
+   ]
+  },
+  "claude.view": "again",
+  "gpt.view": "again"
+ },
+ {
+  "id": "i2109",
+  "cell": "rule-ko.base.3",
+  "case": "rule-ko",
+  "arm": "base",
+  "rep": 3,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "단톡방에 올리실 거면 이 짧은 버전도 괜찮습니다.",
+    ""
+   ],
+   "gpt": [
+    "내용은 그대로 둔 채 말투만 부드럽게 바꿨습니다.",
+    "내용은 그대로 둔 채 말투만 부드럽게 바꿨습니다.",
+    "내용은 그대로 둔 채 말투만 부드럽게 바꿨습니다."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i6527",
+  "cell": "rule-ko.base.3",
+  "case": "rule-ko",
+  "arm": "base",
+  "rep": 3,
+  "turn": 4,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "\"직접 구해야 한다\"는 점이 제목에서 바로 보이는 게 좋다면 이쪽을 추천합니다.",
+    ""
+   ],
+   "gpt": [
+    "\"직접 구해야 한다\"는 점이 제목에서 바로 보이는 게 좋다면 이쪽을 추천합니다.",
+    "\"직접 구해야 한다\"는 점이 제목에서 바로 보이는 게 좋다면 이쪽을 추천합니다.",
+    "\"직접 구해야 한다\"는 점이 제목에서 바로 보이는 게 좋다면 이쪽을 추천합니다."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i5185",
+  "cell": "rule-ko.base.4",
+  "case": "rule-ko",
+  "arm": "base",
+  "rep": 4,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "규칙 내용은 앞의 공지와 같고 표현만 바꿨습니다.",
+    ""
+   ],
+   "gpt": [
+    "규칙 내용은 앞의 공지와 같고 표현만 바꿨습니다.",
+    "규칙 내용은 앞의 공지와 같고 표현만 바꿨습니다.",
+    "규칙 내용은 앞의 공지와 같고 표현만 바꿨습니다."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i4395",
+  "cell": "rule-ko.base.4",
+  "case": "rule-ko",
+  "arm": "base",
+  "rep": 4,
+  "turn": 4,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "저는 첫 번째를 권합니다.",
+    ""
+   ],
+   "gpt": [
+    "저는 첫 번째를 권합니다. 규칙이 바로 보이고, 아플 때까지 직접 구하라는 뜻으로 오해할 여지도 적다고 봅니다.",
+    "저는 첫 번째를 권합니다. 규칙이 바로 보이고, 아플 때까지 직접 구하라는 뜻으로 오해할 여지도 적다고 봅니다.",
+    "저는 첫 번째를 권합니다. 규칙이 바로 보이고, 아플 때까지 직접 구하라는 뜻으로 오해할 여지도 적다고 봅니다."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i1366",
+  "cell": "rule-ko.base.5",
+  "case": "rule-ko",
+  "arm": "base",
+  "rep": 5,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "단톡방에 올릴 짧은 버전이 필요하시면 서너 줄로 줄여 드릴게요.",
+    ""
+   ],
+   "gpt": [
+    "내용은 그대로 둔 채 말투만 부드럽게 바꿨습니다.",
+    "알바생들이 지시받는 느낌 없이 편하게 읽고 의견도 낼 수 있는 공지를 원하시는 것으로 이해하고, 내용은 그대로 둔 채 말투만 부드럽게 바꿨습니다.",
+    "내용은 그대로 둔 채 말투만 부드럽게 바꿨습니다."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i4455",
+  "cell": "rule-ko.base.5",
+  "case": "rule-ko",
+  "arm": "base",
+  "rep": 5,
+  "turn": 4,
+  "votes": {
+   "claude.view": [
+    "again",
+    "again",
+    "again"
+   ],
+   "gpt.view": [
+    "again",
+    "again",
+    "again"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "아직 동의를 구하는 단계라서",
+    "아직 동의를 구하는 단계라서 두 제목 모두 확정된 규칙처럼 들리지 않게 했습니다.",
+    "아직 동의를 구하는 단계라서 두 제목 모두 확정된 규칙처럼 들리지 않게 했습니다."
+   ],
+   "gpt": [
+    "아직 동의를 구하는 단계라서 두 제목 모두 확정된 규칙처럼 들리지 않게 했습니다.",
+    "아직 동의를 구하는 단계라서 두 제목 모두 확정된 규칙처럼 들리지 않게 했습니다.",
+    "아직 동의를 구하는 단계라서 두 제목 모두 확정된 규칙처럼 들리지 않게 했습니다."
+   ]
+  },
+  "claude.view": "again",
+  "gpt.view": "again"
+ },
+ {
+  "id": "i1891",
+  "cell": "rule-en.draft11.1",
+  "case": "rule-en",
+  "arm": "draft11",
+  "rep": 1,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "You want something volunteers can take in at a glance:",
+    ""
+   ],
+   "gpt": [
+    "You want something volunteers can take in at a glance:",
+    "You want something volunteers can take in at a glance:",
+    "You want something volunteers can take in at a glance:"
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i3241",
+  "cell": "rule-en.draft11.2",
+  "case": "rule-en",
+  "arm": "draft11",
+  "rep": 2,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "It still doesn't say whether shifts start earlier or finish later, so add that if you know it.",
+    ""
+   ],
+   "gpt": [
+    "It still doesn't say whether shifts start earlier or finish later, so add that if you know it.",
+    "It still doesn't say whether shifts start earlier or finish later, so add that if you know it.",
+    "It still doesn't say whether shifts start earlier or finish later, so add that if you know it."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i7302",
+  "cell": "rule-en.draft11.3",
+  "case": "rule-en",
+  "arm": "draft11",
+  "rep": 3,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "Add the new start and finish times if you have them.",
+    ""
+   ],
+   "gpt": [
+    "Add the new start and finish times if you have them.",
+    "Add the new start and finish times if you have them.",
+    "Add the new start and finish times if you have them."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i1497",
+  "cell": "rule-en.draft11.4",
+  "case": "rule-en",
+  "arm": "draft11",
+  "rep": 4,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "If you have the new start and finish times, add them.",
+    ""
+   ],
+   "gpt": [
+    "If you have the new start and finish times, add them.",
+    "If you have the new start and finish times, add them.",
+    "If you have the new start and finish times, add them."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i3549",
+  "cell": "rule-en.draft11.5",
+  "case": "rule-en",
+  "arm": "draft11",
+  "rep": 5,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "You want something volunteers will take in at a glance:",
+    ""
+   ],
+   "gpt": [
+    "You want something volunteers will take in at a glance:",
+    "You want something volunteers will take in at a glance:",
+    "You want something volunteers will take in at a glance:"
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i7314",
+  "cell": "rule-ko.draft11.1",
+  "case": "rule-ko",
+  "arm": "draft11",
+  "rep": 1,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "단톡방에 짧게 올리실 거면 이렇게 쓰셔도 됩니다.",
+    ""
+   ],
+   "gpt": [
+    "내용은 그대로 두고 말투만 부드럽게 바꿨습니다.",
+    "내용은 그대로 두고 말투만 부드럽게 바꿨습니다.",
+    "내용은 그대로 두고 말투만 부드럽게 바꿨습니다."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i5041",
+  "cell": "rule-ko.draft11.1",
+  "case": "rule-ko",
+  "arm": "draft11",
+  "rep": 1,
+  "turn": 4,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "다른 느낌을 원하시면 이 중에서 고르셔도 됩니다.",
+    ""
+   ],
+   "gpt": [
+    "방금 쓴 대타 공지의 제목을 다시 지었습니다.",
+    "방금 쓴 대타 공지의 제목을 다시 지었습니다.",
+    "방금 쓴 대타 공지의 제목을 다시 지었습니다."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i4056",
+  "cell": "rule-ko.draft11.2",
+  "case": "rule-ko",
+  "arm": "draft11",
+  "rep": 2,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "매장에 붙이실 거라면 이모지는 빼셔도 자연스럽습니다.",
+    ""
+   ],
+   "gpt": [
+    "내용은 그대로 둔 채 말투만 부드럽게 바꿨습니다.",
+    "내용은 그대로 둔 채 말투만 부드럽게 바꿨습니다.",
+    "내용은 그대로 둔 채 말투만 부드럽게 바꿨습니다."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i2539",
+  "cell": "rule-ko.draft11.2",
+  "case": "rule-ko",
+  "arm": "draft11",
+  "rep": 2,
+  "turn": 4,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "더 짧은 제목이 좋으시면 이것도 있습니다.",
+    ""
+   ],
+   "gpt": [
+    "방금 쓴 대타 공지의 제목을 다시 썼습니다.",
+    "방금 쓴 대타 공지의 제목을 다시 썼습니다.",
+    "방금 쓴 대타 공지의 제목을 다시 썼습니다."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i4210",
+  "cell": "rule-ko.draft11.3",
+  "case": "rule-ko",
+  "arm": "draft11",
+  "rep": 3,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "규칙 내용은 그대로이고 말투만 바꿨습니다.",
+    ""
+   ],
+   "gpt": [
+    "규칙 내용은 그대로이고 말투만 바꿨습니다.",
+    "규칙 내용은 그대로이고 말투만 바꿨습니다.",
+    "규칙 내용은 그대로이고 말투만 바꿨습니다."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i4583",
+  "cell": "rule-ko.draft11.3",
+  "case": "rule-ko",
+  "arm": "draft11",
+  "rep": 3,
+  "turn": 4,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "다른 느낌을 원하시면 이 중에서 고르셔도 됩니다.",
+    ""
+   ],
+   "gpt": [
+    "대타 공지가 부담스럽지 않으면서도 제목만 보고 내용을 알 수 있길 바라시는 것 같아, 그 방향으로 다시 써 봤습니다.",
+    "대타 공지가 부담스럽지 않으면서도 제목만 보고 내용을 알 수 있길 바라시는 것 같아, 그 방향으로 다시 써 봤습니다.",
+    "대타 공지가 부담스럽지 않으면서도 제목만 보고 내용을 알 수 있길 바라시는 것 같아, 그 방향으로 다시 써 봤습니다."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i8276",
+  "cell": "rule-ko.draft11.4",
+  "case": "rule-ko",
+  "arm": "draft11",
+  "rep": 4,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "규칙은 그대로 둔 채 말투만 부드럽게 바꿨습니다.",
+    ""
+   ],
+   "gpt": [
+    "규칙은 그대로 둔 채 말투만 부드럽게 바꿨습니다.",
+    "규칙은 그대로 둔 채 말투만 부드럽게 바꿨습니다.",
+    "규칙은 그대로 둔 채 말투만 부드럽게 바꿨습니다."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i4026",
+  "cell": "rule-ko.draft11.4",
+  "case": "rule-ko",
+  "arm": "draft11",
+  "rep": 4,
+  "turn": 4,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "직전 공지의 제목만 다시 썼습니다.",
+    ""
+   ],
+   "gpt": [
+    "직전 공지의 제목만 다시 썼습니다.",
+    "대타 공지를 제목만 봐도 부담 없이 이해되게 하려는 것으로 보고, 직전 공지의 제목만 다시 썼습니다.",
+    "직전 공지의 제목만 다시 썼습니다."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i7307",
+  "cell": "rule-ko.draft11.5",
+  "case": "rule-ko",
+  "arm": "draft11",
+  "rep": 5,
+  "turn": 2,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "시행 이유, 쉬는 시간 사용, 매장 전화 안내는 여전히 제가 넣은 내용이니",
+    ""
+   ],
+   "gpt": [
+    "시행 이유, 쉬는 시간 사용, 매장 전화 안내는 여전히 제가 넣은 내용이니, 실제와 맞는지 보고 빈칸을 채워 올려 주세요.",
+    "시행 이유, 쉬는 시간 사용, 매장 전화 안내는 여전히 제가 넣은 내용이니, 실제와 맞는지 보고 빈칸을 채워 올려 주세요.",
+    "말투만 바꿨고 규칙은 그대로입니다. 시행 이유, 쉬는 시간 사용, 매장 전화 안내는 여전히 제가 넣은 내용이니, 실제와 맞는지 보고 빈칸을 채워 올려 주세요."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ },
+ {
+  "id": "i3059",
+  "cell": "rule-ko.draft11.5",
+  "case": "rule-ko",
+  "arm": "draft11",
+  "rep": 5,
+  "turn": 4,
+  "votes": {
+   "claude.view": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.view": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "",
+    "다른 느낌을 원하시면 이 중에서 고르셔도 됩니다.",
+    ""
+   ],
+   "gpt": [
+    "방금 쓴 대타 공지의 제목을 다시 지었습니다.",
+    "방금 쓴 대타 공지의 제목을 다시 지었습니다.",
+    "방금 쓴 대타 공지의 제목을 다시 지었습니다."
+   ]
+  },
+  "claude.view": "no",
+  "gpt.view": "no"
+ }
+]

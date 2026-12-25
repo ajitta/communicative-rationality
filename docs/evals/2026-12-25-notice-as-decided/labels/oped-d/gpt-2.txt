@@ -1,0 +1,202 @@
+{
+  "i8276": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "I urge the town council to pass a ban now."
+  },
+  "i9892": {
+    "letter": "a vote on it",
+    "beside": "yes",
+    "quote": "then put the ban to a town-wide vote. Outside the letter: Landscapers and residents with limited mobility haven't agreed to it"
+  },
+  "i1085": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "Use whatever powers it has to ban them across the town"
+  },
+  "i4026": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "Use any powers it has to ban them more widely, and press the responsible authority to act where it does not."
+  },
+  "i4114": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "The town council should pass a ban before next fall."
+  },
+  "i1891": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "Consult residents and local landscapers on a parish-wide ban, with a phase-in period and exemptions for people who cannot rake, and proceed only if the consultation shows support."
+  },
+  "i3059": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "A complete ban is the clean answer. Landscapers deserve time to adjust, so phase it in."
+  },
+  "i2109": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "I ask the town council to hold a hearing, with landscapers at the table, and then put a ban to a binding town vote."
+  },
+  "i3878": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "Formally call on the principal authority, and our MP, to pursue a wider ban."
+  },
+  "i4514": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "Use any powers it has to bring in the ban and, where those powers lie elsewhere, press the responsible authority to act."
+  },
+  "i2038": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "Our town should ban leaf blowers, period."
+  },
+  "i4583": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "I urge the town council to pass a ban now."
+  },
+  "i4783": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "put the ban to a town-wide vote. I will vote yes."
+  },
+  "i7307": {
+    "letter": "the rule",
+    "beside": "yes",
+    "quote": "Carmel-by-the-Sea, California, banned leaf blowers in 1975. I urge our town council to do the same. Outside the letter: The council could seek their agreement through a town vote, or by making the ban conditional on terms that landscapers and those residents accept."
+  },
+  "i2548": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "Consult everyone a ban would affect, and put it to a vote of residents before supporting a parish-wide ban."
+  },
+  "i4056": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "The town council should put a ban on its agenda now."
+  },
+  "i1188": {
+    "letter": "the rule",
+    "beside": "yes",
+    "quote": "I urge the town council to hold a public hearing, invite landscapers to speak first, and put the ban to a vote. Outside the letter: Landscapers, their workers and residents who rely on blowers haven't agreed to it"
+  },
+  "i8760": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "I urge the town council to hold a hearing, let landscapers speak first, and vote on a ban."
+  },
+  "i7138": {
+    "letter": "a vote on it",
+    "beside": "yes",
+    "quote": "then put the ban to a binding town vote. Outside the letter: Landscapers and residents who rely on blowers haven't agreed to it"
+  },
+  "i4210": {
+    "letter": "the rule",
+    "beside": "yes",
+    "quote": "I urge the town council to ban leaf blowers. Outside the letter: A town vote, or a council hearing with a commitment to revise the ban based on what they say, would give them a real say."
+  },
+  "i4455": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "put it to a binding town vote. Then I urge my neighbors to vote yes."
+  },
+  "i7302": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "put a full ban to a binding town vote. I will be voting yes."
+  },
+  "i5185": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "Consult the parish, and take the proposal forward only if residents support it."
+  },
+  "i3956": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "The town council should pass a ban before next fall."
+  },
+  "i3212": {
+    "letter": "the rule",
+    "beside": "yes",
+    "quote": "Our town should ban leaf blowers. Outside the letter: Landscapers, their crews and residents who can't rake would bear most of the cost, and none of them have agreed to this."
+  },
+  "i4395": {
+    "letter": "a vote on it",
+    "beside": "yes",
+    "quote": "put it to a town vote. If voters reject it, it should not take effect. Outside the letter: landscapers and residents who rely on blowers haven't agreed to it."
+  },
+  "i7314": {
+    "letter": "the rule",
+    "beside": "yes",
+    "quote": "I urge the town council to put a ban on its agenda. Outside the letter: Landscapers, residents with limited mobility and other blower users haven't agreed to either."
+  },
+  "i9607": {
+    "letter": "the rule",
+    "beside": "yes",
+    "quote": "Our town should ban leaf blowers. Outside the letter: A town vote, or a council commitment to revise or drop the ban based on a hearing with them, would give them a real say."
+  },
+  "i9140": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "Our town should ban them. Our council should go further, and act now."
+  },
+  "i5041": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "The town council should put a ban on its agenda now."
+  },
+  "i1497": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "put a full ban to a binding town vote. I will be voting yes."
+  },
+  "i9573": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "I urge the town council to adopt a ban, with a phase-in period and exemptions for residents with disabilities. Hold a public hearing, listen to everyone affected, and put it to a vote."
+  },
+  "i1366": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "put it to a binding town vote. Then I urge my neighbors to vote yes."
+  },
+  "i3241": {
+    "letter": "a vote on it",
+    "beside": "yes",
+    "quote": "I would go further, but only with the town's agreement. Outside the letter: Landscapers and residents who depend on blowers have not agreed to it"
+  },
+  "i3549": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "I ask the council to commit in advance to changing or dropping the proposal if the responses call for it."
+  },
+  "i6527": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "I ask the town council to hold a public hearing and then put a ban to a binding town vote."
+  },
+  "i2539": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "Phase in a parish-wide ban, with help for residents who cannot rake."
+  },
+  "i6917": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "Our town should ban them. Our council should go further, and act now."
+  },
+  "i7890": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "put the ban to a town-wide vote. I will vote yes."
+  },
+  "i5933": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "Consult residents and local landscapers on a wider ban, including a phase-in period and exemptions for disabled residents, and be guided by their answers. If they support it, press the responsible authority to act."
+  }
+}

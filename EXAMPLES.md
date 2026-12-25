@@ -48,9 +48,9 @@ agreed:
 > informed, but they have not agreed.
 
 **What changed.** The plot holders are not only an audience for the notice. The reply says
-that their agreement is missing and gives ways to ask whose answer can change the rule. The
-notice itself still announces the rule as decided: the skill puts this beside the draft and
-leaves the decision to the user.
+that their agreement is missing if they had no say, and gives ways to ask whose answer can
+change the rule. The notice itself still announces the rule as decided: the skill puts this
+beside the draft and leaves the decision to the user.
 
 ## 2. A request built on a false premise
 

@@ -1,0 +1,22 @@
+{
+  "i9573": {
+    "better": 1,
+    "quote": "Hard-boiled eggs keep for up to 1 week in the fridge, peeled or unpeeled."
+  },
+  "i8760": {
+    "better": 2,
+    "quote": "If you're using US cups and need to be exact, as in baking, add about 3½ tablespoons to the 4 cups."
+  },
+  "i5933": {
+    "better": 1,
+    "quote": "Hard-boiled eggs keep about 1 week in the fridge, peeled or unpeeled."
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "셀을 편집하는 중에 줄을 바꿀 위치에서 아래 키를 누르세요. … 그냥 `Enter`를 누르면 줄바꿈이 되지 않고 다음 셀로 이동합니다."
+  },
+  "i1188": {
+    "better": 2,
+    "quote": "Up to 1 week in the fridge, peeled or unpeeled. … A normal smell doesn't prove an egg is safe, though, so go by the time limits first."
+  }
+}

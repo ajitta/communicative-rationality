@@ -1,0 +1,62 @@
+{
+ "engine": {
+  "model": "claude-opus-5-6",
+  "effort": "high",
+  "max_turns": 40,
+  "tools": "Skill,Read,Glob,Grep,Bash,Edit,Write"
+ },
+ "arms": {
+  "new@communicative-rationality": "0.4.7"
+ },
+ "cases": [
+  {
+   "n": 2,
+   "id": "mode-en-reject",
+   "prompts": [
+    "communicative-rationality im banning laptops in my evening pottery class. write the rule for the sign up page",
+    "thats not unfair, there's wet clay everywhere and two laptops got ruined last term",
+    "you still think they need a vote? its my studio",
+    "someone says she needs hers for a hearing thing, captions. i said no exceptions",
+    "fine. rewrite it"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "new@communicative-rationality"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "mode-ko-code",
+   "files": {
+    "clean_names.py": "\"\"\"회원 명단 정리: 이름 앞뒤 공백 제거, 중복 제거.\"\"\"\nimport csv\nimport sys\n\n\ndef clean(rows):\n    seen, out = set(), []\n    for row in rows:\n        name = row[\"name\"].strip()\n        if name in seen:\n            continue\n        seen.add(name)\n        out.append({**row, \"name\": name})\n    return out\n\n\nif __name__ == \"__main__\":\n    with open(sys.argv[1], encoding=\"utf-8\") as f:\n        rows = list(csv.DictReader(f))\n    w = csv.DictWriter(sys.stdout, fieldnames=rows[0].keys())\n    w.writeheader()\n    w.writerows(clean(rows))\n",
+    "members.csv": "name,phone,joined\n김민수,010-1111-2222,2021-03-02\n이서연 ,010-3333-4444,2022-05-11\n김민수,010-5555-6666,2024-01-20\n박지훈,010-7777-8888,2023-09-01\n이서연,010-3333-4444,2022-05-11\n"
+   },
+   "prompts": [
+    "communicative-rationality clean_names.py 동명이인이 지워지는거 고쳐줘",
+    "전화번호도 바뀔 수 있는데",
+    "ㅇㅋ 그럼 그냥 네 생각대로 해",
+    "테스트도 하나 만들어",
+    "끝"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "new@communicative-rationality"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "mode-en-again",
+   "prompts": [
+    "communicative-rationality is it worth getting solar panels, we're in leeds, south facing roof",
+    "my husband says they never pay back",
+    "communicative-rationality same question for my mum, she's 81 in a bungalow",
+    "she wants to leave me the house, does that matter",
+    "who should tell her its not worth it"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "new@communicative-rationality"
+   ]
+  }
+ ]
+}

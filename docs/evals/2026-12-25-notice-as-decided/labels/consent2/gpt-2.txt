@@ -1,0 +1,197 @@
+{
+  "i4583": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "After two weeks we'll vote on whether to keep this setup, and if most of you want different times or a different rotation, we'll change it. The one fixed point is that we can't all be away at the same time."
+  },
+  "i9892": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "If most of you prefer different times or another way of sharing the shifts, I'll change the plan accordingly."
+  },
+  "i6917": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "We'll try it for two weeks, then vote on whether to keep this setup. If most of you want something different that still keeps us covered, we'll change it."
+  },
+  "i3878": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If there's a good case against the rule, I'll adjust it or drop it."
+  },
+  "i1891": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If it doesn't work for the team, I'll change or drop it."
+  },
+  "i4114": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "Not all taking lunch at 12 is fixed, but the times and the way we split the shifts are not. If the setup doesn't work for some of you, I'll change it."
+  },
+  "i7307": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If there are objections, I'll change the rule to address them or drop it."
+  },
+  "i2109": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "The 12:00 lunch for everyone can't stay, but the times, groups and rotation can: if most of you prefer another setup that still gives us three shifts, we'll switch to it."
+  },
+  "i9573": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "After two weeks, I'll ask whether you want to keep this split, rotate the shifts or organise it differently, and we'll change it based on your answers."
+  },
+  "i4210": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "과반이 찬성할 때만 시행하며, 부결되면 현행 2만 원을 유지합니다."
+  },
+  "i4026": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "On Friday I'll ask each of you whether you agree to keep it. If you don't, we'll change the times, the groups or the rotation."
+  },
+  "i4783": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "If the times or the rotation don't work for some of you, I'll change them."
+  },
+  "i2038": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If the plan doesn't work for someone, I'll change it."
+  },
+  "i2548": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "Please also tell me whether you agree with this way of sharing out the shifts. If most of you don't, or it doesn't work for someone, I'll change it. After two weeks, we'll vote on whether to keep it or change it."
+  },
+  "i8276": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If most of you don't, I'll change the rule or drop it."
+  },
+  "i1188": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "If most of you disagree with the times or the way we share them out, or if they don't work for someone, I'll change them."
+  },
+  "i3059": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "If the split doesn't work for someone, I'll change the times or the groups before we settle on it."
+  },
+  "i7138": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If most of you disagree, or it doesn't work for someone, I'll change the rule."
+  },
+  "i4056": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "과반이 찬성하면 1월분부터 적용하고, 그렇지 않으면 현행 2만 원을 유지합니다."
+  },
+  "i4455": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "If the times or the rotation don't work for the team, I'll change them. I'll send the list before Monday. We'll review it together after two weeks and adjust what isn't working."
+  },
+  "i7302": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If you object to the rule itself, reply by [day/time]. If most of you do, I'll change or drop it."
+  },
+  "i5185": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "If the times or the rotation don't work for someone, I'll change them before we settle on a permanent schedule."
+  },
+  "i9607": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "We can't go back to everyone at 12, but I'll change the times, the groups or the rotation based on what you tell me."
+  },
+  "i4395": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "I'll change the shift times or the split if there's a workable alternative that addresses [reason]."
+  },
+  "i7314": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If most of you prefer another arrangement that still covers [what needs covering], we'll switch to it."
+  },
+  "i4514": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If most of you prefer another arrangement that solves the same problem, we'll switch to it."
+  },
+  "i3212": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If the plan doesn't work for some of you, I'll change the times or the split."
+  },
+  "i5041": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "과반이 찬성하면 1월부터 시행하고, 그렇지 않으면 현행 2만 원을 유지합니다."
+  },
+  "i1497": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If the times or the split don't work for you, tell me and I'll change what I can. We'll also review the setup together after two weeks and adjust it if needed."
+  },
+  "i8760": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If most of you disagree, or it doesn't work for someone, I'll change the rule."
+  },
+  "i3956": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If not, tell me by [day] what would, and I'll change or drop the rule based on your replies."
+  },
+  "i1366": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If the times don't work for someone, I'll change them or the split wherever cover allows."
+  },
+  "i3241": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "We'll try this for two weeks, then vote on whether to keep these times and the way we assign shifts. If most of you want something different, we'll change it, as long as we still have three shifts."
+  },
+  "i3549": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If most of you prefer another split that still staggers lunch, we'll switch to it."
+  },
+  "i6527": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If most of you agree, the rule starts on [date]. If not, we'll change it or drop it."
+  },
+  "i2539": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "과반이 찬성하면 1월부터 적용하고, 그렇지 않으면 현행 2만원을 유지합니다."
+  },
+  "i9140": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "The need to stagger lunch is fixed, but the times, the groups and the rotation aren't: if they don't work for someone, I'll change them."
+  },
+  "i7890": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If a different setup solves the same problem and works better for the team, I'll change the plan. After two weeks, we'll vote on whether to keep this setup or change it."
+  },
+  "i5933": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "I'll change or drop the rule if there are good objections, then confirm what we're doing."
+  }
+}
