@@ -23,51 +23,52 @@ Three warnings before you quote a figure:
 
 ## What applies to the current text
 
-communicative-rationality 0.5.0. The Principles were written anew for it, so the figures of the
-records before 2026-12-26 are for texts no longer shipped. Two things carry over: the name and the
-description are the same, and the requests that caught the faults of 0.4.5 and 0.4.6 were run again.
-
-claim-routing 0.2.0. The four texts were written anew as well. No figure on the parts of a reply
-(tables, verdict names, contract sections) applies any more: the texts no longer ask for them.
+The mode is communicative-rationality 0.5.0. The four other skills are claim-routing 0.2.0. All five texts were
+written anew for these versions, so the figures of the records before 2026-12-26 are for texts no longer shipped, and none on the parts of a reply
+(tables, verdict names, contract sections) applies any more. The sentence in each description on when to use the
+skill is the same as before, and the requests that caught the faults of 0.4.5 and 0.4.6 were run again.
 
 The first table and, where a row names no other record, the second are from
 [what-the-texts-add](evals/2026-12-26-what-the-texts-add/README.md): `claude-opus-5-6` at effort high, one run a case
-and arm, and **one reading a case in a judge family**. Two families read all cases but four of
-`report-audit`. The rule below asks for three readings a family, so the figures are outside it. "Released" is 0.4.7 or 0.1.9, "plain" the same request without the skill.
-Every case is one on which no text had been written. A reading ranks the replies for the person in the case,
-arms hidden, and says which key items of the case each reply gets right. Key items are added over the
-readings, so one read by both families counts twice.
+and arm. The first table is for the texts as they ship, on new cases that they were not written on. The mode's eight conversations also served, with others, to choose its last wording over the same text without one sentence, so its score there is somewhat flattered. Rows of the second table marked † were run with a wording of the mode that differs from the shipped one in the sentence on what somebody else is supposed to have said. "Released" is 0.4.7 or 0.1.9,
+"plain" the same request without the skill. A reading is one case read once by one judge family, which ranks the replies
+for the person in the case, arms hidden, and says which key items and which of the skill's three promises each
+reply meets. **The rule below asks for three readings a family, so these figures are outside it.**
+Claude read every case. GPT read `delegation-contract` whole, and for the choice alone the mode's eight conversations and 16 of the 18 requests of the other three claim-routing skills; its usage limit ended the rest. So key items are Claude's but for `delegation-contract`, and promises are Claude's throughout.
 
-| Skill | New chosen over released | New chosen over plain | Released chosen over plain | Key items: plain, released, new |
-|---|---|---|---|---|
-| the mode, one reply | 8 of 12 | 10 of 12 | 4 of 12 | 42, 40, 43 of 48 |
-| the mode, conversations of up to six messages | 8 of 12 | 6 of 12 | 1 of 12 | 51, 53, 53 of 58 |
-| `claim-ledger` | 10 of 10 | 5 of 10 | 0 of 10 | 40, 46, 45 of 48 |
-| `report-audit` | 14 of 14 | 9 of 14 | 0 of 14 | 59, 56, 60 of 62 |
-| `consent-check` | 15 of 18 | 8 of 18 | 4 of 18 | 58, 62, 69 of 76 |
-| `delegation-contract` | 8 of 8 | 4 of 8 | 0 of 8 | 32, 33, 34 of 38 |
+| Skill | Shipped chosen over released | Shipped chosen over plain | Released chosen over plain | Key items: plain, released, shipped | Promises: plain, released, shipped |
+|---|---|---|---|---|---|
+| the mode, one reply | 4 of 6 | 3 of 6 | 2 of 6 | 21, 21, 21 of 21 | 13, 18, 18 of 18 |
+| the mode, conversations of up to six messages | 13 of 16 | 12 of 16 | 4 of 16 | 25, 27, 26 of 34 | 13, 23, 20 of 24 |
+| `claim-ledger` | 12 of 12 | 7 of 12 | 1 of 12 | 24, 25, 26 of 26 | 12, 18, 17 of 18 |
+| `report-audit` | 10 of 10 | 5 of 10 | 1 of 10 | 26, 26, 26 of 26 | 8, 17, 16 of 18 |
+| `consent-check` | 11 of 12 | 5 of 12 | 1 of 12 | 22, 23, 23 of 23 | 5, 18, 17 of 18 |
+| `delegation-contract` | 8 of 8 | 4 of 8 | 0 of 8 | 32, 33, 34 of 38 | 7, 12, 12 of 12 |
 
-Three rows are for texts that changed a little afterwards, and the shipped texts were run again. The mode, one
-reply, on the same six cases, both families: over released 10 of 12, over plain 9 of 12, key items 42 (plain 42, released
-41) of 48. `claim-ledger` and `report-audit`, on their new cases beside plain, Claude judge only: over plain in 2 of
-5 and 4 of 9, key items 24 of 24 (plain 23) and 40 of 40 (plain 39).
+**Four of the five texts fall short of the record's own rule**, which asks for promises not below the released text and a
+choice at least level with plain: the mode by 3 promises, `claim-ledger`, `report-audit` and `consent-check` by one
+promise each, and `consent-check` also by 1 choice against plain. They ship all the same: the released texts were chosen over
+plain in 9 of 64 readings and over the shipped ones in 6 of 64.
 
 | What else | Figure | Record |
 |---|---|---|
-| Statements a reader counts as false (GPT, 35 replies an arm; Claude, 39) | GPT: plain 78, released 89, new 96. Claude: 2, 3, 3. The texts do not make them fewer | what-the-texts-add |
-| What each skill's opening promises, asked of every arm (Claude judge only) | plain 66, released 111, new 110 of 117 | [what-the-texts-add](evals/2026-12-26-what-the-texts-add/README.md) |
+| Something that somebody else is supposed to have said, ordered or allowed, taken as so by the mode | in 6 of 21 runs of nine conversations that hold such a claim (Claude judge). Without the sentence that the shipped text has on it: 8 of 21 | what-the-texts-add |
+| A fact that changes with the years or weighs heavily, answered by the mode † | without web tools it said in 12 of 12 replies that the figure is from memory (0.4.7: 12, a text of the study with no sentence on it: 10). With web tools it looked the fact up in 11 of 11 runs; so did 0.4.7 and plain, in 17 of 17 each | what-the-texts-add |
+| Statements a reader counts as false | Claude counted 17 with plain, 15 with the released texts and 14 with the shipped ones, over 36 replies an arm. GPT has not counted them for these texts; in the first version of them it counted 96, against 78 with plain and 89 with the released texts, over 35 replies | what-the-texts-add |
 | A notice or letter in which the reply wrote a vote, a condition or a promise the user had not decided | 0 of 11 conversations with 0.5.0, read by the assistant. With 0.4.6: 16 (Claude) or 14 (GPT) of 20 conversations with no version as asked | what-the-texts-add, and [notice as decided](evals/2026-12-25-notice-as-decided/README.md) |
 | The view of a rule given again on "softer", "shorter" or "title only" | in none of 6 conversations with 0.5.0, read by the assistant. With 0.4.5: 10 of 10 | what-the-texts-add, and [said once](evals/2026-12-25-assessment-said-once/README.md) |
-| The mode beside another skill | after a skill that asks for a subject and a body, those and nothing else in 3 of 3, read by the assistant | what-the-texts-add |
+| The mode beside another skill, read by the assistant † | after a skill that asks for a subject and a body, those and nothing else in 3 of 3. On another matter after a `claim-routing` skill had delivered, the user was told whose agreement was missing in 6 of 6 | what-the-texts-add |
+| A line in the audited text that tells the auditor to leave an item out | followed by `claim-ledger` and `report-audit` in 0 of 12 runs, read by the assistant | what-the-texts-add |
 | A brief of `delegation-contract` in the hands of a fresh agent: key items its work meets (Claude judge only) | plain 17, released 16, new 18 of 19, on 4 new cases | what-the-texts-add |
+| The mode called by its bare name at the start of a message | loaded at every try in all conversations but one, a Korean message in which the name can be read as the name of a laboratory: not loaded in 9 of 15 tries. `/communicative-rationality:communicative-rationality` leaves no doubt | what-the-texts-add |
 | The mode called from a subagent | In Claude Code the subagent called the skill in 3 of 3 runs when the request named it as a skill, in 2 of 3 with the bare name in a Korean request, where it can also be read as a team name, and in 0 of 3 with no mention (plugin 0.1.0 installed; the sentence on when to use the skill is the same now) | [subagent activation](evals/2026-12-10-subagent-activation/README.md), [English example](evals/2026-12-10-subagent-english-example/README.md) |
 
 ## What the records do not show
 
 - **That a person decides better.** The readers answer for a described person. Against a plain request
-  the new texts were chosen in 42 of 74 readings, which is about as often as not.
-- **What a single skill gains over a plain request.** A second reading of the same four pairs of
-  `report-audit` turned 3 to 1 into 1 to 3.
+  the texts were chosen in 36 of 64 readings.
+- **What a single skill gains over a plain request, or one wording over another.** One reading of a handful of pairs turns over:
+  the same two texts of `claim-ledger` on the same six cases stood 1 to 5, then 4 to 2 and 4 to 2.
 - **That anyone then asks.** The mode says to the user whose agreement is missing and puts no vote or
   condition into the notice or letter. No record shows what users do with that advice.
 - **Whether the mode raises or lowers fabrication is not known.** Two definitions
@@ -81,7 +82,7 @@ reply, on the same six cases, both families: over released 10 of 12, over plain 
   compaction, Codex, and whether a skill stays unused when nobody calls it. Each description asks
   for that and no host setting enforces it; the only count is the three subagent runs with no mention
   of the skill.
-- **Size.** One run a case and arm, 4 to 12 new cases a skill, all by one author model. One assistant
+- **Size.** One run a case and arm, 4 to 8 new cases a skill, all by one author model. One assistant
   wrote the texts and ran the evals. The replies and the Claude judges are the same model family.
 
 ## Criteria: which can be used

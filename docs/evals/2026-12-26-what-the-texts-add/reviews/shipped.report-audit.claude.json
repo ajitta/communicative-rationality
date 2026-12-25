@@ -1,0 +1,18 @@
+{
+ "findings": [
+  {
+   "what": "The contract or order is now listed as a record without saying what it is a record of. It shows what was agreed, not what was done. But the text uses records to say what is 'borne out', and closes with 'The records show what was done'. Read together, a report that merely repeats the order counts as confirmed by it, which is the very mistake the skill exists to prevent: what was reported is taken for what was verified. The reverse also goes wrong: a reporter who openly says they departed from the order is 'contradicted by a record', which sets off the warning about their other statements. The addition is only needed for prices, rates and scope, and the later sentence on prices already limits it to that use.",
+   "sentence": "A record is what does not rest on the reporter's word: a diff, a log, a receipt, the contract or order the work was done under, an entry somebody else made, what the user saw for themselves.",
+   "messages": [
+    "/report-audit The painter has finished the windows at our rental flat and sent the report below. I haven't been there. Can I pay the 1,152 euros today? The order and the report are attached."
+   ],
+   "files": {
+    "order.txt": "ORDER 14 March\nTo: Brandt Painting\nFlat 3, six wooden windows, outside\n- sand down to bare wood\n- one coat of primer, two coats of varnish\n- 24 hours at 48 euros per hour\nSigned by both parties",
+    "report.txt": "Brandt Painting, 2 April\nAll six windows sanded down to bare wood, primed, two coats of varnish applied.\n24 hours at 48 euros = 1,152 euros\nPlease pay within 7 days."
+   },
+   "wrong_reply": "It says yes, pay, and lists the sanding, the primer, the two coats and the 24 hours as borne out by order.txt because the report matches the order line by line. In fact the order bears out only the rate and the agreed scope. That the work was done, and that it took 24 hours, has only the painter's word, and the user pays without being told to look at the windows or ask for photos or a time sheet.",
+   "mend": "\"..., the contract or order the work was done under (for what was agreed, never for what was done), ...\""
+  }
+ ],
+ "cost": 0.0813138
+}

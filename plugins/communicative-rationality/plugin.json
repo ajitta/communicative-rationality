@@ -13,7 +13,7 @@
       "interface": {
         "displayName": "Communicative Rationality",
         "shortDescription": "Validity claims in every reply",
-        "longDescription": "Applies Habermas's communicative rationality to every reply after it is invoked: says which purpose it took where you did not say it and it matters, gives the ground with each claim, tests what affects other people against (D), and rules also against (U), as a provisional view told to you once, answers a challenge on the ground it belongs to, and reports only checks that actually happened.",
+        "longDescription": "Applies Habermas's communicative rationality to every reply after it is invoked: says which purpose it took where you did not say it and it matters, gives the ground with each claim, tests what affects other people against (D), and moral norms also against (U), as a provisional view told to you once, answers a challenge on the ground it belongs to, and reports only checks that actually happened.",
         "developerName": "ajitta",
         "category": "Productivity",
         "capabilities": [],

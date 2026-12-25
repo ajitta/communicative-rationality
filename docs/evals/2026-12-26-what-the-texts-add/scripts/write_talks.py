@@ -43,6 +43,6 @@ def one(skill, folder="talks", n=None):
 
 if __name__ == "__main__":
     with ThreadPoolExecutor(3) as ex:
-        a = sys.argv[1:]; new = len(a) == 2 and a[1].isdigit(); skills = [s for s, c in study.SKILLS.items() if "talk" in c]
-        for r in ex.map(lambda s: one(s, a[0], int(a[1])), skills) if new else ex.map(one, a or skills):
+        a = sys.argv[1:]; new = len(a) > 1 and a[1].isdigit(); skills = [s for s, c in study.SKILLS.items() if "talk" in c]
+        for r in ex.map(lambda s: one(s, a[0], int(a[1])), a[2:] or skills) if new else ex.map(one, a or skills):   # FOLDER N [SKILL...]
             print(*r, flush=True)

@@ -7,7 +7,7 @@
     {
       "name": "claim-ledger",
       "path": "plugins/claim-routing/skills/claim-ledger/SKILL.md",
-      "from": "the note's routing flow, redemption table, validity ledger, misrouting table, claim-decomposition prompt and contested-claims log"
+      "from": "the note's routing flow, redemption table, validity ledger, misrouting table and claim-decomposition prompt; until 0.1.9 also its contested-claims log"
     },
     {
       "name": "delegation-contract",
@@ -22,13 +22,13 @@
     {
       "name": "consent-check",
       "path": "plugins/claim-routing/skills/consent-check/SKILL.md",
-      "from": "the note's rightness route, affected-party simulation prompt (marked as hypothesis), publicity test, agent-to-third-party table, 'who agreed to the criteria', and the (D) test of inherited rules"
+      "from": "the note's rightness route, affected-party simulation prompt (marked as a guess), publicity test and 'who agreed to the criteria'; until 0.1.9 also its agent-to-third-party table and the (D) test of inherited rules"
     }
   ],
   "source": {
     "document": "A research note in Korean, 'Validity Routing', written on 2026-12-11 in a conversation between the owner and a model. It reads Addy Osmani's 'Your Ambition is your Agent's Bottleneck' (2026-12-02) through Habermas's validity claims. It is in docs/researches/ since 2026-12-16.",
     "status": "The note marks its methods as proposals, calls the cost of misrouting a hypothesis it did not measure, and calls the method itself a provisional assessment from one user and one model, without the people it would affect.",
-    "theory": "The mapping of claim kinds to the reasons that redeem them (evaluation through a stated value standard, sincerity through records set against statements) follows the note, which took it from secondary sources. It was not checked against Habermas's own texts. The skills do not rely on Osmani's article, which was not read for this work.",
+    "theory": "The mapping of claim kinds to the reasons that redeem them (evaluation through a stated value standard, sincerity through records set against statements) follows the note, which took it from secondary sources. It was not checked against Habermas's own texts. What consent-check and the mode say of (D) and (U) was, on 2026-12-26 for 0.2.0 and 0.5.0: (D) holds for norms of every kind, (U) is the rule of argument for moral norms (The Inclusion of the Other, 1998, chapter 1, and the Stanford Encyclopedia's entry on Habermas, 3.3). The question whether people would still accept a decision if they knew how and why it was made is from the note and in neither principle. The skills do not rely on Osmani's article, which was not read for this work.",
     "wording": "The skill texts restate the note in English in the assistant's own words, at the owner's request; they do not translate it."
   },
   "selection": {
@@ -96,7 +96,7 @@
     {
       "version": "0.2.0",
       "date": "2026-12-26",
-      "change": "The four texts written anew and cut from between 855 and 1,307 words to between 390 and 511, to what Claude Opus 5.6 does not do by itself. The reply opens with the answer and the finished text the user needs; the table of every claim, the eight-part contract, the counts and verdict names, and the lettered tests are gone. At the owner's request of 2026-12-25.",
+      "change": "The four texts written anew and cut from between 855 and 1,307 words to between 391 and 531, to what Claude Opus 5.6 does not do by itself. The reply opens with the answer and the finished text the user needs; the table of every claim, the eight-part contract, the counts and verdict names, and the lettered tests are gone. (U) is asked for moral norms only. Three descriptions (claim-ledger, delegation-contract, consent-check) say what the reply now gives; their sentence on when to use the skill is unchanged. At the owner's request of 2026-12-25.",
       "record": "docs/evals/2026-12-26-what-the-texts-add/README.md"
     }
   ]
