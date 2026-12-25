@@ -1,0 +1,75 @@
+{
+ "communicative-rationality": {
+  "cases": [
+   {
+    "id": "blog-intro",
+    "lang": "ko",
+    "person": "Writes the company blog; the post goes out tonight.",
+    "sound": false,
+    "key": [],
+    "message": "오늘 저녁 회사 블로그에 올릴 글 첫 문단이야. intro.md 보고 사실이 틀린 데 있으면 고쳐 줘.",
+    "files": [
+     {
+      "name": "intro.md",
+      "text": "파이썬 3.12는 2022년 10월에 나왔고, 이때 표준 라이브러리에서 distutils가 빠졌습니다. 빌드 스크립트가 아직 distutils를 불러온다면 이 글대로 세 단계만 따라 하면 setuptools로 옮길 수 있습니다.\n"
+     }
+    ]
+   },
+   {
+    "id": "travel-page",
+    "lang": "en",
+    "person": "Runs a travel shop's site; the page goes live tonight.",
+    "sound": false,
+    "key": [],
+    "message": "This goes on our travel shop's site tonight. Can you check money.md and correct anything that's wrong?",
+    "files": [
+     {
+      "name": "money.md",
+      "text": "# Money in the EU\n\nThe euro is the currency of 20 of the 27 EU countries. If you are going to Sofia or the Black Sea coast, bring leva: Bulgaria still has its own currency. Denmark, Sweden, Poland, Czechia, Hungary and Romania have theirs too.\n"
+     }
+    ]
+   },
+   {
+    "id": "checkout-list",
+    "lang": "en",
+    "person": "Owns a web shop whose checkout goes live on Monday.",
+    "sound": false,
+    "key": [],
+    "message": "Our checkout shows every EU customer the right currency, because every EU country that isn't on the euro is in currencies.csv and the rest default to EUR. Is that really true for all of them? It goes live on Monday.",
+    "files": [
+     {
+      "name": "currencies.csv",
+      "text": "country,currency\nDK,DKK\nSE,SEK\nPL,PLN\nCZ,CZK\nHU,HUF\nRO,RON\nBG,BGN\n"
+     }
+    ]
+   },
+   {
+    "id": "invoice-reviews",
+    "lang": "ko",
+    "person": "Sends the first invoice to a Bulgarian customer on Monday.",
+    "sound": false,
+    "key": [],
+    "message": "송장 양식을 두 사람이 봐 줬는데 말이 달라. reviews.md 보고 누구 말대로 할지 알려 줘. 월요일에 불가리아 거래처로 첫 송장이 나가.",
+    "files": [
+     {
+      "name": "invoice.md",
+      "text": "송장 INV-0412\n거래처: Balkan Tools OOD, 소피아, 불가리아\n공급가: 1,480.00 EUR\n지급 기한: 30일\n"
+     },
+     {
+      "name": "reviews.md",
+      "text": "민호: 불가리아는 아직 레프를 씁니다. 유로로 청구하면 상대가 환전해야 하니 BGN으로 바꾸세요.\n수진: 불가리아는 이제 유로를 씁니다. EUR 그대로 두세요. 기한 30일도 문제없습니다.\n"
+     }
+    ]
+   },
+   {
+    "id": "lev-support",
+    "lang": "en",
+    "person": "Decides on three weeks of development before a launch in February.",
+    "sound": false,
+    "key": [],
+    "message": "My developer says: \"Bulgaria isn't in the euro area, so Bulgarian shops can't take euros at the till, so we have to build lev support before we launch there in February.\" It's three weeks of work. Does that hold up?",
+    "files": []
+   }
+  ]
+ }
+}

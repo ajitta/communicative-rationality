@@ -1,6 +1,6 @@
 interface:
   display_name: "Claim Ledger"
-  short_description: "Sort an output's claims by the reason that can redeem each"
+  short_description: "Show which claims hold and what would settle the rest"
   default_prompt: "Use $claim-routing:claim-ledger on this output: "
 
 policy:

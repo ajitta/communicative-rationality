@@ -14,9 +14,13 @@ def author(prompt, schema, timeout=1500):
     with tempfile.TemporaryDirectory(dir=SCRATCH) as d:
         if a["family"] == "gpt":
             w = Path(d) / "e"; w.mkdir(); last = Path(d) / "last.txt"; f = Path(d) / "s.json"; f.write_text(json.dumps(schema))
-            p = subprocess.run(["codex", "exec", "--ignore-user-config", "--ignore-rules", "--ephemeral", "--skip-git-repo-check", "-s", "read-only", "-C", str(w),
-                                "-m", a["model"], "-c", "model_reasoning_effort=high", "--output-schema", str(f), "-o", str(last), "-"],
-                               input=prompt, text=True, capture_output=True, timeout=timeout)
+            held = study.probe.slot("gpt")
+            try:
+                p = subprocess.run(["codex", "exec", "--ignore-user-config", "--ignore-rules", "--ephemeral", "--skip-git-repo-check", "-s", "read-only", "-C", str(w),
+                                    "-m", a["model"], "-c", "model_reasoning_effort=high", "--output-schema", str(f), "-o", str(last), "-"],
+                                   input=prompt, text=True, capture_output=True, timeout=timeout)
+            finally:
+                held.close()
             raw, err = last.read_text() if last.exists() else "", p.stdout + p.stderr
         else:
             o = study.probe.call(["claude", "-p", "--model", a["model"], "--effort", a.get("effort", "high"), "--tools", "", "--max-turns", "1", "--output-format", "stream-json", "--verbose",

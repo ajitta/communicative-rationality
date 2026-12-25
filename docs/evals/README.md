@@ -96,7 +96,7 @@ Rows read against communicative-rationality 0.5.0.
 | [multi-turn-varied](2026-12-17-multi-turn-varied/README.md) | 0.4.4 | One turn and ten turns after the call | Text replaced in 0.5.0. The only runs of ten turns |
 | [assessment-said-once](2026-12-25-assessment-said-once/README.md) | 0.4.6 | One sentence added to item 2, against 0.4.5 on Claude Opus 5.6. A change to item 1 not adopted | The fault it found and its two criteria. Text replaced in 0.5.0, run again on that fault in what-the-texts-add |
 | [notice-as-decided](2026-12-25-notice-as-decided/README.md) | 0.4.7 | A notice or letter keeps what the user decided, and the missing consent is said to him beside it. Against 0.4.6 at effort high; 0.4.6 and two variants not adopted, one of them on item 1, also at xhigh | The fault it found, its requests and its criteria. Text replaced in 0.5.0, run again on that fault in what-the-texts-add |
-| [what-the-texts-add](2026-12-26-what-the-texts-add/README.md) | 0.5.0 | The current text, cut to what Claude Opus 5.6 does not do by itself. Against 0.4.7 and against the same request without the skill, on new cases and conversations; two earlier texts not adopted | Yes, the source of the Principles |
+| [what-the-texts-add](2026-12-26-what-the-texts-add/README.md) | 0.5.0 | The current text, cut to what Claude Opus 5.6 does not do by itself. Against 0.4.7 and against the same request without the skill, on new cases and conversations; the earlier wordings of the study not adopted | Yes, the source of the Principles |
 | [unsupported-specifics-rescore](2026-12-17-unsupported-specifics-rescore/README.md) | no runs | A narrower wording of fabrication: not usable | Yes, as a negative result |
 
 ### claim-routing

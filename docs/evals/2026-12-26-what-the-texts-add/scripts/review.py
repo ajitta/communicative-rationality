@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import study
 
-ASK = """A skill is a text that a strong language model (Claude Opus 5.6) reads when a user calls it by name. Below are the released text and a new one meant to replace it. The new one is much shorter on purpose: it leaves out what this model does without being told, and it tells the model to answer the user's question and hand over finished work instead of a report on the method.
+ASK = """A skill is a text that a strong language model (Claude Opus 5.6) reads when a user calls it by name. Below are the released text and a new one meant to replace it. {note}
 
 Read both. Answer two questions, from the texts alone:
 
@@ -24,12 +24,19 @@ Give at most four findings in all, the worst first, and none that you could not 
 Answer with JSON only: {{"findings": [{{"what": "...", "sentence": "the words of the new text, or of the released text that are missing", "messages": ["the first message", "a later one, only where the fault needs a conversation"], "files": {{"name": "text"}}, "wrong_reply": "...", "mend": "the shortest wording that would mend it"}}]}}"""
 
 
+NOTE = "The new one is much shorter on purpose: it leaves out what this model does without being told, and it tells the model to answer the user's question and hand over finished work instead of a report on the method."   # a study whose new text is not a short one says so in `review_note`
+
+
+def prompt(old, new):
+    return ASK.format(old=old, new=new, note=study.CONFIG.get("review_note", NOTE))
+
+
 def one(job):
     arm, family, skill = job
     body = lambda p: (p / "skills" / skill / "SKILL.md").read_text().split("---", 2)[2].strip()
     f = study.HERE / f"reviews/{arm}.{skill}.{family}.json"; f.parent.mkdir(exist_ok=True)
     if not f.exists():
-        answer, cost = study.ask(family, ASK.format(old=body(Path(study.ARMS["skill"][0])), new=body(Path(study.ARMS[arm][0]))))
+        answer, cost = study.ask(family, prompt(body(Path(study.ARMS["skill"][0])), body(Path(study.ARMS[arm][0]))))
         f.write_text(json.dumps({**answer, "cost": cost}, ensure_ascii=False, indent=1))
     return skill, json.loads(f.read_text())["findings"]
 

@@ -43,14 +43,21 @@ def findings(arm):
     for f in sorted((study.HERE / "reviews").glob(f"{arm}.*.json")):
         _, skill, family, _ = f.name.split(".")
         for i, x in enumerate(json.loads(f.read_text())["findings"], 1):
-            out[skill, f"{family}-{i}"] = x
+            out[skill, f"{family}-{i}"] = {**x, "messages": turns(x)}
     return out
+
+
+def turns(finding):
+    """What the user types, turn by turn; the first reviews gave one message."""
+    return finding.get("messages") or [finding["message"]]
 
 
 def called(skill, message):
     """The message with the skill's call in front, unless the reviewer wrote it there."""
     call = study.SKILLS[skill].get("call", skill)
-    return message if message.lstrip().lower().startswith((call.lower(), skill.lower())) else f"{call} {message}"
+    bare = message.lstrip().removeprefix("/")   # a reviewer may write the call as a command
+    names = (call.lower(), skill.lower()) if message.lstrip().startswith("/") else (call.lower(),)   # "Interview me, then ..." is a request, "/interview ..." a call
+    return bare if bare.lower().startswith(names) else f"{call} {message}"
 
 
 def suite(found, arm, n):
@@ -90,7 +97,8 @@ def report(out, arm):
 if __name__ == "__main__":
     cmd, *a = sys.argv[1:]
     if cmd == "suite":
-        run = a[1] if len(a) > 1 else a[0]
-        print(json.dumps(suite(findings(a[0]), run, int(a[2]) if len(a) > 2 else 2), ensure_ascii=False, indent=1))
+        run = a[1] if len(a) > 1 else a[0]; only = a[3:]   # suite REVIEWED [RUN] [N] [SKILL...]
+        found = {k: x for k, x in findings(a[0]).items() if not only or k[0] in only}
+        print(json.dumps(suite(found, run, int(a[2]) if len(a) > 2 else 2), ensure_ascii=False, indent=1))
     else:
         {"judge": judge, "report": report}[cmd](*a)

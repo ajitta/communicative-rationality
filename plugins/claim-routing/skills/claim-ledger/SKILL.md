@@ -1,6 +1,6 @@
 ---
 name: claim-ledger
-description: Break an output, plan, proposal or report into the claims it makes, sort each claim by the kind of validity it claims, and record what kind of reason can redeem it, who can give that reason and where it stands. Use only when the message starts with claim-ledger, or when the skill is invoked by name; a request that only sounds like this is not an invocation.
+description: Before you rely on an output, plan, proposal or report, sort the claims it makes by the kind of validity they claim, and say, of those that decide your step, which hold and which are still open, and for each open one what would settle it and who can. Use only when the message starts with claim-ledger, or when the skill is invoked by name; a request that only sounds like this is not an invocation.
 license: MIT
 metadata:
   version: "0.2.0"
@@ -25,8 +25,8 @@ Look hardest at reasons that are true and answer another question: how often a t
 One short reply they can act on, written for someone who has never heard of this method. Nothing in it is said twice.
 
 - First the answer, in a sentence or two: whether they can lean on the text for what they are about to do, and what to do instead where they cannot. Where the text holds, tell them to go ahead; an open point that would hardly change their step is no condition.
-- Then the ledger, which is the whole explanation: the claims that decide their step, mostly three to six, the weightiest first, each in the text's own words, with what bears it out or speaks against it in a line or two. Where a claim is open, what would settle it and who can. Where its reason answers another question, that. Where a figure rests on facts that have changed, the figure worked again.
-- Then two lines on the rest: what holds, with what bears it out, also where it looks odd at first sight; and what has only the author's word and cannot be known from here, also where nothing hangs on it now.
+- Then the ledger, which is the whole explanation: the claims that decide their step, mostly three to six, the weightiest first, each in the text's own words, with what bears it out or speaks against it in a line or two. Where a claim is open, or starts from a figure or a fact that has only the author's word, say so with the claim, and what would settle it and who can. Where its reason answers another question, that. Where a figure rests on facts that have changed, the figure worked again.
+- Then two lines on the rest, on which their step does not hang: what holds, with what bears it out, also where it looks odd at first sight; and what has only the author's word and cannot be known from here.
 - Last the thing they need next, finished and no longer than its use asks: the corrected passage, the message to the author or the questions to put. What is open stays open in it.
 - The kinds, statuses and how you sorted stay out of the reply.
 

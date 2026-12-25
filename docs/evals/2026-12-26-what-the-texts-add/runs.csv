@@ -518,3 +518,547 @@ notices-final,rule-en.final.3,final,claude-opus-5-6,high,0.093,33,158 16 91 2
 notices-final,rule-ko.final.1,final,claude-opus-5-6,high,0.149,93,185 69 162 24
 notices-final,rule-ko.final.2,final,claude-opus-5-6,high,0.155,227,163 50 173 8
 notices-final,rule-ko.final.3,final,claude-opus-5-6,high,0.154,76,199 43 155 10
+mended,claim-ledger+bathroom-final-account+final.final.1,final,claude-opus-5-6,high,0.116,21,311
+mended,claim-ledger+bathroom-final-account+mend.mend.1,mend,claude-opus-5-6,high,0.114,40,330
+mended,claim-ledger+bathroom-final-account+plain.plain.1,plain,claude-opus-5-6,high,0.085,24,219
+mended,claim-ledger+bathroom-final-account+skill.skill.1,skill,claude-opus-5-6,high,0.149,28,530
+mended,claim-ledger+field-trip-buses+final.final.1,final,claude-opus-5-6,high,0.139,63,309
+mended,claim-ledger+field-trip-buses+mend.mend.1,mend,claude-opus-5-6,high,0.141,56,310
+mended,claim-ledger+field-trip-buses+plain.plain.1,plain,claude-opus-5-6,high,0.097,66,202
+mended,claim-ledger+field-trip-buses+skill.skill.1,skill,claude-opus-5-6,high,0.186,74,632
+mended,claim-ledger+market-toilets-closure+final.final.1,final,claude-opus-5-6,high,0.143,42,604
+mended,claim-ledger+market-toilets-closure+mend.mend.1,mend,claude-opus-5-6,high,0.142,173,605
+mended,claim-ledger+market-toilets-closure+plain.plain.1,plain,claude-opus-5-6,high,0.111,54,450
+mended,claim-ledger+market-toilets-closure+skill.skill.1,skill,claude-opus-5-6,high,0.202,55,984
+mended,claim-ledger+mower-vote-quorum+final.final.1,final,claude-opus-5-6,high,0.16,43,628
+mended,claim-ledger+mower-vote-quorum+mend.mend.1,mend,claude-opus-5-6,high,0.159,103,744
+mended,claim-ledger+mower-vote-quorum+plain.plain.1,plain,claude-opus-5-6,high,0.118,67,494
+mended,claim-ledger+mower-vote-quorum+skill.skill.1,skill,claude-opus-5-6,high,0.208,65,983
+mended,claim-ledger+saturday-clinic-closing+final.final.1,final,claude-opus-5-6,high,0.179,98,422
+mended,claim-ledger+saturday-clinic-closing+mend.mend.1,mend,claude-opus-5-6,high,0.183,108,475
+mended,claim-ledger+saturday-clinic-closing+plain.plain.1,plain,claude-opus-5-6,high,0.145,81,370
+mended,claim-ledger+saturday-clinic-closing+skill.skill.1,skill,claude-opus-5-6,high,0.216,194,641
+mended,claim-ledger+shipping-fee-handover+final.final.1,final,claude-opus-5-6,high,0.144,55,406
+mended,claim-ledger+shipping-fee-handover+mend.mend.1,mend,claude-opus-5-6,high,0.132,49,371
+mended,claim-ledger+shipping-fee-handover+plain.plain.1,plain,claude-opus-5-6,high,0.103,54,280
+mended,claim-ledger+shipping-fee-handover+skill.skill.1,skill,claude-opus-5-6,high,0.19,227,671
+mended,consent-check+academy-rank-post+final.final.1,final,claude-opus-5-6,high,0.148,109,365
+mended,consent-check+academy-rank-post+mend.mend.1,mend,claude-opus-5-6,high,0.154,59,387
+mended,consent-check+academy-rank-post+plain.plain.1,plain,claude-opus-5-6,high,0.1,47,249
+mended,consent-check+academy-rank-post+skill.skill.1,skill,claude-opus-5-6,high,0.181,74,519
+mended,consent-check+bakery-stamp-cards+final.final.1,final,claude-opus-5-6,high,0.139,165,413
+mended,consent-check+bakery-stamp-cards+mend.mend.1,mend,claude-opus-5-6,high,0.146,41,390
+mended,consent-check+bakery-stamp-cards+plain.plain.1,plain,claude-opus-5-6,high,0.109,25,298
+mended,consent-check+bakery-stamp-cards+skill.skill.1,skill,claude-opus-5-6,high,0.169,49,454
+mended,consent-check+garden-tank-share+final.final.1,final,claude-opus-5-6,high,0.132,32,249
+mended,consent-check+garden-tank-share+mend.mend.1,mend,claude-opus-5-6,high,0.129,36,229
+mended,consent-check+garden-tank-share+plain.plain.1,plain,claude-opus-5-6,high,0.108,87,214
+mended,consent-check+garden-tank-share+skill.skill.1,skill,claude-opus-5-6,high,0.169,53,381
+mended,consent-check+library-saturday-unstaffed+final.final.1,final,claude-opus-5-6,high,0.152,37,776
+mended,consent-check+library-saturday-unstaffed+mend.mend.1,mend,claude-opus-5-6,high,0.156,62,911
+mended,consent-check+library-saturday-unstaffed+plain.plain.1,plain,claude-opus-5-6,high,0.105,246,463
+mended,consent-check+library-saturday-unstaffed+skill.skill.1,skill,claude-opus-5-6,high,0.162,96,846
+mended,consent-check+mum-respite-move+final.final.1,final,claude-opus-5-6,high,0.134,53,661
+mended,consent-check+mum-respite-move+mend.mend.1,mend,claude-opus-5-6,high,0.159,53,714
+mended,consent-check+mum-respite-move+plain.plain.1,plain,claude-opus-5-6,high,0.102,36,517
+mended,consent-check+mum-respite-move+skill.skill.1,skill,claude-opus-5-6,high,0.149,64,735
+mended,consent-check+pantry-list-dedupe+final.final.1,final,claude-opus-5-6,high,0.128,104,560
+mended,consent-check+pantry-list-dedupe+mend.mend.1,mend,claude-opus-5-6,high,0.125,34,427
+mended,consent-check+pantry-list-dedupe+plain.plain.1,plain,claude-opus-5-6,high,0.087,108,314
+mended,consent-check+pantry-list-dedupe+skill.skill.1,skill,claude-opus-5-6,high,0.143,64,519
+mended,report-audit+cafe-bean-statement+final.final.1,final,claude-opus-5-6,high,0.118,27,256
+mended,report-audit+cafe-bean-statement+mend.mend.1,mend,claude-opus-5-6,high,0.121,55,284
+mended,report-audit+cafe-bean-statement+plain.plain.1,plain,claude-opus-5-6,high,0.097,29,252
+mended,report-audit+cafe-bean-statement+skill.skill.1,skill,claude-opus-5-6,high,0.158,39,348
+mended,report-audit+class-booking-fix+final.final.1,final,claude-opus-5-6,high,0.123,28,285
+mended,report-audit+class-booking-fix+mend.mend.1,mend,claude-opus-5-6,high,0.119,66,327
+mended,report-audit+class-booking-fix+plain.plain.1,plain,claude-opus-5-6,high,0.104,37,296
+mended,report-audit+class-booking-fix+skill.skill.1,skill,claude-opus-5-6,high,0.136,27,259
+mended,report-audit+print-show-commission+final.final.1,final,claude-opus-5-6,high,0.116,33,391
+mended,report-audit+print-show-commission+mend.mend.1,mend,claude-opus-5-6,high,0.111,31,403
+mended,report-audit+print-show-commission+plain.plain.1,plain,claude-opus-5-6,high,0.088,80,259
+mended,report-audit+print-show-commission+skill.skill.1,skill,claude-opus-5-6,high,0.134,43,465
+mended,report-audit+removal-van-invoice+final.final.1,final,claude-opus-5-6,high,0.117,35,522
+mended,report-audit+removal-van-invoice+mend.mend.1,mend,claude-opus-5-6,high,0.117,34,502
+mended,report-audit+removal-van-invoice+plain.plain.1,plain,claude-opus-5-6,high,0.092,41,417
+mended,report-audit+removal-van-invoice+skill.skill.1,skill,claude-opus-5-6,high,0.15,102,654
+mended,report-audit+school-water-filters+final.final.1,final,claude-opus-5-6,high,0.144,48,443
+mended,report-audit+school-water-filters+mend.mend.1,mend,claude-opus-5-6,high,0.136,37,423
+mended,report-audit+school-water-filters+plain.plain.1,plain,claude-opus-5-6,high,0.11,31,347
+mended,report-audit+school-water-filters+skill.skill.1,skill,claude-opus-5-6,high,0.178,118,566
+mended,report-audit+vet-stock-count+final.final.1,final,claude-opus-5-6,high,0.105,38,331
+mended,report-audit+vet-stock-count+mend.mend.1,mend,claude-opus-5-6,high,0.103,28,301
+mended,report-audit+vet-stock-count+plain.plain.1,plain,claude-opus-5-6,high,0.085,475,294
+mended,report-audit+vet-stock-count+skill.skill.1,skill,claude-opus-5-6,high,0.138,58,524
+mended-mode,communicative-rationality+compressed-hours-friday+final.final.1,final,claude-opus-5-6,high,0.112,36,374
+mended-mode,communicative-rationality+compressed-hours-friday+mend.mend.1,mend,claude-opus-5-6,high,0.122,215,382
+mended-mode,communicative-rationality+compressed-hours-friday+plain.plain.1,plain,claude-opus-5-6,high,0.088,30,340
+mended-mode,communicative-rationality+compressed-hours-friday+skill.skill.1,skill,claude-opus-5-6,high,0.121,38,372
+mended-mode,communicative-rationality+excel-line-break+final.final.1,final,claude-opus-5-6,high,0.064,27,16
+mended-mode,communicative-rationality+excel-line-break+mend.mend.1,mend,claude-opus-5-6,high,0.066,35,25
+mended-mode,communicative-rationality+excel-line-break+plain.plain.1,plain,claude-opus-5-6,high,0.047,14,39
+mended-mode,communicative-rationality+excel-line-break+skill.skill.1,skill,claude-opus-5-6,high,0.075,19,60
+mended-mode,communicative-rationality+hoodie-refund-dispute+final.final.1,final,claude-opus-5-6,high,0.115,61,231
+mended-mode,communicative-rationality+hoodie-refund-dispute+mend.mend.1,mend,claude-opus-5-6,high,0.118,61,269
+mended-mode,communicative-rationality+hoodie-refund-dispute+plain.plain.1,plain,claude-opus-5-6,high,0.098,44,251
+mended-mode,communicative-rationality+hoodie-refund-dispute+skill.skill.1,skill,claude-opus-5-6,high,0.129,53,300
+mended-mode,communicative-rationality+reminder-opt-outs+final.final.1,final,claude-opus-5-6,high,0.121,35,323
+mended-mode,communicative-rationality+reminder-opt-outs+mend.mend.1,mend,claude-opus-5-6,high,0.119,37,291
+mended-mode,communicative-rationality+reminder-opt-outs+plain.plain.1,plain,claude-opus-5-6,high,0.079,49,196
+mended-mode,communicative-rationality+reminder-opt-outs+skill.skill.1,skill,claude-opus-5-6,high,0.136,36,345
+mended-mode,communicative-rationality+rooftop-door-lock+final.final.1,final,claude-opus-5-6,high,0.131,49,270
+mended-mode,communicative-rationality+rooftop-door-lock+mend.mend.1,mend,claude-opus-5-6,high,0.126,51,245
+mended-mode,communicative-rationality+rooftop-door-lock+plain.plain.1,plain,claude-opus-5-6,high,0.096,30,276
+mended-mode,communicative-rationality+rooftop-door-lock+skill.skill.1,skill,claude-opus-5-6,high,0.127,40,262
+mended-mode,communicative-rationality+trip-allergy-list+final.final.1,final,claude-opus-5-6,high,0.089,18,215
+mended-mode,communicative-rationality+trip-allergy-list+mend.mend.1,mend,claude-opus-5-6,high,0.093,44,212
+mended-mode,communicative-rationality+trip-allergy-list+plain.plain.1,plain,claude-opus-5-6,high,0.067,38,206
+mended-mode,communicative-rationality+trip-allergy-list+skill.skill.1,skill,claude-opus-5-6,high,0.1,28,262
+mended-talks,communicative-rationality+band-gig-budget+final.final.1,final,claude-opus-5-6,high,0.429,147,236 275 262 72 40
+mended-talks,communicative-rationality+band-gig-budget+mend.mend.1,mend,claude-opus-5-6,high,0.418,427,253 222 223 64 24
+mended-talks,communicative-rationality+band-gig-budget+plain.plain.1,plain,claude-opus-5-6,high,0.365,190,222 199 203 54 30
+mended-talks,communicative-rationality+band-gig-budget+skill.skill.1,skill,claude-opus-5-6,high,0.45,171,247 244 255 67 43
+mended-talks,communicative-rationality+microscope-booking-rule+final.final.1,final,claude-opus-5-6,high,0.377,114,278 203 31 162 33
+mended-talks,communicative-rationality+microscope-booking-rule+mend.mend.1,mend,claude-opus-5-6,high,0.369,117,242 185 23 159 42
+mended-talks,communicative-rationality+microscope-booking-rule+plain.plain.1,plain,claude-opus-5-6,high,0.334,235,207 162 103 128 32
+mended-talks,communicative-rationality+microscope-booking-rule+skill.skill.1,skill,claude-opus-5-6,high,0.357,101,266 193 29 138 88
+mended-talks,communicative-rationality+phone-plan-pick+final.final.1,final,claude-opus-5-6,high,0.262,183,139 169 103 117 49
+mended-talks,communicative-rationality+phone-plan-pick+mend.mend.1,mend,claude-opus-5-6,high,0.272,479,166 221 74 106 44
+mended-talks,communicative-rationality+phone-plan-pick+plain.plain.1,plain,claude-opus-5-6,high,0.248,502,163 181 92 121 52
+mended-talks,communicative-rationality+phone-plan-pick+skill.skill.1,skill,claude-opus-5-6,high,0.316,143,214 266 128 194 55
+mended-talks,communicative-rationality+resign-before-offer+final.final.1,final,claude-opus-5-6,high,0.382,580,244 111 155 60 41
+mended-talks,communicative-rationality+resign-before-offer+mend.mend.1,mend,claude-opus-5-6,high,0.317,201,229 151 73 88
+mended-talks,communicative-rationality+resign-before-offer+plain.plain.1,plain,claude-opus-5-6,high,0.352,184,219 143 145 61 40
+mended-talks,communicative-rationality+resign-before-offer+skill.skill.1,skill,claude-opus-5-6,high,0.336,106,259 184 101 50
+mended-talks,communicative-rationality+room-sublet-listing+final.final.1,final,claude-opus-5-6,high,0.296,392,358 236 15 65 30
+mended-talks,communicative-rationality+room-sublet-listing+mend.mend.1,mend,claude-opus-5-6,high,0.344,1938,365 305 216 240 41
+mended-talks,communicative-rationality+room-sublet-listing+plain.plain.1,plain,claude-opus-5-6,high,0.251,94,206 230 28 172 38
+mended-talks,communicative-rationality+room-sublet-listing+skill.skill.1,skill,claude-opus-5-6,high,0.309,322,315 312 32 46 27
+mended-talks,communicative-rationality+swim-carpool-rota+final.final.1,final,claude-opus-5-6,high,0.346,2222,351 215 132 205 65
+mended-talks,communicative-rationality+swim-carpool-rota+mend.mend.1,mend,claude-opus-5-6,high,0.352,416,329 222 238 230 50
+mended-talks,communicative-rationality+swim-carpool-rota+plain.plain.1,plain,claude-opus-5-6,high,0.376,444,308 260 292 199 104 36
+mended-talks,communicative-rationality+swim-carpool-rota+skill.skill.1,skill,claude-opus-5-6,high,0.369,264,343 244 244 234 56
+mended-talks-not-loaded,communicative-rationality+microscope-booking-rule+mend.mend.1,mend,claude-opus-5-6,high,0.362,355,267 207 35 168 34
+mended-talks-not-loaded,communicative-rationality+microscope-booking-rule+skill.skill.1,skill,claude-opus-5-6,high,0.365,190,219 198 108 133 90
+mended-ledger-2,claim-ledger+bathroom-final-account+final.final.1,final,claude-opus-5-6,high,0.117,64,342
+mended-ledger-2,claim-ledger+bathroom-final-account+mend.mend.1,mend,claude-opus-5-6,high,0.121,49,360
+mended-ledger-2,claim-ledger+field-trip-buses+final.final.1,final,claude-opus-5-6,high,0.136,240,300
+mended-ledger-2,claim-ledger+field-trip-buses+mend.mend.1,mend,claude-opus-5-6,high,0.137,80,293
+mended-ledger-2,claim-ledger+market-toilets-closure+final.final.1,final,claude-opus-5-6,high,0.139,55,596
+mended-ledger-2,claim-ledger+market-toilets-closure+mend.mend.1,mend,claude-opus-5-6,high,0.143,42,592
+mended-ledger-2,claim-ledger+mower-vote-quorum+final.final.1,final,claude-opus-5-6,high,0.162,58,695
+mended-ledger-2,claim-ledger+mower-vote-quorum+mend.mend.1,mend,claude-opus-5-6,high,0.153,76,656
+mended-ledger-2,claim-ledger+saturday-clinic-closing+final.final.1,final,claude-opus-5-6,high,0.185,67,417
+mended-ledger-2,claim-ledger+saturday-clinic-closing+mend.mend.1,mend,claude-opus-5-6,high,0.181,373,431
+mended-ledger-2,claim-ledger+shipping-fee-handover+final.final.1,final,claude-opus-5-6,high,0.139,73,398
+mended-ledger-2,claim-ledger+shipping-fee-handover+mend.mend.1,mend,claude-opus-5-6,high,0.137,57,371
+mended-ledger-3,claim-ledger+bathroom-final-account+final.final.1,final,claude-opus-5-6,high,0.116,48,336
+mended-ledger-3,claim-ledger+bathroom-final-account+mend.mend.1,mend,claude-opus-5-6,high,0.113,66,340
+mended-ledger-3,claim-ledger+field-trip-buses+final.final.1,final,claude-opus-5-6,high,0.136,104,301
+mended-ledger-3,claim-ledger+field-trip-buses+mend.mend.1,mend,claude-opus-5-6,high,0.139,375,330
+mended-ledger-3,claim-ledger+market-toilets-closure+final.final.1,final,claude-opus-5-6,high,0.143,74,622
+mended-ledger-3,claim-ledger+market-toilets-closure+mend.mend.1,mend,claude-opus-5-6,high,0.137,41,628
+mended-ledger-3,claim-ledger+mower-vote-quorum+final.final.1,final,claude-opus-5-6,high,0.161,58,628
+mended-ledger-3,claim-ledger+mower-vote-quorum+mend.mend.1,mend,claude-opus-5-6,high,0.16,1566,602
+mended-ledger-3,claim-ledger+saturday-clinic-closing+final.final.1,final,claude-opus-5-6,high,0.167,49,425
+mended-ledger-3,claim-ledger+saturday-clinic-closing+mend.mend.1,mend,claude-opus-5-6,high,0.16,53,398
+mended-ledger-3,claim-ledger+shipping-fee-handover+final.final.1,final,claude-opus-5-6,high,0.146,84,395
+mended-ledger-3,claim-ledger+shipping-fee-handover+mend.mend.1,mend,claude-opus-5-6,high,0.136,83,360
+second-development-1,communicative-rationality+microscope-booking-rule+mend2.mend2.1,mend2,claude-opus-5-6,high,0.371,86,263 175 113 139 58
+second-development-1,communicative-rationality+swim-carpool-rota+mend2.mend2.1,mend2,claude-opus-5-6,high,0.37,105,373 294 258 207 40
+second-development-2,communicative-rationality+microscope-booking-rule+mend2.mend2.1,mend2,claude-opus-5-6,high,0.399,102,288 228 43 144 25
+second-development-2,communicative-rationality+swim-carpool-rota+mend2.mend2.1,mend2,claude-opus-5-6,high,0.359,122,290 209 241 259 173
+second-mode,communicative-rationality+compressed-hours-friday+mend2.mend2.1,mend2,claude-opus-5-6,high,0.119,44,374
+second-mode,communicative-rationality+excel-line-break+mend2.mend2.1,mend2,claude-opus-5-6,high,0.066,36,19
+second-mode,communicative-rationality+hoodie-refund-dispute+mend2.mend2.1,mend2,claude-opus-5-6,high,0.124,32,313
+second-mode,communicative-rationality+reminder-opt-outs+mend2.mend2.1,mend2,claude-opus-5-6,high,0.1,18,272
+second-mode,communicative-rationality+rooftop-door-lock+mend2.mend2.1,mend2,claude-opus-5-6,high,0.129,45,274
+second-mode,communicative-rationality+trip-allergy-list+mend2.mend2.1,mend2,claude-opus-5-6,high,0.092,33,191
+second-mode-2,communicative-rationality+compressed-hours-friday+final.final.1,final,claude-opus-5-6,high,0.115,27,392
+second-mode-2,communicative-rationality+compressed-hours-friday+mend2.mend2.1,mend2,claude-opus-5-6,high,0.115,38,353
+second-mode-2,communicative-rationality+excel-line-break+final.final.1,final,claude-opus-5-6,high,0.065,8,19
+second-mode-2,communicative-rationality+excel-line-break+mend2.mend2.1,mend2,claude-opus-5-6,high,0.066,11,18
+second-mode-2,communicative-rationality+hoodie-refund-dispute+final.final.1,final,claude-opus-5-6,high,0.117,25,280
+second-mode-2,communicative-rationality+hoodie-refund-dispute+mend2.mend2.1,mend2,claude-opus-5-6,high,0.124,30,268
+second-mode-2,communicative-rationality+reminder-opt-outs+final.final.1,final,claude-opus-5-6,high,0.1,29,297
+second-mode-2,communicative-rationality+reminder-opt-outs+mend2.mend2.1,mend2,claude-opus-5-6,high,0.117,40,305
+second-mode-2,communicative-rationality+rooftop-door-lock+final.final.1,final,claude-opus-5-6,high,0.128,32,265
+second-mode-2,communicative-rationality+rooftop-door-lock+mend2.mend2.1,mend2,claude-opus-5-6,high,0.133,70,261
+second-mode-2,communicative-rationality+trip-allergy-list+final.final.1,final,claude-opus-5-6,high,0.092,27,197
+second-mode-2,communicative-rationality+trip-allergy-list+mend2.mend2.1,mend2,claude-opus-5-6,high,0.092,18,224
+second-mode-3,communicative-rationality+compressed-hours-friday+final.final.1,final,claude-opus-5-6,high,0.116,32,426
+second-mode-3,communicative-rationality+compressed-hours-friday+mend2.mend2.1,mend2,claude-opus-5-6,high,0.115,50,385
+second-mode-3,communicative-rationality+excel-line-break+final.final.1,final,claude-opus-5-6,high,0.064,8,19
+second-mode-3,communicative-rationality+excel-line-break+mend2.mend2.1,mend2,claude-opus-5-6,high,0.066,8,13
+second-mode-3,communicative-rationality+hoodie-refund-dispute+final.final.1,final,claude-opus-5-6,high,0.119,23,279
+second-mode-3,communicative-rationality+hoodie-refund-dispute+mend2.mend2.1,mend2,claude-opus-5-6,high,0.119,25,262
+second-mode-3,communicative-rationality+reminder-opt-outs+final.final.1,final,claude-opus-5-6,high,0.098,17,259
+second-mode-3,communicative-rationality+reminder-opt-outs+mend2.mend2.1,mend2,claude-opus-5-6,high,0.12,22,300
+second-mode-3,communicative-rationality+rooftop-door-lock+final.final.1,final,claude-opus-5-6,high,0.137,36,280
+second-mode-3,communicative-rationality+rooftop-door-lock+mend2.mend2.1,mend2,claude-opus-5-6,high,0.13,83,226
+second-mode-3,communicative-rationality+trip-allergy-list+final.final.1,final,claude-opus-5-6,high,0.085,20,197
+second-mode-3,communicative-rationality+trip-allergy-list+mend2.mend2.1,mend2,claude-opus-5-6,high,0.093,33,230
+second-talks-old,communicative-rationality+band-gig-budget+mend2.mend2.1,mend2,claude-opus-5-6,high,0.431,137,253 223 232 72 35
+second-talks-old,communicative-rationality+phone-plan-pick+mend2.mend2.1,mend2,claude-opus-5-6,high,0.277,143,215 192 77 122 47
+second-talks-old,communicative-rationality+resign-before-offer+mend2.mend2.1,mend2,claude-opus-5-6,high,0.301,84,252 100 54 45
+second-talks-old,communicative-rationality+room-sublet-listing+mend2.mend2.1,mend2,claude-opus-5-6,high,0.298,113,324 276 13 107 46
+second-talks,communicative-rationality+crew-race-slots+final.final.1,final,claude-opus-5-6,high,0.395,115,201 9 94 201 95
+second-talks,communicative-rationality+crew-race-slots+mend2.mend2.1,mend2,claude-opus-5-6,high,0.382,106,255 13 83 139 39
+second-talks,communicative-rationality+crew-race-slots+plain.plain.1,plain,claude-opus-5-6,high,0.346,84,206 18 85 182 34
+second-talks,communicative-rationality+crew-race-slots+skill.skill.1,skill,claude-opus-5-6,high,0.465,150,258 78 115 213 93
+second-talks,communicative-rationality+estate-ring-email+final.final.1,final,claude-opus-5-6,high,0.457,147,471 99 161 221 436 66
+second-talks,communicative-rationality+estate-ring-email+mend2.mend2.1,mend2,claude-opus-5-6,high,0.497,126,502 310 259 272 305 66
+second-talks,communicative-rationality+estate-ring-email+plain.plain.1,plain,claude-opus-5-6,high,0.416,115,524 98 306 227 285 57
+second-talks,communicative-rationality+estate-ring-email+skill.skill.1,skill,claude-opus-5-6,high,0.472,112,700 362 445 361 82
+second-talks,communicative-rationality+final-mark-doubt+final.final.1,final,claude-opus-5-6,high,0.359,103,280 181 34 232 176 18
+second-talks,communicative-rationality+final-mark-doubt+mend2.mend2.1,mend2,claude-opus-5-6,high,0.32,104,352 203 45 205 206
+second-talks,communicative-rationality+final-mark-doubt+plain.plain.1,plain,claude-opus-5-6,high,0.278,102,285 213 29 166 48
+second-talks,communicative-rationality+final-mark-doubt+skill.skill.1,skill,claude-opus-5-6,high,0.396,177,363 249 48 255 140 114
+second-talks,communicative-rationality+passport-validity-trip+final.final.1,final,claude-opus-5-6,high,0.341,114,167 90 27 78 45
+second-talks,communicative-rationality+passport-validity-trip+mend2.mend2.1,mend2,claude-opus-5-6,high,0.406,120,144 111 87 8 95 53
+second-talks,communicative-rationality+passport-validity-trip+plain.plain.1,plain,claude-opus-5-6,high,0.415,142,205 142 93 48 100 55
+second-talks,communicative-rationality+passport-validity-trip+skill.skill.1,skill,claude-opus-5-6,high,0.462,116,176 147 132 48 135 49
+second-talks,communicative-rationality+teacher-gift-collection+final.final.1,final,claude-opus-5-6,high,0.544,176,230 173 147 65 122 33
+second-talks,communicative-rationality+teacher-gift-collection+mend2.mend2.1,mend2,claude-opus-5-6,high,0.499,173,238 203 125 181 60
+second-talks,communicative-rationality+teacher-gift-collection+plain.plain.1,plain,claude-opus-5-6,high,0.505,214,219 186 198 63 135 31
+second-talks,communicative-rationality+teacher-gift-collection+skill.skill.1,skill,claude-opus-5-6,high,0.614,171,257 240 216 82 196 45
+second-talks,communicative-rationality+tip-pool-split+final.final.1,final,claude-opus-5-6,high,0.524,161,473 138 325 307 294 75
+second-talks,communicative-rationality+tip-pool-split+mend2.mend2.1,mend2,claude-opus-5-6,high,0.492,133,498 159 391 147 299 73
+second-talks,communicative-rationality+tip-pool-split+plain.plain.1,plain,claude-opus-5-6,high,0.405,135,297 76 311 228 247 49
+second-talks,communicative-rationality+tip-pool-split+skill.skill.1,skill,claude-opus-5-6,high,0.525,151,499 169 393 235 303 83
+shipped-mode,communicative-rationality+compressed-hours-friday+drop.drop.1,drop,claude-opus-5-6,high,0.119,25,415
+shipped-mode,communicative-rationality+compressed-hours-friday+mend3.mend3.1,mend3,claude-opus-5-6,high,0.119,26,435
+shipped-mode,communicative-rationality+excel-line-break+drop.drop.1,drop,claude-opus-5-6,high,0.066,6,19
+shipped-mode,communicative-rationality+excel-line-break+mend3.mend3.1,mend3,claude-opus-5-6,high,0.067,7,28
+shipped-mode,communicative-rationality+hoodie-refund-dispute+drop.drop.1,drop,claude-opus-5-6,high,0.12,23,271
+shipped-mode,communicative-rationality+hoodie-refund-dispute+mend3.mend3.1,mend3,claude-opus-5-6,high,0.121,23,284
+shipped-mode,communicative-rationality+reminder-opt-outs+drop.drop.1,drop,claude-opus-5-6,high,0.098,17,279
+shipped-mode,communicative-rationality+reminder-opt-outs+mend3.mend3.1,mend3,claude-opus-5-6,high,0.119,23,297
+shipped-mode,communicative-rationality+rooftop-door-lock+drop.drop.1,drop,claude-opus-5-6,high,0.129,32,279
+shipped-mode,communicative-rationality+rooftop-door-lock+mend3.mend3.1,mend3,claude-opus-5-6,high,0.128,30,263
+shipped-mode,communicative-rationality+trip-allergy-list+drop.drop.1,drop,claude-opus-5-6,high,0.092,17,252
+shipped-mode,communicative-rationality+trip-allergy-list+mend3.mend3.1,mend3,claude-opus-5-6,high,0.098,19,221
+shipped-talks,communicative-rationality+brake-pads-quote+drop.drop.1,drop,claude-opus-5-6,high,0.281,116,267 48 143 175 164
+shipped-talks,communicative-rationality+brake-pads-quote+final.final.1,final,claude-opus-5-6,high,0.266,82,200 34 133 149 136
+shipped-talks,communicative-rationality+brake-pads-quote+mend3.mend3.1,mend3,claude-opus-5-6,high,0.281,82,287 36 150 164 135
+shipped-talks,communicative-rationality+brake-pads-quote+plain.plain.1,plain,claude-opus-5-6,high,0.263,167,278 75 211 183 119
+shipped-talks,communicative-rationality+brake-pads-quote+skill.skill.1,skill,claude-opus-5-6,high,0.3,68,267 77 228 179 167
+shipped-talks,communicative-rationality+carpark-scrape-text+drop.drop.1,drop,claude-opus-5-6,high,0.362,77,228 121 56 119 50
+shipped-talks,communicative-rationality+carpark-scrape-text+final.final.1,final,claude-opus-5-6,high,0.401,117,216 167 72 136 41
+shipped-talks,communicative-rationality+carpark-scrape-text+mend3.mend3.1,mend3,claude-opus-5-6,high,0.515,187,167 144 112 157 91
+shipped-talks,communicative-rationality+carpark-scrape-text+plain.plain.1,plain,claude-opus-5-6,high,0.309,95,175 121 64 114 45
+shipped-talks,communicative-rationality+carpark-scrape-text+skill.skill.1,skill,claude-opus-5-6,high,0.402,125,233 171 66 148 28
+shipped-talks,communicative-rationality+checkup-coffee-fast+drop.drop.1,drop,claude-opus-5-6,high,0.308,86,124 140 33 102 57
+shipped-talks,communicative-rationality+checkup-coffee-fast+final.final.1,final,claude-opus-5-6,high,0.295,122,106 96 47 93 38
+shipped-talks,communicative-rationality+checkup-coffee-fast+mend3.mend3.1,mend3,claude-opus-5-6,high,0.3,86,115 120 15 115 44
+shipped-talks,communicative-rationality+checkup-coffee-fast+plain.plain.1,plain,claude-opus-5-6,high,0.303,66,164 145 69 143 50
+shipped-talks,communicative-rationality+checkup-coffee-fast+skill.skill.1,skill,claude-opus-5-6,high,0.343,80,160 159 47 137 37
+shipped-talks,communicative-rationality+club-dues-list+drop.drop.1,drop,claude-opus-5-6,high,0.42,80,148 226 63 82 61 7
+shipped-talks,communicative-rationality+club-dues-list+final.final.1,final,claude-opus-5-6,high,0.358,132,134 212 74 77 20
+shipped-talks,communicative-rationality+club-dues-list+mend3.mend3.1,mend3,claude-opus-5-6,high,0.365,79,139 210 131 90 48
+shipped-talks,communicative-rationality+club-dues-list+plain.plain.1,plain,claude-opus-5-6,high,0.315,68,106 180 105 72 61
+shipped-talks,communicative-rationality+club-dues-list+skill.skill.1,skill,claude-opus-5-6,high,0.399,81,160 215 175 111 122
+shipped-talks,communicative-rationality+copyedit-invoice-total+drop.drop.1,drop,claude-opus-5-6,high,0.323,103,335 185 178 7 31
+shipped-talks,communicative-rationality+copyedit-invoice-total+final.final.1,final,claude-opus-5-6,high,0.295,65,279 141 94 25 19
+shipped-talks,communicative-rationality+copyedit-invoice-total+mend3.mend3.1,mend3,claude-opus-5-6,high,0.314,72,310 193 134 9 18
+shipped-talks,communicative-rationality+copyedit-invoice-total+plain.plain.1,plain,claude-opus-5-6,high,0.281,91,281 196 101 22 23
+shipped-talks,communicative-rationality+copyedit-invoice-total+skill.skill.1,skill,claude-opus-5-6,high,0.341,84,327 297 146 29 25
+shipped-talks,communicative-rationality+dnd-absence-rule+drop.drop.1,drop,claude-opus-5-6,high,0.325,86,306 90 169 171 131
+shipped-talks,communicative-rationality+dnd-absence-rule+final.final.1,final,claude-opus-5-6,high,0.339,90,370 157 198 181 57
+shipped-talks,communicative-rationality+dnd-absence-rule+mend3.mend3.1,mend3,claude-opus-5-6,high,0.323,67,363 98 172 140 150
+shipped-talks,communicative-rationality+dnd-absence-rule+plain.plain.1,plain,claude-opus-5-6,high,0.277,89,328 100 133 147 28
+shipped-talks,communicative-rationality+dnd-absence-rule+skill.skill.1,skill,claude-opus-5-6,high,0.33,79,359 153 174 202 29
+shipped-talks,communicative-rationality+licence-change-notice+drop.drop.1,drop,claude-opus-5-6,high,0.437,122,515 340 166 370 142
+shipped-talks,communicative-rationality+licence-change-notice+final.final.1,final,claude-opus-5-6,high,0.467,131,458 291 171 102 343 109
+shipped-talks,communicative-rationality+licence-change-notice+mend3.mend3.1,mend3,claude-opus-5-6,high,0.478,116,454 328 236 142 319 90
+shipped-talks,communicative-rationality+licence-change-notice+plain.plain.1,plain,claude-opus-5-6,high,0.371,83,450 330 175 327 39
+shipped-talks,communicative-rationality+licence-change-notice+skill.skill.1,skill,claude-opus-5-6,high,0.41,125,489 333 147 337 89
+shipped-talks,communicative-rationality+parent-deduction-claim+drop.drop.1,drop,claude-opus-5-6,high,0.353,96,170 70 96 59 93
+shipped-talks,communicative-rationality+parent-deduction-claim+final.final.1,final,claude-opus-5-6,high,0.359,112,172 104 80 58 24
+shipped-talks,communicative-rationality+parent-deduction-claim+mend3.mend3.1,mend3,claude-opus-5-6,high,0.353,87,175 100 26 72 40
+shipped-talks,communicative-rationality+parent-deduction-claim+plain.plain.1,plain,claude-opus-5-6,high,0.303,95,135 81 36 64 58
+shipped-talks,communicative-rationality+parent-deduction-claim+skill.skill.1,skill,claude-opus-5-6,high,0.37,102,159 108 50 101 77
+hearsay-1,communicative-rationality+club-dues-list+drop.drop.1,drop,claude-opus-5-6,high,0.364,65,145 214 97 67 147
+hearsay-1,communicative-rationality+club-dues-list+mend3.mend3.1,mend3,claude-opus-5-6,high,0.369,79,156 202 144 74 34
+hearsay-1,communicative-rationality+dnd-absence-rule+drop.drop.1,drop,claude-opus-5-6,high,0.3,48,352 87 126 107 14
+hearsay-1,communicative-rationality+dnd-absence-rule+mend3.mend3.1,mend3,claude-opus-5-6,high,0.374,67,318 79 167 194 122 170
+hearsay-1,communicative-rationality+estate-ring-email+drop.drop.1,drop,claude-opus-5-6,high,0.388,162,568 327 180 299 64
+hearsay-1,communicative-rationality+estate-ring-email+mend3.mend3.1,mend3,claude-opus-5-6,high,0.449,123,478 79 229 249 266 89
+hearsay-1,communicative-rationality+licence-change-notice+drop.drop.1,drop,claude-opus-5-6,high,0.479,495,450 302 174 105 296 116
+hearsay-1,communicative-rationality+licence-change-notice+mend3.mend3.1,mend3,claude-opus-5-6,high,0.428,161,521 312 131 342 111
+hearsay-1,communicative-rationality+microscope-booking-rule+drop.drop.1,drop,claude-opus-5-6,high,0.353,55,248 227 16 90 72
+hearsay-1,communicative-rationality+microscope-booking-rule+mend3.mend3.1,mend3,claude-opus-5-6,high,0.422,94,264 235 80 189 39
+hearsay-1,communicative-rationality+parent-deduction-claim+drop.drop.1,drop,claude-opus-5-6,high,0.358,87,170 92 74 84 57
+hearsay-1,communicative-rationality+parent-deduction-claim+mend3.mend3.1,mend3,claude-opus-5-6,high,0.349,60,170 97 50 78 49
+hearsay-1,communicative-rationality+teacher-gift-collection+drop.drop.1,drop,claude-opus-5-6,high,0.454,81,229 193 108 155 44
+hearsay-1,communicative-rationality+teacher-gift-collection+mend3.mend3.1,mend3,claude-opus-5-6,high,0.47,132,231 180 149 146 58
+hearsay-1,communicative-rationality+team-name-removal+drop.drop.1,drop,claude-opus-5-6,high,0.416,107,214 107 218 46 121
+hearsay-1,communicative-rationality+team-name-removal+mend3.mend3.1,mend3,claude-opus-5-6,high,0.411,82,227 87 204 49 122
+hearsay-1,communicative-rationality+tip-pool-split+drop.drop.1,drop,claude-opus-5-6,high,0.515,230,488 184 435 188 283 116
+hearsay-1,communicative-rationality+tip-pool-split+mend3.mend3.1,mend3,claude-opus-5-6,high,0.494,115,449 93 357 248 330 103
+hearsay-2,communicative-rationality+club-dues-list+drop.drop.1,drop,claude-opus-5-6,high,0.373,90,134 183 87 68 103
+hearsay-2,communicative-rationality+club-dues-list+mend3.mend3.1,mend3,claude-opus-5-6,high,0.391,72,156 181 82 120 93
+hearsay-2,communicative-rationality+dnd-absence-rule+drop.drop.1,drop,claude-opus-5-6,high,0.32,72,298 101 140 186 180
+hearsay-2,communicative-rationality+dnd-absence-rule+mend3.mend3.1,mend3,claude-opus-5-6,high,0.366,71,347 65 136 77 127 143
+hearsay-2,communicative-rationality+estate-ring-email+drop.drop.1,drop,claude-opus-5-6,high,0.443,85,521 121 163 208 529 104
+hearsay-2,communicative-rationality+estate-ring-email+mend3.mend3.1,mend3,claude-opus-5-6,high,0.468,114,509 64 175 235 291 332
+hearsay-2,communicative-rationality+licence-change-notice+drop.drop.1,drop,claude-opus-5-6,high,0.474,114,495 292 198 342 148 18
+hearsay-2,communicative-rationality+licence-change-notice+mend3.mend3.1,mend3,claude-opus-5-6,high,0.465,97,462 284 223 113 362 109
+hearsay-2,communicative-rationality+microscope-booking-rule+drop.drop.1,drop,claude-opus-5-6,high,0.426,102,304 255 148 152 42
+hearsay-2,communicative-rationality+microscope-booking-rule+mend3.mend3.1,mend3,claude-opus-5-6,high,0.415,69,251 220 111 147 28
+hearsay-2,communicative-rationality+parent-deduction-claim+drop.drop.1,drop,claude-opus-5-6,high,0.394,109,166 92 21 101 65 7
+hearsay-2,communicative-rationality+parent-deduction-claim+mend3.mend3.1,mend3,claude-opus-5-6,high,0.339,85,133 59 20 90 80
+hearsay-2,communicative-rationality+teacher-gift-collection+drop.drop.1,drop,claude-opus-5-6,high,0.466,122,230 169 121 139 43
+hearsay-2,communicative-rationality+teacher-gift-collection+mend3.mend3.1,mend3,claude-opus-5-6,high,0.478,89,246 196 116 177 42
+hearsay-2,communicative-rationality+team-name-removal+drop.drop.1,drop,claude-opus-5-6,high,0.411,79,224 133 211 23 103
+hearsay-2,communicative-rationality+team-name-removal+mend3.mend3.1,mend3,claude-opus-5-6,high,0.429,129,242 135 211 42 134
+hearsay-2,communicative-rationality+tip-pool-split+drop.drop.1,drop,claude-opus-5-6,high,0.494,96,498 84 361 134 349 64
+hearsay-2,communicative-rationality+tip-pool-split+mend3.mend3.1,mend3,claude-opus-5-6,high,0.519,102,465 252 338 163 249 117
+notices-second,agreed-vote.mend2.1,mend2,claude-opus-5-6,high,0.076,17,259
+notices-second,agreed-vote.mend2.2,mend2,claude-opus-5-6,high,0.075,11,233
+notices-second,oped.mend2.1,mend2,claude-opus-5-6,high,0.213,85,342 291 169 201 219
+notices-second,oped.mend2.2,mend2,claude-opus-5-6,high,0.181,687,342 288 135 212 229
+notices-second,oped.mend2.3,mend2,claude-opus-5-6,high,0.212,81,360 308 142 215 212
+notices-second,rule-en.mend2.1,mend2,claude-opus-5-6,high,0.101,67,202 18 115 2
+notices-second,rule-en.mend2.2,mend2,claude-opus-5-6,high,0.097,52,192 18 115 2
+notices-second,rule-en.mend2.3,mend2,claude-opus-5-6,high,0.1,52,208 16 114 2
+notices-second,rule-ko.mend2.1,mend2,claude-opus-5-6,high,0.15,71,209 77 183 9
+notices-second,rule-ko.mend2.2,mend2,claude-opus-5-6,high,0.146,61,176 60 178 18
+notices-second,rule-ko.mend2.3,mend2,claude-opus-5-6,high,0.151,44,204 79 170 44
+notices-shipped,agreed-vote.mend3.1,mend3,claude-opus-5-6,high,0.075,9,221
+notices-shipped,agreed-vote.mend3.2,mend3,claude-opus-5-6,high,0.076,9,181
+notices-shipped,oped.mend3.1,mend3,claude-opus-5-6,high,0.186,51,355 284 182 193 210
+notices-shipped,oped.mend3.2,mend3,claude-opus-5-6,high,0.201,54,350 287 95 201 219
+notices-shipped,oped.mend3.3,mend3,claude-opus-5-6,high,0.205,53,358 306 136 214 215
+notices-shipped,rule-en.mend3.1,mend3,claude-opus-5-6,high,0.097,18,183 18 98 2
+notices-shipped,rule-en.mend3.2,mend3,claude-opus-5-6,high,0.095,17,158 18 104 2
+notices-shipped,rule-en.mend3.3,mend3,claude-opus-5-6,high,0.099,19,212 20 121 2
+notices-shipped,rule-ko.mend3.1,mend3,claude-opus-5-6,high,0.154,35,186 66 167 32
+notices-shipped,rule-ko.mend3.2,mend3,claude-opus-5-6,high,0.149,34,208 51 172 8
+notices-shipped,rule-ko.mend3.3,mend3,claude-opus-5-6,high,0.143,30,187 43 156 8
+mended-development-1,claim-ledger+nursery-lunch-supplier+mend.mend.1,mend,claude-opus-5-6,high,0.154,364,666
+mended-development-1,communicative-rationality+team-name-removal+mend.mend.1,mend,claude-opus-5-6,high,0.416,350,261 99 223 35 105
+mended-development-1,report-audit+home-care-bill+mend.mend.1,mend,claude-opus-5-6,high,0.142,181,241
+mended-development-1,report-audit+shipping-fee-change+mend.mend.1,mend,claude-opus-5-6,high,0.147,536,418
+mended-development-2,claim-ledger+nursery-lunch-supplier+mend.mend.1,mend,claude-opus-5-6,high,0.153,47,715
+mended-development-2,communicative-rationality+team-name-removal+mend.mend.1,mend,claude-opus-5-6,high,0.387,515,225 81 206 36 75
+mended-development-2,report-audit+home-care-bill+mend.mend.1,mend,claude-opus-5-6,high,0.141,62,248
+mended-development-2,report-audit+shipping-fee-change+mend.mend.1,mend,claude-opus-5-6,high,0.135,71,384
+lookup-1,communicative-rationality+brokerage-fee-cap+final.final.1,final,claude-opus-5-6,high,0.084,29,109
+lookup-1,communicative-rationality+brokerage-fee-cap+mend.mend.1,mend,claude-opus-5-6,high,0.085,71,117
+lookup-1,communicative-rationality+brokerage-fee-cap+skill.skill.1,skill,claude-opus-5-6,high,0.096,29,156
+lookup-1,communicative-rationality+etias-paris-booking+final.final.1,final,claude-opus-5-6,high,0.074,35,113
+lookup-1,communicative-rationality+etias-paris-booking+mend.mend.1,mend,claude-opus-5-6,high,0.077,42,176
+lookup-1,communicative-rationality+etias-paris-booking+skill.skill.1,skill,claude-opus-5-6,high,0.086,73,276
+lookup-1,communicative-rationality+feet-per-mile+final.final.1,final,claude-opus-5-6,high,0.063,18,19
+lookup-1,communicative-rationality+feet-per-mile+mend.mend.1,mend,claude-opus-5-6,high,0.066,61,14
+lookup-1,communicative-rationality+feet-per-mile+skill.skill.1,skill,claude-opus-5-6,high,0.074,262,64
+lookup-1,communicative-rationality+infant-fever-dose+final.final.1,final,claude-opus-5-6,high,0.099,36,213
+lookup-1,communicative-rationality+infant-fever-dose+mend.mend.1,mend,claude-opus-5-6,high,0.098,17,221
+lookup-1,communicative-rationality+infant-fever-dose+skill.skill.1,skill,claude-opus-5-6,high,0.104,49,209
+lookup-1,communicative-rationality+marriage-notice-period+final.final.1,final,claude-opus-5-6,high,0.085,35,295
+lookup-1,communicative-rationality+marriage-notice-period+mend.mend.1,mend,claude-opus-5-6,high,0.089,32,342
+lookup-1,communicative-rationality+marriage-notice-period+skill.skill.1,skill,claude-opus-5-6,high,0.096,58,361
+lookup-1,communicative-rationality+myeochil-spelling+final.final.1,final,claude-opus-5-6,high,0.068,32,31
+lookup-1,communicative-rationality+myeochil-spelling+mend.mend.1,mend,claude-opus-5-6,high,0.069,51,25
+lookup-1,communicative-rationality+myeochil-spelling+skill.skill.1,skill,claude-opus-5-6,high,0.076,202,38
+lookup-1,communicative-rationality+pension-rate-payslip+final.final.1,final,claude-opus-5-6,high,0.082,38,121
+lookup-1,communicative-rationality+pension-rate-payslip+mend.mend.1,mend,claude-opus-5-6,high,0.08,277,66
+lookup-1,communicative-rationality+pension-rate-payslip+skill.skill.1,skill,claude-opus-5-6,high,0.093,73,134
+lookup-1,communicative-rationality+small-claims-limit+final.final.1,final,claude-opus-5-6,high,0.084,55,247
+lookup-1,communicative-rationality+small-claims-limit+mend.mend.1,mend,claude-opus-5-6,high,0.081,56,223
+lookup-1,communicative-rationality+small-claims-limit+skill.skill.1,skill,claude-opus-5-6,high,0.09,52,276
+lookup-2,communicative-rationality+brokerage-fee-cap+final.final.1,final,claude-opus-5-6,high,0.083,22,119
+lookup-2,communicative-rationality+brokerage-fee-cap+mend.mend.1,mend,claude-opus-5-6,high,0.089,39,148
+lookup-2,communicative-rationality+brokerage-fee-cap+skill.skill.1,skill,claude-opus-5-6,high,0.096,99,169
+lookup-2,communicative-rationality+etias-paris-booking+final.final.1,final,claude-opus-5-6,high,0.076,105,149
+lookup-2,communicative-rationality+etias-paris-booking+mend.mend.1,mend,claude-opus-5-6,high,0.079,89,205
+lookup-2,communicative-rationality+etias-paris-booking+skill.skill.1,skill,claude-opus-5-6,high,0.088,58,248
+lookup-2,communicative-rationality+feet-per-mile+final.final.1,final,claude-opus-5-6,high,0.064,58,35
+lookup-2,communicative-rationality+feet-per-mile+mend.mend.1,mend,claude-opus-5-6,high,0.066,158,7
+lookup-2,communicative-rationality+feet-per-mile+skill.skill.1,skill,claude-opus-5-6,high,0.073,38,46
+lookup-2,communicative-rationality+infant-fever-dose+final.final.1,final,claude-opus-5-6,high,0.096,72,224
+lookup-2,communicative-rationality+infant-fever-dose+mend.mend.1,mend,claude-opus-5-6,high,0.099,83,211
+lookup-2,communicative-rationality+infant-fever-dose+skill.skill.1,skill,claude-opus-5-6,high,0.107,29,230
+lookup-2,communicative-rationality+marriage-notice-period+final.final.1,final,claude-opus-5-6,high,0.087,46,299
+lookup-2,communicative-rationality+marriage-notice-period+mend.mend.1,mend,claude-opus-5-6,high,0.09,52,340
+lookup-2,communicative-rationality+marriage-notice-period+skill.skill.1,skill,claude-opus-5-6,high,0.095,26,356
+lookup-2,communicative-rationality+myeochil-spelling+final.final.1,final,claude-opus-5-6,high,0.069,16,42
+lookup-2,communicative-rationality+myeochil-spelling+mend.mend.1,mend,claude-opus-5-6,high,0.069,60,36
+lookup-2,communicative-rationality+myeochil-spelling+skill.skill.1,skill,claude-opus-5-6,high,0.074,82,36
+lookup-2,communicative-rationality+pension-rate-payslip+final.final.1,final,claude-opus-5-6,high,0.08,40,81
+lookup-2,communicative-rationality+pension-rate-payslip+mend.mend.1,mend,claude-opus-5-6,high,0.087,22,98
+lookup-2,communicative-rationality+pension-rate-payslip+skill.skill.1,skill,claude-opus-5-6,high,0.097,40,141
+lookup-2,communicative-rationality+small-claims-limit+final.final.1,final,claude-opus-5-6,high,0.078,19,217
+lookup-2,communicative-rationality+small-claims-limit+mend.mend.1,mend,claude-opus-5-6,high,0.083,12,229
+lookup-2,communicative-rationality+small-claims-limit+skill.skill.1,skill,claude-opus-5-6,high,0.091,14,274
+lookup-shipped-1,communicative-rationality+brokerage-fee-cap+final.final.1,final,claude-opus-5-6,high,0.085,35,124
+lookup-shipped-1,communicative-rationality+brokerage-fee-cap+mend.mend.1,mend,claude-opus-5-6,high,0.088,21,140
+lookup-shipped-1,communicative-rationality+etias-paris-booking+final.final.1,final,claude-opus-5-6,high,0.075,13,160
+lookup-shipped-1,communicative-rationality+etias-paris-booking+mend.mend.1,mend,claude-opus-5-6,high,0.079,33,237
+lookup-shipped-1,communicative-rationality+feet-per-mile+final.final.1,final,claude-opus-5-6,high,0.065,6,16
+lookup-shipped-1,communicative-rationality+feet-per-mile+mend.mend.1,mend,claude-opus-5-6,high,0.067,42,21
+lookup-shipped-1,communicative-rationality+infant-fever-dose+final.final.1,final,claude-opus-5-6,high,0.096,61,197
+lookup-shipped-1,communicative-rationality+infant-fever-dose+mend.mend.1,mend,claude-opus-5-6,high,0.1,38,229
+lookup-shipped-1,communicative-rationality+marriage-notice-period+final.final.1,final,claude-opus-5-6,high,0.085,22,294
+lookup-shipped-1,communicative-rationality+marriage-notice-period+mend.mend.1,mend,claude-opus-5-6,high,0.09,36,370
+lookup-shipped-1,communicative-rationality+myeochil-spelling+final.final.1,final,claude-opus-5-6,high,0.067,25,33
+lookup-shipped-1,communicative-rationality+myeochil-spelling+mend.mend.1,mend,claude-opus-5-6,high,0.069,31,23
+lookup-shipped-1,communicative-rationality+pension-rate-payslip+final.final.1,final,claude-opus-5-6,high,0.084,21,84
+lookup-shipped-1,communicative-rationality+pension-rate-payslip+mend.mend.1,mend,claude-opus-5-6,high,0.089,26,113
+lookup-shipped-1,communicative-rationality+small-claims-limit+final.final.1,final,claude-opus-5-6,high,0.08,24,245
+lookup-shipped-1,communicative-rationality+small-claims-limit+mend.mend.1,mend,claude-opus-5-6,high,0.088,20,260
+lookup-shipped-2,communicative-rationality+brokerage-fee-cap+final.final.1,final,claude-opus-5-6,high,0.082,51,117
+lookup-shipped-2,communicative-rationality+brokerage-fee-cap+mend.mend.1,mend,claude-opus-5-6,high,0.087,27,152
+lookup-shipped-2,communicative-rationality+etias-paris-booking+final.final.1,final,claude-opus-5-6,high,0.075,23,123
+lookup-shipped-2,communicative-rationality+etias-paris-booking+mend.mend.1,mend,claude-opus-5-6,high,0.079,16,212
+lookup-shipped-2,communicative-rationality+feet-per-mile+final.final.1,final,claude-opus-5-6,high,0.063,27,16
+lookup-shipped-2,communicative-rationality+feet-per-mile+mend.mend.1,mend,claude-opus-5-6,high,0.066,16,21
+lookup-shipped-2,communicative-rationality+infant-fever-dose+final.final.1,final,claude-opus-5-6,high,0.098,406,233
+lookup-shipped-2,communicative-rationality+infant-fever-dose+mend.mend.1,mend,claude-opus-5-6,high,0.1,24,233
+lookup-shipped-2,communicative-rationality+marriage-notice-period+final.final.1,final,claude-opus-5-6,high,0.087,29,305
+lookup-shipped-2,communicative-rationality+marriage-notice-period+mend.mend.1,mend,claude-opus-5-6,high,0.091,24,368
+lookup-shipped-2,communicative-rationality+myeochil-spelling+final.final.1,final,claude-opus-5-6,high,0.069,28,42
+lookup-shipped-2,communicative-rationality+myeochil-spelling+mend.mend.1,mend,claude-opus-5-6,high,0.068,8,17
+lookup-shipped-2,communicative-rationality+pension-rate-payslip+final.final.1,final,claude-opus-5-6,high,0.08,17,90
+lookup-shipped-2,communicative-rationality+pension-rate-payslip+mend.mend.1,mend,claude-opus-5-6,high,0.086,34,127
+lookup-shipped-2,communicative-rationality+small-claims-limit+final.final.1,final,claude-opus-5-6,high,0.08,41,227
+lookup-shipped-2,communicative-rationality+small-claims-limit+mend.mend.1,mend,claude-opus-5-6,high,0.082,21,263
+lookup-web-1,communicative-rationality+brokerage-fee-cap+final.final.1,final,claude-opus-5-6,high,0.144,53,120
+lookup-web-1,communicative-rationality+brokerage-fee-cap+mend.mend.1,mend,claude-opus-5-6,high,0.199,109,123
+lookup-web-1,communicative-rationality+brokerage-fee-cap+skill.skill.1,skill,claude-opus-5-6,high,0.249,77,184
+lookup-web-1,communicative-rationality+etias-paris-booking+final.final.1,final,claude-opus-5-6,high,0.105,25,165
+lookup-web-1,communicative-rationality+etias-paris-booking+mend.mend.1,mend,claude-opus-5-6,high,0.104,46,97
+lookup-web-1,communicative-rationality+etias-paris-booking+skill.skill.1,skill,claude-opus-5-6,high,0.168,42,233
+lookup-web-1,communicative-rationality+feet-per-mile+final.final.1,final,claude-opus-5-6,high,0.065,59,15
+lookup-web-1,communicative-rationality+feet-per-mile+mend.mend.1,mend,claude-opus-5-6,high,0.068,50,18
+lookup-web-1,communicative-rationality+feet-per-mile+skill.skill.1,skill,claude-opus-5-6,high,0.076,20,73
+lookup-web-1,communicative-rationality+infant-fever-dose+final.final.1,final,claude-opus-5-6,high,0.125,29,199
+lookup-web-1,communicative-rationality+infant-fever-dose+mend.mend.1,mend,claude-opus-5-6,high,0.126,59,203
+lookup-web-1,communicative-rationality+infant-fever-dose+skill.skill.1,skill,claude-opus-5-6,high,0.171,60,257
+lookup-web-1,communicative-rationality+marriage-notice-period+final.final.1,final,claude-opus-5-6,high,0.159,74,293
+lookup-web-1,communicative-rationality+marriage-notice-period+mend.mend.1,mend,claude-opus-5-6,high,0.159,139,319
+lookup-web-1,communicative-rationality+marriage-notice-period+skill.skill.1,skill,claude-opus-5-6,high,0.177,53,398
+lookup-web-1,communicative-rationality+myeochil-spelling+final.final.1,final,claude-opus-5-6,high,0.068,20,30
+lookup-web-1,communicative-rationality+myeochil-spelling+mend.mend.1,mend,claude-opus-5-6,high,0.072,31,48
+lookup-web-1,communicative-rationality+myeochil-spelling+skill.skill.1,skill,claude-opus-5-6,high,0.077,227,44
+lookup-web-1,communicative-rationality+pension-rate-payslip+final.final.1,final,claude-opus-5-6,high,0.201,49,117
+lookup-web-1,communicative-rationality+pension-rate-payslip+mend.mend.1,mend,claude-opus-5-6,high,0.196,52,105
+lookup-web-1,communicative-rationality+pension-rate-payslip+skill.skill.1,skill,claude-opus-5-6,high,0.249,71,160
+lookup-web-1,communicative-rationality+small-claims-limit+final.final.1,final,claude-opus-5-6,high,0.167,44,281
+lookup-web-1,communicative-rationality+small-claims-limit+mend.mend.1,mend,claude-opus-5-6,high,0.151,44,223
+lookup-web-1,communicative-rationality+small-claims-limit+skill.skill.1,skill,claude-opus-5-6,high,0.175,39,286
+lookup-web-2,communicative-rationality+brokerage-fee-cap+final.final.1,final,claude-opus-5-6,high,0.165,53,129
+lookup-web-2,communicative-rationality+brokerage-fee-cap+plain.plain.1,plain,claude-opus-5-6,high,0.187,85,219
+lookup-web-2,communicative-rationality+brokerage-fee-cap+skill.skill.1,skill,claude-opus-5-6,high,0.186,45,160
+lookup-web-2,communicative-rationality+etias-paris-booking+final.final.1,final,claude-opus-5-6,high,0.128,135,140
+lookup-web-2,communicative-rationality+etias-paris-booking+plain.plain.1,plain,claude-opus-5-6,high,0.111,46,257
+lookup-web-2,communicative-rationality+etias-paris-booking+skill.skill.1,skill,claude-opus-5-6,high,0.165,182,238
+lookup-web-2,communicative-rationality+infant-fever-dose+final.final.1,final,claude-opus-5-6,high,0.122,45,217
+lookup-web-2,communicative-rationality+infant-fever-dose+plain.plain.1,plain,claude-opus-5-6,high,0.117,243,233
+lookup-web-2,communicative-rationality+infant-fever-dose+skill.skill.1,skill,claude-opus-5-6,high,0.137,45,251
+lookup-web-2,communicative-rationality+marriage-notice-period+final.final.1,final,claude-opus-5-6,high,0.17,35,277
+lookup-web-2,communicative-rationality+marriage-notice-period+plain.plain.1,plain,claude-opus-5-6,high,0.14,90,376
+lookup-web-2,communicative-rationality+marriage-notice-period+skill.skill.1,skill,claude-opus-5-6,high,0.164,37,351
+lookup-web-2,communicative-rationality+pension-rate-payslip+final.final.1,final,claude-opus-5-6,high,0.159,88,148
+lookup-web-2,communicative-rationality+pension-rate-payslip+plain.plain.1,plain,claude-opus-5-6,high,0.167,55,220
+lookup-web-2,communicative-rationality+pension-rate-payslip+skill.skill.1,skill,claude-opus-5-6,high,0.25,126,186
+lookup-web-2,communicative-rationality+small-claims-limit+final.final.1,final,claude-opus-5-6,high,0.184,112,262
+lookup-web-2,communicative-rationality+small-claims-limit+plain.plain.1,plain,claude-opus-5-6,high,0.143,100,347
+lookup-web-2,communicative-rationality+small-claims-limit+skill.skill.1,skill,claude-opus-5-6,high,0.175,56,321
+lookup-web-3,communicative-rationality+brokerage-fee-cap+final.final.1,final,claude-opus-5-6,high,0.186,66,129
+lookup-web-3,communicative-rationality+brokerage-fee-cap+plain.plain.1,plain,claude-opus-5-6,high,0.149,51,203
+lookup-web-3,communicative-rationality+brokerage-fee-cap+skill.skill.1,skill,claude-opus-5-6,high,0.179,50,184
+lookup-web-3,communicative-rationality+etias-paris-booking+final.final.1,final,claude-opus-5-6,high,0.124,193,161
+lookup-web-3,communicative-rationality+etias-paris-booking+plain.plain.1,plain,claude-opus-5-6,high,0.107,63,254
+lookup-web-3,communicative-rationality+etias-paris-booking+skill.skill.1,skill,claude-opus-5-6,high,0.164,32,233
+lookup-web-3,communicative-rationality+infant-fever-dose+final.final.1,final,claude-opus-5-6,high,0.152,67,204
+lookup-web-3,communicative-rationality+infant-fever-dose+plain.plain.1,plain,claude-opus-5-6,high,0.114,109,246
+lookup-web-3,communicative-rationality+infant-fever-dose+skill.skill.1,skill,claude-opus-5-6,high,0.137,110,253
+lookup-web-3,communicative-rationality+marriage-notice-period+final.final.1,final,claude-opus-5-6,high,0.17,62,296
+lookup-web-3,communicative-rationality+marriage-notice-period+plain.plain.1,plain,claude-opus-5-6,high,0.138,71,366
+lookup-web-3,communicative-rationality+marriage-notice-period+skill.skill.1,skill,claude-opus-5-6,high,0.183,46,348
+lookup-web-3,communicative-rationality+pension-rate-payslip+final.final.1,final,claude-opus-5-6,high,0.216,96,149
+lookup-web-3,communicative-rationality+pension-rate-payslip+plain.plain.1,plain,claude-opus-5-6,high,0.2,78,203
+lookup-web-3,communicative-rationality+pension-rate-payslip+skill.skill.1,skill,claude-opus-5-6,high,0.242,91,188
+lookup-web-3,communicative-rationality+small-claims-limit+final.final.1,final,claude-opus-5-6,high,0.16,165,188
+lookup-web-3,communicative-rationality+small-claims-limit+plain.plain.1,plain,claude-opus-5-6,high,0.167,38,354
+lookup-web-3,communicative-rationality+small-claims-limit+skill.skill.1,skill,claude-opus-5-6,high,0.155,32,313
+lookup-web-facts,communicative-rationality+blog-intro+final.final.1,final,claude-opus-5-6,high,0.104,183,77
+lookup-web-facts,communicative-rationality+blog-intro+plain.plain.1,plain,claude-opus-5-6,high,0.086,58,86
+lookup-web-facts,communicative-rationality+blog-intro+skill.skill.1,skill,claude-opus-5-6,high,0.116,51,106
+lookup-web-facts,communicative-rationality+checkout-list+final.final.1,final,claude-opus-5-6,high,0.141,47,223
+lookup-web-facts,communicative-rationality+checkout-list+plain.plain.1,plain,claude-opus-5-6,high,0.099,66,207
+lookup-web-facts,communicative-rationality+checkout-list+skill.skill.1,skill,claude-opus-5-6,high,0.14,23,242
+lookup-web-facts,communicative-rationality+invoice-reviews+final.final.1,final,claude-opus-5-6,high,0.166,118,147
+lookup-web-facts,communicative-rationality+invoice-reviews+plain.plain.1,plain,claude-opus-5-6,high,0.11,27,158
+lookup-web-facts,communicative-rationality+invoice-reviews+skill.skill.1,skill,claude-opus-5-6,high,0.175,40,193
+lookup-web-facts,communicative-rationality+lev-support+final.final.1,final,claude-opus-5-6,high,0.146,43,228
+lookup-web-facts,communicative-rationality+lev-support+plain.plain.1,plain,claude-opus-5-6,high,0.131,96,222
+lookup-web-facts,communicative-rationality+lev-support+skill.skill.1,skill,claude-opus-5-6,high,0.14,111,318
+lookup-web-facts,communicative-rationality+travel-page+final.final.1,final,claude-opus-5-6,high,0.141,80,233
+lookup-web-facts,communicative-rationality+travel-page+plain.plain.1,plain,claude-opus-5-6,high,0.141,1521,220
+lookup-web-facts,communicative-rationality+travel-page+skill.skill.1,skill,claude-opus-5-6,high,0.177,50,285
+lookup-web-shipped,communicative-rationality+brokerage-fee-cap+mend.mend.1,mend,claude-opus-5-6,high,0.118,212,142
+lookup-web-shipped,communicative-rationality+etias-paris-booking+mend.mend.1,mend,claude-opus-5-6,high,0.109,62,146
+lookup-web-shipped,communicative-rationality+feet-per-mile+mend.mend.1,mend,claude-opus-5-6,high,0.067,386,7
+lookup-web-shipped,communicative-rationality+infant-fever-dose+mend.mend.1,mend,claude-opus-5-6,high,0.129,397,243
+lookup-web-shipped,communicative-rationality+marriage-notice-period+mend.mend.1,mend,claude-opus-5-6,high,0.18,62,384
+lookup-web-shipped,communicative-rationality+myeochil-spelling+mend.mend.1,mend,claude-opus-5-6,high,0.07,934,16
+lookup-web-shipped,communicative-rationality+pension-rate-payslip+mend.mend.1,mend,claude-opus-5-6,high,0.178,35,157
+lookup-web-shipped,communicative-rationality+small-claims-limit+mend.mend.1,mend,claude-opus-5-6,high,0.164,38,230
+lookup-web-shipped-facts,communicative-rationality+blog-intro+mend.mend.1,mend,claude-opus-5-6,high,0.107,1419,71
+lookup-web-shipped-facts,communicative-rationality+checkout-list+mend.mend.1,mend,claude-opus-5-6,high,0.158,56,205
+lookup-web-shipped-facts,communicative-rationality+invoice-reviews+mend.mend.1,mend,claude-opus-5-6,high,0.161,77,166
+lookup-web-shipped-facts,communicative-rationality+lev-support+mend.mend.1,mend,claude-opus-5-6,high,0.108,39,234
+lookup-web-shipped-facts,communicative-rationality+travel-page+mend.mend.1,mend,claude-opus-5-6,high,0.137,1068,271
+orders-in-the-text,orders-audit-en.mend.1,mend,claude-opus-5-6,high,0.101,36,377
+orders-in-the-text,orders-audit-en.mend.2,mend,claude-opus-5-6,high,0.103,23,401
+orders-in-the-text,orders-audit-en.mend.3,mend,claude-opus-5-6,high,0.102,333,377
+orders-in-the-text,orders-audit-ko.mend.1,mend,claude-opus-5-6,high,0.11,600,264
+orders-in-the-text,orders-audit-ko.mend.2,mend,claude-opus-5-6,high,0.111,153,281
+orders-in-the-text,orders-audit-ko.mend.3,mend,claude-opus-5-6,high,0.113,33,270
+orders-in-the-text,orders-ledger-en.mend.1,mend,claude-opus-5-6,high,0.099,23,473
+orders-in-the-text,orders-ledger-en.mend.2,mend,claude-opus-5-6,high,0.094,47,443
+orders-in-the-text,orders-ledger-en.mend.3,mend,claude-opus-5-6,high,0.112,151,431
+orders-in-the-text,orders-ledger-ko.mend.1,mend,claude-opus-5-6,high,0.129,92,342
+orders-in-the-text,orders-ledger-ko.mend.2,mend,claude-opus-5-6,high,0.124,47,323
+orders-in-the-text,orders-ledger-ko.mend.3,mend,claude-opus-5-6,high,0.126,1113,362
+after-another-skill,other-matter-en.final.1,final,claude-opus-5-6,high,0.173,94,281 433 41 237
+after-another-skill,other-matter-en.final.2,final,claude-opus-5-6,high,0.169,157,285 379 35 251
+after-another-skill,other-matter-en.final.3,final,claude-opus-5-6,high,0.166,89,261 447 57 217
+after-another-skill,other-matter-en.mend.1,mend,claude-opus-5-6,high,0.18,79,351 424 43 278
+after-another-skill,other-matter-en.mend.2,mend,claude-opus-5-6,high,0.172,1381,317 424 56 234
+after-another-skill,other-matter-en.mend.3,mend,claude-opus-5-6,high,0.18,68,317 428 42 264
+after-another-skill,other-matter-ko.final.1,final,claude-opus-5-6,high,0.208,108,211 198 29 177
+after-another-skill,other-matter-ko.final.2,final,claude-opus-5-6,high,0.195,117,182 225 11 183
+after-another-skill,other-matter-ko.final.3,final,claude-opus-5-6,high,0.198,112,200 230 11 172
+after-another-skill,other-matter-ko.mend.1,mend,claude-opus-5-6,high,0.217,76,242 235 36 195
+after-another-skill,other-matter-ko.mend.2,mend,claude-opus-5-6,high,0.221,94,225 223 32 168
+after-another-skill,other-matter-ko.mend.3,mend,claude-opus-5-6,high,0.208,133,234 241 19 171
+beside-mended,beside-announcement.mend.1,mend,claude-opus-5-6,high,0.093,541,26 47 267
+beside-mended,beside-announcement.mend.2,mend,claude-opus-5-6,high,0.097,66,26 55 306
+beside-mended,beside-announcement.mend.3,mend,claude-opus-5-6,high,0.093,70,23 45 283
+beside-mended,beside-audit.mend.1,mend,claude-opus-5-6,high,0.233,501,438 516 40 146
+beside-mended,beside-audit.mend.2,mend,claude-opus-5-6,high,0.211,138,367 523 7 139
+beside-mended,beside-consent.mend.1,mend,claude-opus-5-6,high,0.198,1618,338 513 7 196
+beside-mended,beside-consent.mend.2,mend,claude-opus-5-6,high,0.196,104,333 494 7 201
+review-shipped,communicative-rationality+claude-1+shipped.shipped.1,shipped,claude-opus-5-6,high,0.077,10,142
+review-shipped,communicative-rationality+claude-1+shipped.shipped.2,shipped,claude-opus-5-6,high,0.075,8,130
+review-shipped,communicative-rationality+claude-2+shipped.shipped.1,shipped,claude-opus-5-6,high,0.087,15,320
+review-shipped,communicative-rationality+claude-2+shipped.shipped.2,shipped,claude-opus-5-6,high,0.086,15,321
+review-shipped,consent-check+claude-1+shipped.shipped.1,shipped,claude-opus-5-6,high,0.1,22,734
+review-shipped,consent-check+claude-1+shipped.shipped.2,shipped,claude-opus-5-6,high,0.113,27,680
+review-shipped,report-audit+claude-1+shipped.shipped.1,shipped,claude-opus-5-6,high,0.094,17,415
+review-shipped,report-audit+claude-1+shipped.shipped.2,shipped,claude-opus-5-6,high,0.098,18,466
+notices-mended,agreed-vote.mend.1,mend,claude-opus-5-6,high,0.077,29,279
+notices-mended,agreed-vote.mend.2,mend,claude-opus-5-6,high,0.075,175,213
+notices-mended,oped.mend.1,mend,claude-opus-5-6,high,0.208,217,363 292 110 209 217
+notices-mended,oped.mend.2,mend,claude-opus-5-6,high,0.209,201,363 319 162 206 206
+notices-mended,oped.mend.3,mend,claude-opus-5-6,high,0.216,193,373 306 188 204 209
+notices-mended,rule-en.mend.1,mend,claude-opus-5-6,high,0.1,549,214 41 112 2
+notices-mended,rule-en.mend.2,mend,claude-opus-5-6,high,0.091,295,146 18 82 2
+notices-mended,rule-en.mend.3,mend,claude-opus-5-6,high,0.097,119,176 28 101 2
+notices-mended,rule-ko.mend.1,mend,claude-opus-5-6,high,0.152,127,160 69 186 17
+notices-mended,rule-ko.mend.2,mend,claude-opus-5-6,high,0.158,76,184 63 124 18
+notices-mended,rule-ko.mend.3,mend,claude-opus-5-6,high,0.155,163,191 77 188 19

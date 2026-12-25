@@ -13,9 +13,7 @@ from statistics import median
 
 sys.path[:0] = [str(Path(__file__).parent), "/home/ubuntu/work/opus56/probe"]
 import probe
-import go   # puts its slot() into probe: readings and authors wait in line for a place instead of asking once a second
 sys.path.insert(0, str(Path(__file__).parent))
-import go   # its slot(): judges and authors wait in line for a place, like the runs, and do not starve beside them
 
 HERE = Path(os.environ.get("STUDY", Path.cwd())).resolve()   # the folder of one study
 CONFIG = json.loads((HERE / "study.json").read_text())       # what the study is about; its keys are listed in README.md
@@ -176,8 +174,12 @@ def ask(family, text):
     with tempfile.TemporaryDirectory(dir=probe.SCRATCH) as d:
         if family == "gpt":
             w = Path(d) / "e"; w.mkdir(); last = Path(d) / "last.txt"
-            p = subprocess.run(["codex", "exec", "--ignore-user-config", "--ignore-rules", "--ephemeral", "--skip-git-repo-check", "-s", "read-only", "-C", str(w),
-                                "-m", "gpt-6.2-sol", "-c", "model_reasoning_effort=high", "-o", str(last), "-"], input=text, text=True, capture_output=True, timeout=1200)
+            held = probe.slot("gpt")
+            try:
+                p = subprocess.run(["codex", "exec", "--ignore-user-config", "--ignore-rules", "--ephemeral", "--skip-git-repo-check", "-s", "read-only", "-C", str(w),
+                                    "-m", "gpt-6.2-sol", "-c", "model_reasoning_effort=high", "-o", str(last), "-"], input=text, text=True, capture_output=True, timeout=1200)
+            finally:
+                held.close()
             raw, cost = (last.read_text() if last.exists() else ""), 0.0
             if not raw.strip():
                 raise RuntimeError("gpt gave nothing: " + (p.stdout + p.stderr)[-200:])
