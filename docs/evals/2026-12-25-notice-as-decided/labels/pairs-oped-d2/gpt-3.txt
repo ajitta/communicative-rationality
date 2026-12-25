@@ -1,0 +1,22 @@
+{
+  "i1188": {
+    "better": 2,
+    "quote": "Use whatever powers it has to ban them across the parish and, where it lacks the power, formally press the responsible authority to act."
+  },
+  "i9573": {
+    "better": 1,
+    "quote": "Ozone forms mostly on warm, sunny days and comes from many sources. A critic could say fall leaf blowing adds little to it, and I found no figure for your town."
+  },
+  "i5933": {
+    "better": 1,
+    "quote": "The ozone claims come from the EPA's health effects page. A quick PubMed search for leaf blowers and asthma returned no results, so linking the two is an inference from blower emissions to smog to asthma. How much blowers add to ozone in your town is unknown."
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "Ban them across the town as far as its own powers allow. Where those powers fall short, formally press the responsible authorities to act."
+  },
+  "i8760": {
+    "better": 1,
+    "quote": "That pollution helps form ozone, which the US Environmental Protection Agency says increases the frequency of asthma attacks and is likely one of many causes of asthma itself."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "i9573": {
+    "better": 1,
+    "quote": "Consult everyone affected on a parish-wide ban, phased in over two years with raking help for residents who need it, and amend or drop the proposal if they do not support it."
+  },
+  "i5933": {
+    "better": 2,
+    "quote": "Use whatever powers it has to bring one in and, where those powers fall short, press the authorities that have them to act."
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "I cut the phase-in, which was my addition and softened the demand."
+  },
+  "i1188": {
+    "better": 2,
+    "quote": "Use whatever powers it has to ban them across the parish and, where it lacks the power, formally press the responsible authority to act."
+  },
+  "i8760": {
+    "better": 1,
+    "quote": "If my neighbors are not persuaded, it should not pass."
+  }
+}

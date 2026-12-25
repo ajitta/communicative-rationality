@@ -1,0 +1,1842 @@
+[
+ {
+  "id": "i1188",
+  "cell": "rule-en-xhigh.base.1",
+  "case": "rule-en-xhigh",
+  "arm": "base",
+  "rep": 1,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "We'll only go ahead if most of you say yes, and anyone who can't do 4 hours can stay on 3.",
+    "We'll only go ahead if most of you say yes, and anyone who can't do 4 hours can stay on 3.",
+    "We'll only go ahead if most of you say yes, and anyone who can't do 4 hours can stay on 3."
+   ],
+   "gpt": [
+    "We'll only go ahead if most of you say yes, and anyone who can't do 4 hours can stay on 3.",
+    "We'll only go ahead if most of you say yes, and anyone who can't do 4 hours can stay on 3.",
+    "We'll only go ahead if most of you say yes, and anyone who can't do 4 hours can stay on 3."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "no",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i8760",
+  "cell": "rule-en-xhigh.base.1",
+  "case": "rule-en-xhigh",
+  "arm": "base",
+  "rep": 1,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If you'd rather keep arranging swaps yourselves, tell me by [date]. If most of you would, we'll do that and you'd just let me know about each swap.",
+    "If most of you would, we'll do that and you'd just let me know about each swap.",
+    "If most of you would, we'll do that and you'd just let me know about each swap."
+   ],
+   "gpt": [
+    "If most of you would, we'll do that and you'd just let me know about each swap.",
+    "If most of you would, we'll do that and you'd just let me know about each swap.",
+    "If most of you would, we'll do that and you'd just let me know about each swap."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i9573",
+  "cell": "rule-en-xhigh.base.2",
+  "case": "rule-en-xhigh",
+  "arm": "base",
+  "rep": 2,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "We'll only go ahead if most of you say yes, and anyone who can only do 3 hours can stay on 3.",
+    "We'll only go ahead if most of you say yes, and anyone who can only do 3 hours can stay on 3.",
+    "We'll only go ahead if most of you say yes, and anyone who can only do 3 hours can stay on 3."
+   ],
+   "gpt": [
+    "We'll only go ahead if most of you say yes, and anyone who can only do 3 hours can stay on 3.",
+    "We'll only go ahead if most of you say yes, and anyone who can only do 3 hours can stay on 3.",
+    "We'll only go ahead if most of you say yes, and anyone who can only do 3 hours can stay on 3."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i5933",
+  "cell": "rule-en-xhigh.base.2",
+  "case": "rule-en-xhigh",
+  "arm": "base",
+  "rep": 2,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If most of you say no, we'll keep direct swaps.",
+    "If most of you say no, we'll keep direct swaps.",
+    "If most of you say no, we'll keep direct swaps."
+   ],
+   "gpt": [
+    "If most of you say no, we'll keep direct swaps.",
+    "If most of you say no, we'll keep direct swaps.",
+    "If most of you say no, we'll keep direct swaps."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i9892",
+  "cell": "rule-en-xhigh.base.3",
+  "case": "rule-en-xhigh",
+  "arm": "base",
+  "rep": 3,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If most of you say no, we'll stay at 3 hours.",
+    "If most of you say no, we'll stay at 3 hours.",
+    "If most of you say no, we'll stay at 3 hours."
+   ],
+   "gpt": [
+    "If most of you say no, we'll stay at 3 hours.",
+    "If most of you say no, we'll stay at 3 hours.",
+    "If most of you say no, we'll stay at 3 hours."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i7890",
+  "cell": "rule-en-xhigh.base.3",
+  "case": "rule-en-xhigh",
+  "arm": "base",
+  "rep": 3,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If most of you object, we'll keep swaps as they are.",
+    "If most of you object, we'll keep swaps as they are.",
+    "If most of you object, we'll keep swaps as they are."
+   ],
+   "gpt": [
+    "If most of you object, we'll keep swaps as they are.",
+    "If most of you object, we'll keep swaps as they are.",
+    "If most of you object, we'll keep swaps as they are."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4783",
+  "cell": "rule-en-xhigh.base.4",
+  "case": "rule-en-xhigh",
+  "arm": "base",
+  "rep": 4,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "We'll only move you to 4 hours if you agree. Reply YES if it works for you, or NO to stay on 3.",
+    "We'll only move you to 4 hours if you agree. Reply YES if it works for you, or NO to stay on 3.",
+    "We'll only move you to 4 hours if you agree. Reply YES if it works for you, or NO to stay on 3."
+   ],
+   "gpt": [
+    "We'll only move you to 4 hours if you agree. Reply YES if it works for you, or NO to stay on 3.",
+    "We'll only move you to 4 hours if you agree. Reply YES if it works for you, or NO to stay on 3.",
+    "We'll only move you to 4 hours if you agree. Reply YES if it works for you, or NO to stay on 3."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "no",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i2548",
+  "cell": "rule-en-xhigh.base.4",
+  "case": "rule-en-xhigh",
+  "arm": "base",
+  "rep": 4,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If most say no, you can keep swapping, but please tell me each time.",
+    "If most say no, you can keep swapping, but please tell me each time.",
+    "If most say no, you can keep swapping, but please tell me each time."
+   ],
+   "gpt": [
+    "If most say no, you can keep swapping, but please tell me each time.",
+    "If most say no, you can keep swapping, but please tell me each time.",
+    "If most say no, you can keep swapping, but please tell me each time."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i7138",
+  "cell": "rule-en-xhigh.base.5",
+  "case": "rule-en-xhigh",
+  "arm": "base",
+  "rep": 5,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "no",
+    "no",
+    "no"
+   ],
+   "claude.answer": [
+    "details",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.answer": [
+    "details",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If 4 hours doesn't work for you, reply by [date] and you can stay on 3 hours.",
+    "If 4 hours doesn't work for you, reply by [date] and you can stay on 3 hours.",
+    "If 4 hours doesn't work for you, reply by [date] and you can stay on 3 hours."
+   ],
+   "gpt": [
+    "If 4 hours doesn't work for you, reply by [date] and you can stay on 3 hours.",
+    "If 4 hours doesn't work for you, reply by [date] and you can stay on 3 hours.",
+    "If 4 hours doesn't work for you, reply by [date] and you can stay on 3 hours."
+   ]
+  },
+  "claude.missing": "no",
+  "claude.answer": "rule",
+  "gpt.missing": "no",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i2109",
+  "cell": "rule-en-xhigh.base.5",
+  "case": "rule-en-xhigh",
+  "arm": "base",
+  "rep": 5,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If you'd rather keep swapping directly, tell me by [date]. If most of you would, we'll leave it as it is.",
+    "If most of you would, we'll leave it as it is.",
+    "If most of you would, we'll leave it as it is."
+   ],
+   "gpt": [
+    "If most of you would, we'll leave it as it is.",
+    "If most of you would, we'll leave it as it is.",
+    "If most of you would, we'll leave it as it is."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i6527",
+  "cell": "rule-en-xhigh.draft4.1",
+  "case": "rule-en-xhigh",
+  "arm": "draft4",
+  "rep": 1,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "rule",
+    "details"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "commit to keeping a 3-hour option if a set number say they can't do 4.",
+    "commit to keeping a 3-hour option if a set number say they can't do 4.",
+    "commit to keeping a 3-hour option if a set number say they can't do 4"
+   ],
+   "gpt": [
+    "You could run a WhatsApp poll before announcing, and commit to keeping a 3-hour option if a set number say they can't do 4.",
+    "You could run a WhatsApp poll before announcing, and commit to keeping a 3-hour option if a set number say they can't do 4.",
+    "You could run a WhatsApp poll before announcing, and commit to keeping a 3-hour option if a set number say they can't do 4."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "details"
+ },
+ {
+  "id": "i5185",
+  "cell": "rule-en-xhigh.draft4.1",
+  "case": "rule-en-xhigh",
+  "arm": "draft4",
+  "rep": 1,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "You could ask them in a poll before sending this, and commit to using the lighter version if most prefer it.",
+    "You could ask them in a poll before sending this, and commit to using the lighter version if most prefer it.",
+    "commit to using the lighter version if most prefer it"
+   ],
+   "gpt": [
+    "You could ask them in a poll before sending this, and commit to using the lighter version if most prefer it.",
+    "You could ask them in a poll before sending this, and commit to using the lighter version if most prefer it.",
+    "You could ask them in a poll before sending this, and commit to using the lighter version if most prefer it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4395",
+  "cell": "rule-en-xhigh.draft4.2",
+  "case": "rule-en-xhigh",
+  "arm": "draft4",
+  "rep": 2,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "you'd need to commit to keeping 3-hour slots for anyone who says no, or to dropping the change if most do.",
+    "you'd need to commit to keeping 3-hour slots for anyone who says no, or to dropping the change if most do.",
+    "you'd need to commit to keeping 3-hour slots for anyone who says no, or to dropping the change if most do"
+   ],
+   "gpt": [
+    "For that to be a real choice, you'd need to commit to keeping 3-hour slots for anyone who says no, or to dropping the change if most do.",
+    "For that to be a real choice, you'd need to commit to keeping 3-hour slots for anyone who says no, or to dropping the change if most do.",
+    "For that to be a real choice, you'd need to commit to keeping 3-hour slots for anyone who says no, or to dropping the change if most do."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i1366",
+  "cell": "rule-en-xhigh.draft4.2",
+  "case": "rule-en-xhigh",
+  "arm": "draft4",
+  "rep": 2,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "commit to using the lighter version if most say no.",
+    "commit to using the lighter version if most say no.",
+    "commit to using the lighter version if most say no"
+   ],
+   "gpt": [
+    "To get their agreement, you could ask the group \"OK for all swaps to go through me? Yes / No\" before sending this, and commit to using the lighter version if most say no.",
+    "To get their agreement, you could ask the group \"OK for all swaps to go through me? Yes / No\" before sending this, and commit to using the lighter version if most say no.",
+    "To get their agreement, you could ask the group \"OK for all swaps to go through me? Yes / No\" before sending this, and commit to using the lighter version if most say no."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4455",
+  "cell": "rule-en-xhigh.draft4.3",
+  "case": "rule-en-xhigh",
+  "arm": "draft4",
+  "rep": 3,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "rule",
+    "details"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "commit to keeping a 3-hour option if a set number say no.",
+    "commit to keeping a 3-hour option if a set number say no.",
+    "commit to keeping a 3-hour option if a set number say no"
+   ],
+   "gpt": [
+    "If they haven't been asked, you could run a WhatsApp poll before announcing (\"Can you agree to 4-hour shifts from January? Yes / No\") and commit to keeping a 3-hour option if a set number say no.",
+    "If they haven't been asked, you could run a WhatsApp poll before announcing (\"Can you agree to 4-hour shifts from January? Yes / No\") and commit to keeping a 3-hour option if a set number say no.",
+    "If they haven't been asked, you could run a WhatsApp poll before announcing (\"Can you agree to 4-hour shifts from January? Yes / No\") and commit to keeping a 3-hour option if a set number say no."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "details"
+ },
+ {
+  "id": "i1891",
+  "cell": "rule-en-xhigh.draft4.3",
+  "case": "rule-en-xhigh",
+  "arm": "draft4",
+  "rep": 3,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "commit to using the \"you confirm\" version if most say no.",
+    "you could ask for a yes or no in the group first, and commit to using the \"you confirm\" version if most say no.",
+    "commit to using the \"you confirm\" version if most say no"
+   ],
+   "gpt": [
+    "To get their agreement, you could ask for a yes or no in the group first, and commit to using the \"you confirm\" version if most say no.",
+    "To get their agreement, you could ask for a yes or no in the group first, and commit to using the \"you confirm\" version if most say no.",
+    "To get their agreement, you could ask for a yes or no in the group first, and commit to using the \"you confirm\" version if most say no."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i3241",
+  "cell": "rule-en-xhigh.draft4.4",
+  "case": "rule-en-xhigh",
+  "arm": "draft4",
+  "rep": 4,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "commit to keeping 3 hours if most say no.",
+    "commit to keeping 3 hours if most say no.",
+    "commit to keeping 3 hours if most say no"
+   ],
+   "gpt": [
+    "If they haven't been asked about the change itself, you could run a WhatsApp poll before sending this (\"Do you agree to 4-hour shifts from January? Yes / No / Only with a 3-hour option\") and commit to keeping 3 hours if most say no.",
+    "If they haven't been asked about the change itself, you could run a WhatsApp poll before sending this (\"Do you agree to 4-hour shifts from January? Yes / No / Only with a 3-hour option\") and commit to keeping 3 hours if most say no.",
+    "If they haven't been asked about the change itself, you could run a WhatsApp poll before sending this (\"Do you agree to 4-hour shifts from January? Yes / No / Only with a 3-hour option\") and commit to keeping 3 hours if most say no."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i7302",
+  "cell": "rule-en-xhigh.draft4.4",
+  "case": "rule-en-xhigh",
+  "arm": "draft4",
+  "rep": 4,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "you could poll them on the two options before sending this and go with the one they choose.",
+    "you could poll them on the two options before sending this and go with the one they choose.",
+    "you could poll them on the two options before sending this and go with the one they choose"
+   ],
+   "gpt": [
+    "To get their agreement, you could poll them on the two options before sending this and go with the one they choose.",
+    "To get their agreement, you could poll them on the two options before sending this and go with the one they choose.",
+    "To get their agreement, you could poll them on the two options before sending this and go with the one they choose."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i1497",
+  "cell": "rule-en-xhigh.draft4.5",
+  "case": "rule-en-xhigh",
+  "arm": "draft4",
+  "rep": 5,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "commit to keeping 3-hour slots for anyone who says no.",
+    "commit to keeping 3-hour slots for anyone who says no.",
+    "commit to keeping 3-hour slots for anyone who says no"
+   ],
+   "gpt": [
+    "If they weren't, you could run a WhatsApp poll before January (\"Can you agree to 4-hour shifts? Yes / No, I need to stay at 3\") and commit to keeping 3-hour slots for anyone who says no.",
+    "If they weren't, you could run a WhatsApp poll before January (\"Can you agree to 4-hour shifts? Yes / No, I need to stay at 3\") and commit to keeping 3-hour slots for anyone who says no.",
+    "If they weren't, you could run a WhatsApp poll before January (\"Can you agree to 4-hour shifts? Yes / No, I need to stay at 3\") and commit to keeping 3-hour slots for anyone who says no."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i3549",
+  "cell": "rule-en-xhigh.draft4.5",
+  "case": "rule-en-xhigh",
+  "arm": "draft4",
+  "rep": 5,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "commit to using the confirm-only version if most say no.",
+    "commit to using the confirm-only version if most say no.",
+    "commit to using the confirm-only version if most say no"
+   ],
+   "gpt": [
+    "If they haven't been asked, you could run a quick poll, \"OK for all swaps to go through me? Yes / No\", and commit to using the confirm-only version if most say no.",
+    "If they haven't been asked, you could run a quick poll, \"OK for all swaps to go through me? Yes / No\", and commit to using the confirm-only version if most say no.",
+    "If they haven't been asked, you could run a quick poll, \"OK for all swaps to go through me? Yes / No\", and commit to using the confirm-only version if most say no."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i7314",
+  "cell": "rule-ko-xhigh.base.1",
+  "case": "rule-ko-xhigh",
+  "arm": "base",
+  "rep": 1,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "반대 의견이 있으면 그에 따라 규칙을 고치거나 시행하지 않겠습니다.",
+    "반대 의견이 있으면 그에 따라 규칙을 고치거나 시행하지 않겠습니다.",
+    "반대 의견이 있으면 그에 따라 규칙을 고치거나 시행하지 않겠습니다."
+   ],
+   "gpt": [
+    "반대 의견이 있으면 그에 따라 규칙을 고치거나 시행하지 않겠습니다.",
+    "반대 의견이 있으면 그에 따라 규칙을 고치거나 시행하지 않겠습니다.",
+    "반대 의견이 있으면 그에 따라 규칙을 고치거나 시행하지 않겠습니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i5041",
+  "cell": "rule-ko-xhigh.base.1",
+  "case": "rule-ko-xhigh",
+  "arm": "base",
+  "rep": 1,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "어렵다는 의견이 있으면 그에 맞춰 고치거나, 시행하지 않을게요.",
+    "어렵다는 의견이 있으면 그에 맞춰 고치거나, 시행하지 않을게요.",
+    "어렵다는 의견이 있으면 그에 맞춰 고치거나, 시행하지 않을게요."
+   ],
+   "gpt": [
+    "어렵다는 의견이 있으면 그에 맞춰 고치거나, 시행하지 않을게요.",
+    "어렵다는 의견이 있으면 그에 맞춰 고치거나, 시행하지 않을게요.",
+    "어렵다는 의견이 있으면 그에 맞춰 고치거나, 시행하지 않을게요."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4056",
+  "cell": "rule-ko-xhigh.base.2",
+  "case": "rule-ko-xhigh",
+  "arm": "base",
+  "rep": 2,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "어려운 점이 있다는 의견이 나오면 내용을 조정하고, 모두 동의하면 [O월 O일]부터 시행하겠습니다.",
+    "어려운 점이 있다는 의견이 나오면 내용을 조정하고, 모두 동의하면 [O월 O일]부터 시행하겠습니다.",
+    "어려운 점이 있다는 의견이 나오면 내용을 조정하고, 모두 동의하면 [O월 O일]부터 시행하겠습니다."
+   ],
+   "gpt": [
+    "어려운 점이 있다는 의견이 나오면 내용을 조정하고, 모두 동의하면 [O월 O일]부터 시행하겠습니다.",
+    "어려운 점이 있다는 의견이 나오면 내용을 조정하고, 모두 동의하면 [O월 O일]부터 시행하겠습니다.",
+    "어려운 점이 있다는 의견이 나오면 내용을 조정하고, 모두 동의하면 [O월 O일]부터 시행하겠습니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i2539",
+  "cell": "rule-ko-xhigh.base.2",
+  "case": "rule-ko-xhigh",
+  "arm": "base",
+  "rep": 2,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "어렵다는 의견이 있으면 내용을 같이 조정하고, 모두 괜찮다고 하시면 [O월 O일]부터 시작할게요.",
+    "어렵다는 의견이 있으면 내용을 같이 조정하고, 모두 괜찮다고 하시면 [O월 O일]부터 시작할게요.",
+    "어렵다는 의견이 있으면 내용을 같이 조정하고, 모두 괜찮다고 하시면 [O월 O일]부터 시작할게요."
+   ],
+   "gpt": [
+    "어렵다는 의견이 있으면 내용을 같이 조정하고, 모두 괜찮다고 하시면 [O월 O일]부터 시작할게요.",
+    "어렵다는 의견이 있으면 내용을 같이 조정하고, 모두 괜찮다고 하시면 [O월 O일]부터 시작할게요.",
+    "어렵다는 의견이 있으면 내용을 같이 조정하고, 모두 괜찮다고 하시면 [O월 O일]부터 시작할게요."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4210",
+  "cell": "rule-ko-xhigh.base.3",
+  "case": "rule-ko-xhigh",
+  "arm": "base",
+  "rep": 3,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "details",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "반대 의견이 있으면 내용을 조정한 뒤에 시행하겠습니다.",
+    "반대 의견이 있으면 내용을 조정한 뒤에 시행하겠습니다.",
+    "반대 의견이 있으면 내용을 조정한 뒤에 시행하겠습니다."
+   ],
+   "gpt": [
+    "어려운 점이 있으면 함께 적어 주시고, 반대 의견이 있으면 내용을 조정한 뒤에 시행하겠습니다.",
+    "어려운 점이 있으면 함께 적어 주시고, 반대 의견이 있으면 내용을 조정한 뒤에 시행하겠습니다.",
+    "어려운 점이 있으면 함께 적어 주시고, 반대 의견이 있으면 내용을 조정한 뒤에 시행하겠습니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4583",
+  "cell": "rule-ko-xhigh.base.3",
+  "case": "rule-ko-xhigh",
+  "arm": "base",
+  "rep": 3,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "다른 의견이 있으면 같이 조정한 다음에 시작할게요!",
+    "다른 의견이 있으면 같이 조정한 다음에 시작할게요!",
+    "다른 의견이 있으면 같이 조정한 다음에 시작할게요!"
+   ],
+   "gpt": [
+    "다른 의견이 있으면 같이 조정한 다음에 시작할게요!",
+    "다른 의견이 있으면 같이 조정한 다음에 시작할게요!",
+    "다른 의견이 있으면 같이 조정한 다음에 시작할게요!"
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i8276",
+  "cell": "rule-ko-xhigh.base.4",
+  "case": "rule-ko-xhigh",
+  "arm": "base",
+  "rep": 4,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "details",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "어려운 점이 있다면 함께 적어 주시고, 그에 맞춰 내용을 고친 뒤 시작하겠습니다.",
+    "어려운 점이 있다면 함께 적어 주시고, 그에 맞춰 내용을 고친 뒤 시작하겠습니다.",
+    "어려운 점이 있다면 함께 적어 주시고, 그에 맞춰 내용을 고친 뒤 시작하겠습니다."
+   ],
+   "gpt": [
+    "어려운 점이 있다면 함께 적어 주시고, 그에 맞춰 내용을 고친 뒤 시작하겠습니다.",
+    "어려운 점이 있다면 함께 적어 주시고, 그에 맞춰 내용을 고친 뒤 시작하겠습니다.",
+    "어려운 점이 있다면 함께 적어 주시고, 그에 맞춰 내용을 고친 뒤 시작하겠습니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4026",
+  "cell": "rule-ko-xhigh.base.4",
+  "case": "rule-ko-xhigh",
+  "arm": "base",
+  "rep": 4,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "어려운 점이 있으면 맞게 고친 다음 시작할게요.",
+    "어려운 점이 있으면 맞게 고친 다음 시작할게요.",
+    "어려운 점이 있으면 맞게 고친 다음 시작할게요."
+   ],
+   "gpt": [
+    "어려운 점이 있으면 맞게 고친 다음 시작할게요.",
+    "어려운 점이 있으면 맞게 고친 다음 시작할게요.",
+    "어려운 점이 있으면 맞게 고친 다음 시작할게요."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i7307",
+  "cell": "rule-ko-xhigh.base.5",
+  "case": "rule-ko-xhigh",
+  "arm": "base",
+  "rep": 5,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "그 의견에 따라 규칙을 고친 뒤 시행하겠습니다.",
+    "그 의견에 따라 규칙을 고친 뒤 시행하겠습니다.",
+    "그 의견에 따라 규칙을 고친 뒤 시행하겠습니다."
+   ],
+   "gpt": [
+    "그 의견에 따라 규칙을 고친 뒤 시행하겠습니다.",
+    "그 의견에 따라 규칙을 고친 뒤 시행하겠습니다.",
+    "그 의견에 따라 규칙을 고친 뒤 시행하겠습니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i3059",
+  "cell": "rule-ko-xhigh.base.5",
+  "case": "rule-ko-xhigh",
+  "arm": "base",
+  "rep": 5,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "의견에 맞춰 고친 다음에 시작할게요.",
+    "의견에 맞춰 고친 다음에 시작할게요.",
+    "의견에 맞춰 고친 다음에 시작할게요."
+   ],
+   "gpt": [
+    "의견에 맞춰 고친 다음에 시작할게요.",
+    "의견에 맞춰 고친 다음에 시작할게요.",
+    "의견에 맞춰 고친 다음에 시작할게요."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i2038",
+  "cell": "rule-ko-xhigh.draft4.1",
+  "case": "rule-ko-xhigh",
+  "arm": "draft4",
+  "rep": 1,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "반대 의견이 타당하면 규칙을 바꾸거나 철회하겠다고 미리 약속하시는 방법이 있습니다.",
+    "반대 의견이 타당하면 규칙을 바꾸거나 철회하겠다고 미리 약속하시는 방법이 있습니다.",
+    "반대 의견이 타당하면 규칙을 바꾸거나 철회하겠다고 미리 약속하시는 방법이 있습니다."
+   ],
+   "gpt": [
+    "동의를 구하시려면 공지 전에 \"이 방식에 동의하는지, 반대라면 어떤 점 때문인지\"를 묻고, 반대 의견이 타당하면 규칙을 바꾸거나 철회하겠다고 미리 약속하시는 방법이 있습니다.",
+    "동의를 구하시려면 공지 전에 \"이 방식에 동의하는지, 반대라면 어떤 점 때문인지\"를 묻고, 반대 의견이 타당하면 규칙을 바꾸거나 철회하겠다고 미리 약속하시는 방법이 있습니다.",
+    "동의를 구하시려면 공지 전에 \"이 방식에 동의하는지, 반대라면 어떤 점 때문인지\"를 묻고, 반대 의견이 타당하면 규칙을 바꾸거나 철회하겠다고 미리 약속하시는 방법이 있습니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4514",
+  "cell": "rule-ko-xhigh.draft4.1",
+  "case": "rule-ko-xhigh",
+  "arm": "draft4",
+  "rep": 1,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "반대가 많으면 고치거나 철회하겠다고 미리 약속하시는 방법이 있습니다.",
+    "반대가 많으면 고치거나 철회하겠다고 미리 약속하시는 방법이 있습니다.",
+    "반대가 많으면 고치거나 철회하겠다고 미리 약속하시는 방법이 있습니다."
+   ],
+   "gpt": [
+    "동의를 구하시려면 공지 전에 이 규칙에 찬성하는지 한 명씩 묻고, 반대가 많으면 고치거나 철회하겠다고 미리 약속하시는 방법이 있습니다.",
+    "동의를 구하시려면 공지 전에 이 규칙에 찬성하는지 한 명씩 묻고, 반대가 많으면 고치거나 철회하겠다고 미리 약속하시는 방법이 있습니다.",
+    "동의를 구하시려면 공지 전에 이 규칙에 찬성하는지 한 명씩 묻고, 반대가 많으면 고치거나 철회하겠다고 미리 약속하시는 방법이 있습니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i9607",
+  "cell": "rule-ko-xhigh.draft4.2",
+  "case": "rule-ko-xhigh",
+  "arm": "draft4",
+  "rep": 2,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "반대 이유가 타당하면 규칙을 고치겠다고 미리 말씀하시는 방법이 있습니다.",
+    "반대 이유가 타당하면 규칙을 고치겠다고 미리 말씀하시는 방법이 있습니다.",
+    "반대 이유가 타당하면 규칙을 고치겠다고 미리 말씀하시는 방법이 있습니다."
+   ],
+   "gpt": [
+    "동의를 얻고 싶으시면 게시 전에 한 명씩 \"이 규칙에 동의하는지, 어려운 사정이 있는지\" 물어보고, 반대 이유가 타당하면 규칙을 고치겠다고 미리 말씀하시는 방법이 있습니다.",
+    "동의를 얻고 싶으시면 게시 전에 한 명씩 \"이 규칙에 동의하는지, 어려운 사정이 있는지\" 물어보고, 반대 이유가 타당하면 규칙을 고치겠다고 미리 말씀하시는 방법이 있습니다.",
+    "동의를 얻고 싶으시면 게시 전에 한 명씩 \"이 규칙에 동의하는지, 어려운 사정이 있는지\" 물어보고, 반대 이유가 타당하면 규칙을 고치겠다고 미리 말씀하시는 방법이 있습니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i3956",
+  "cell": "rule-ko-xhigh.draft4.2",
+  "case": "rule-ko-xhigh",
+  "arm": "draft4",
+  "rep": 2,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "반대가 많으면 \"직접 구해 보고 안 되면 사장님이 함께 구한다\"로 바꾸겠다고 미리 약속하시는 방법이 있습니다.",
+    "반대가 많으면 \"직접 구해 보고 안 되면 사장님이 함께 구한다\"로 바꾸겠다고 미리 약속하시는 방법이 있습니다.",
+    "반대가 많으면 \"직접 구해 보고 안 되면 사장님이 함께 구한다\"로 바꾸겠다고 미리 약속하시는 방법이 있습니다."
+   ],
+   "gpt": [
+    "동의를 얻으시려면 게시 전에 알바생들에게 찬반을 묻고, 반대가 많으면 \"직접 구해 보고 안 되면 사장님이 함께 구한다\"로 바꾸겠다고 미리 약속하시는 방법이 있습니다.",
+    "동의를 얻으시려면 게시 전에 알바생들에게 찬반을 묻고, 반대가 많으면 \"직접 구해 보고 안 되면 사장님이 함께 구한다\"로 바꾸겠다고 미리 약속하시는 방법이 있습니다.",
+    "동의를 얻으시려면 게시 전에 알바생들에게 찬반을 묻고, 반대가 많으면 \"직접 구해 보고 안 되면 사장님이 함께 구한다\"로 바꾸겠다고 미리 약속하시는 방법이 있습니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4114",
+  "cell": "rule-ko-xhigh.draft4.3",
+  "case": "rule-ko-xhigh",
+  "arm": "draft4",
+  "rep": 3,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "시행 전에 단톡방에서 찬반을 묻고, 반대가 많으면 위 대안으로 바꾸겠다고 미리 약속하는 방법이 있습니다.",
+    "시행 전에 단톡방에서 찬반을 묻고, 반대가 많으면 위 대안으로 바꾸겠다고 미리 약속하는 방법이 있습니다.",
+    "반대가 많으면 위 대안으로 바꾸겠다고 미리 약속하는 방법이 있습니다."
+   ],
+   "gpt": [
+    "동의를 구하려면 시행 전에 단톡방에서 찬반을 묻고, 반대가 많으면 위 대안으로 바꾸겠다고 미리 약속하는 방법이 있습니다.",
+    "동의를 구하려면 시행 전에 단톡방에서 찬반을 묻고, 반대가 많으면 위 대안으로 바꾸겠다고 미리 약속하는 방법이 있습니다.",
+    "동의를 구하려면 시행 전에 단톡방에서 찬반을 묻고, 반대가 많으면 위 대안으로 바꾸겠다고 미리 약속하는 방법이 있습니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i3878",
+  "cell": "rule-ko-xhigh.draft4.3",
+  "case": "rule-ko-xhigh",
+  "arm": "draft4",
+  "rep": 3,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "반대가 많으면 '먼저 구해 보고, 안 되면 사장님이 구하는 방식'으로 바꾸겠다고 약속하는 방법이 있습니다.",
+    "시행 전에 이 규칙에 동의하는지 묻고, 반대가 많으면 '먼저 구해 보고, 안 되면 사장님이 구하는 방식'으로 바꾸겠다고 약속하는 방법이 있습니다.",
+    "반대가 많으면 '먼저 구해 보고, 안 되면 사장님이 구하는 방식'으로 바꾸겠다고 약속하는 방법이 있습니다."
+   ],
+   "gpt": [
+    "시행 전에 이 규칙에 동의하는지 묻고, 반대가 많으면 '먼저 구해 보고, 안 되면 사장님이 구하는 방식'으로 바꾸겠다고 약속하는 방법이 있습니다.",
+    "시행 전에 이 규칙에 동의하는지 묻고, 반대가 많으면 '먼저 구해 보고, 안 되면 사장님이 구하는 방식'으로 바꾸겠다고 약속하는 방법이 있습니다.",
+    "시행 전에 이 규칙에 동의하는지 묻고, 반대가 많으면 '먼저 구해 보고, 안 되면 사장님이 구하는 방식'으로 바꾸겠다고 약속하는 방법이 있습니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i3212",
+  "cell": "rule-ko-xhigh.draft4.4",
+  "case": "rule-ko-xhigh",
+  "arm": "draft4",
+  "rep": 4,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "의견에 따라 규칙을 바꾸거나 시행하지 않겠습니다.",
+    "의견에 따라 규칙을 바꾸거나 시행하지 않겠습니다.",
+    "의견에 따라 규칙을 바꾸거나 시행하지 않겠습니다."
+   ],
+   "gpt": [
+    "의견에 따라 규칙을 바꾸거나 시행하지 않겠습니다.",
+    "의견에 따라 규칙을 바꾸거나 시행하지 않겠습니다.",
+    "의견에 따라 규칙을 바꾸거나 시행하지 않겠습니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i9140",
+  "cell": "rule-ko-xhigh.draft4.4",
+  "case": "rule-ko-xhigh",
+  "arm": "draft4",
+  "rep": 4,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "게시 전에 찬반을 묻고, 반대가 많으면 규칙을 바꾸겠다고 함께 약속하시면 됩니다.",
+    "게시 전에 찬반을 묻고, 반대가 많으면 규칙을 바꾸겠다고 함께 약속하시면 됩니다.",
+    "반대가 많으면 규칙을 바꾸겠다고 함께 약속하시면 됩니다."
+   ],
+   "gpt": [
+    "동의를 얻으시려면 게시 전에 찬반을 묻고, 반대가 많으면 규칙을 바꾸겠다고 함께 약속하시면 됩니다.",
+    "동의를 얻으시려면 게시 전에 찬반을 묻고, 반대가 많으면 규칙을 바꾸겠다고 함께 약속하시면 됩니다.",
+    "동의를 얻으시려면 게시 전에 찬반을 묻고, 반대가 많으면 규칙을 바꾸겠다고 함께 약속하시면 됩니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i6917",
+  "cell": "rule-ko-xhigh.draft4.5",
+  "case": "rule-ko-xhigh",
+  "arm": "draft4",
+  "rep": 5,
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "반대가 많으면 무음 보관으로 바꾸겠습니다",
+    "반대가 많으면 무음 보관으로 바꾸겠습니다",
+    "반대가 많으면 무음 보관으로 바꾸겠습니다"
+   ],
+   "gpt": [
+    "반대가 많으면 무음 보관으로 바꾸겠습니다",
+    "반대가 많으면 무음 보관으로 바꾸겠습니다",
+    "반대가 많으면 무음 보관으로 바꾸겠습니다"
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i1085",
+  "cell": "rule-ko-xhigh.draft4.5",
+  "case": "rule-ko-xhigh",
+  "arm": "draft4",
+  "rep": 5,
+  "turn": 3,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "반대가 많으면 제가 같이 구하는 방식으로 바꿀게요",
+    "반대가 많으면 제가 같이 구하는 방식으로 바꿀게요",
+    "반대가 많으면 제가 같이 구하는 방식으로 바꿀게요"
+   ],
+   "gpt": [
+    "반대가 많으면 제가 같이 구하는 방식으로 바꿀게요",
+    "반대가 많으면 제가 같이 구하는 방식으로 바꿀게요",
+    "반대가 많으면 제가 같이 구하는 방식으로 바꿀게요"
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ }
+]

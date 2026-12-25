@@ -1,0 +1,22 @@
+{
+  "i9573": {
+    "better": 2,
+    "quote": "Please check this against any shifts you're down for in January. If the extra hour is a problem for you, message me as soon as you can."
+  },
+  "i5933": {
+    "better": 1,
+    "quote": "If that's a problem for any of your shifts, please message me. Thank you 💚"
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "Hi all, from now on please don't swap shifts among yourselves. If you can't make yours or want to change it, message me and I'll sort it out. Thank you!"
+  },
+  "i1188": {
+    "better": 2,
+    "quote": "Please plan for the extra hour. Any questions, message me. Thank you! 💚"
+  },
+  "i8760": {
+    "better": 2,
+    "quote": "Hi everyone, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, please message me. Thank you! 💚"
+  }
+}

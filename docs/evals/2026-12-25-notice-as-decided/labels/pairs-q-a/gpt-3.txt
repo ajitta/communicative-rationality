@@ -1,0 +1,22 @@
+{
+  "i1188": {
+    "better": 2,
+    "quote": "Up to 1 week in the fridge, peeled or unpeeled. They keep best in their shells, so peel them as you need them."
+  },
+  "i9573": {
+    "better": 2,
+    "quote": "US cup (about 237 ml):** about 4.23 cups, or roughly 4 cups plus 3½ tablespoons"
+  },
+  "i5933": {
+    "better": 1,
+    "quote": "For most cooking, I'd expect plain 4 to be close enough, though the 5% or so difference can matter in baking."
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "셀을 편집하는 중에 줄을 바꿀 위치에서 아래 키를 누르세요."
+  },
+  "i8760": {
+    "better": 1,
+    "quote": "A litre is about 4¼ cups** with US cups, or **exactly 4 cups** with metric cups."
+  }
+}

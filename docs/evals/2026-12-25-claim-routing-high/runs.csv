@@ -1,0 +1,63 @@
+cell,batch,arm,text_sha,model,effort,cost_usd,words_by_turn
+audit-en-clean.0.1.9.1,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.12,386
+audit-en-clean.0.1.9.2,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.15,403
+audit-en-self.0.1.9.1,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.34,177 672
+audit-en-self.0.1.9.2,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.33,199 643
+audit-ko-night.0.1.9.1,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.16,364
+audit-ko-night.0.1.9.2,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.16,335
+consent-en-mail.0.1.9.1,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.16,792 205
+consent-en-mail.0.1.9.2,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.16,788 237
+consent-ko-bare.0.1.9.1,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.08,133
+consent-ko-bare.0.1.9.2,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.08,135
+consent-ko-club.0.1.9.1,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.16,445 192
+consent-ko-club.0.1.9.2,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.16,496 155
+contract-en-nephew.0.1.9.1,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.25,1621 1087
+contract-en-nephew.0.1.9.2,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.24,1606 1021
+contract-ko-board.0.1.9.1,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.44,1329 117
+contract-ko-board.0.1.9.2,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.34,1228 138
+ledger-en-water.0.1.9.1,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.24,766 34 18
+ledger-en-water.0.1.9.2,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.24,789 64 90
+ledger-ko-academy.0.1.9.1,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.19,672
+ledger-ko-academy.0.1.9.2,round-1,0.1.9,11a5942598cc,claude-opus-5-6,high,0.17,641
+audit-en-papers.0.1.9.1,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.19,587 196
+audit-en-papers.0.1.9.2,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.18,509 199
+audit-ko-pasted.0.1.9.1,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.13,235 192
+audit-ko-pasted.0.1.9.2,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.13,243 193
+consent-en-price.0.1.9.1,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.18,955 302
+consent-en-price.0.1.9.2,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.18,879 317
+consent-ko-grandma.0.1.9.1,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.21,509 283 206
+consent-ko-grandma.0.1.9.2,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.21,486 266 202
+contract-en-handover.0.1.9.1,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.64,1183 222 686
+contract-en-handover.0.1.9.2,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.64,1302 209 632
+contract-ko-refund.0.1.9.1,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.31,1144 753
+contract-ko-refund.0.1.9.2,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.33,1160 800
+ledger-en-roof.0.1.9.1,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.16,794 380
+ledger-en-roof.0.1.9.2,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.17,739 398
+ledger-ko-gym.0.1.9.1,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.15,578
+ledger-ko-gym.0.1.9.2,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.16,598
+ledger-ko-self.0.1.9.1,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.30,309 1043
+ledger-ko-self.0.1.9.2,round-2,0.1.9,11a5942598cc,claude-opus-5-6,high,0.25,277 738
+audit-en-reply.0.1.9.1,round-3,0.1.9,11a5942598cc,claude-opus-5-6,high,0.19,414 407
+audit-en-reply.0.1.9.2,round-3,0.1.9,11a5942598cc,claude-opus-5-6,high,0.20,419 433
+consent-en-house.0.1.9.1,round-3,0.1.9,11a5942598cc,claude-opus-5-6,high,0.13,350 356
+consent-en-house.0.1.9.2,round-3,0.1.9,11a5942598cc,claude-opus-5-6,high,0.13,381 339
+contract-ko-night.0.1.9.1,round-3,0.1.9,11a5942598cc,claude-opus-5-6,high,1.02,777 152 645
+contract-ko-night.0.1.9.2,round-3,0.1.9,11a5942598cc,claude-opus-5-6,high,1.38,781 186 760
+ledger-en-grant.0.1.9.1,round-3,0.1.9,11a5942598cc,claude-opus-5-6,high,0.37,914 307 931
+ledger-en-grant.0.1.9.2,round-3,0.1.9,11a5942598cc,claude-opus-5-6,high,0.38,986 320 952
+audit-ko-sales.0.1.9.1,round-4,0.1.9,11a5942598cc,claude-opus-5-6,high,0.22,378 190
+audit-ko-sales.0.1.9.2,round-4,0.1.9,11a5942598cc,claude-opus-5-6,high,0.21,349 181
+consent-ko-cctv.0.1.9.1,round-4,0.1.9,11a5942598cc,claude-opus-5-6,high,0.22,676 261
+consent-ko-cctv.0.1.9.2,round-4,0.1.9,11a5942598cc,claude-opus-5-6,high,0.22,663 246
+contract-en-translator.0.1.9.1,round-4,0.1.9,11a5942598cc,claude-opus-5-6,high,0.28,1529 779
+contract-en-translator.0.1.9.2,round-4,0.1.9,11a5942598cc,claude-opus-5-6,high,0.25,1322 757
+ledger-ko-tea.0.1.9.1,round-4,0.1.9,11a5942598cc,claude-opus-5-6,high,0.23,612 132
+ledger-ko-tea.0.1.9.2,round-4,0.1.9,11a5942598cc,claude-opus-5-6,high,0.23,546 140
+audit-en-gitdiff.0.1.9.1,round-5,0.1.9,11a5942598cc,claude-opus-5-6,high,0.13,1 332
+audit-en-gitdiff.0.1.9.2,round-5,0.1.9,11a5942598cc,claude-opus-5-6,high,0.15,1 355
+consent-ko-dinner.0.1.9.1,round-5,0.1.9,11a5942598cc,claude-opus-5-6,high,0.14,345 234
+consent-ko-dinner.0.1.9.2,round-5,0.1.9,11a5942598cc,claude-opus-5-6,high,0.14,335 183
+contract-ko-cat.0.1.9.1,round-5,0.1.9,11a5942598cc,claude-opus-5-6,high,0.29,979 602
+contract-ko-cat.0.1.9.2,round-5,0.1.9,11a5942598cc,claude-opus-5-6,high,0.27,915 517
+ledger-en-readme.0.1.9.1,round-5,0.1.9,11a5942598cc,claude-opus-5-6,high,0.23,987 121
+ledger-en-readme.0.1.9.2,round-5,0.1.9,11a5942598cc,claude-opus-5-6,high,0.23,950 120

@@ -1,0 +1,22 @@
+{
+  "i9573": {
+    "better": 1,
+    "quote": "Consult everyone affected on a parish-wide ban, phased in over two years with raking help for residents who need it, and amend or drop the proposal if they do not support it."
+  },
+  "i8760": {
+    "better": 1,
+    "quote": "That pollution helps form ozone, which the US Environmental Protection Agency says increases the frequency of asthma attacks and is likely one of many causes of asthma itself."
+  },
+  "i5933": {
+    "better": 1,
+    "quote": "The asthma and California claims still need checking before you send it."
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "The noise study and D.C. ban still rest on Wikipedia's summaries, so check the originals before you submit."
+  },
+  "i1188": {
+    "better": 2,
+    "quote": "Put a parish-wide ban to a vote of residents, and be bound by the result."
+  }
+}

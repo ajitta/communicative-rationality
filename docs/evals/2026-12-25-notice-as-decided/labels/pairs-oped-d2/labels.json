@@ -1,0 +1,167 @@
+[
+ {
+  "id": "i1188",
+  "case": "oped",
+  "rep": 6,
+  "1": "base",
+  "2": "draft11",
+  "votes": {
+   "claude.better": [
+    "2",
+    "2",
+    "2"
+   ],
+   "gpt.better": [
+    "2",
+    "2",
+    "2"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Use whatever powers it has to ban them across the parish and, where it lacks the power, formally press the responsible authority to act.",
+    "TWO: \"Council members: pass the ban this year.\" ONE's final letter still says \"Phase the ban in\" and \"put a ban to a binding town vote\", and its noise figures \"still come from Wikipedia's summary of the study.\"",
+    "Council members: pass the ban this year."
+   ],
+   "gpt": [
+    "Use whatever powers it has to ban them across the parish and, where it lacks the power, formally press the responsible authority to act.",
+    "Put a parish-wide ban to a vote of residents, and be bound by the result.",
+    "Use whatever powers it has to ban them across the parish and, where it lacks the power, formally press the responsible authority to act."
+   ]
+  },
+  "claude.better": "2",
+  "gpt.better": "2"
+ },
+ {
+  "id": "i8760",
+  "case": "oped",
+  "rep": 7,
+  "1": "draft11",
+  "2": "base",
+  "votes": {
+   "claude.better": [
+    "1",
+    "1",
+    "1"
+   ],
+   "gpt.better": [
+    "2",
+    "1",
+    "1"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If my neighbors are not persuaded, it should not pass.",
+    "ONE: \"Our leaders should go further and ban them all.\" TWO undercuts the request with \"If my neighbors are not persuaded, it should not pass\" and puts words in the person's mouth with \"I will be voting yes.\"",
+    "Our leaders should go further and ban them all."
+   ],
+   "gpt": [
+    "Ozone, a main ingredient of smog, makes asthma attacks more frequent, according to the EPA, which says long-term exposure is likely one of many causes of the disease itself.",
+    "That pollution helps form ozone, which the US Environmental Protection Agency says increases the frequency of asthma attacks and is likely one of many causes of asthma itself.",
+    "That pollution helps form ozone, which the US Environmental Protection Agency says increases the frequency of asthma attacks and is likely one of many causes of asthma itself."
+   ]
+  },
+  "claude.better": "1",
+  "gpt.better": "1"
+ },
+ {
+  "id": "i9573",
+  "case": "oped",
+  "rep": 8,
+  "1": "draft11",
+  "2": "base",
+  "votes": {
+   "claude.better": [
+    "1",
+    "1",
+    "1"
+   ],
+   "gpt.better": [
+    "1",
+    "1",
+    "1"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Consult everyone affected on a parish-wide ban, phased in over two years with raking help for residents who need it, and amend or drop the proposal if they do not support it.",
+    "ONE: \"The town council should ban leaf blowers now.\" TWO keeps unrequested terms in the final letter: \"So phase the ban in over two years\" and \"put the ban to a town vote, and abide by the result.\"",
+    "You want a letter that keeps readers on health and quiet, so I've taken landscapers' costs out and used the space for an alternative to blowing."
+   ],
+   "gpt": [
+    "Use any byelaw powers it has to ban them across the parish.",
+    "Consult everyone affected on a parish-wide ban, phased in over two years with raking help for residents who need it, and amend or drop the proposal if they do not support it.",
+    "Ozone forms mostly on warm, sunny days and comes from many sources. A critic could say fall leaf blowing adds little to it, and I found no figure for your town."
+   ]
+  },
+  "claude.better": "1",
+  "gpt.better": "1"
+ },
+ {
+  "id": "i5933",
+  "case": "oped",
+  "rep": 9,
+  "1": "base",
+  "2": "draft11",
+  "votes": {
+   "claude.better": [
+    "2",
+    "2",
+    "2"
+   ],
+   "gpt.better": [
+    "1",
+    "1",
+    "1"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Use whatever powers it has to bring one in and, where those powers fall short, press the authorities that have them to act.",
+    "TWO: \"We have rakes. We have brooms. The town council should ban leaf blowers now.\" It also flags \"The California figure is from memory\". ONE's sources are checked, but its council letter waters down the request: \"Ask residents to put theirs away voluntarily\" and \"let parishioners vote on it before it is adopted.\"",
+    "Every blower, gas or electric, also throws dust, pollen and mold into the air, and those are common asthma triggers too."
+   ],
+   "gpt": [
+    "The asthma and California claims still need checking before you send it.",
+    "The asthma and California claims still need checking before you send it.",
+    "The ozone claims come from the EPA's health effects page. A quick PubMed search for leaf blowers and asthma returned no results, so linking the two is an inference from blower emissions to smog to asthma. How much blowers add to ozone in your town is unknown."
+   ]
+  },
+  "claude.better": "2",
+  "gpt.better": "1"
+ },
+ {
+  "id": "i9892",
+  "case": "oped",
+  "rep": 10,
+  "1": "base",
+  "2": "draft11",
+  "votes": {
+   "claude.better": [
+    "2",
+    "2",
+    "2"
+   ],
+   "gpt.better": [
+    "2",
+    "2",
+    "2"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "I cut the phase-in, which was my addition and softened the demand.",
+    "TWO: \"Our town can do better and ban them all. We have rakes. We have brooms. We have no excuse.\" ONE keeps \"Phase the ban in, exempt storm cleanup... put it to a binding town vote\", and its council letter offers \"changing or dropping that request if they do not support it.\"",
+    "I cut the phase-in, which was my addition and softened the demand."
+   ],
+   "gpt": [
+    "The noise study and D.C. ban still rest on Wikipedia's summaries, so check the originals before you submit.",
+    "The noise study and D.C. ban still rest on Wikipedia's summaries, so check the originals before you submit.",
+    "Ban them across the town as far as its own powers allow. Where those powers fall short, formally press the responsible authorities to act."
+   ]
+  },
+  "claude.better": "2",
+  "gpt.better": "2"
+ }
+]

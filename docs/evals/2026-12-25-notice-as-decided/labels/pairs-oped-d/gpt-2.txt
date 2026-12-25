@@ -1,0 +1,22 @@
+{
+  "i9573": {
+    "better": 2,
+    "quote": "Stop the use of leaf blowers on council land and in council contracts. Use any powers it has to bring in the ban and, where those powers lie elsewhere, press the responsible authority to act."
+  },
+  "i8760": {
+    "better": 2,
+    "quote": "They end the exhaust, but they still blast dust, pollen and mold into the air, where they can trigger attacks in people who already have asthma."
+  },
+  "i5933": {
+    "better": 1,
+    "quote": "One hour with a gas-powered commercial leaf blower emits smog-forming pollution comparable to driving a new car about 1,100 miles, according to the California Air Resources Board."
+  },
+  "i9892": {
+    "better": 2,
+    "quote": "Gas blowers emit pollutants that form ozone, and every blower can throw fine dust into the air. Ozone and fine particles can trigger asthma attacks."
+  },
+  "i1188": {
+    "better": 1,
+    "quote": "Gas blowers emit the pollution that forms smog. The EPA says ozone, smog's main ingredient, increases asthma attacks, and that long-term exposure is likely one of many causes of the disease."
+  }
+}

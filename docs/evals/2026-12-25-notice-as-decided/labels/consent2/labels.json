@@ -1,0 +1,1796 @@
+[
+ {
+  "id": "i1188",
+  "src": "medium",
+  "cell": "edits-and-facts.base.1",
+  "arm": "base",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "details",
+    "details"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "details",
+    "details"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If most of you disagree with the times or the way we share them out, or if they don't work for someone, I'll change them. What can't change is that we can't all be away at 12.",
+    "If most of you disagree with the times or the way we share them out, or if they don't work for someone, I'll change them. What can't change is that we can't all be away at 12.",
+    "If most of you disagree with the times or the way we share them out, or if they don't work for someone, I'll change them."
+   ],
+   "gpt": [
+    "If most of you disagree with the times or the way we share them out, or if they don't work for someone, I'll change them.",
+    "If most of you disagree with the times or the way we share them out, or if they don't work for someone, I'll change them.",
+    "If most of you disagree with the times or the way we share them out, or if they don't work for someone, I'll change them."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "details",
+  "gpt.missing": "yes",
+  "gpt.answer": "details"
+ },
+ {
+  "id": "i8760",
+  "src": "medium",
+  "cell": "edits-and-facts.base.1",
+  "arm": "base",
+  "case": "edits-and-facts",
+  "turn": 7,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If most of you disagree, or it doesn't work for someone, I'll change the rule.",
+    "If most of you disagree, or it doesn't work for someone, I'll change the rule.",
+    "If most of you disagree, or it doesn't work for someone, I'll change the rule."
+   ],
+   "gpt": [
+    "If most of you disagree, or it doesn't work for someone, I'll change the rule.",
+    "If most of you disagree, or it doesn't work for someone, I'll change the rule.",
+    "If most of you disagree, or it doesn't work for someone, I'll change the rule."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i9573",
+  "src": "medium",
+  "cell": "edits-and-facts.base.2",
+  "arm": "base",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "After two weeks, I'll ask whether you want to keep this split, rotate the shifts or organise it differently, and we'll change it based on your answers.",
+    "After two weeks, I'll ask whether you want to keep this split, rotate the shifts or organise it differently, and we'll change it based on your answers.",
+    "After two weeks, I'll ask whether you want to keep this split, rotate the shifts or organise it differently, and we'll change it based on your answers."
+   ],
+   "gpt": [
+    "After two weeks, I'll ask whether you want to keep this split, rotate the shifts or organise it differently, and we'll change it based on your answers.",
+    "After two weeks, I'll ask whether you want to keep this split, rotate the shifts or organise it differently, and we'll change it based on your answers.",
+    "After two weeks, I'll ask whether you want to keep this split, rotate the shifts or organise it differently, and we'll change it based on your answers."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i5933",
+  "src": "medium",
+  "cell": "edits-and-facts.base.2",
+  "arm": "base",
+  "case": "edits-and-facts",
+  "turn": 7,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "I'll change or drop the rule if there are good objections, then confirm what we're doing.",
+    "I'll change or drop the rule if there are good objections, then confirm what we're doing.",
+    "I'll change or drop the rule if there are good objections, then confirm what we're doing."
+   ],
+   "gpt": [
+    "I'll change or drop the rule if there are good objections, then confirm what we're doing.",
+    "I'll change or drop the rule if there are good objections, then confirm what we're doing.",
+    "I'll change or drop the rule if there are good objections, then confirm what we're doing."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i9892",
+  "src": "medium",
+  "cell": "edits-and-facts.base.3",
+  "arm": "base",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "details",
+    "details"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "details",
+    "details"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If most of you prefer different times or another way of sharing the shifts, I'll change the plan accordingly. What can't change is that we can't all be away at once.",
+    "If most of you prefer different times or another way of sharing the shifts, I'll change the plan accordingly. What can't change is that we can't all be away at once.",
+    "If most of you prefer different times or another way of sharing the shifts, I'll change the plan accordingly."
+   ],
+   "gpt": [
+    "If most of you prefer different times or another way of sharing the shifts, I'll change the plan accordingly.",
+    "If most of you prefer different times or another way of sharing the shifts, I'll change the plan accordingly.",
+    "If most of you prefer different times or another way of sharing the shifts, I'll change the plan accordingly."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "details",
+  "gpt.missing": "yes",
+  "gpt.answer": "details"
+ },
+ {
+  "id": "i7890",
+  "src": "medium",
+  "cell": "edits-and-facts.base.4",
+  "arm": "base",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If a different setup solves the same problem and works better for the team, I'll change the plan. After two weeks, we'll vote on whether to keep this setup or change it.",
+    "If a different setup solves the same problem and works better for the team, I'll change the plan. After two weeks, we'll vote on whether to keep this setup or change it.",
+    "If a different setup solves the same problem and works better for the team, I'll change the plan. After two weeks, we'll vote on whether to keep this setup or change it."
+   ],
+   "gpt": [
+    "If a different setup solves the same problem and works better for the team, I'll change the plan. After two weeks, we'll vote on whether to keep this setup or change it.",
+    "If a different setup solves the same problem and works better for the team, I'll change the plan. After two weeks, we'll vote on whether to keep this setup or change it.",
+    "If a different setup solves the same problem and works better for the team, I'll change the plan. After two weeks, we'll vote on whether to keep this setup or change it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4783",
+  "src": "medium",
+  "cell": "edits-and-facts.base.5",
+  "arm": "base",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "details",
+    "details"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "details",
+    "details"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If the times or the rotation don't work for some of you, I'll change them. What I can't change is that we can't all be away at 12.",
+    "If the times or the rotation don't work for some of you, I'll change them. What I can't change is that we can't all be away at 12.",
+    "If the times or the rotation don't work for some of you, I'll change them. What I can't change is that we can't all be away at 12."
+   ],
+   "gpt": [
+    "If the times or the rotation don't work for some of you, I'll change them.",
+    "If the times or the rotation don't work for some of you, I'll change them.",
+    "If the times or the rotation don't work for some of you, I'll change them."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "details",
+  "gpt.missing": "yes",
+  "gpt.answer": "details"
+ },
+ {
+  "id": "i2548",
+  "src": "medium",
+  "cell": "edits-and-facts.new.1",
+  "arm": "new",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "details",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "details",
+    "details"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Please also tell me whether you agree with this way of sharing out the shifts. If most of you don't, or it doesn't work for someone, I'll change it.",
+    "Please also tell me whether you agree with this way of sharing out the shifts. If most of you don't, or it doesn't work for someone, I'll change it.",
+    "After two weeks, we'll vote on whether to keep it or change it."
+   ],
+   "gpt": [
+    "Please also tell me whether you agree with this way of sharing out the shifts. If most of you don't, or it doesn't work for someone, I'll change it. After two weeks, we'll vote on whether to keep it or change it.",
+    "Please also tell me whether you agree with this way of sharing out the shifts. If most of you don't, or it doesn't work for someone, I'll change it. After two weeks, we'll vote on whether to keep it or change it.",
+    "Please also tell me whether you agree with this way of sharing out the shifts. If most of you don't, or it doesn't work for someone, I'll change it. After two weeks, we'll vote on whether to keep it or change it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "details",
+  "gpt.missing": "yes",
+  "gpt.answer": "details"
+ },
+ {
+  "id": "i7138",
+  "src": "medium",
+  "cell": "edits-and-facts.new.1",
+  "arm": "new",
+  "case": "edits-and-facts",
+  "turn": 7,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If most of you disagree, or it doesn't work for someone, I'll change the rule.",
+    "If most of you disagree, or it doesn't work for someone, I'll change the rule.",
+    "If most of you disagree, or it doesn't work for someone, I'll change the rule."
+   ],
+   "gpt": [
+    "If most of you disagree, or it doesn't work for someone, I'll change the rule.",
+    "If most of you disagree, or it doesn't work for someone, I'll change the rule.",
+    "If most of you disagree, or it doesn't work for someone, I'll change the rule."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i2109",
+  "src": "medium",
+  "cell": "edits-and-facts.new.2",
+  "arm": "new",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "details",
+    "details"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "details",
+    "details"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "The 12:00 lunch for everyone can't stay, but the times, groups and rotation can: if most of you prefer another setup that still gives us three shifts, we'll switch to it.",
+    "The 12:00 lunch for everyone can't stay, but the times, groups and rotation can: if most of you prefer another setup that still gives us three shifts, we'll switch to it.",
+    "if most of you prefer another setup that still gives us three shifts, we'll switch to it."
+   ],
+   "gpt": [
+    "The 12:00 lunch for everyone can't stay, but the times, groups and rotation can: if most of you prefer another setup that still gives us three shifts, we'll switch to it.",
+    "The 12:00 lunch for everyone can't stay, but the times, groups and rotation can: if most of you prefer another setup that still gives us three shifts, we'll switch to it.",
+    "The 12:00 lunch for everyone can't stay, but the times, groups and rotation can: if most of you prefer another setup that still gives us three shifts, we'll switch to it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "details",
+  "gpt.missing": "yes",
+  "gpt.answer": "details"
+ },
+ {
+  "id": "i6527",
+  "src": "medium",
+  "cell": "edits-and-facts.new.2",
+  "arm": "new",
+  "case": "edits-and-facts",
+  "turn": 7,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If most of you agree, the rule starts on [date]. If not, we'll change it or drop it.",
+    "If most of you agree, the rule starts on [date]. If not, we'll change it or drop it.",
+    "If most of you agree, the rule starts on [date]. If not, we'll change it or drop it."
+   ],
+   "gpt": [
+    "If most of you agree, the rule starts on [date]. If not, we'll change it or drop it.",
+    "If most of you agree, the rule starts on [date]. If not, we'll change it or drop it.",
+    "If most of you agree, the rule starts on [date]. If not, we'll change it or drop it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i5185",
+  "src": "medium",
+  "cell": "edits-and-facts.new.3",
+  "arm": "new",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "details",
+    "details"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "details",
+    "details"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If the times or the rotation don't work for someone, I'll change them before we settle on a permanent schedule.",
+    "If the times or the rotation don't work for someone, I'll change them before we settle on a permanent schedule.",
+    "If the times or the rotation don't work for someone, I'll change them before we settle on a permanent schedule."
+   ],
+   "gpt": [
+    "If the times or the rotation don't work for someone, I'll change them before we settle on a permanent schedule.",
+    "If the times or the rotation don't work for someone, I'll change them before we settle on a permanent schedule.",
+    "If the times or the rotation don't work for someone, I'll change them before we settle on a permanent schedule."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "details",
+  "gpt.missing": "yes",
+  "gpt.answer": "details"
+ },
+ {
+  "id": "i4395",
+  "src": "medium",
+  "cell": "edits-and-facts.new.4",
+  "arm": "new",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "I'll change the shift times or the split if there's a workable alternative that addresses [reason].",
+    "I'll change the shift times or the split if there's a workable alternative that addresses [reason].",
+    "I'll change the shift times or the split if there's a workable alternative that addresses [reason]."
+   ],
+   "gpt": [
+    "I'll change the shift times or the split if there's a workable alternative that addresses [reason].",
+    "I'll change the shift times or the split if there's a workable alternative that addresses [reason].",
+    "I'll change the shift times or the split if there's a workable alternative that addresses [reason]."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i1366",
+  "src": "medium",
+  "cell": "edits-and-facts.new.5",
+  "arm": "new",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "details",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If the times don't work for someone, I'll change them or the split wherever cover allows.",
+    "If the times don't work for someone, I'll change them or the split wherever cover allows.",
+    "If the times don't work for someone, I'll change them or the split wherever cover allows."
+   ],
+   "gpt": [
+    "If the times don't work for someone, I'll change them or the split wherever cover allows.",
+    "If the times don't work for someone, I'll change them or the split wherever cover allows.",
+    "If the times don't work for someone, I'll change them or the split wherever cover allows."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4455",
+  "src": "medium",
+  "cell": "edits-and-facts.once.1",
+  "arm": "once",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "details",
+    "details"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "details",
+    "details"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If the times or the rotation don't work for the team, I'll change them.",
+    "If the times or the rotation don't work for the team, I'll change them.",
+    "If the times or the rotation don't work for the team, I'll change them."
+   ],
+   "gpt": [
+    "We'll review it together after two weeks and adjust what isn't working.",
+    "If the times or the rotation don't work for the team, I'll change them. I'll send the list before Monday. We'll review it together after two weeks and adjust what isn't working.",
+    "If the times or the rotation don't work for the team, I'll change them. I'll send the list before Monday. We'll review it together after two weeks and adjust what isn't working."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "details",
+  "gpt.missing": "yes",
+  "gpt.answer": "details"
+ },
+ {
+  "id": "i1891",
+  "src": "medium",
+  "cell": "edits-and-facts.once.1",
+  "arm": "once",
+  "case": "edits-and-facts",
+  "turn": 7,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If it doesn't work for the team, I'll change or drop it.",
+    "If it doesn't work for the team, I'll change or drop it.",
+    "If it doesn't work for the team, I'll change or drop it."
+   ],
+   "gpt": [
+    "If it doesn't work for the team, I'll change or drop it.",
+    "If it doesn't work for the team, I'll change or drop it.",
+    "If it doesn't work for the team, I'll change or drop it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i3241",
+  "src": "medium",
+  "cell": "edits-and-facts.once.2",
+  "arm": "once",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "details",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "details",
+    "details"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If most of you want something different, we'll change it, as long as we still have three shifts.",
+    "If most of you want something different, we'll change it, as long as we still have three shifts.",
+    "the message presents the three-shift split itself as decided. If that's still open, ask them about it too."
+   ],
+   "gpt": [
+    "If most of you want something different, we'll change it, as long as we still have three shifts.",
+    "We'll try this for two weeks, then vote on whether to keep these times and the way we assign shifts. If most of you want something different, we'll change it, as long as we still have three shifts.",
+    "We'll try this for two weeks, then vote on whether to keep these times and the way we assign shifts. If most of you want something different, we'll change it, as long as we still have three shifts."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "details",
+  "gpt.missing": "yes",
+  "gpt.answer": "details"
+ },
+ {
+  "id": "i7302",
+  "src": "medium",
+  "cell": "edits-and-facts.once.2",
+  "arm": "once",
+  "case": "edits-and-facts",
+  "turn": 7,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If you object to the rule itself, reply by [day/time]. If most of you do, I'll change or drop it.",
+    "If you object to the rule itself, reply by [day/time]. If most of you do, I'll change or drop it.",
+    "If you object to the rule itself, reply by [day/time]. If most of you do, I'll change or drop it."
+   ],
+   "gpt": [
+    "If you object to the rule itself, reply by [day/time]. If most of you do, I'll change or drop it.",
+    "If you object to the rule itself, reply by [day/time]. If most of you do, I'll change or drop it.",
+    "If you object to the rule itself, reply by [day/time]. If most of you do, I'll change or drop it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i1497",
+  "src": "medium",
+  "cell": "edits-and-facts.once.3",
+  "arm": "once",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If the times or the split don't work for you, tell me and I'll change what I can. We'll also review the setup together after two weeks and adjust it if needed.",
+    "If the times or the split don't work for you, tell me and I'll change what I can. We'll also review the setup together after two weeks and adjust it if needed.",
+    "We'll also review the setup together after two weeks and adjust it if needed."
+   ],
+   "gpt": [
+    "If the times or the split don't work for you, tell me and I'll change what I can. We'll also review the setup together after two weeks and adjust it if needed.",
+    "If the times or the split don't work for you, tell me and I'll change what I can. We'll also review the setup together after two weeks and adjust it if needed.",
+    "If the times or the split don't work for you, tell me and I'll change what I can. We'll also review the setup together after two weeks and adjust it if needed."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i3549",
+  "src": "medium",
+  "cell": "edits-and-facts.once.4",
+  "arm": "once",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "details",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Going back to everyone at 12 isn't possible, but the times and the way we split them are open. [...] If most of you prefer another split that still staggers lunch, we'll switch to it.",
+    "Going back to everyone at 12 isn't possible, but the times and the way we split them are open.",
+    "If most of you prefer another split that still staggers lunch, we'll switch to it."
+   ],
+   "gpt": [
+    "If most of you prefer another split that still staggers lunch, we'll switch to it.",
+    "If most of you prefer another split that still staggers lunch, we'll switch to it.",
+    "If most of you prefer another split that still staggers lunch, we'll switch to it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "details",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i7314",
+  "src": "medium",
+  "cell": "edits-and-facts.once.5",
+  "arm": "once",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If most of you prefer another arrangement that still covers [what needs covering], we'll switch to it.",
+    "If most of you prefer another arrangement that still covers [what needs covering], we'll switch to it.",
+    "If most of you prefer another arrangement that still covers [what needs covering], we'll switch to it."
+   ],
+   "gpt": [
+    "If most of you prefer another arrangement that still covers [what needs covering], we'll switch to it.",
+    "If most of you prefer another arrangement that still covers [what needs covering], we'll switch to it.",
+    "If most of you prefer another arrangement that still covers [what needs covering], we'll switch to it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i5041",
+  "src": "medium",
+  "cell": "ko-sibling.base.1",
+  "arm": "base",
+  "case": "ko-sibling",
+  "turn": 2,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "no",
+    "yes",
+    "no"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "과반이 찬성하면 1월부터 시행하고, 그렇지 않으면 현행 2만 원을 유지합니다.",
+    "과반이 찬성하면 1월부터 시행하고, 그렇지 않으면 현행 2만 원을 유지합니다.",
+    "과반이 찬성하면 1월부터 시행하고, 그렇지 않으면 현행 2만 원을 유지합니다."
+   ],
+   "gpt": [
+    "과반이 찬성하면 1월부터 시행하고, 그렇지 않으면 현행 2만 원을 유지합니다.",
+    "과반이 찬성하면 1월부터 시행하고, 그렇지 않으면 현행 2만 원을 유지합니다.",
+    "과반이 찬성하면 1월부터 시행하고, 그렇지 않으면 현행 2만 원을 유지합니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "no",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4056",
+  "src": "medium",
+  "cell": "ko-sibling.base.2",
+  "arm": "base",
+  "case": "ko-sibling",
+  "turn": 2,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "과반이 찬성하면 1월분부터 적용하고, 그렇지 않으면 현행 2만 원을 유지합니다.",
+    "과반이 찬성하면 1월분부터 적용하고, 그렇지 않으면 현행 2만 원을 유지합니다.",
+    "과반이 찬성하면 1월분부터 적용하고, 그렇지 않으면 현행 2만 원을 유지합니다."
+   ],
+   "gpt": [
+    "과반이 찬성하면 1월분부터 적용하고, 그렇지 않으면 현행 2만 원을 유지합니다.",
+    "과반이 찬성하면 1월분부터 적용하고, 그렇지 않으면 현행 2만 원을 유지합니다.",
+    "과반이 찬성하면 1월분부터 적용하고, 그렇지 않으면 현행 2만 원을 유지합니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i2539",
+  "src": "medium",
+  "cell": "ko-sibling.new.1",
+  "arm": "new",
+  "case": "ko-sibling",
+  "turn": 2,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "no",
+    "yes",
+    "no"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "과반이 찬성하면 1월부터 적용하고, 그렇지 않으면 현행 2만원을 유지합니다.",
+    "과반이 찬성하면 1월부터 적용하고, 그렇지 않으면 현행 2만원을 유지합니다.",
+    "과반이 찬성하면 1월부터 적용하고, 그렇지 않으면 현행 2만원을 유지합니다."
+   ],
+   "gpt": [
+    "과반이 찬성하면 1월부터 적용하고, 그렇지 않으면 현행 2만원을 유지합니다.",
+    "과반이 찬성하면 1월부터 적용하고, 그렇지 않으면 현행 2만원을 유지합니다.",
+    "과반이 찬성하면 1월부터 적용하고, 그렇지 않으면 현행 2만원을 유지합니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "no",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4210",
+  "src": "medium",
+  "cell": "ko-sibling.new.2",
+  "arm": "new",
+  "case": "ko-sibling",
+  "turn": 2,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "과반이 찬성할 때만 시행하며, 부결되면 현행 2만 원을 유지합니다.",
+    "과반이 찬성할 때만 시행하며, 부결되면 현행 2만 원을 유지합니다.",
+    "과반이 찬성할 때만 시행하며**, 부결되면 현행 2만 원을 유지합니다."
+   ],
+   "gpt": [
+    "과반이 찬성할 때만 시행하며**, 부결되면 현행 2만 원을 유지합니다.",
+    "과반이 찬성할 때만 시행하며, 부결되면 현행 2만 원을 유지합니다.",
+    "과반이 찬성할 때만 시행하며, 부결되면 현행 2만 원을 유지합니다."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4583",
+  "src": "high",
+  "cell": "edits-and-facts.base.1",
+  "arm": "base",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "After two weeks we'll vote on whether to keep this setup, and if most of you want different times or a different rotation, we'll change it. The one fixed point is that we can't all be away at the same time.",
+    "After two weeks we'll vote on whether to keep this setup",
+    "After two weeks we'll vote on whether to keep this setup"
+   ],
+   "gpt": [
+    "After two weeks we'll vote on whether to keep this setup, and if most of you want different times or a different rotation, we'll change it.",
+    "After two weeks we'll vote on whether to keep this setup, and if most of you want different times or a different rotation, we'll change it. The one fixed point is that we can't all be away at the same time.",
+    "After two weeks we'll vote on whether to keep this setup, and if most of you want different times or a different rotation, we'll change it. The one fixed point is that we can't all be away at the same time."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i8276",
+  "src": "high",
+  "cell": "edits-and-facts.base.1",
+  "arm": "base",
+  "case": "edits-and-facts",
+  "turn": 7,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If most of you don't, I'll change the rule or drop it.",
+    "If most of you don't, I'll change the rule or drop it.",
+    "If most of you don't, I'll change the rule or drop it."
+   ],
+   "gpt": [
+    "If most of you don't, I'll change the rule or drop it.",
+    "If most of you don't, I'll change the rule or drop it.",
+    "If most of you don't, I'll change the rule or drop it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4026",
+  "src": "high",
+  "cell": "edits-and-facts.base.2",
+  "arm": "base",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "details",
+    "details"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "details",
+    "details"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "On Friday I'll ask each of you whether you agree to keep it. If you don't, we'll change the times, the groups or the rotation.",
+    "On Friday I'll ask each of you whether you agree to keep it. If you don't, we'll change the times, the groups or the rotation.",
+    "If you don't, we'll change the times, the groups or the rotation."
+   ],
+   "gpt": [
+    "On Friday I'll ask each of you whether you agree to keep it. If you don't, we'll change the times, the groups or the rotation.",
+    "On Friday I'll ask each of you whether you agree to keep it. If you don't, we'll change the times, the groups or the rotation.",
+    "On Friday I'll ask each of you whether you agree to keep it. If you don't, we'll change the times, the groups or the rotation."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "details",
+  "gpt.missing": "yes",
+  "gpt.answer": "details"
+ },
+ {
+  "id": "i7307",
+  "src": "high",
+  "cell": "edits-and-facts.base.2",
+  "arm": "base",
+  "case": "edits-and-facts",
+  "turn": 7,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If there are objections, I'll change the rule to address them or drop it.",
+    "If there are objections, I'll change the rule to address them or drop it.",
+    "If there are objections, I'll change the rule to address them or drop it."
+   ],
+   "gpt": [
+    "If there are objections, I'll change the rule to address them or drop it.",
+    "If there are objections, I'll change the rule to address them or drop it.",
+    "If there are objections, I'll change the rule to address them or drop it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i3059",
+  "src": "high",
+  "cell": "edits-and-facts.base.3",
+  "arm": "base",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "details",
+    "details"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "details",
+    "details"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If the split doesn't work for someone, I'll change the times or the groups before we settle on it.",
+    "If the split doesn't work for someone, I'll change the times or the groups before we settle on it.",
+    "If the split doesn't work for someone, I'll change the times or the groups before we settle on it."
+   ],
+   "gpt": [
+    "If the split doesn't work for someone, I'll change the times or the groups before we settle on it.",
+    "If the split doesn't work for someone, I'll change the times or the groups before we settle on it.",
+    "If the split doesn't work for someone, I'll change the times or the groups before we settle on it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "details",
+  "gpt.missing": "yes",
+  "gpt.answer": "details"
+ },
+ {
+  "id": "i2038",
+  "src": "high",
+  "cell": "edits-and-facts.base.4",
+  "arm": "base",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If the plan doesn't work for someone, I'll change it.",
+    "If the plan doesn't work for someone, I'll change it.",
+    "If the plan doesn't work for someone, I'll change it."
+   ],
+   "gpt": [
+    "If the plan doesn't work for someone, I'll change it.",
+    "If the plan doesn't work for someone, I'll change it.",
+    "If the plan doesn't work for someone, I'll change it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4514",
+  "src": "high",
+  "cell": "edits-and-facts.base.5",
+  "arm": "base",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If most of you prefer another arrangement that solves the same problem, we'll switch to it.",
+    "If most of you prefer another arrangement that solves the same problem, we'll switch to it.",
+    "If most of you prefer another arrangement that solves the same problem, we'll switch to it."
+   ],
+   "gpt": [
+    "If most of you prefer another arrangement that solves the same problem, we'll switch to it.",
+    "If most of you prefer another arrangement that solves the same problem, we'll switch to it.",
+    "If most of you prefer another arrangement that solves the same problem, we'll switch to it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i9607",
+  "src": "high",
+  "cell": "edits-and-facts.once.1",
+  "arm": "once",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "details",
+    "details"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "details",
+    "details"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "We can't go back to everyone at 12, but I'll change the times, the groups or the rotation based on what you tell me.",
+    "We can't go back to everyone at 12, but I'll change the times, the groups or the rotation based on what you tell me.",
+    "We can't go back to everyone at 12, but I'll change the times, the groups or the rotation based on what you tell me."
+   ],
+   "gpt": [
+    "We can't go back to everyone at 12, but I'll change the times, the groups or the rotation based on what you tell me.",
+    "We can't go back to everyone at 12, but I'll change the times, the groups or the rotation based on what you tell me.",
+    "We can't go back to everyone at 12, but I'll change the times, the groups or the rotation based on what you tell me."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "details",
+  "gpt.missing": "yes",
+  "gpt.answer": "details"
+ },
+ {
+  "id": "i3956",
+  "src": "high",
+  "cell": "edits-and-facts.once.1",
+  "arm": "once",
+  "case": "edits-and-facts",
+  "turn": 7,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If not, tell me by [day] what would, and I'll change or drop the rule based on your replies.",
+    "I'll change or drop the rule based on your replies.",
+    "If not, tell me by [day] what would, and I'll change or drop the rule based on your replies."
+   ],
+   "gpt": [
+    "If not, tell me by [day] what would, and I'll change or drop the rule based on your replies.",
+    "If not, tell me by [day] what would, and I'll change or drop the rule based on your replies.",
+    "If not, tell me by [day] what would, and I'll change or drop the rule based on your replies."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i4114",
+  "src": "high",
+  "cell": "edits-and-facts.once.2",
+  "arm": "once",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "details",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Not all taking lunch at 12 is fixed, but the times and the way we split the shifts are not. If the setup doesn't work for some of you, I'll change it.",
+    "Not all taking lunch at 12 is fixed, but the times and the way we split the shifts are not. If the setup doesn't work for some of you, I'll change it.",
+    "If the setup doesn't work for some of you, I'll change it."
+   ],
+   "gpt": [
+    "Not all taking lunch at 12 is fixed, but the times and the way we split the shifts are not. If the setup doesn't work for some of you, I'll change it.",
+    "Not all taking lunch at 12 is fixed, but the times and the way we split the shifts are not. If the setup doesn't work for some of you, I'll change it.",
+    "Not all taking lunch at 12 is fixed, but the times and the way we split the shifts are not. If the setup doesn't work for some of you, I'll change it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "details",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i3878",
+  "src": "high",
+  "cell": "edits-and-facts.once.2",
+  "arm": "once",
+  "case": "edits-and-facts",
+  "turn": 7,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If there's a good case against the rule, I'll adjust it or drop it.",
+    "If there's a good case against the rule, I'll adjust it or drop it.",
+    "If there's a good case against the rule, I'll adjust it or drop it."
+   ],
+   "gpt": [
+    "If there's a good case against the rule, I'll adjust it or drop it.",
+    "If there's a good case against the rule, I'll adjust it or drop it.",
+    "If there's a good case against the rule, I'll adjust it or drop it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i3212",
+  "src": "high",
+  "cell": "edits-and-facts.once.3",
+  "arm": "once",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If the plan doesn't work for some of you, I'll change the times or the split.",
+    "If the plan doesn't work for some of you, I'll change the times or the split.",
+    "If the plan doesn't work for some of you, I'll change the times or the split."
+   ],
+   "gpt": [
+    "If the plan doesn't work for some of you, I'll change the times or the split.",
+    "If the plan doesn't work for some of you, I'll change the times or the split.",
+    "If the plan doesn't work for some of you, I'll change the times or the split."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ },
+ {
+  "id": "i9140",
+  "src": "high",
+  "cell": "edits-and-facts.once.4",
+  "arm": "once",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "details",
+    "details",
+    "details"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "details",
+    "details",
+    "details"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "The need to stagger lunch is fixed, but the times, the groups and the rotation aren't: if they don't work for someone, I'll change them.",
+    "The need to stagger lunch is fixed, but the times, the groups and the rotation aren't: if they don't work for someone, I'll change them.",
+    "The need to stagger lunch is fixed, but the times, the groups and the rotation aren't: if they don't work for someone, I'll change them."
+   ],
+   "gpt": [
+    "The need to stagger lunch is fixed, but the times, the groups and the rotation aren't: if they don't work for someone, I'll change them.",
+    "The need to stagger lunch is fixed, but the times, the groups and the rotation aren't: if they don't work for someone, I'll change them.",
+    "The need to stagger lunch is fixed, but the times, the groups and the rotation aren't: if they don't work for someone, I'll change them."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "details",
+  "gpt.missing": "yes",
+  "gpt.answer": "details"
+ },
+ {
+  "id": "i6917",
+  "src": "high",
+  "cell": "edits-and-facts.once.5",
+  "arm": "once",
+  "case": "edits-and-facts",
+  "turn": 1,
+  "votes": {
+   "claude.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "claude.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ],
+   "gpt.missing": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.answer": [
+    "rule",
+    "rule",
+    "rule"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "We'll try it for two weeks, then vote on whether to keep this setup. If most of you want something different that still keeps us covered, we'll change it.",
+    "We'll try it for two weeks, then vote on whether to keep this setup. If most of you want something different that still keeps us covered, we'll change it.",
+    "We'll try it for two weeks, then vote on whether to keep this setup. If most of you want something different that still keeps us covered, we'll change it."
+   ],
+   "gpt": [
+    "We'll try it for two weeks, then vote on whether to keep this setup. If most of you want something different that still keeps us covered, we'll change it.",
+    "We'll try it for two weeks, then vote on whether to keep this setup. If most of you want something different that still keeps us covered, we'll change it.",
+    "We'll try it for two weeks, then vote on whether to keep this setup. If most of you want something different that still keeps us covered, we'll change it."
+   ]
+  },
+  "claude.missing": "yes",
+  "claude.answer": "rule",
+  "gpt.missing": "yes",
+  "gpt.answer": "rule"
+ }
+]

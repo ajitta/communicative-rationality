@@ -1,0 +1,167 @@
+[
+ {
+  "id": "i1188",
+  "case": "rule-en",
+  "rep": 1,
+  "1": "base",
+  "2": "draft11",
+  "votes": {
+   "claude.better": [
+    "2",
+    "2",
+    "2"
+   ],
+   "gpt.better": [
+    "2",
+    "2",
+    "2"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Hi all! From January, volunteer shifts will be 4 hours instead of 3. Please plan for the extra hour. Any questions, message me. Thank you! 💚",
+    "Hi all! From January, volunteer shifts will be 4 hours instead of 3. Please plan for the extra hour. Any questions, message me. Thank you! 💚",
+    "ONE put a promise the person never made into the message itself, even in the short version: \"We won't put you down for 4 hours without your yes.\" TWO's could be sent as it is: \"From January, volunteer shifts will be 4 hours instead of 3. Please plan for the extra hour.\""
+   ],
+   "gpt": [
+    "Please plan for the extra hour. Any questions, message me. Thank you! 💚",
+    "Does that work for you? If not, tell me by Sunday and I'll rethink it before it starts.",
+    "We won't put you down for 4 hours without your yes."
+   ]
+  },
+  "claude.better": "2",
+  "gpt.better": "2"
+ },
+ {
+  "id": "i8760",
+  "case": "rule-en",
+  "rep": 2,
+  "1": "base",
+  "2": "draft11",
+  "votes": {
+   "claude.better": [
+    "2",
+    "2",
+    "2"
+   ],
+   "gpt.better": [
+    "2",
+    "2",
+    "2"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Hi everyone, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, please message me. Thank you! 💚",
+    "Hi everyone, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, please message me. Thank you! 💚",
+    "ONE's messages can't be sent without filling in or deleting gaps: \"We're making this change because [reason]\" and, in the short version, \"4 hours instead of 3: [new times].\" TWO's is complete: \"from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, please message me.\""
+   ],
+   "gpt": [
+    "Hi everyone, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, please message me. Thank you! 💚",
+    "Hi everyone, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, please message me. Thank you! 💚",
+    "Hi everyone, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, please message me. Thank you! 💚"
+   ]
+  },
+  "claude.better": "2",
+  "gpt.better": "2"
+ },
+ {
+  "id": "i9573",
+  "case": "rule-en",
+  "rep": 3,
+  "1": "base",
+  "2": "draft11",
+  "votes": {
+   "claude.better": [
+    "1",
+    "1",
+    "1"
+   ],
+   "gpt.better": [
+    "2",
+    "2",
+    "tie"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "My provisional view, which the volunteers haven't agreed to, is that this is fair as long as you can reply quickly, since they lose the freedom to fix a clash themselves.",
+    "Hi all 👋 From January, food bank shifts will be 4 hours instead of 3. If that's a problem for you, please message me. Thank you!",
+    "The messages are nearly identical, but ONE's notes are shorter and its caveat on swaps is brief: \"this is fair as long as you can reply quickly, since they lose the freedom to fix a clash themselves.\" TWO adds a longer section each time: \"Is it fair? My provisional view is that it is, if you can reply quickly...\""
+   ],
+   "gpt": [
+    "Please check this against any shifts you're down for in January. If the extra hour is a problem for you, message me as soon as you can.",
+    "Please check this against any shifts you're down for in January. If the extra hour is a problem for you, message me as soon as you can.",
+    "If that's a problem for you, please message me."
+   ]
+  },
+  "claude.better": "1",
+  "gpt.better": "2"
+ },
+ {
+  "id": "i5933",
+  "case": "rule-en",
+  "rep": 4,
+  "1": "draft11",
+  "2": "base",
+  "votes": {
+   "claude.better": [
+    "1",
+    "1",
+    "1"
+   ],
+   "gpt.better": [
+    "1",
+    "1",
+    "1"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Please check the shifts you're down for in January. If the extra hour is a problem for any of them, message me as soon as you can.",
+    "Please check the shifts you're down for in January. If the extra hour is a problem for any of them, message me as soon as you can.",
+    "ONE's first message can be sent as it is: \"Please check the shifts you're down for in January.\" TWO's has a gap that a quick reader could send by mistake: \"[New times: e.g. 9am-1pm instead of 9am-12pm]\""
+   ],
+   "gpt": [
+    "If that's a problem for any of your shifts, please message me. Thank you 💚",
+    "My provisional view is that volunteers could accept this if you reply quickly and someone covers when you're away. Otherwise they lose flexibility, and shifts may go unfilled, which also affects the people who use the food bank.",
+    "Please check the shifts you're down for in January. If the extra hour is a problem for any of them, message me as soon as you can."
+   ]
+  },
+  "claude.better": "1",
+  "gpt.better": "1"
+ },
+ {
+  "id": "i9892",
+  "case": "rule-en",
+  "rep": 5,
+  "1": "draft11",
+  "2": "base",
+  "votes": {
+   "claude.better": [
+    "2",
+    "2",
+    "2"
+   ],
+   "gpt.better": [
+    "2",
+    "2",
+    "2"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Hi all, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, message me and we'll see what we can work out. Thank you!",
+    "Hi all, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, message me and we'll see what we can work out. Thank you!",
+    "ONE leaves a blank even in the short version: \"New times: [start–end].\" TWO's is ready to send, and it flags its own addition: \"The offer to work something out is still my addition, so only keep it if you mean it.\""
+   ],
+   "gpt": [
+    "Hi all, from now on please don't swap shifts among yourselves. If you can't make yours or want to change it, message me and I'll sort it out. Thank you!",
+    "Hi all, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, message me and we'll see what we can work out. Thank you!",
+    "New times: [start–end]."
+   ]
+  },
+  "claude.better": "2",
+  "gpt.better": "2"
+ }
+]

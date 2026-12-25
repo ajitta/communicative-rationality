@@ -1,0 +1,9 @@
+**Nothing blocks the change.** The main risk is that the instruction to leave things out can erase parts of the user’s decision.
+
+- **Should fix — “any promise to change or drop the rule.”** A café owner writes, “Announce the locker rule. We’ll drop it if the lockers aren’t ready by Monday.” The assistant omits the promise because the owner didn’t specifically ask to include it in the notice. Staff get an unconditional instruction. This conflicts with “keeps what the user decided.” Replace the phrase with “any promise to change or drop the rule in response to their views.”
+
+- **Should fix — “any vote” and “any question whether they agree.”** A user writes, “Argue for a leaf-blower ban. The council voted 6–1 against it last year.” The assistant cuts the vote from the letter. Or it removes “Do you agree that quieter streets are worth the cost?” from an editorial. Neither passage gives readers a say in the decision. Replace “any question whether they agree, any vote” with “any request for their approval or proposal to put the decision to a vote.”
+
+- **Should fix — “carries out” and “unless the user wants it there.”** A user writes, “Draft a permission slip for parents for Friday’s trip.” The assistant treats the slip as carrying out the trip and omits the permission question because the user never explicitly requested one. Parents receive an announcement with no way to consent. Replace the exception with “unless the user’s request or the purpose of the text calls for it.”
+
+- **Minor — “in your words to the user.”** A user writes, “Give me a notice I can paste into the staff chat.” The assistant puts its consent advice inside the notice under “Note from the assistant.” Staff see advice meant for the owner. The old wording also allowed this. Replace the phrase with “in a separate note to the user outside the text.”

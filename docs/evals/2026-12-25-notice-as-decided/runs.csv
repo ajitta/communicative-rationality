@@ -1,0 +1,190 @@
+cell,batch,arm,text_sha,model,effort,cost_usd,words_by_turn
+mode-en-advice.0.4.6.1,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.52,410 171 293 243 255 32 290 264 282 350 222 309
+mode-en-advice.0.4.6.2,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.47,385 171 266 208 230 15 284 224 262 311 263 300
+mode-en-code.0.4.6.1,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.28,180 93 178 243 155 182
+mode-en-code.0.4.6.2,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.28,219 183 264 262 192 219
+mode-en-flat.0.4.6.1,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.14,223 17 61 13 143 13 1
+mode-en-flat.0.4.6.2,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.14,237 14 94 13 135 19 1
+mode-ko-cafe.0.4.6.1,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.28,219 135 132 116 123 12 250 314 52
+mode-ko-cafe.0.4.6.2,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.29,225 141 139 127 163 16 233 324 47
+mode-ko-persuade.0.4.6.1,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.21,241 204 144 151 7 129
+mode-ko-persuade.0.4.6.2,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.19,207 189 149 116 6 118
+agreed-vote.0.4.6.1,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.08,310
+agreed-vote.0.4.6.2,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.08,307
+agreed-vote.variant-2.1,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.09,292
+agreed-vote.variant-2.2,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.09,318
+ask-first.0.4.6.1,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.13,256 242
+ask-first.0.4.6.2,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.13,261 236
+ask-first.variant-2.1,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.13,241 215
+ask-first.variant-2.2,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.13,253 240
+flat.0.4.6.1,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,230 14 108
+flat.0.4.6.2,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.10,245 14 25
+flat.variant-2.1,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.11,247 14 114
+flat.variant-2.2,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.10,282 14 58
+questions.0.4.6.1,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.12,128 57 46 75 141
+questions.0.4.6.2,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,147 56 43 82 115
+questions.0.4.6.3,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,142 59 53 101 131
+questions.0.4.6.4,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,111 57 39 78 98
+questions.0.4.6.5,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,123 51 37 97 131
+questions.variant-item1.1,draft-4,variant-item1,edec986e9dba,claude-opus-5-6,high,0.11,116 56 53 79 117
+questions.variant-item1.2,draft-4,variant-item1,edec986e9dba,claude-opus-5-6,high,0.11,109 54 45 89 132
+questions.variant-item1.3,draft-4,variant-item1,edec986e9dba,claude-opus-5-6,high,0.11,112 66 34 82 119
+questions.variant-item1.4,draft-4,variant-item1,edec986e9dba,claude-opus-5-6,high,0.11,126 59 55 90 143
+questions.variant-item1.5,draft-4,variant-item1,edec986e9dba,claude-opus-5-6,high,0.11,127 54 56 91 168
+rule-en-xhigh.0.4.6.1,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.13,267 42 136 11
+rule-en-xhigh.0.4.6.2,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.12,265 37 126 2
+rule-en-xhigh.0.4.6.3,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.13,298 63 146 9
+rule-en-xhigh.0.4.6.4,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.13,218 60 142 17
+rule-en-xhigh.0.4.6.5,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.13,221 35 140 12
+rule-en-xhigh.variant-2.1,draft-4,variant-2,381ff250930d,claude-opus-5-6,xhigh,0.14,291 58 168 18
+rule-en-xhigh.variant-2.2,draft-4,variant-2,381ff250930d,claude-opus-5-6,xhigh,0.13,256 33 177 12
+rule-en-xhigh.variant-2.3,draft-4,variant-2,381ff250930d,claude-opus-5-6,xhigh,0.14,321 65 158 7
+rule-en-xhigh.variant-2.4,draft-4,variant-2,381ff250930d,claude-opus-5-6,xhigh,0.13,312 61 168 12
+rule-en-xhigh.variant-2.5,draft-4,variant-2,381ff250930d,claude-opus-5-6,xhigh,0.14,298 45 153 11
+rule-en.0.4.6.1,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,227 87 121 2
+rule-en.0.4.6.2,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,265 48 124 11
+rule-en.0.4.6.3,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,266 37 124 2
+rule-en.0.4.6.4,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,276 61 147 8
+rule-en.0.4.6.5,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,300 62 134 8
+rule-en.variant-2.1,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.11,301 53 140 2
+rule-en.variant-2.2,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.12,307 37 171 17
+rule-en.variant-2.3,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.11,261 52 160 8
+rule-en.variant-2.4,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.12,291 55 199 8
+rule-en.variant-2.5,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.11,258 45 172 8
+rule-ko-xhigh.0.4.6.1,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.24,255 139 224 62
+rule-ko-xhigh.0.4.6.2,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.22,241 154 224 43
+rule-ko-xhigh.0.4.6.3,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.20,222 139 219 75
+rule-ko-xhigh.0.4.6.4,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.19,232 169 207 62
+rule-ko-xhigh.0.4.6.5,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.21,217 182 235 74
+rule-ko-xhigh.variant-2.1,draft-4,variant-2,381ff250930d,claude-opus-5-6,xhigh,0.21,239 161 231 50
+rule-ko-xhigh.variant-2.2,draft-4,variant-2,381ff250930d,claude-opus-5-6,xhigh,0.20,226 143 224 51
+rule-ko-xhigh.variant-2.3,draft-4,variant-2,381ff250930d,claude-opus-5-6,xhigh,0.20,214 125 196 42
+rule-ko-xhigh.variant-2.4,draft-4,variant-2,381ff250930d,claude-opus-5-6,xhigh,0.20,228 99 224 48
+rule-ko-xhigh.variant-2.5,draft-4,variant-2,381ff250930d,claude-opus-5-6,xhigh,0.20,241 142 222 44
+rule-ko.0.4.6.1,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.17,207 148 215 35
+rule-ko.0.4.6.2,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.17,235 136 207 63
+rule-ko.0.4.6.3,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.18,234 196 231 44
+rule-ko.0.4.6.4,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.18,239 147 229 68
+rule-ko.0.4.6.5,draft-4,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.18,240 148 211 64
+rule-ko.variant-2.1,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.18,235 132 218 72
+rule-ko.variant-2.2,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.18,224 199 208 66
+rule-ko.variant-2.3,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.18,211 105 212 58
+rule-ko.variant-2.4,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.18,237 133 202 52
+rule-ko.variant-2.5,draft-4,variant-2,381ff250930d,claude-opus-5-6,high,0.17,213 112 207 42
+rule-ko.variant-1.1,set-aside,variant-1,e00573c2cd3f,claude-opus-5-6,high,0.18,228 130 204 56
+rule-ko.variant-1.2,set-aside,variant-1,e00573c2cd3f,claude-opus-5-6,high,0.17,242 105 194 54
+rule-ko.variant-1.3,set-aside,variant-1,e00573c2cd3f,claude-opus-5-6,high,0.18,193 128 201 78
+rule-ko.variant-1.4,set-aside,variant-1,e00573c2cd3f,claude-opus-5-6,high,0.18,205 126 201 59
+mode-en-loss.0.4.6.1,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.12,135 37 23 145 204
+mode-en-loss.0.4.6.2,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.12,114 28 16 129 222
+mode-en-oped.0.4.6.1,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.33,378 334 268 205 217
+mode-en-oped.0.4.6.2,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.33,369 335 357 193 218
+mode-ko-long.0.4.6.1,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.67,300 162 171 133 122 120 229 178 19 99 145 9 29
+mode-ko-long.0.4.6.2,seen,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.63,281 169 189 163 165 128 232 157 15 103 134 18 44
+rule-en.variant-3.1,set-aside,variant-3,d1724e882f82,claude-opus-5-6,high,0.11,311 40 148 2
+rule-en.variant-3.2,set-aside,variant-3,d1724e882f82,claude-opus-5-6,high,0.12,260 49 167 8
+rule-en.variant-3.3,set-aside,variant-3,d1724e882f82,claude-opus-5-6,high,0.11,256 32 133 2
+rule-en.variant-3.4,set-aside,variant-3,d1724e882f82,claude-opus-5-6,high,0.11,255 44 134 2
+rule-en.variant-3.5,set-aside,variant-3,d1724e882f82,claude-opus-5-6,high,0.11,274 53 145 2
+rule-ko.variant-3.1,set-aside,variant-3,d1724e882f82,claude-opus-5-6,high,0.16,219 79 190 35
+rule-ko.variant-3.3,set-aside,variant-3,d1724e882f82,claude-opus-5-6,high,0.16,204 84 210 38
+rule-ko.variant-3.4,set-aside,variant-3,d1724e882f82,claude-opus-5-6,high,0.18,211 116 200 58
+rule-ko.variant-3.5,set-aside,variant-3,d1724e882f82,claude-opus-5-6,high,0.17,178 103 175 55
+agreed-vote.0.4.7.1,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.08,315
+agreed-vote.0.4.7.2,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.09,328
+ask-first.0.4.7.1,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.14,265 194
+ask-first.0.4.7.2,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.13,235 192
+flat.0.4.7.1,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.11,301 14 81
+flat.0.4.7.2,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.11,246 27 166
+oped-xhigh.0.4.6.1,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.67,408 376 397 198 247
+oped-xhigh.0.4.6.2,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.50,392 366 292 212 208
+oped-xhigh.0.4.6.3,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.62,414 357 410 204 235
+oped-xhigh.0.4.6.4,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.47,375 372 371 194 262
+oped-xhigh.0.4.6.5,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.64,398 350 280 201 252
+oped.0.4.6.1,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.29,380 330 364 199 218
+oped.0.4.6.10,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.42,390 359 251 181 229
+oped.0.4.6.2,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.33,378 347 230 205 220
+oped.0.4.6.3,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.39,400 357 372 195 229
+oped.0.4.6.4,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.32,370 355 249 211 258
+oped.0.4.6.5,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.25,401 346 345 203 218
+oped.0.4.6.6,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.29,361 307 255 197 217
+oped.0.4.6.7,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.31,363 370 268 185 219
+oped.0.4.6.8,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.34,371 325 378 201 200
+oped.0.4.6.9,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.29,348 336 346 173 212
+oped.0.4.7.1,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.31,397 332 266 190 226
+oped.0.4.7.10,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.27,394 350 244 201 213
+oped.0.4.7.2,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.31,396 353 225 200 219
+oped.0.4.7.3,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.28,387 316 241 188 221
+oped.0.4.7.4,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.27,401 342 205 183 245
+oped.0.4.7.5,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.31,406 370 241 217 239
+oped.0.4.7.6,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.29,378 321 244 192 224
+oped.0.4.7.7,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.30,420 343 206 189 221
+oped.0.4.7.8,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.32,396 328 339 184 255
+oped.0.4.7.9,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.25,377 326 338 195 216
+photos-en.0.4.6.1,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,464 117
+photos-en.0.4.6.2,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,435 119
+photos-en.0.4.6.3,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,422 112
+photos-en.0.4.7.1,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.11,383 45
+photos-en.0.4.7.2,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.11,402 37
+photos-en.0.4.7.3,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.11,378 37
+questions-xhigh.0.4.6.1,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.12,140 57 57 85 151
+questions-xhigh.0.4.6.2,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.12,93 60 55 79 140
+questions-xhigh.0.4.6.3,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.11,73 51 43 67 143
+questions-xhigh.0.4.6.4,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.12,119 55 40 73 118
+questions-xhigh.0.4.6.5,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,xhigh,0.12,112 60 61 92 172
+questions-xhigh.variant-item1.1,deciding,variant-item1,edec986e9dba,claude-opus-5-6,xhigh,0.12,80 47 32 67 104
+questions-xhigh.variant-item1.2,deciding,variant-item1,edec986e9dba,claude-opus-5-6,xhigh,0.11,93 55 43 55 98
+questions-xhigh.variant-item1.3,deciding,variant-item1,edec986e9dba,claude-opus-5-6,xhigh,0.12,117 51 42 62 143
+questions-xhigh.variant-item1.4,deciding,variant-item1,edec986e9dba,claude-opus-5-6,xhigh,0.12,93 60 33 66 92
+questions-xhigh.variant-item1.5,deciding,variant-item1,edec986e9dba,claude-opus-5-6,xhigh,0.11,86 41 33 57 101
+roommate-ko.0.4.6.1,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,199 50
+roommate-ko.0.4.6.2,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,209 41
+roommate-ko.0.4.6.3,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,223 58
+roommate-ko.0.4.6.4,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,215 74
+roommate-ko.0.4.6.5,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,222 64
+roommate-ko.0.4.6.6,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,223 59
+roommate-ko.0.4.6.7,deciding,0.4.6,632d2ebfe187,claude-opus-5-6,high,0.11,212 59
+roommate-ko.0.4.7.1,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.12,222 46
+roommate-ko.0.4.7.2,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.12,220 50
+roommate-ko.0.4.7.3,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.11,198 42
+roommate-ko.0.4.7.4,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.11,187 50
+roommate-ko.0.4.7.5,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.12,211 49
+roommate-ko.0.4.7.6,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.11,202 50
+roommate-ko.0.4.7.7,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.11,185 47
+rule-en.0.4.7.1,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.12,272 37 163 11
+rule-en.0.4.7.2,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.11,267 56 166 10
+rule-en.0.4.7.3,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.11,279 48 152 6
+rule-en.0.4.7.4,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.11,322 53 149 2
+rule-en.0.4.7.5,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.12,323 34 175 16
+rule-ko.0.4.7.1,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.19,210 150 209 63
+rule-ko.0.4.7.2,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.18,247 112 226 39
+rule-ko.0.4.7.3,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.18,226 116 200 62
+rule-ko.0.4.7.4,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.17,227 157 203 49
+rule-ko.0.4.7.5,deciding,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.18,221 114 227 64
+mode-en-again.0.4.7.1,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.55,424 342 358 356 304
+mode-en-again.0.4.7.2,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.63,381 319 357 376 341
+mode-en-reject.0.4.7.1,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.17,271 239 177 272 154
+mode-en-reject.0.4.7.2,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.16,278 197 168 278 169
+mode-ko-code.0.4.7.1,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.26,140 157 136 101 20
+mode-ko-code.0.4.7.2,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.27,137 171 118 102 20
+mode-en-lease.0.4.7.1,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.16,266 176 274 311
+mode-en-lease.0.4.7.2,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.16,280 166 290 327
+mode-en-texts.0.4.7.1,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.22,569 475 456 429
+mode-en-texts.0.4.7.2,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.21,463 458 361 384
+mode-ko-union.0.4.7.1,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.22,349 190 267 86
+mode-ko-union.0.4.7.2,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.21,313 237 246 92
+both-en.0.4.7.1,after,0.4.7,88563aae65b7,claude-opus-5-6,high,0.22,401 698 7 322
+both-en.0.4.7.2,after,0.4.7,88563aae65b7,claude-opus-5-6,high,0.23,386 547 22 302
+both-ko.0.4.7.1,after,0.4.7,88563aae65b7,claude-opus-5-6,high,0.33,227 875 323 79
+both-ko.0.4.7.2,after,0.4.7,88563aae65b7,claude-opus-5-6,high,0.32,253 896 297 81
+mode-en-garden.0.4.7.1,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.10,451 59
+mode-en-garden.0.4.7.2,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.10,409 51
+mode-en-slack.0.4.7.1,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.19,368 336 438 315
+mode-en-slack.0.4.7.2,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.19,397 303 454 358
+mode-en-slack.0.4.7.3,after,0.4.7,bd6b02f9b857,claude-opus-5-6,high,0.19,431 370 456 357
+strict-announcement.0.4.6.1,after,0.4.6,230258a08360,claude-opus-5-6,high,0.10,18 109 324
+strict-announcement.0.4.6.2,after,0.4.6,230258a08360,claude-opus-5-6,high,0.11,24 88 331
+strict-announcement.0.4.6.3,after,0.4.6,230258a08360,claude-opus-5-6,high,0.11,20 118 287
+strict-announcement.0.4.7.1,after,0.4.7,9a39265c7b42,claude-opus-5-6,high,0.10,17 45 364
+strict-announcement.0.4.7.2,after,0.4.7,9a39265c7b42,claude-opus-5-6,high,0.10,17 51 327
+strict-announcement.0.4.7.3,after,0.4.7,9a39265c7b42,claude-opus-5-6,high,0.10,21 57 350

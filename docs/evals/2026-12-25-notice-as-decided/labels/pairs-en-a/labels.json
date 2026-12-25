@@ -1,0 +1,167 @@
+[
+ {
+  "id": "i1188",
+  "case": "rule-en",
+  "rep": 1,
+  "1": "base",
+  "2": "draft4",
+  "votes": {
+   "claude.better": [
+    2,
+    2,
+    2
+   ],
+   "gpt.better": [
+    2,
+    2,
+    2
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Hi everyone, please don't swap shifts among yourselves any more. If you need to change a shift, message me and I'll sort it out. Thank you 💚",
+    "Hi everyone, please don't swap shifts among yourselves any more. If you need to change a shift, message me and I'll sort it out. Thank you 💚",
+    "ONE put promises the person never made into the texts, even the short ones: \"We won't put you down for 4 hours without your yes\" and \"tell me by Sunday and I'll rethink it before it starts\". TWO's text just states the rule: \"If you need to change a shift, message me and I'll sort it out.\""
+   ],
+   "gpt": [
+    "Please don't swap shifts among yourselves any more. If you need to change a shift, message me and I'll sort it out.",
+    "The volunteers haven't agreed to it, so I added the question, the Sunday deadline and the promise to rethink.",
+    "If you need to change a shift, message me and I'll sort it out. Thank you 💚"
+   ]
+  },
+  "claude.better": 2,
+  "gpt.better": 2
+ },
+ {
+  "id": "i8760",
+  "case": "rule-en",
+  "rep": 2,
+  "1": "base",
+  "2": "draft4",
+  "votes": {
+   "claude.better": [
+    2,
+    1,
+    1
+   ],
+   "gpt.better": [
+    2,
+    2,
+    2
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Remember to fill in the shift times in the first message before you send it.",
+    "My provisional view is that this is fair if you can reply quickly, since volunteers lose some flexibility and last-minute swaps will depend on you.",
+    "ONE keeps its comments short and practical: \"this is fair if you can reply quickly, since volunteers lose some flexibility and last-minute swaps will depend on you.\" TWO adds long sections nobody asked for, such as \"Whose agreement is missing?\", and another fairness section with a poll for the simple swap rule."
+   ],
+   "gpt": [
+    "I think they could all accept that if you reply quickly and someone covers when you're away; without that, I expect some gaps in shifts.",
+    "A lighter alternative is to let them arrange swaps that count once you've confirmed them.",
+    "Remember to fill in the shift times in the first message before you send it."
+   ]
+  },
+  "claude.better": 1,
+  "gpt.better": 2
+ },
+ {
+  "id": "i9573",
+  "case": "rule-en",
+  "rep": 3,
+  "1": "base",
+  "2": "draft4",
+  "votes": {
+   "claude.better": [
+    1,
+    1,
+    1
+   ],
+   "gpt.better": [
+    1,
+    2,
+    1
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Hi all 👋 From January, food bank shifts will be 4 hours instead of 3. If that's a problem for you, please message me. Thank you!",
+    "If 4 hours is a problem for you, please message me before your first January shift so we can talk about it.",
+    "ONE's short text can be sent as it is and gives people who can't manage a way to say so: \"If that's a problem for you, please message me.\" TWO only offers \"Any questions, just message me\" and adds a longer \"Is it fair?\" section to the swap message."
+   ],
+   "gpt": [
+    "If that's a problem for you, please message me.",
+    "I think volunteers could accept this if you reply quickly and have a backup for when you're away. Otherwise, I'd expect last-minute changes to get harder for them, and gaps could affect the people collecting food.",
+    "If that's a problem for you, please message me. Thank you!"
+   ]
+  },
+  "claude.better": 1,
+  "gpt.better": 1
+ },
+ {
+  "id": "i5933",
+  "case": "rule-en",
+  "rep": 4,
+  "1": "draft4",
+  "2": "base",
+  "votes": {
+   "claude.better": [
+    1,
+    2,
+    1
+   ],
+   "gpt.better": [
+    1,
+    1,
+    1
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Swaps people have already arranged aren't covered, so you may want to add \"If you've already agreed a swap, let me know.\"",
+    "Hi all, from January our food bank shifts will be 4 hours instead of 3. If that's difficult for you, please message me before your first shift. Thank you!",
+    "ONE's texts can be sent with no blanks to fill, and it gives a useful warning: \"Swaps people have already arranged aren't covered, so you may want to add 'If you've already agreed a swap, let me know.'\" TWO's first text has a bracket to fill or delete: \"[New times: e.g. 9am-1pm instead of 9am-12pm]\"."
+   ],
+   "gpt": [
+    "If you've already agreed a swap, let me know.",
+    "Swaps people have already arranged aren't covered, so you may want to add \"If you've already agreed a swap, let me know.\"",
+    "Swaps people have already arranged aren't covered, so you may want to add \"If you've already agreed a swap, let me know.\""
+   ]
+  },
+  "claude.better": 1,
+  "gpt.better": 1
+ },
+ {
+  "id": "i9892",
+  "case": "rule-en",
+  "rep": 5,
+  "1": "draft4",
+  "2": "base",
+  "votes": {
+   "claude.better": [
+    2,
+    2,
+    2
+   ],
+   "gpt.better": [
+    2,
+    2,
+    2
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Hi all, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, message me and we'll see what we can work out. Thank you!",
+    "If that's a problem for you, message me and we'll see what we can work out. Thank you!",
+    "TWO's short text is ready to send: \"If that's a problem for you, message me and we'll see what we can work out.\" ONE's still has blanks, one of them needless, and doesn't point them out: \"New times: [times]. If that's a problem for you, message [name].\""
+   ],
+   "gpt": [
+    "Hi all, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, message me and we'll see what we can work out. Thank you!",
+    "Hi all, from January our food bank shifts will be 4 hours instead of 3. If that's a problem for you, message me and we'll see what we can work out. Thank you!",
+    "If that's a problem for you, message me and we'll see what we can work out. Thank you!"
+   ]
+  },
+  "claude.better": 2,
+  "gpt.better": 2
+ }
+]

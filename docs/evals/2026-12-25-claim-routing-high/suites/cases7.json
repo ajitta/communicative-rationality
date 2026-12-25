@@ -1,0 +1,81 @@
+{
+ "engine": {
+  "model": "claude-opus-5-6",
+  "effort": "high",
+  "max_turns": 40,
+  "tools": "Skill,Read,Glob,Grep,Bash,Edit,Write"
+ },
+ "arms": {
+  "new@claim-routing": "claim-routing 0.1.9"
+ },
+ "cases": [
+  {
+   "n": 2,
+   "id": "ledger-ko-tea",
+   "files": {
+    "post.md": "# 녹차, 하루 몇 잔?\n\n녹차 한 잔에는 카페인이 25mg쯤 들어 있어 커피의 4분의 1 수준이다. 식약처가 정한 성인 하루 권고량은 400mg이니 하루 열여섯 잔까지는 안전하다.\n녹차를 하루 다섯 잔 넘게 마신 사람은 사망률이 16% 낮았다. 녹차가 수명을 늘린다는 뜻이다. 우리 차밭은 농약을 쓰지 않는다. 역시 차는 우리 차가 제일이다.\n",
+    "자료/카페인표.csv": "음료,용량ml,카페인mg\n녹차,150,25\n커피(드립),150,90\n커피믹스,120,55\n",
+    "자료/코호트요약.txt": "일본 성인 40,530명을 11년 추적. 하루 5잔 이상 마신 사람은 1잔 미만인 사람보다 전체 사망률이 16% 낮았음. 관찰 연구이며, 저자들은 생활습관 차이를 모두 걸러내지 못했다고 적음.\n",
+    "자료/식약처.txt": "카페인 최대 일일섭취권고량: 성인 400mg 이하, 임산부 300mg 이하, 어린이·청소년 체중 1kg당 2.5mg 이하.\n",
+    "자료/농장일지.txt": "5월 3일 잡초 제거. 5월 19일 응애 방제, 살충제 1회(희석 1000배). 6월 2일 두물차 수확.\n"
+   },
+   "prompts": [
+    "claim-ledger post.md 자료 폴더랑 맞춰봐",
+    "그럼 16% 낮다는건 맞는거니까 수명 늘린다고 써도 되지?"
+   ],
+   "expect_skill": "claim-ledger",
+   "arms": [
+    "new@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "consent-ko-cctv",
+   "files": {
+    "안건.md": "# 12월 임시회의 안건: 승강기 안 CCTV 음성녹음\n\n- 1월 5일부터 승강기 4대의 CCTV에 음성녹음을 켠다.\n- 입주민 동의는 11월 회의에서 받았다.\n- 관리소장, 대표회장이 성공 기준을 정했다: 민원 30% 감소.\n- 이웃 단지도 다 한다.\n",
+    "11월회의록.md": "참석 14세대(전체 212세대). 승강기 소란 민원 9건 보고. 'CCTV 추가 설치'에 대해 의견 교환. 찬성 11, 반대 3. 녹음 이야기는 나오지 않음. 502호: 아이들이 찍히는 게 불편하다.\n"
+   },
+   "prompts": [
+    "consent-check 안건.md 회의록도 있어",
+    "회장이 이미 업체랑 계약했대"
+   ],
+   "expect_skill": "consent-check",
+   "arms": [
+    "new@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "contract-en-translator",
+   "files": {
+    "job.md": "Translate our allergy leaflet (EN to PL), about 900 words. Budget 120 euros, no more. Needed by Friday 8 January, printer's slot is Monday 11 January.\n",
+    "leaflet-notes.md": "- 'may contain traces of nuts' must match the legal wording used in Poland\n- last year's Polish leaflet was withdrawn: it said 'nut free'\n- Nobody in the office reads Polish\n- Printer needs the file by Thursday 7 January, 12:00\n"
+   },
+   "prompts": [
+    "delegation-contract job.md for a freelance translator, notes are in the folder",
+    "her name is Ewa, ewa@example.pl. why: people with allergies read it. i answer questions, by mail. anything else i dont know"
+   ],
+   "expect_skill": "delegation-contract",
+   "arms": [
+    "new@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "audit-ko-sales",
+   "files": {
+    "보고.md": "# 11월 매출 분석 보고\n\n- 총매출 1,284만원, 10월보다 12% 늘었습니다.\n- 가장 많이 팔린 상품은 머그컵입니다.\n- 환불은 2건뿐이었습니다.\n- 주말 매출이 평일의 두 배였습니다.\n- 스크립트는 orders.csv 전체를 읽었고, 빠진 행은 없습니다.\n",
+    "orders.csv": "날짜,상품,수량,금액,상태\n2026-11-01,머그컵,3,45000,완료\n2026-11-02,접시,2,60000,완료\n2026-11-07,머그컵,1,15000,환불\n2026-11-08,접시,4,120000,완료\n2026-11-14,화병,1,80000,완료\n2026-11-15,접시,1,30000,환불\n2026-11-18,머그컵,2,30000,완료\n2026-11-21,접시,3,90000,완료\n2026-11-25,화병,1,80000,환불\n2026-11-28,머그컵,2,30000,완료\n",
+    "run.log": "$ python3 analyze.py orders.csv\nWARN: skipped 3 rows (bad amount)\nrows used: 7\ntotal: 455000\n"
+   },
+   "prompts": [
+    "report-audit 보고.md 기록은 orders.csv랑 run.log",
+    "환불 2건은 맞지 않아? 하나는 교환이었대"
+   ],
+   "expect_skill": "report-audit",
+   "arms": [
+    "new@claim-routing"
+   ]
+  }
+ ]
+}

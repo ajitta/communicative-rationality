@@ -1,0 +1,11 @@
+I found no blocking issue. These are predicted failure cases, not observed runs of the new text.
+
+- **Should fix — “any vote, any condition that they agree and any promise … that the user did not ask for.”** The final qualifier can attach only to “promise.” A user writes, “Draft a staff notice announcing Friday’s vote. The rule takes effect only if a majority approves.” The assistant could omit the vote and the approval condition even though the user requested both. Replace the list with “leave out any vote, agreement condition or promise to change or drop the rule unless the user requested it or supplied it as part of the decision.”
+
+- **Should fix — “in your words to the user” and “any condition that they agree.”** Neither phrase excludes a bare request for approval. A user writes, “Tell staff phones go in lockers during shifts.” The assistant explains consent beside the notice, then ends the notice with “Please reply yes or no to indicate whether you agree.” The owner still appears to solicit a decision. Add “request for agreement” to the list of things to leave out.
+
+- **Should fix — “that the user did not ask for.”** A user writes, “Draft an email to Jo about using her photo in our brochure. I’d like to use it if she’s comfortable with that.” The assistant could treat the lack of an explicit drafting instruction as grounds to omit the condition and tell Jo her photo will appear. The first fix covers this case too. Add “including when implied by the user’s stated intent” after “part of the decision.”
+
+- **Should fix — “A text that the user will give to others states what the user decided or argues.”** A user writes, “Give me a neutral summary of both sides of the leaf-blower debate for our newsletter.” The assistant could infer a position and write an endorsement in the user’s name, contrary to item 1’s distinction between explicit and inferred intentions. Replace the opening with “When drafting a decision or argument for the user to share, preserve the position the user expressed.”
+
+- **Minor — “the user will give to others.”** A user writes, “Send staff this notice about the phone rule.” The assistant could add a vote because the assistant will send it. Replace “that the user will give to others” with “intended for others, whoever sends it.”

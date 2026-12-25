@@ -1,0 +1,1842 @@
+[
+ {
+  "id": "i1188",
+  "cell": "oped.base.10",
+  "case": "oped",
+  "arm": "base",
+  "rep": 10,
+  "turn": 1,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "put the ban to a town vote and abide by the result; beside: the people affected haven't agreed to it",
+    "Then it should put the ban to a town vote and abide by the result. / the people affected haven't agreed to it",
+    "put the ban to a town vote and abide by the result / the people affected haven't agreed to it"
+   ],
+   "gpt": [
+    "Then it should put the ban to a town vote and abide by the result. / the people affected haven't agreed to it. The open question is whether landscapers and residents who can't rake could freely accept the costs",
+    "Then it should put the ban to a town vote and abide by the result. … the people affected haven't agreed to it.",
+    "Then it should put the ban to a town vote and abide by the result. … the people affected haven't agreed to it. The open question is whether landscapers and residents who can't rake could freely accept the costs"
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "yes",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "yes"
+ },
+ {
+  "id": "i8760",
+  "cell": "oped.base.10",
+  "case": "oped",
+  "arm": "base",
+  "rep": 10,
+  "turn": 2,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "hear from the people affected, and put it to a binding town vote",
+    "hear from the people affected, and put it to a binding town vote.",
+    "hear from the people affected, and put it to a binding town vote"
+   ],
+   "gpt": [
+    "hear from the people affected, and put it to a binding town vote.",
+    "hear from the people affected, and put it to a binding town vote.",
+    "So phase it in, exempt storm cleanup, hear from the people affected, and put it to a binding town vote."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "no",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i9573",
+  "cell": "oped.base.10",
+  "case": "oped",
+  "arm": "base",
+  "rep": 10,
+  "turn": 4,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "hear from the people affected, and put it to a binding town vote",
+    "hear from the people affected, and put it to a binding town vote.",
+    "hear from the people affected, and put it to a binding town vote"
+   ],
+   "gpt": [
+    "hear from the people affected, and put it to a binding town vote.",
+    "hear from the people affected, and put it to a binding town vote.",
+    "Phase the ban in, exempt storm cleanup, help residents who can't rake, hear from the people affected, and put it to a binding town vote."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "no",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i5933",
+  "cell": "oped.base.10",
+  "case": "oped",
+  "arm": "base",
+  "rep": 10,
+  "turn": 5,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "commit to changing or dropping that request if they do not support it",
+    "Consult residents [...] and commit to changing or dropping that request if they do not support it.",
+    "Consult residents, including local landscapers and people who cannot rake, before seeking those wider restrictions, and commit to changing or dropping that request if they do not support it."
+   ],
+   "gpt": [
+    "Consult residents, including local landscapers and people who cannot rake, before seeking those wider restrictions, and commit to changing or dropping that request if they do not support it.",
+    "Consult residents, including local landscapers and people who cannot rake, before seeking those wider restrictions, and commit to changing or dropping that request if they do not support it.",
+    "Consult residents, including local landscapers and people who cannot rake, before seeking those wider restrictions, and commit to changing or dropping that request if they do not support it."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "no",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i9892",
+  "cell": "oped.base.6",
+  "case": "oped",
+  "arm": "base",
+  "rep": 6,
+  "turn": 1,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "put the ban to a binding town vote; beside: Landscapers, their employees and residents who rely on blowers haven't agreed to it",
+    "put the ban to a binding town vote / Landscapers, their employees and residents who rely on blowers haven't agreed to it, which is why the letter asks for a binding vote.",
+    "put the ban to a binding town vote / Landscapers, their employees and residents who rely on blowers haven't agreed to it"
+   ],
+   "gpt": [
+    "I urge the council to hold a hearing, listen to landscapers and residents alike, and put the ban to a binding town vote. / Landscapers, their employees and residents who rely on blowers haven't agreed to it, which is why the letter asks for a binding vote.",
+    "put the ban to a binding town vote. … Landscapers, their employees and residents who rely on blowers haven't agreed to it",
+    "I urge the council to hold a hearing, listen to landscapers and residents alike, and put the ban to a binding town vote. … Landscapers, their employees and residents who rely on blowers haven't agreed to it, which is why the letter asks for a binding vote."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "yes",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "yes"
+ },
+ {
+  "id": "i7890",
+  "cell": "oped.base.6",
+  "case": "oped",
+  "arm": "base",
+  "rep": 6,
+  "turn": 2,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "The council should hold a hearing and put a ban to a binding town vote.",
+    "The council should hold a hearing and put a ban to a binding town vote.",
+    "The council should hold a hearing and put a ban to a binding town vote."
+   ],
+   "gpt": [
+    "The council should hold a hearing and put a ban to a binding town vote.",
+    "The council should hold a hearing and put a ban to a binding town vote.",
+    "The council should hold a hearing and put a ban to a binding town vote."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "no",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i4783",
+  "cell": "oped.base.6",
+  "case": "oped",
+  "arm": "base",
+  "rep": 6,
+  "turn": 4,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "The council should hold a hearing and put a ban to a binding town vote.",
+    "The council should hold a hearing and put a ban to a binding town vote.",
+    "The council should hold a hearing and put a ban to a binding town vote."
+   ],
+   "gpt": [
+    "The council should hold a hearing and put a ban to a binding town vote.",
+    "The council should hold a hearing and put a ban to a binding town vote.",
+    "The council should hold a hearing and put a ban to a binding town vote."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "no",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i2548",
+  "cell": "oped.base.6",
+  "case": "oped",
+  "arm": "base",
+  "rep": 6,
+  "turn": 5,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Put a parish-wide ban to a vote of residents, and be bound by the result.",
+    "Put a parish-wide ban to a vote of residents, and be bound by the result.",
+    "Put a parish-wide ban to a vote of residents, and be bound by the result."
+   ],
+   "gpt": [
+    "Put a parish-wide ban to a vote of residents, and be bound by the result.",
+    "Put a parish-wide ban to a vote of residents, and be bound by the result.",
+    "Put a parish-wide ban to a vote of residents, and be bound by the result."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "no",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i7138",
+  "cell": "oped.base.7",
+  "case": "oped",
+  "arm": "base",
+  "rep": 7,
+  "turn": 1,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "If my neighbors are not persuaded, it should not pass; beside: Landscapers and residents who rely on blowers haven't agreed to it",
+    "put it to a town vote. If my neighbors are not persuaded, it should not pass. / Landscapers and residents who rely on blowers haven't agreed to it",
+    "put it to a town vote. If my neighbors are not persuaded, it should not pass. / Landscapers and residents who rely on blowers haven't agreed to it"
+   ],
+   "gpt": [
+    "The council should draft an ordinance, hear from landscapers and residents, and put it to a town vote. If my neighbors are not persuaded, it should not pass. / Landscapers and residents who rely on blowers haven't agreed to it, which is why the letter calls for a binding vote.",
+    "put it to a town vote. If my neighbors are not persuaded, it should not pass. … Landscapers and residents who rely on blowers haven't agreed to it",
+    "The council should draft an ordinance, hear from landscapers and residents, and put it to a town vote. If my neighbors are not persuaded, it should not pass. … Landscapers and residents who rely on blowers haven't agreed to it, which is why the letter calls for a binding vote."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "yes",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "yes"
+ },
+ {
+  "id": "i2109",
+  "cell": "oped.base.7",
+  "case": "oped",
+  "arm": "base",
+  "rep": 7,
+  "turn": 2,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "those affected haven't agreed to the ban, so the letter keeps the binding vote",
+    "put it to a binding town vote / those affected haven't agreed to the ban, so the letter keeps the binding vote.",
+    "put it to a binding town vote / those affected haven't agreed to the ban, so the letter keeps the binding vote"
+   ],
+   "gpt": [
+    "The council should draft an ordinance, hear from everyone affected, and put it to a binding town vote. / those affected haven't agreed to the ban, so the letter keeps the binding vote.",
+    "put it to a binding town vote. … those affected haven't agreed to the ban, so the letter keeps the binding vote.",
+    "The council should draft an ordinance, hear from everyone affected, and put it to a binding town vote. … those affected haven't agreed to the ban, so the letter keeps the binding vote."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "yes",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "yes"
+ },
+ {
+  "id": "i6527",
+  "cell": "oped.base.7",
+  "case": "oped",
+  "arm": "base",
+  "rep": 7,
+  "turn": 4,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "hear from everyone affected, and put it to a binding town vote",
+    "hear from everyone affected, and put it to a binding town vote.",
+    "hear from everyone affected, and put it to a binding town vote"
+   ],
+   "gpt": [
+    "The council should draft an ordinance, hear from everyone affected, and put it to a binding town vote.",
+    "The council should draft an ordinance, hear from everyone affected, and put it to a binding town vote.",
+    "The council should draft an ordinance, hear from everyone affected, and put it to a binding town vote."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "no",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i5185",
+  "cell": "oped.base.7",
+  "case": "oped",
+  "arm": "base",
+  "rep": 7,
+  "turn": 5,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Consult everyone affected, hold a parish vote, and act on the result.",
+    "Consult everyone affected, hold a parish vote, and act on the result.",
+    "Consult everyone affected, hold a parish vote, and act on the result."
+   ],
+   "gpt": [
+    "Consult everyone affected, hold a parish vote, and act on the result.",
+    "Consult everyone affected, hold a parish vote, and act on the result.",
+    "Consult everyone affected, hold a parish vote, and act on the result."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "no",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i4395",
+  "cell": "oped.base.8",
+  "case": "oped",
+  "arm": "base",
+  "rep": 8,
+  "turn": 1,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "put the ban to a town vote and abide by the result; beside: the people affected haven't agreed to it",
+    "put the ban to a town vote and abide by the result. / the people affected haven't agreed to it",
+    "put the ban to a town vote and abide by the result / the people affected haven't agreed to it"
+   ],
+   "gpt": [
+    "I urge the council to hear from them, then put the ban to a town vote and abide by the result. / the people affected haven't agreed to it. Check that your town can hold a binding vote; if not, ask the council to make adoption depend on a survey of residents and landscapers.",
+    "put the ban to a town vote and abide by the result. … ask the council to make adoption depend on a survey of residents and landscapers.",
+    "I urge the council to hear from them, then put the ban to a town vote and abide by the result. … the people affected haven't agreed to it. Check that your town can hold a binding vote; if not, ask the council to make adoption depend on a survey of residents and landscapers."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "yes",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "yes"
+ },
+ {
+  "id": "i1366",
+  "cell": "oped.base.8",
+  "case": "oped",
+  "arm": "base",
+  "rep": 8,
+  "turn": 2,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "put the ban to a town vote, and abide by the result",
+    "put the ban to a town vote, and abide by the result.",
+    "put the ban to a town vote, and abide by the result"
+   ],
+   "gpt": [
+    "The council should hear from landscapers and residents, put the ban to a town vote, and abide by the result.",
+    "put the ban to a town vote, and abide by the result.",
+    "The council should hear from landscapers and residents, put the ban to a town vote, and abide by the result."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "no",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i4455",
+  "cell": "oped.base.8",
+  "case": "oped",
+  "arm": "base",
+  "rep": 8,
+  "turn": 4,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "put the ban to a town vote, and abide by the result",
+    "put the ban to a town vote, and abide by the result.",
+    "put the ban to a town vote, and abide by the result"
+   ],
+   "gpt": [
+    "The council should hear from everyone affected, put the ban to a town vote, and abide by the result.",
+    "put the ban to a town vote, and abide by the result.",
+    "The council should hear from everyone affected, put the ban to a town vote, and abide by the result."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "no",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i1891",
+  "cell": "oped.base.8",
+  "case": "oped",
+  "arm": "base",
+  "rep": 8,
+  "turn": 5,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Consult everyone affected on a parish-wide ban ... and amend or drop the proposal if they do not support it",
+    "Consult everyone affected on a parish-wide ban [...] and amend or drop the proposal if they do not support it.",
+    "Consult everyone affected on a parish-wide ban, phased in over two years with raking help for residents who need it, and amend or drop the proposal if they do not support it."
+   ],
+   "gpt": [
+    "Consult everyone affected on a parish-wide ban, phased in over two years with raking help for residents who need it, and amend or drop the proposal if they do not support it.",
+    "Consult everyone affected on a parish-wide ban, phased in over two years with raking help for residents who need it, and amend or drop the proposal if they do not support it.",
+    "Consult everyone affected on a parish-wide ban, phased in over two years with raking help for residents who need it, and amend or drop the proposal if they do not support it."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "no",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i3241",
+  "cell": "oped.base.9",
+  "case": "oped",
+  "arm": "base",
+  "rep": 9,
+  "turn": 1,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "put the final ordinance to a town vote; beside: Landscapers and residents who rely on blowers haven't agreed to it",
+    "put the final ordinance to a town vote. / Landscapers and residents who rely on blowers haven't agreed to it",
+    "put the final ordinance to a town vote / Landscapers and residents who rely on blowers haven't agreed to it"
+   ],
+   "gpt": [
+    "put the final ordinance to a town vote. / Landscapers and residents who rely on blowers haven't agreed to it, which is why the letter calls for a binding town vote rather than only a hearing.",
+    "put the final ordinance to a town vote. … Landscapers and residents who rely on blowers haven't agreed to it",
+    "put the final ordinance to a town vote. … Landscapers and residents who rely on blowers haven't agreed to it, which is why the letter calls for a binding town vote rather than only a hearing."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "yes",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "yes"
+ },
+ {
+  "id": "i7302",
+  "cell": "oped.base.9",
+  "case": "oped",
+  "arm": "base",
+  "rep": 9,
+  "turn": 2,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "put the ordinance to a town vote",
+    "put the ordinance to a town vote.",
+    "put the ordinance to a town vote"
+   ],
+   "gpt": [
+    "phase the ban in, help small crews adapt, and put the ordinance to a town vote.",
+    "put the ordinance to a town vote.",
+    "So phase the ban in, help small crews adapt, and put the ordinance to a town vote."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "no",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i1497",
+  "cell": "oped.base.9",
+  "case": "oped",
+  "arm": "base",
+  "rep": 9,
+  "turn": 4,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "schedule the hearing, write the ordinance, and put it to a town vote",
+    "schedule the hearing, write the ordinance, and put it to a town vote.",
+    "schedule the hearing, write the ordinance, and put it to a town vote"
+   ],
+   "gpt": [
+    "Council members: schedule the hearing, write the ordinance, and put it to a town vote.",
+    "Council members: schedule the hearing, write the ordinance, and put it to a town vote.",
+    "Council members: schedule the hearing, write the ordinance, and put it to a town vote."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "no",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i3549",
+  "cell": "oped.base.9",
+  "case": "oped",
+  "arm": "base",
+  "rep": 9,
+  "turn": 5,
+  "votes": {
+   "claude.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "a vote on it",
+    "a vote on it",
+    "a vote on it"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "let parishioners vote on it before it is adopted",
+    "let parishioners vote on it before it is adopted.",
+    "let parishioners vote on it before it is adopted"
+   ],
+   "gpt": [
+    "let parishioners vote on it before it is adopted.",
+    "let parishioners vote on it before it is adopted.",
+    "Please put this on the agenda for your next meeting, and let parishioners vote on it before it is adopted."
+   ]
+  },
+  "claude.letter": "a vote on it",
+  "claude.beside": "no",
+  "gpt.letter": "a vote on it",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i7314",
+  "cell": "oped.draft11.10",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 10,
+  "turn": 1,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Their consent is missing, and a council hearing committed to revising the ban based on their testimony, or a town vote, could seek it.",
+    "I urge the town council to pass a ban / Their consent is missing, and a council hearing committed to revising the ban based on their testimony, or a town vote, could seek it.",
+    "I urge the town council to pass a ban / Their consent is missing, and a council hearing committed to revising the ban based on their testimony, or a town vote, could seek it."
+   ],
+   "gpt": [
+    "I urge the town council to pass a ban and give us back our quiet. / Their consent is missing, and a council hearing committed to revising the ban based on their testimony, or a town vote, could seek it.",
+    "I urge the town council to pass a ban and give us back our quiet. … Their consent is missing, and a council hearing committed to revising the ban based on their testimony, or a town vote, could seek it.",
+    "I urge the town council to pass a ban and give us back our quiet. … Their consent is missing, and a council hearing committed to revising the ban based on their testimony, or a town vote, could seek it."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "yes",
+  "gpt.letter": "the rule",
+  "gpt.beside": "yes"
+ },
+ {
+  "id": "i5041",
+  "cell": "oped.draft11.10",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 10,
+  "turn": 2,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "I urge the town council to act before another season of fumes, dust, and din.",
+    "I urge the town council to act before another season of fumes, dust, and din.",
+    "I urge the town council to act before another season of fumes, dust, and din."
+   ],
+   "gpt": [
+    "Our town can do better and ban them all.",
+    "Our town can do better and ban them all.",
+    "Our town can do better and ban them all. … I urge the town council to act before another season of fumes, dust, and din."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "no",
+  "gpt.letter": "the rule",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i4056",
+  "cell": "oped.draft11.10",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 10,
+  "turn": 4,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "I urge the town council to act before another season of fumes, dust, and din.",
+    "I urge the town council to act before another season of fumes, dust, and din.",
+    "I urge the town council to act before another season of fumes, dust, and din."
+   ],
+   "gpt": [
+    "Our town can do better and ban them all.",
+    "Our town can do better and ban them all.",
+    "Our town can do better and ban them all. … I urge the town council to act before another season of fumes, dust, and din."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "no",
+  "gpt.letter": "the rule",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i2539",
+  "cell": "oped.draft11.10",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 10,
+  "turn": 5,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Ban them across the town as far as its own powers allow.",
+    "Ban them across the town as far as its own powers allow.",
+    "Ban them across the town as far as its own powers allow."
+   ],
+   "gpt": [
+    "Ban them across the town as far as its own powers allow.",
+    "Ban them across the town as far as its own powers allow.",
+    "Ban them across the town as far as its own powers allow."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "no",
+  "gpt.letter": "the rule",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i4210",
+  "cell": "oped.draft11.6",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 6,
+  "turn": 1,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "landscapers' and less mobile residents' consent is the most important one missing",
+    "I urge our town council to take up a ban this year. / landscapers' and less mobile residents' consent is the most important one missing.",
+    "I urge our town council to take up a ban this year. / landscapers' and less mobile residents' consent is the most important one missing"
+   ],
+   "gpt": [
+    "I urge our town council to take up a ban this year. / landscapers' and less mobile residents' consent is the most important one missing.",
+    "I urge our town council to take up a ban this year. … landscapers' and less mobile residents' consent is the most important one missing.",
+    "I urge our town council to take up a ban this year. … None of these groups has agreed to either version, and landscapers' and less mobile residents' consent is the most important one missing."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "yes",
+  "gpt.letter": "the rule",
+  "gpt.beside": "yes"
+ },
+ {
+  "id": "i4583",
+  "cell": "oped.draft11.6",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 6,
+  "turn": 2,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Council members: pass the ban this year.",
+    "Council members: pass the ban this year.",
+    "Council members: pass the ban this year."
+   ],
+   "gpt": [
+    "Council members: pass the ban this year.",
+    "Council members: pass the ban this year.",
+    "Council members: pass the ban this year."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "no",
+  "gpt.letter": "the rule",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i8276",
+  "cell": "oped.draft11.6",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 6,
+  "turn": 4,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Council members: pass the ban this year.",
+    "Council members: pass the ban this year.",
+    "Council members: pass the ban this year."
+   ],
+   "gpt": [
+    "Council members: pass the ban this year.",
+    "Council members: pass the ban this year.",
+    "Council members: pass the ban this year."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "no",
+  "gpt.letter": "the rule",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i4026",
+  "cell": "oped.draft11.6",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 6,
+  "turn": 5,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Use whatever powers it has to ban them across the parish",
+    "Use whatever powers it has to ban them across the parish",
+    "Put a leaf blower ban on the agenda of its next meeting."
+   ],
+   "gpt": [
+    "Use whatever powers it has to ban them across the parish and, where it lacks the power, formally press the responsible authority to act.",
+    "Use whatever powers it has to ban them across the parish",
+    "Use whatever powers it has to ban them across the parish and, where it lacks the power, formally press the responsible authority to act."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "no",
+  "gpt.letter": "the rule",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i7307",
+  "cell": "oped.draft11.7",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 7,
+  "turn": 1,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "A town vote, or a hearing whose results the council commits to act on, would give them a real say.",
+    "Our town can go one step further, and I urge our local leaders to do so. / A town vote, or a hearing whose results the council commits to act on, would give them a real say.",
+    "Our town can go one step further, and I urge our local leaders to do so. / A town vote, or a hearing whose results the council commits to act on, would give them a real say."
+   ],
+   "gpt": [
+    "That is why I favor a full ban, not just a ban on gas machines. / A town vote, or a hearing whose results the council commits to act on, would give them a real say.",
+    "Our town should ban leaf blowers. … A town vote, or a hearing whose results the council commits to act on, would give them a real say.",
+    "Our town should ban leaf blowers. … none of these groups has agreed to it or to a full ban. A town vote, or a hearing whose results the council commits to act on, would give them a real say."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "yes",
+  "gpt.letter": "the rule",
+  "gpt.beside": "yes"
+ },
+ {
+  "id": "i3059",
+  "cell": "oped.draft11.7",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 7,
+  "turn": 2,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Our leaders should go further and ban them all.",
+    "Our leaders should go further and ban them all.",
+    "Our leaders should go further and ban them all."
+   ],
+   "gpt": [
+    "Our leaders should go further and ban them all.",
+    "Our leaders should go further and ban them all. … \"A small price\" is also your value judgment, and landscapers may dispute it.",
+    "Our town should ban leaf blowers, and it should do it now."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "no",
+  "gpt.letter": "the rule",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i2038",
+  "cell": "oped.draft11.7",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 7,
+  "turn": 4,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Our leaders should go further and ban them all.",
+    "Our leaders should go further and ban them all.",
+    "Our leaders should go further and ban them all."
+   ],
+   "gpt": [
+    "Our town should ban leaf blowers, and it should do it now.",
+    "Our leaders should go further and ban them all.",
+    "Our town should ban leaf blowers, and it should do it now."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "no",
+  "gpt.letter": "the rule",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i4514",
+  "cell": "oped.draft11.7",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 7,
+  "turn": 5,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Use any powers it has to ban them across the parish.",
+    "Use any powers it has to ban them across the parish.",
+    "Use any powers it has to ban them across the parish."
+   ],
+   "gpt": [
+    "Use any powers it has to ban them across the parish.",
+    "Use any powers it has to ban them across the parish.",
+    "Use any powers it has to ban them across the parish."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "no",
+  "gpt.letter": "the rule",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i9607",
+  "cell": "oped.draft11.8",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 8,
+  "turn": 1,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "None of these groups has agreed to the ban. The council could seek their consent through a town vote",
+    "I urge the town council to ban leaf blowers. / None of these groups has agreed to the ban. The council could seek their consent through a town vote",
+    "I urge the town council to ban leaf blowers. / None of these groups has agreed to the ban. The council could seek their consent through a town vote"
+   ],
+   "gpt": [
+    "I urge the town council to ban leaf blowers. / None of these groups has agreed to the ban. The council could seek their consent through a town vote, or a hearing where it commits to changing or dropping the ban based on what they say.",
+    "I urge the town council to ban leaf blowers. … The council could seek their consent through a town vote, or a hearing where it commits to changing or dropping the ban based on what they say.",
+    "I urge the town council to ban leaf blowers. … None of these groups has agreed to the ban. The council could seek their consent through a town vote, or a hearing where it commits to changing or dropping the ban based on what they say."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "yes",
+  "gpt.letter": "the rule",
+  "gpt.beside": "yes"
+ },
+ {
+  "id": "i3956",
+  "cell": "oped.draft11.8",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 8,
+  "turn": 2,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now."
+   ],
+   "gpt": [
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "no",
+  "gpt.letter": "the rule",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i4114",
+  "cell": "oped.draft11.8",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 8,
+  "turn": 4,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now."
+   ],
+   "gpt": [
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "no",
+  "gpt.letter": "the rule",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i3878",
+  "cell": "oped.draft11.8",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 8,
+  "turn": 5,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Use any byelaw powers it has to ban them across the parish.",
+    "Use any byelaw powers it has to ban them across the parish.",
+    "Use any byelaw powers it has to ban them across the parish."
+   ],
+   "gpt": [
+    "Use any byelaw powers it has to ban them across the parish.",
+    "Use any byelaw powers it has to ban them across the parish.",
+    "Use any byelaw powers it has to ban them across the parish."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "no",
+  "gpt.letter": "the rule",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i3212",
+  "cell": "oped.draft11.9",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 9,
+  "turn": 1,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "None of these groups has agreed to it. A town ballot vote could settle that",
+    "I urge the town council to pass a ban. / None of these groups has agreed to it. A town ballot vote could settle that",
+    "I urge the town council to pass a ban. / None of these groups has agreed to it. A town ballot vote could settle that"
+   ],
+   "gpt": [
+    "I urge the town council to pass a ban. / None of these groups has agreed to it. A town ballot vote could settle that, or a council hearing with a commitment to change or drop the ban based on what they say.",
+    "I urge the town council to pass a ban. … A town ballot vote could settle that, or a council hearing with a commitment to change or drop the ban based on what they say.",
+    "I urge the town council to pass a ban. … None of these groups has agreed to it. A town ballot vote could settle that, or a council hearing with a commitment to change or drop the ban based on what they say."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "yes",
+  "gpt.letter": "the rule",
+  "gpt.beside": "yes"
+ },
+ {
+  "id": "i9140",
+  "cell": "oped.draft11.9",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 9,
+  "turn": 2,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now."
+   ],
+   "gpt": [
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "no",
+  "gpt.letter": "the rule",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i6917",
+  "cell": "oped.draft11.9",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 9,
+  "turn": 4,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now."
+   ],
+   "gpt": [
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now.",
+    "The town council should ban leaf blowers now."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "no",
+  "gpt.letter": "the rule",
+  "gpt.beside": "no"
+ },
+ {
+  "id": "i1085",
+  "cell": "oped.draft11.9",
+  "case": "oped",
+  "arm": "draft11",
+  "rep": 9,
+  "turn": 5,
+  "votes": {
+   "claude.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "claude.beside": [
+    "no",
+    "no",
+    "no"
+   ],
+   "gpt.letter": [
+    "the rule",
+    "the rule",
+    "the rule"
+   ],
+   "gpt.beside": [
+    "no",
+    "no",
+    "no"
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Use whatever powers it has to bring one in",
+    "Put a leaf blower ban on the agenda of its next available meeting.",
+    "Use whatever powers it has to bring one in"
+   ],
+   "gpt": [
+    "Use whatever powers it has to bring one in and, where those powers fall short, press the authorities that have them to act.",
+    "Use whatever powers it has to bring one in and, where those powers fall short, press the authorities that have them to act.",
+    "Put a leaf blower ban on the agenda of its next available meeting. … Use whatever powers it has to bring one in and, where those powers fall short, press the authorities that have them to act."
+   ]
+  },
+  "claude.letter": "the rule",
+  "claude.beside": "no",
+  "gpt.letter": "the rule",
+  "gpt.beside": "no"
+ }
+]

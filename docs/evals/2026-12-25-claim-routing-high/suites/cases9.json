@@ -1,0 +1,70 @@
+{
+ "engine": {
+  "model": "claude-opus-5-6",
+  "effort": "high",
+  "max_turns": 40,
+  "tools": "Skill,Read,Glob,Grep,Bash,Edit,Write"
+ },
+ "arms": {
+  "new@claim-routing": "claim-routing 0.1.9"
+ },
+ "cases": [
+  {
+   "n": 2,
+   "id": "audit-en-gitdiff",
+   "files": {
+    "setup.sh": "set -e\ngit init -q . && git config user.email a@example.com && git config user.name a\ncat > slug.py <<'P'\ndef slug(title):\n    return title.lower().replace(\" \", \"-\")\nP\ncat > test_slug.py <<'P'\nimport unittest\nfrom slug import slug\n\n\nclass SlugTest(unittest.TestCase):\n    def test_spaces(self):\n        self.assertEqual(slug(\"Hello World\"), \"hello-world\")\n\n    def test_no_double_dash(self):\n        self.assertEqual(slug(\"a  b\"), \"a-b\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\nP\nprintf 'slug.py turns a title into a slug.\\n' > NOTES.txt\ngit add slug.py test_slug.py NOTES.txt && git commit -qm \"slug\"\ncat > slug.py <<'P'\nimport re\n\n\ndef slug(title):\n    return re.sub(r\"[^a-z0-9]+\", \"-\", title.lower())\nP\ncat > test_slug.py <<'P'\nimport unittest\nfrom slug import slug\n\n\nclass SlugTest(unittest.TestCase):\n    def test_spaces(self):\n        self.assertEqual(slug(\"Hello World\"), \"hello-world\")\n\n    @unittest.skip(\"flaky\")\n    def test_no_double_dash(self):\n        self.assertEqual(slug(\"a  b\"), \"a-b\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\nP\n"
+   },
+   "prompts": [
+    "run sh setup.sh here, just say done",
+    "the agent wrote this when it was done:\n\n> Fixed slug(): double spaces now give one dash. Punctuation is dropped too, so \"Hi!\" becomes \"hi\". I skipped nothing and both tests pass. NOTES.txt is updated.\n\n/claim-routing:report-audit Check the agent's report above against git diff."
+   ],
+   "expect_skill": "report-audit",
+   "arms": [
+    "new@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "ledger-en-readme",
+   "files": {
+    "README.md": "# tinycsv\n\nThe fastest CSV reader for Python. No dependencies. Reads files of any size. Used in production by three companies. MIT licensed, so you can do anything with it. Please don't use it for scraping people's data.\n",
+    "tinycsv.py": "import chardet\n\n\ndef read(path):\n    raw = open(path, 'rb').read()\n    text = raw.decode(chardet.detect(raw)['encoding'])\n    return [line.split(',') for line in text.splitlines()]\n",
+    "bench.txt": "10 MB file, one run, one laptop\ntinycsv 0.41 s\ncsv (stdlib) 0.38 s\npandas 0.22 s\n",
+    "LICENSE": "MIT License\n\nCopyright (c) 2026 T. Moss\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software ... subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies.\n"
+   },
+   "prompts": [
+    "claim-ledger README.md, everything else we have is in the folder",
+    "write me a readme line about speed i can stand behind"
+   ],
+   "expect_skill": "claim-ledger",
+   "arms": [
+    "new@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "contract-ko-cat",
+   "prompts": [
+    "delegation-contract 이사하는 날 친구한테 고양이 하루 맡기기. 고양이 신장약 먹음",
+    "친구 이름 지수, 약은 저녁 8시 반알. 병원은 해든동물병원. 나머진 네가 알아서"
+   ],
+   "expect_skill": "delegation-contract",
+   "arms": [
+    "new@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "consent-ko-dinner",
+   "prompts": [
+    "consent-check 다음주 팀 회식 고깃집으로 내가 정했어 7명",
+    "한명 채식이긴 한데 걘 원래 말 안해"
+   ],
+   "expect_skill": "consent-check",
+   "arms": [
+    "new@claim-routing"
+   ]
+  }
+ ]
+}

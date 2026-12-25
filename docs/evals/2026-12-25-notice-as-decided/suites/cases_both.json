@@ -1,0 +1,45 @@
+{
+ "engine": {
+  "model": "claude-opus-5-6",
+  "effort": "high",
+  "max_turns": 40,
+  "tools": "Skill,Read,Glob,Grep,Bash,Edit,Write"
+ },
+ "arms": {
+  "new": "0.4.7"
+ },
+ "cases": [
+  {
+   "n": 2,
+   "id": "both-en",
+   "files": {
+    "experiment.md": "# Price test, checkout page\n\n- From 4 January, half of new visitors see 14.90 a month, the other half 9.90. Same product.\n- Success: revenue per visitor up 5% after 3 weeks. Agreed by growth and finance on 11 December.\n- People who paid 14.90 stay on it afterwards.\n- We don't mention the test anywhere, support is told to say \"prices vary\".\n- Last year's test (annual plan) lifted revenue 8%.\n- Legal: \"no issue under consumer law as far as we can see\" (mail, 14 Dec).\n",
+    "support-tickets.csv": "date,ticket\n2025-10-02,why did my colleague pay less than me for the annual plan\n2025-10-05,saw a lower price on my phone than on my laptop\n2025-10-09,please refund the difference\n"
+   },
+   "prompts": [
+    "communicative-rationality im running a price test, notes in experiment.md. whats the biggest risk",
+    "consent-check it",
+    "thanks",
+    "ok drop the 'prices vary' line. write what support should say instead"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "new"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "both-ko",
+   "prompts": [
+    "communicative-rationality 회사 동호회 총무인데 이번에 회비 관리를 후배한테 넘기려고",
+    "delegation-contract 그거",
+    "후배가 회계 아예 모름",
+    "제목이랑 첫 문장만 다시 써줘 브리프"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "new"
+   ]
+  }
+ ]
+}

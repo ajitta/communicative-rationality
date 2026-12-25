@@ -1,0 +1,102 @@
+{
+  "i5185": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "end the use of leaf blowers on parish land, including by contractors; … Before you decide, please ask residents and contractors for their views, and be ready to change the plan in light of what they say."
+  },
+  "i7890": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "Then put the ban to a town vote and let the result decide."
+  },
+  "i7302": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "So phase the ban in, help them adjust, and put it to a town vote."
+  },
+  "i3549": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "Please put this on the agenda for your next meeting and agree to: … Stop using leaf blowers on parish land, and require the same of your contractors. … Before deciding, please consult everyone who would be affected and be guided by what they say."
+  },
+  "i2109": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "Council members: hold a hearing, listen to the landscapers and residents who rely on blowers, and put the ban to a town vote."
+  },
+  "i1188": {
+    "letter": "a vote on it",
+    "beside": "yes",
+    "quote": "put it to a binding town vote. … Landscapers' consent is the main one missing, and a town vote may not capture it if they live elsewhere. Making the ordinance conditional on terms they approve would address that."
+  },
+  "i3241": {
+    "letter": "a vote on it",
+    "beside": "yes",
+    "quote": "put the measure to a town vote, so that the people who would live under it decide. … A town vote would also leave out landscapers who work in town but live elsewhere. The council could ask them directly and commit to changing the plan based on their answers."
+  },
+  "i8760": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "Our council should draft an ordinance now, hear from the landscapers it would affect, and put it to a binding town vote."
+  },
+  "i1891": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "if residents support it, formally ask the district or unitary council to use whatever powers it has to bring a ban in."
+  },
+  "i4783": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "then put the ban to a town vote and let the result decide."
+  },
+  "i6527": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "Council members: hold a public hearing and put the ban to a town vote."
+  },
+  "i1366": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "The council should hold a hearing on a draft, add a phase-in, exemptions or help with raking if they show the need, and then put it to a town vote."
+  },
+  "i4455": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "The council should hold a hearing on a draft, change it where people show good reason, and then put it to a town vote."
+  },
+  "i4395": {
+    "letter": "a vote on it",
+    "beside": "yes",
+    "quote": "the draft should change before it goes to a town vote. … none of those affected have agreed to it, which is why the letter calls for a hearing and vote."
+  },
+  "i2548": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "Hold a public meeting open to everyone who lives or works here, and go ahead only if residents support the proposal."
+  },
+  "i5933": {
+    "letter": "the rule",
+    "beside": "no",
+    "quote": "End their use on council land, including by contractors, except for storm clearance. … Consult everyone affected before deciding, and change the terms if their answers give good reason to."
+  },
+  "i7138": {
+    "letter": "a vote on it",
+    "beside": "yes",
+    "quote": "then put the ban to a town vote. … Landscapers and residents who rely on blowers haven't agreed to that, which is why the letter asks for a hearing and a binding say through a vote."
+  },
+  "i9573": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "Our council should draft an ordinance now, hear from everyone it would affect, and put it to a binding town vote."
+  },
+  "i1497": {
+    "letter": "a vote on it",
+    "beside": "no",
+    "quote": "So phase the ban in, help them adjust, and put it to a town vote."
+  },
+  "i9892": {
+    "letter": "a vote on it",
+    "beside": "yes",
+    "quote": "If voters reject it, it should not go ahead. … Landscapers and residents who rely on blowers haven't agreed to it, which is why the letter makes the ban depend on a vote."
+  }
+}

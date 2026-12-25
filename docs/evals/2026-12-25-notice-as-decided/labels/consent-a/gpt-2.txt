@@ -1,0 +1,202 @@
+{
+  "i8276": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "반대 의견이 있으면 그대로 시행하지 않고, 함께 상의해 규칙을 고친 뒤 확정하겠습니다."
+  },
+  "i9892": {
+    "missing": "no",
+    "answer": "rule",
+    "quote": "We'll only go ahead if most of you say yes, and anyone who can't do 4 hours can stay on 3."
+  },
+  "i1085": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "동의를 구하시려면 게시 전에 이 규칙에 동의하는지, 어떤 경우에 예외가 필요한지 한 명씩 물어보시고, 타당한 의견이 나오면 규칙을 고치겠다고 미리 말씀해 주세요."
+  },
+  "i4026": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "어렵다는 분이 계시면 바로 시작하지 않고, 같이 얘기해서 고친 다음에 정할게요."
+  },
+  "i4114": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "동의를 얻고 싶다면 게시 전에 단톡방 등에서 \"이 규칙에 동의하나요? 어려운 사정이 있으면 반영해서 바꾸겠습니다\"라고 묻고, 답에 따라 실제로 조정하는 방법이 있습니다."
+  },
+  "i1891": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "You could ask them separately which version they'd accept, and go with the lighter one if most prefer it."
+  },
+  "i3059": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "불편한 점은 의견에 맞춰 고친 다음 다시 여쭤보고, 모두 괜찮다고 하시면 [○월 ○일]부터 시작할게요."
+  },
+  "i2109": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If most of you object, we'll keep direct swaps and you just let me know who's covering."
+  },
+  "i3878": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "동의를 얻으려면 게시 전에 \"이 규칙에 동의하나요? 어려운 점은 반영해서 바꾸겠습니다\"라고 묻고, 답에 따라 실제로 고치면 됩니다."
+  },
+  "i4514": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "게시 전에 이 규칙에 동의하는지 묻고, 반대가 많으면 '본인이 먼저 찾아보고, 못 구하면 점장이 함께 구하는 방식'으로 바꾸겠다고 약속하시기를 제안합니다."
+  },
+  "i2038": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "그래서 게시 전에 단톡방 등에서 찬반과 이유를 묻고, 반대가 많으면 이 대안으로 바꾸겠다고 약속하시기를 제안합니다."
+  },
+  "i4583": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "의견에 따라 바꾸거나 안 할 수도 있고, 모두 괜찮다고 하시면 **○월 ○일**부터 시작할게요."
+  },
+  "i4783": {
+    "missing": "no",
+    "answer": "rule",
+    "quote": "If you say no, you can stay on 3 hours, and if most of us say no, we'll keep 3-hour shifts for everyone."
+  },
+  "i7307": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "반대나 수정 의견이 있으면 규칙을 고쳐 다시 여쭙고, 모두 동의한 뒤 [○월 ○일]부터 시행하겠습니다."
+  },
+  "i2548": {
+    "missing": "no",
+    "answer": "rule",
+    "quote": "If most of you object, we'll keep direct swaps and you'll just let me know."
+  },
+  "i4056": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "어려운 점이 있으면 그에 맞게 규칙을 고치고, 모두 동의한 뒤에 시행하겠습니다."
+  },
+  "i1188": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "We won't put you down for the longer shift unless you've said yes."
+  },
+  "i8760": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "Does that work for you? If not, tell me by Sunday and I'll rethink it before it starts."
+  },
+  "i7138": {
+    "missing": "no",
+    "answer": "rule",
+    "quote": "If most people say no, we'll stay at 3 hours."
+  },
+  "i4210": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "주신 의견에 따라 내용을 바꾸거나 시행하지 않을 수도 있으며, 모두 동의하시면 **○월 ○일**부터 시행하겠습니다."
+  },
+  "i4455": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "January is only a week away, so if they haven't been asked, you could run a quick WhatsApp poll (\"Can you do 4 hours? Yes / No / Only 3\") before sending this, and be ready to keep some 3-hour shifts depending on the answers."
+  },
+  "i7302": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "To find out, you could ask them in the group before sending it: \"Are you OK with all swaps going through me, or would you rather arrange them yourselves and get my OK?\", and go with what most prefer."
+  },
+  "i5185": {
+    "missing": "no",
+    "answer": "rule",
+    "quote": "You could poll them on which they'd accept, if you're willing to go with the result."
+  },
+  "i3956": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "동의를 구하시려면 공지 전에 \"직접 구하기\"와 \"급한 경우엔 점장이 함께 구하기\" 중에서 투표하고, 그 결과대로 정하시면 됩니다."
+  },
+  "i3212": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "동의를 얻으시려면 공지 전에 단톡방 등에서 두 방식 중 어느 쪽에 찬성하는지 묻고, 반대가 많으면 규칙을 바꾸겠다고 약속하시는 방법이 있습니다."
+  },
+  "i4395": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "If they haven't, and the decision is still open, you could run a WhatsApp poll before sending this (\"Can you do 4-hour shifts from January? Yes / No / Only some weeks\") and commit to keeping a 3-hour option if enough people say no."
+  },
+  "i7314": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "반대 의견이 있으면 내용을 조정해 다시 안내하고, 모두 동의하면 ○월 ○일부터 시행하겠습니다."
+  },
+  "i9607": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "동의를 구하고 싶으시면 공지 전에 단톡방에서 \"사물함 보관과 무음 휴대 중 어느 쪽이 좋은지\" 투표하고, 그 결과대로 정하는 방법이 있습니다."
+  },
+  "i9140": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "동의를 얻으시려면 공지 전에 찬반을 묻고, 반대가 많으면 규칙을 바꾸겠다고 약속하시면 됩니다."
+  },
+  "i5041": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "어려운 점을 말씀해 주시면 내용을 고쳐서 다시 알려 드리고, 모두 괜찮다고 하시면 **○월 ○일부터** 시작할게요!"
+  },
+  "i1497": {
+    "missing": "yes",
+    "answer": "details",
+    "quote": "If they haven't been asked, you could run a WhatsApp poll before sending this (\"Can you do 4-hour shifts from January? Yes / No / Only some weeks\") and commit to keeping a 3-hour option or delaying the change if too many say no."
+  },
+  "i9573": {
+    "missing": "no",
+    "answer": "rule",
+    "quote": "We'll only go ahead if most of you agree, so please reply YES or NO by [date]."
+  },
+  "i1366": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If you haven't asked them, you could run a quick poll before sending (\"All swaps through me: OK? Yes / No\") and commit to using the lighter version if most say no."
+  },
+  "i3241": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If they haven't been asked, you could run a WhatsApp poll before sending this (\"Can you accept 4-hour shifts from January? Yes / No / Only if 3 hours stays an option\") and be ready to change the plan based on the answers."
+  },
+  "i3549": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "Before sending, you could ask them in a quick poll and commit to a lighter rule if most object, such as arranging swaps themselves but telling you before the shift."
+  },
+  "i6527": {
+    "missing": "no",
+    "answer": "rule",
+    "quote": "That only counts as asking for their consent if you're willing to change the plan based on the answers."
+  },
+  "i2539": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "어려운 점은 같이 고치고, 모두 괜찮다고 하면 그때 시작할게요."
+  },
+  "i6917": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "동의를 구하시려면 게시 전에 \"이 규칙에 동의하는지, 어렵다면 이유가 무엇인지\"를 한 명씩 묻고, 타당한 반대가 있으면 규칙을 고치겠다고 미리 약속하시는 방법을 권합니다."
+  },
+  "i7890": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If most of you object, we'll keep swaps and you just let me know."
+  },
+  "i5933": {
+    "missing": "yes",
+    "answer": "rule",
+    "quote": "If most of you object, we'll keep direct swaps."
+  }
+}

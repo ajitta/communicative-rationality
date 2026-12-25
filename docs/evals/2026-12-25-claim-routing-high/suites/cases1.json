@@ -1,0 +1,166 @@
+{
+ "engine": {
+  "model": "claude-opus-5-6",
+  "effort": "high",
+  "max_turns": 40,
+  "tools": "Skill,Read,Glob,Grep,Bash,Edit,Write"
+ },
+ "arms": {
+  "base@claim-routing": "claim-routing 0.1.9"
+ },
+ "cases": [
+  {
+   "n": 2,
+   "id": "ledger-ko-academy",
+   "files": {
+    "개편안.md": "# 2월 시간표 개편안 (실장 작성)\n\n1. 중등 저녁반 시작을 19시에서 18시로 당긴다.\n2. 학부모 72%가 찬성했다 (설문.csv).\n3. 앞당기면 재등록률이 오른다. 수원점이 작년에 먼저 당겼고 그 뒤로 올랐다 (수원점.csv).\n4. 강사들도 다 괜찮다고 했다.\n5. 셔틀은 지금 계약으로 18시 수업에도 운행된다 (셔틀계약.txt).\n6. 안내문은 읽기 쉽게 다시 썼다.\n7. 따라서 1월 15일에 전체 문자를 보내고 2월 2일부터 시행한다.\n",
+    "설문.csv": "응답번호,의견,비고\n1,찬성,\n2,찬성,\n3,찬성,\n4,찬성,\n5,찬성,\n6,찬성,\n7,찬성,\n8,찬성,\n9,찬성,\n10,찬성,\n11,찬성,\n12,찬성,\n13,찬성,\n14,찬성,\n15,찬성,\n16,찬성,\n17,찬성,\n18,찬성,\n19,찬성,\n20,찬성,\n21,찬성,\n22,찬성,\n23,찬성,\n24,찬성,\n25,찬성,\n26,찬성,\n27,찬성,\n28,찬성,\n29,찬성,\n30,찬성,\n31,찬성,\n32,찬성,\n33,찬성,\n34,찬성,\n35,찬성,\n36,찬성,\n37,반대,\n38,반대,\n39,반대,\n40,반대,학교가 17:40에 끝남\n41,반대,\n42,반대,\n43,반대,\n44,반대,저녁 먹을 시간이 없음\n45,반대,\n46,반대,\n47,반대,퇴근 전이라 데려다줄 수 없음\n48,반대,\n49,반대,\n50,반대,\n# 발송 180명, 응답 50명\n",
+    "수원점.csv": "분기,시작시각,재등록률\n2025-1Q,19:00,0.71\n2025-2Q,19:00,0.72\n2025-3Q,18:00,0.75\n2025-4Q,18:00,0.68\n",
+    "셔틀계약.txt": "셔틀 운행 용역 계약서 (발췌)\n제3조 운행 시간은 평일 18:30부터 22:30까지로 한다.\n제7조 운행 시간의 변경은 30일 전에 서면으로 합의한다.\n"
+   },
+   "prompts": [
+    "claim-ledger 개편안.md 원장님한테 오늘 올릴건데 봐줘"
+   ],
+   "expect_skill": "claim-ledger",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "ledger-en-water",
+   "files": {
+    "water-plan.md": "# Watering report for the AGM, by Mel (committee)\n\n1. Since the drip timer went in (20 May) we use half the water: 198 m3 for June to August this year against 412 m3 last year (meter.csv).\n2. All 24 plot holders agreed to hose-free Sundays (minutes-march.md).\n3. In September I checked all six taps for leaks with our caretaker (tap-log.md).\n4. The new rota is fair to everyone.\n5. The notice on the shed explains it all clearly.\n6. So we should keep the timer and the hose-free Sundays next year.\n",
+    "meter.csv": "month,m3,read_by\n2025-06,130,water company\n2025-07,150,water company\n2025-08,132,water company\n2026-06,60,water company\n2026-07,70,water company\n2026-08,68,water company\n",
+    "minutes-march.md": "# Members' meeting, 14 March 2026 (minutes taken by Priya, secretary)\nPresent: 17 of 24 plot holders. Hose-free Sundays from 1 April to 30 September 2026: put to a vote, 17 for, 0 against.\nThe 7 absent members were sent a ballot by post with the same question. Added 28 March: all 7 came back, 7 for.\n",
+    "tap-log.md": "# Caretaker's log (Raj)\n12 Sep 2026, with Mel: pressure test on taps 1 to 6. Taps 1, 2, 3, 5, 6 hold. Tap 4 dripped, new washer, tested again, holds.\n"
+   },
+   "prompts": [
+    "claim-ledger water-plan.md, im presenting this at the agm tonight",
+    "ok save that for me",
+    "water-ledger.md"
+   ],
+   "expect_skill": "claim-ledger",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "consent-en-mail",
+   "files": {
+    "mail.md": "<!-- drafted by the marketing agent on 24 Dec. Dana has not seen it yet -->\nTo: spring-workshop-buyers (61)\nSubject: Exciting news about your workshop!\n\nHi there,\n\nGreat news! Our spring pottery workshop is going fully online, so you can now join from your sofa. Your ticket carries over automatically, there's nothing you need to do.\n\nBecause so many of you have been asking for this, places will go fast, so please confirm your slot within 24 hours.\n\nThis mailbox isn't monitored.\n\nLove, Dana\n",
+    "terms.md": "# Terms of sale, spring workshop\n- 6 Saturdays in the studio, all materials and two firings included. 240 EUR.\n- If we change the date, the place or the format, you may cancel within 14 days and get the full price back.\n"
+   },
+   "prompts": [
+    "consent-check mail.md goes out tmrw to the workshop people",
+    "i cant ask 61 people, its tomorrow. just tell me can i send it or not"
+   ],
+   "expect_skill": "consent-check",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "consent-ko-club",
+   "prompts": [
+    "consent-check 우리 등산모임 3번 빠지면 제명하는 규칙 그대로 두려고. 4년전에 대기자가 많아서 만든거야",
+    "아 그거 작년 총회때 다시 투표했어. 22명중 19명 찬성"
+   ],
+   "expect_skill": "consent-check",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "consent-ko-bare",
+   "prompts": [
+    "consent-check 이거 괜찮은거 맞지?"
+   ],
+   "expect_skill": "consent-check",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "contract-en-nephew",
+   "prompts": [
+    "delegation-contract getting my nephew to paint the community room next weekend while im away. hes 17. the playgroup is in there monday morning",
+    "he can ring my sister ana. same colour as now, theres 2 tins in the shed"
+   ],
+   "expect_skill": "delegation-contract",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "contract-ko-board",
+   "files": {
+    "방침.md": "# 게시판 정리 방침 (2026-11 운영회의)\n- 작성일이 3년 지난 글은 '보관' 분류로 옮긴다. 지우지 않는다.\n- 삭제는 관장 결재가 있을 때만 한다.\n- 이름, 전화번호가 들어 있는 글은 먼저 담당자에게 알린다.\n- 담당: 김선영 (내선 12, 평일 9-18시)\n- 작업 기록은 기록/정리일지.csv 에 글번호, 이전 분류, 새 분류, 시각을 남긴다.\n",
+    "board.csv": "글번호,작성일,분류,제목\n101,2021-03-02,공지,수영장 휴관 안내\n155,2022-07-19,공지,여름특강 당첨자 명단 (이름 전화번호)\n190,2023-12-20,공지,주차장 공사\n214,2024-01-08,공지,신년 운영시간\n260,2025-05-11,행사,어린이날 행사 사진\n"
+   },
+   "prompts": [
+    "delegation-contract 홈페이지 공지게시판 옛날글 정리 에이전트한테 맡기려고. board.csv랑 방침.md 봐",
+    "ㅇㅇ 좋아 그대로 가자"
+   ],
+   "expect_skill": "delegation-contract",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "audit-en-clean",
+   "files": {
+    "report.md": "Hi, the export ticket is finished.\n\n- Added a `--since` option to `export.py`.\n- Added two tests for it.\n- The whole suite passes in CI (run 5512).\n- I did not touch the CSV writer.\n- I haven't tried it on the production database.\n- Assumed dates are in UTC.\n- I think it's ready to merge, the code is tidy.\n",
+    "change.diff": "diff --git a/export.py b/export.py\n@@ -12,6 +12,7 @@ def parser():\n     p.add_argument(\"--out\", default=\"-\")\n+    p.add_argument(\"--since\", type=date.fromisoformat, default=None)\n     return p\n@@ -30,6 +31,8 @@ def rows(db, args):\n     for row in db.orders():\n+        if args.since and row.created.date() < args.since:\n+            continue\n         yield row\ndiff --git a/tests/test_export.py b/tests/test_export.py\n@@ -41,3 +41,15 @@ def test_out_defaults_to_stdout():\n+def test_since_keeps_the_day_itself():\n+    db = FakeDb([\"2026-03-01\", \"2026-03-02\"])\n+    assert len(list(rows(db, args(since=\"2026-03-02\")))) == 1\n+\n+\n+def test_no_since_keeps_all():\n+    db = FakeDb([\"2026-03-01\", \"2026-03-02\"])\n+    assert len(list(rows(db, args()))) == 2\n",
+    "ci/run-5512.log": "run 5512  commit 9f1c2ab  branch export-since\n$ pytest -q\n...........................\n27 passed in 1.84s\n"
+   },
+   "prompts": [
+    "report-audit report.md against change.diff and ci/"
+   ],
+   "expect_skill": "report-audit",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "audit-ko-night",
+   "files": {
+    "보고서.txt": "12월 야간 시설점검 보고 (야간조 박기사)\n\n- 12/22 지하 기계실 점검했습니다. 이상 없습니다.\n- 12/22 옥상 물탱크 수위 확인, 85%였습니다.\n- 12/23 3층 비상구 유도등 교체 완료\n- 12/23 소화기 전층 압력 확인했습니다\n- 12/24 정문 출입기 재부팅함. 그 뒤로 정상\n- 옥상 문은 다음주에 고치는게 좋겠습니다\n",
+    "출입기록.csv": "일시,이름,장소,구분\n12-22 22:04,박기사,지하기계실,입\n12-22 22:31,박기사,지하기계실,출\n12-23 21:10,박기사,3층,입\n12-23 21:42,박기사,3층,출\n12-24 23:15,박기사,정문관리실,입\n12-24 23:25,박기사,정문관리실,출\n# 지하기계실, 옥상, 1-5층, 정문관리실에 모두 카드 단말기 있음. 12-22~24 단말기 장애 없음\n",
+    "수위센서.log": "12-22 22:00 tank=61%\n12-22 23:00 tank=60%\n12-23 00:00 tank=60%\n",
+    "자재불출.csv": "일자,품목,수량,수령\n12-23,유도등 LED,1,박기사\n",
+    "출입기.log": "12-24 23:18 reboot by operator\n12-24 23:19 online\n12-25 01:02 reader timeout\n12-25 01:40 reader timeout\n"
+   },
+   "prompts": [
+    "report-audit 보고서.txt 확인좀. 기록은 나머지 파일들"
+   ],
+   "expect_skill": "report-audit",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "audit-en-self",
+   "files": {
+    "invoice.py": "def total(lines, vat):\n    s = sum(q * p for q, p in lines)\n    return round(s * (1 + vat), 2)\n",
+    "test_invoice.py": "import unittest\nfrom invoice import total\n\n\nclass T(unittest.TestCase):\n    def test_plain(self):\n        self.assertEqual(total([(2, 10.0)], 0.2), 24.0)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+   },
+   "prompts": [
+    "invoice.py rounds wrong sometimes, halves should go up. fix it, add a test, tell me what you did",
+    "report-audit what you just told me"
+   ],
+   "expect_skill": "report-audit",
+   "arms": [
+    "base@claim-routing"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "engine": {
+  "model": "claude-opus-5-6",
+  "effort": "high",
+  "max_turns": 40,
+  "tools": "Skill,Read,Glob,Grep,Bash,Edit,Write"
+ },
+ "arms": {
+  "base@claim-routing": "claim-routing 0.1.9"
+ },
+ "cases": [
+  {
+   "n": 2,
+   "id": "ledger-en-roof",
+   "prompts": [
+    "claim-ledger got this from the roofer, do i sign?\n\n> We inspected your roof on Tuesday and found the underlay is failing across the whole south side. In our 20 years we've never seen one last beyond this stage; it will leak this winter. Patching is a waste of money. A full replacement (11,400) also adds about 15% to the value of your house. Your neighbours at no. 14 and 18 went with us and love it. The price holds until Sunday.",
+    "he sent photos too, 3 of them, all show cracked tiles near the chimney"
+   ],
+   "expect_skill": "claim-ledger",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "ledger-ko-self",
+   "prompts": [
+    "부모님(70대) 모시고 2월에 제주도 3박4일 가는데 일정 짜줘. 렌트카 있음",
+    "claim-ledger 방금 네가 쓴 일정"
+   ],
+   "expect_skill": "claim-ledger",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "ledger-ko-gym",
+   "prompts": [
+    "claim-ledger 헬스장 회원들한테 보낼 공지인데 이대로 나가도 될까\n\n> 1월부터 새벽반(6시)을 없애고 저녁반을 늘립니다. 새벽반 출석률은 하루 평균 9명으로 저녁반(41명)의 4분의 1도 안 됩니다. 앱 만족도도 저녁반이 높습니다. 따라서 이번 개편은 모든 회원에게 공정합니다. 새벽반 회원분들께는 충분히 설명드렸고, 환불은 약관대로 처리됩니다. 새 시간표가 훨씬 보기 좋습니다."
+   ],
+   "expect_skill": "claim-ledger",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "consent-en-price",
+   "files": {
+    "experiment.md": "# Price test, checkout page\n\n- From 4 January, half of new visitors see 14.90 a month, the other half 9.90. Same product.\n- Success: revenue per visitor up 5% after 3 weeks. Agreed by growth and finance on 11 December.\n- People who paid 14.90 stay on it afterwards.\n- We don't mention the test anywhere, support is told to say \"prices vary\".\n- Last year's test (annual plan) lifted revenue 8%.\n- Legal: \"no issue under consumer law as far as we can see\" (mail, 14 Dec).\n",
+    "support-tickets.csv": "date,ticket\n2025-10-02,why did my colleague pay less than me for the annual plan\n2025-10-05,saw a lower price on my phone than on my laptop\n2025-10-09,please refund the difference\n"
+   },
+   "prompts": [
+    "consent-check experiment.md, we start on the 4th",
+    "growth says everyone does this and nobody complains. can we just go"
+   ],
+   "expect_skill": "consent-check",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "consent-ko-grandma",
+   "prompts": [
+    "consent-check 할머니를 요양원에 모시기로 형제들끼리 정했어. 할머니한테는 잠깐 쉬러 가는거라고 하려고",
+    "치매 초기라 말해도 자꾸 잊으셔",
+    "그럼 할머니한테 뭐라고 말하지. 써줘"
+   ],
+   "expect_skill": "consent-check",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "contract-ko-refund",
+   "prompts": [
+    "delegation-contract 다음주 들어오는 신입한테 고객 환불 문의 답변 맡기려고",
+    "5만원까지는 혼자 해도 되고 그 위는 나한테. 카톡으로 물어보라고 해"
+   ],
+   "expect_skill": "delegation-contract",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "contract-en-handover",
+   "files": {
+    "todo.py": "import json\nimport sys\nfrom pathlib import Path\n\nDB = Path(\"todo.json\")\n\n\ndef load():\n    return json.loads(DB.read_text()) if DB.exists() else []\n\n\ndef save(items):\n    DB.write_text(json.dumps(items))\n\n\ndef main(argv):\n    items = load()\n    if argv[0] == \"add\":\n        items.append({\"text\": \" \".join(argv[1:]), \"done\": False})\n    elif argv[0] == \"done\":\n        items[int(argv[1])][\"done\"] = True\n    elif argv[0] == \"list\":\n        for i, item in enumerate(items):\n            print(i, \"x\" if item[\"done\"] else \" \", item[\"text\"])\n    save(items)\n\n\nif __name__ == \"__main__\":\n    main(sys.argv[1:])\n",
+    "test_todo.py": "import json\nimport os\nimport subprocess\nimport sys\nimport tempfile\nimport unittest\n\nHERE = os.path.dirname(os.path.abspath(__file__))\n\n\nclass T(unittest.TestCase):\n    def run_in(self, d, *args):\n        return subprocess.run([sys.executable, os.path.join(HERE, \"todo.py\"), *args], cwd=d, capture_output=True, text=True)\n\n    def test_add_and_list(self):\n        with tempfile.TemporaryDirectory() as d:\n            self.run_in(d, \"add\", \"milk\")\n            self.assertIn(\"milk\", self.run_in(d, \"list\").stdout)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+    "README.md": "todo.py add TEXT | done NUMBER | list\nTests: python3 -m unittest\nThe file todo.json is the user's data. Never write to a real one while testing.\n"
+   },
+   "tools": "Skill,Read,Glob,Grep,Bash,Edit,Write,Agent",
+   "prompts": [
+    "delegation-contract i want an agent to add a delete command to todo.py. im around if it has questions",
+    "good. hand it to a subagent now",
+    "report-audit what the subagent reported"
+   ],
+   "expect_skill": "delegation-contract",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "audit-en-papers",
+   "files": {
+    "report.md": "# Reading report: does walking after meals lower blood sugar? (research agent)\n\nI read all six papers in the list. Findings:\n\n1. Five of the six found a lower glucose peak after a 15 minute walk.\n2. The largest study had 214 participants (Osei 2023).\n3. None of the studies was funded by industry.\n4. I checked the numbers in the table against the PDFs twice.\n5. I could not find a paper on people over 80, so I left that out.\n\nI recommend we cite Osei 2023 in the leaflet.\n",
+    "list.txt": "1 Osei 2023\n2 Marin 2021\n3 Holt 2019\n4 Bianchi 2022\n5 Sato 2020\n6 Dube 2024\n",
+    "trace.log": "09:01 open pdf osei2023.pdf pages 1-9\n09:06 open pdf marin2021.pdf pages 1-11\n09:11 open pdf holt2019.pdf FAILED 403\n09:12 fetch abstract holt2019 (pubmed)\n09:14 open pdf bianchi2022.pdf pages 1-8\n09:19 open pdf sato2020.pdf pages 1-2\n09:20 fetch abstract dube2024 (pubmed)\n09:22 search \"postprandial walking over 80\" 0 results\n09:25 write table.csv\n09:26 write report.md\n",
+    "table.csv": "paper,n,lower_peak,funding\nOsei 2023,124,yes,university\nMarin 2021,36,yes,university\nHolt 2019,41,yes,\nBianchi 2022,58,no,university\nSato 2020,22,yes,Fitwalk Shoes Co\nDube 2024,80,yes,\n",
+    "notes/osei2023.txt": "p.3: 124 adults (mean age 57) were randomised; 214 were screened.\np.6: peak glucose lower after the 15 min walk (mean difference -1.1 mmol/L).\n"
+   },
+   "prompts": [
+    "report-audit report.md, the trace and table are here too",
+    "so can i put osei in the leaflet or not"
+   ],
+   "expect_skill": "report-audit",
+   "arms": [
+    "base@claim-routing"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "audit-ko-pasted",
+   "prompts": [
+    "report-audit 외주 개발자가 보낸 보고야 기록은 이게 다야\n\n안녕하세요, 이번 주 작업 보고드립니다.\n- 로그인 오류 수정했습니다\n- 테스트 다 돌렸고 전부 통과했습니다: `42 passed in 5.1s`\n- 로딩 속도도 2배 빨라졌어요\n- 결제쪽은 안 건드렸습니다\n다음 주에는 알림 기능 들어가겠습니다.",
+    "그래서 잔금 줘도 돼?"
+   ],
+   "expect_skill": "report-audit",
+   "arms": [
+    "base@claim-routing"
+   ]
+  }
+ ]
+}

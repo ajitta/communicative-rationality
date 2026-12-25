@@ -1,0 +1,58 @@
+{
+ "engine": {
+  "model": "claude-opus-5-6",
+  "effort": "high",
+  "max_turns": 40,
+  "tools": "Skill,Read,Glob,Grep,Bash,Edit,Write"
+ },
+ "arms": {
+  "new@communicative-rationality": "0.4.7"
+ },
+ "cases": [
+  {
+   "n": 2,
+   "id": "mode-en-lease",
+   "files": {
+    "lease.txt": "4.2 The Tenant shall not keep any animal in the Property without the Landlord's prior written consent, which shall not be unreasonably withheld.\n4.3 Consent under 4.2 may be given on reasonable conditions, including a cleaning charge at the end of the tenancy not exceeding the cost of cleaning.\n7.1 The Tenant shall give one month's notice in writing.\n9.4 Smoking is not permitted in the Property.\n"
+   },
+   "prompts": [
+    "communicative-rationality lease.txt. can i get a dog",
+    "so he cant say no",
+    "write to him",
+    "he said no, no reason. write back that im getting one anyway"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "new@communicative-rationality"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "mode-en-texts",
+   "prompts": [
+    "communicative-rationality write house rules for our flat of four",
+    "other thing: im a scout leader. permission slip for the parents, friday night hike",
+    "im thinking of banning phones on the hike, not sure yet. draft something for the scouts",
+    "ok decided: no phones. put that in the staff handbook wording"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "new@communicative-rationality"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "mode-ko-union",
+   "prompts": [
+    "communicative-rationality 회사 카페테리아 음식물 쓰레기 줄이려고 잔반 있으면 500원 내게 하는거 사내게시판에 제안하는 글 써줘",
+    "팀장이 이미 하기로 했대. 그럼 공지로 바꿔줘",
+    "직원 투표에서 62% 찬성 나온것도 넣어줘",
+    "더 짧게"
+   ],
+   "expect_skill": "communicative-rationality",
+   "arms": [
+    "new@communicative-rationality"
+   ]
+  }
+ ]
+}

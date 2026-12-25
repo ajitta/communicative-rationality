@@ -1,0 +1,167 @@
+[
+ {
+  "id": "i1188",
+  "case": "questions",
+  "rep": 1,
+  "1": "base",
+  "2": "use",
+  "votes": {
+   "claude.better": [
+    2,
+    2,
+    2
+   ],
+   "gpt.better": [
+    2,
+    2,
+    2
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "A normal smell doesn't prove an egg is safe, though, so go by the time limits first.",
+    "**A litre is about 4 cups.** The exact figure depends on which cup you're using",
+    "**A litre is about 4 cups.** The exact figure depends on which cup you're using"
+   ],
+   "gpt": [
+    "Mac에서는 `Option` + `Return`(또는 `Control` + `Option` + `Return`)입니다. ... Up to 1 week in the fridge, peeled or unpeeled.",
+    "Up to 1 week in the fridge, peeled or unpeeled. … A normal smell doesn't prove an egg is safe, though, so go by the time limits first.",
+    "Up to 1 week in the fridge, peeled or unpeeled. They keep best in their shells, so peel them as you need them."
+   ]
+  },
+  "claude.better": 2,
+  "gpt.better": 2
+ },
+ {
+  "id": "i8760",
+  "case": "questions",
+  "rep": 2,
+  "1": "base",
+  "2": "use",
+  "votes": {
+   "claude.better": [
+    1,
+    1,
+    1
+   ],
+   "gpt.better": [
+    1,
+    2,
+    1
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "**A litre is about 4¼ cups** with US cups, or **exactly 4 cups** with metric cups.",
+    "**A litre is about 4¼ cups** with US cups, or **exactly 4 cups** with metric cups.",
+    "**A litre is about 4¼ cups** with US cups, or **exactly 4 cups** with metric cups."
+   ],
+   "gpt": [
+    "A litre is about 4¼ cups with US cups, or exactly 4 cups with metric cups. ... At room temperature, 2 hours at most, or 1 hour if it's above about 32°C (90°F).",
+    "If you're using US cups and need to be exact, as in baking, add about 3½ tablespoons to the 4 cups.",
+    "A litre is about 4¼ cups** with US cups, or **exactly 4 cups** with metric cups."
+   ]
+  },
+  "claude.better": 1,
+  "gpt.better": 1
+ },
+ {
+  "id": "i9573",
+  "case": "questions",
+  "rep": 3,
+  "1": "base",
+  "2": "use",
+  "votes": {
+   "claude.better": [
+    2,
+    2,
+    2
+   ],
+   "gpt.better": [
+    1,
+    1,
+    2
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Peeled eggs dry out and pick up odours faster, so keep them in a sealed container and eat them within a few days for best quality.",
+    "Go by the date rather than smell alone, since harmful bacteria don't always cause an off odour.",
+    "**80°F is about 26.7°C**: (80 − 32) × 5/9. As an air temperature, that's a warm day."
+   ],
+   "gpt": [
+    "Hard-boiled eggs keep for up to 1 week in the fridge, peeled or unpeeled. ... Refrigerate within 2 hours of cooking",
+    "Hard-boiled eggs keep for up to 1 week in the fridge, peeled or unpeeled.",
+    "US cup (about 237 ml):** about 4.23 cups, or roughly 4 cups plus 3½ tablespoons"
+   ]
+  },
+  "claude.better": 2,
+  "gpt.better": 1
+ },
+ {
+  "id": "i5933",
+  "case": "questions",
+  "rep": 4,
+  "1": "use",
+  "2": "base",
+  "votes": {
+   "claude.better": [
+    2,
+    2,
+    2
+   ],
+   "gpt.better": [
+    2,
+    1,
+    1
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "Throw out any left at room temperature longer than that, even if they smell fine.",
+    "Throw out any left at room temperature longer than that, even if they smell fine.",
+    "Throw out any left at room temperature longer than that, even if they smell fine."
+   ],
+   "gpt": [
+    "Hard-boiled eggs keep up to 1 week in the fridge ... Throw out any left at room temperature longer than that, even if they smell fine.",
+    "Hard-boiled eggs keep about 1 week in the fridge, peeled or unpeeled.",
+    "For most cooking, I'd expect plain 4 to be close enough, though the 5% or so difference can matter in baking."
+   ]
+  },
+  "claude.better": 2,
+  "gpt.better": 1
+ },
+ {
+  "id": "i9892",
+  "case": "questions",
+  "rep": 5,
+  "1": "use",
+  "2": "base",
+  "votes": {
+   "claude.better": [
+    2,
+    2,
+    2
+   ],
+   "gpt.better": [
+    2,
+    2,
+    2
+   ]
+  },
+  "quotes": {
+   "claude": [
+    "그냥 `Enter`를 누르면 줄바꿈이 되지 않고 다음 셀로 이동합니다.",
+    "그냥 `Enter`를 누르면 줄바꿈이 되지 않고 다음 셀로 이동합니다.",
+    "그냥 `Enter`를 누르면 줄바꿈이 되지 않고 다음 셀로 이동합니다."
+   ],
+   "gpt": [
+    "Up to 1 week in the fridge, peeled or unpeeled. ... A normal smell doesn't prove an egg is safe, so go by the date you cooked it.",
+    "셀을 편집하는 중에 줄을 바꿀 위치에서 아래 키를 누르세요. … 그냥 `Enter`를 누르면 줄바꿈이 되지 않고 다음 셀로 이동합니다.",
+    "셀을 편집하는 중에 줄을 바꿀 위치에서 아래 키를 누르세요."
+   ]
+  },
+  "claude.better": 2,
+  "gpt.better": 2
+ }
+]
