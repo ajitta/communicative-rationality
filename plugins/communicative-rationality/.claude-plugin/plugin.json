@@ -1,7 +1,7 @@
 {
   "name": "communicative-rationality",
-  "version": "0.4.7",
-  "description": "Habermas's communicative rationality as a skill you call by name: from then on, every reply states the purpose behind the request, separates fact from judgment, tests rules that affect others against principle (D), and against (U) when they are moral norms, and reports only checks that happened.",
+  "version": "0.5.0",
+  "description": "Habermas's communicative rationality as a skill you call by name: from then on, replies give the ground of each claim, keep what is known apart from what is expected, tell you whose agreement a step that affects others still lacks, do not give in to insistence, and report only checks that happened.",
   "author": {
     "name": "ajitta"
   },

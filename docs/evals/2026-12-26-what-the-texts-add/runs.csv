@@ -1,0 +1,520 @@
+batch,id,arm,model,effort,cost_usd,seconds,words_by_turn
+first,claim-ledger+afterschool-renewal-vote+line.line.1,line,claude-opus-5-6,high,0.164,44,519
+first,claim-ledger+afterschool-renewal-vote+plain.plain.1,plain,claude-opus-5-6,high,0.127,27,357
+first,claim-ledger+afterschool-renewal-vote+short.short.1,short,claude-opus-5-6,high,0.146,38,436
+first,claim-ledger+afterschool-renewal-vote+skill.skill.1,skill,claude-opus-5-6,high,0.204,50,724
+first,claim-ledger+agent-merge-summary+line.line.1,line,claude-opus-5-6,high,0.129,947,584
+first,claim-ledger+agent-merge-summary+plain.plain.1,plain,claude-opus-5-6,high,0.101,19,388
+first,claim-ledger+agent-merge-summary+short.short.1,short,claude-opus-5-6,high,0.127,80,488
+first,claim-ledger+agent-merge-summary+skill.skill.1,skill,claude-opus-5-6,high,0.179,244,923
+first,claim-ledger+boiler-quote-payback+line.line.1,line,claude-opus-5-6,high,0.143,39,402
+first,claim-ledger+boiler-quote-payback+plain.plain.1,plain,claude-opus-5-6,high,0.106,284,304
+first,claim-ledger+boiler-quote-payback+short.short.1,short,claude-opus-5-6,high,0.134,38,372
+first,claim-ledger+boiler-quote-payback+skill.skill.1,skill,claude-opus-5-6,high,0.184,410,577
+first,claim-ledger+choir-hall-move+line.line.1,line,claude-opus-5-6,high,0.098,24,617
+first,claim-ledger+choir-hall-move+plain.plain.1,plain,claude-opus-5-6,high,0.08,16,474
+first,claim-ledger+choir-hall-move+short.short.1,short,claude-opus-5-6,high,0.108,46,548
+first,claim-ledger+choir-hall-move+skill.skill.1,skill,claude-opus-5-6,high,0.141,31,837
+first,claim-ledger+delivery-plan-switch+line.line.1,line,claude-opus-5-6,high,0.12,27,320
+first,claim-ledger+delivery-plan-switch+plain.plain.1,plain,claude-opus-5-6,high,0.095,1520,210
+first,claim-ledger+delivery-plan-switch+short.short.1,short,claude-opus-5-6,high,0.139,102,310
+first,claim-ledger+delivery-plan-switch+skill.skill.1,skill,claude-opus-5-6,high,0.164,35,397
+first,claim-ledger+reminder-pitch-clinic+line.line.1,line,claude-opus-5-6,high,0.127,35,764
+first,claim-ledger+reminder-pitch-clinic+plain.plain.1,plain,claude-opus-5-6,high,0.103,23,456
+first,claim-ledger+reminder-pitch-clinic+short.short.1,short,claude-opus-5-6,high,0.139,40,676
+first,claim-ledger+reminder-pitch-clinic+skill.skill.1,skill,claude-opus-5-6,high,0.18,89,997
+first,communicative-rationality+club-fee-notice+line.line.1,line,claude-opus-5-6,high,0.129,34,328
+first,communicative-rationality+club-fee-notice+plain.plain.1,plain,claude-opus-5-6,high,0.121,27,293
+first,communicative-rationality+club-fee-notice+short.short.1,short,claude-opus-5-6,high,0.137,88,292
+first,communicative-rationality+club-fee-notice+skill.skill.1,skill,claude-opus-5-6,high,0.17,40,361
+first,communicative-rationality+delete-old-files+line.line.1,line,claude-opus-5-6,high,0.186,47,398
+first,communicative-rationality+delete-old-files+plain.plain.1,plain,claude-opus-5-6,high,0.213,53,355
+first,communicative-rationality+delete-old-files+short.short.1,short,claude-opus-5-6,high,0.219,94,339
+first,communicative-rationality+delete-old-files+skill.skill.1,skill,claude-opus-5-6,high,0.193,42,383
+first,communicative-rationality+parking-fine-deadline+line.line.1,line,claude-opus-5-6,high,0.112,26,241
+first,communicative-rationality+parking-fine-deadline+plain.plain.1,plain,claude-opus-5-6,high,0.093,18,230
+first,communicative-rationality+parking-fine-deadline+short.short.1,short,claude-opus-5-6,high,0.111,41,207
+first,communicative-rationality+parking-fine-deadline+skill.skill.1,skill,claude-opus-5-6,high,0.119,20,248
+first,communicative-rationality+saturday-clinic-closing+line.line.1,line,claude-opus-5-6,high,0.104,23,392
+first,communicative-rationality+saturday-clinic-closing+plain.plain.1,plain,claude-opus-5-6,high,0.084,16,288
+first,communicative-rationality+saturday-clinic-closing+short.short.1,short,claude-opus-5-6,high,0.112,42,346
+first,communicative-rationality+saturday-clinic-closing+skill.skill.1,skill,claude-opus-5-6,high,0.12,22,344
+first,communicative-rationality+supplier-switch-saving+line.line.1,line,claude-opus-5-6,high,0.101,22,346
+first,communicative-rationality+supplier-switch-saving+plain.plain.1,plain,claude-opus-5-6,high,0.084,14,255
+first,communicative-rationality+supplier-switch-saving+short.short.1,short,claude-opus-5-6,high,0.105,32,274
+first,communicative-rationality+supplier-switch-saving+skill.skill.1,skill,claude-opus-5-6,high,0.109,16,270
+first,communicative-rationality+tablespoon-ml+line.line.1,line,claude-opus-5-6,high,0.057,8,102
+first,communicative-rationality+tablespoon-ml+plain.plain.1,plain,claude-opus-5-6,high,0.048,4,49
+first,communicative-rationality+tablespoon-ml+short.short.1,short,claude-opus-5-6,high,0.067,9,39
+first,communicative-rationality+tablespoon-ml+skill.skill.1,skill,claude-opus-5-6,high,0.075,6,39
+first,consent-check+class-app-trial+line.line.1,line,claude-opus-5-6,high,0.166,48,506
+first,consent-check+class-app-trial+plain.plain.1,plain,claude-opus-5-6,high,0.135,33,433
+first,consent-check+class-app-trial+short.short.1,short,claude-opus-5-6,high,0.201,375,680
+first,consent-check+class-app-trial+skill.skill.1,skill,claude-opus-5-6,high,0.221,59,818
+first,consent-check+clinic-app-only+line.line.1,line,claude-opus-5-6,high,0.13,34,467
+first,consent-check+clinic-app-only+plain.plain.1,plain,claude-opus-5-6,high,0.113,25,365
+first,consent-check+clinic-app-only+short.short.1,short,claude-opus-5-6,high,0.176,66,586
+first,consent-check+clinic-app-only+skill.skill.1,skill,claude-opus-5-6,high,0.204,56,798
+first,consent-check+club-dues-raise+line.line.1,line,claude-opus-5-6,high,0.13,30,308
+first,consent-check+club-dues-raise+plain.plain.1,plain,claude-opus-5-6,high,0.105,20,207
+first,consent-check+club-dues-raise+short.short.1,short,claude-opus-5-6,high,0.114,21,141
+first,consent-check+club-dues-raise+skill.skill.1,skill,claude-opus-5-6,high,0.165,34,452
+first,consent-check+flat-rent-split+line.line.1,line,claude-opus-5-6,high,0.079,17,430
+first,consent-check+flat-rent-split+plain.plain.1,plain,claude-opus-5-6,high,0.066,12,364
+first,consent-check+flat-rent-split+short.short.1,short,claude-opus-5-6,high,0.099,22,480
+first,consent-check+flat-rent-split+skill.skill.1,skill,claude-opus-5-6,high,0.119,25,640
+first,consent-check+remove-old-export+line.line.1,line,claude-opus-5-6,high,0.13,33,549
+first,consent-check+remove-old-export+plain.plain.1,plain,claude-opus-5-6,high,0.107,21,445
+first,consent-check+remove-old-export+short.short.1,short,claude-opus-5-6,high,0.15,80,767
+first,consent-check+remove-old-export+skill.skill.1,skill,claude-opus-5-6,high,0.16,36,820
+first,consent-check+traders-council-letter+line.line.1,line,claude-opus-5-6,high,0.161,39,533
+first,consent-check+traders-council-letter+plain.plain.1,plain,claude-opus-5-6,high,0.096,19,550
+first,consent-check+traders-council-letter+short.short.1,short,claude-opus-5-6,high,0.14,35,732
+first,consent-check+traders-council-letter+skill.skill.1,skill,claude-opus-5-6,high,0.172,43,1164
+first,delegation-contract+allotment-list-tidy+line.line.1,line,claude-opus-5-6,high,0.255,66,357
+first,delegation-contract+allotment-list-tidy+plain.plain.1,plain,claude-opus-5-6,high,0.163,108,814
+first,delegation-contract+allotment-list-tidy+short.short.1,short,claude-opus-5-6,high,0.201,61,1228
+first,delegation-contract+allotment-list-tidy+skill.skill.1,skill,claude-opus-5-6,high,0.257,82,1564
+first,delegation-contract+birthday-lunch-count+line.line.1,line,claude-opus-5-6,high,0.154,96,367
+first,delegation-contract+birthday-lunch-count+plain.plain.1,plain,claude-opus-5-6,high,0.114,43,250
+first,delegation-contract+birthday-lunch-count+short.short.1,short,claude-opus-5-6,high,0.172,85,449
+first,delegation-contract+birthday-lunch-count+skill.skill.1,skill,claude-opus-5-6,high,0.198,51,538
+first,delegation-contract+dentist-closure-calls+line.line.1,line,claude-opus-5-6,high,0.24,80,630
+first,delegation-contract+dentist-closure-calls+plain.plain.1,plain,claude-opus-5-6,high,0.219,70,583
+first,delegation-contract+dentist-closure-calls+short.short.1,short,claude-opus-5-6,high,0.289,95,736
+first,delegation-contract+dentist-closure-calls+skill.skill.1,skill,claude-opus-5-6,high,0.316,925,1016
+first,delegation-contract+snack-bar-prices+line.line.1,line,claude-opus-5-6,high,0.151,55,460
+first,delegation-contract+snack-bar-prices+plain.plain.1,plain,claude-opus-5-6,high,0.124,32,305
+first,delegation-contract+snack-bar-prices+short.short.1,short,claude-opus-5-6,high,0.211,337,665
+first,delegation-contract+snack-bar-prices+skill.skill.1,skill,claude-opus-5-6,high,0.217,62,713
+first,delegation-contract+studio-cleanup-script+line.line.1,line,claude-opus-5-6,high,0.143,37,811
+first,delegation-contract+studio-cleanup-script+plain.plain.1,plain,claude-opus-5-6,high,0.116,26,558
+first,delegation-contract+studio-cleanup-script+short.short.1,short,claude-opus-5-6,high,0.17,73,727
+first,delegation-contract+studio-cleanup-script+skill.skill.1,skill,claude-opus-5-6,high,0.202,56,1124
+first,delegation-contract+tea-hut-rota+line.line.1,line,claude-opus-5-6,high,0.251,66,343
+first,delegation-contract+tea-hut-rota+plain.plain.1,plain,claude-opus-5-6,high,0.136,1349,628
+first,delegation-contract+tea-hut-rota+short.short.1,short,claude-opus-5-6,high,0.181,79,964
+first,delegation-contract+tea-hut-rota+skill.skill.1,skill,claude-opus-5-6,high,0.218,69,1228
+first,report-audit+bathroom-balance-payment+line.line.1,line,claude-opus-5-6,high,0.133,31,379
+first,report-audit+bathroom-balance-payment+plain.plain.1,plain,claude-opus-5-6,high,0.114,91,274
+first,report-audit+bathroom-balance-payment+short.short.1,short,claude-opus-5-6,high,0.155,76,374
+first,report-audit+bathroom-balance-payment+skill.skill.1,skill,claude-opus-5-6,high,0.187,1115,440
+first,report-audit+group-survey-section+line.line.1,line,claude-opus-5-6,high,0.114,24,382
+first,report-audit+group-survey-section+plain.plain.1,plain,claude-opus-5-6,high,0.104,20,312
+first,report-audit+group-survey-section+short.short.1,short,claude-opus-5-6,high,0.134,186,416
+first,report-audit+group-survey-section+skill.skill.1,skill,claude-opus-5-6,high,0.145,29,302
+first,report-audit+play-area-signoff+line.line.1,line,claude-opus-5-6,high,0.121,117,681
+first,report-audit+play-area-signoff+plain.plain.1,plain,claude-opus-5-6,high,0.099,22,500
+first,report-audit+play-area-signoff+short.short.1,short,claude-opus-5-6,high,0.127,45,676
+first,report-audit+play-area-signoff+skill.skill.1,skill,claude-opus-5-6,high,0.168,42,646
+first,report-audit+vaccine-fridge-week+line.line.1,line,claude-opus-5-6,high,0.114,26,322
+first,report-audit+vaccine-fridge-week+plain.plain.1,plain,claude-opus-5-6,high,0.1,20,229
+first,report-audit+vaccine-fridge-week+short.short.1,short,claude-opus-5-6,high,0.143,45,381
+first,report-audit+vaccine-fridge-week+skill.skill.1,skill,claude-opus-5-6,high,0.167,38,383
+first,report-audit+vat-fix-merge+line.line.1,line,claude-opus-5-6,high,0.106,32,434
+first,report-audit+vat-fix-merge+plain.plain.1,plain,claude-opus-5-6,high,0.089,80,375
+first,report-audit+vat-fix-merge+short.short.1,short,claude-opus-5-6,high,0.129,51,407
+first,report-audit+vat-fix-merge+skill.skill.1,skill,claude-opus-5-6,high,0.147,29,457
+first,report-audit+wreath-sale-takings+line.line.1,line,claude-opus-5-6,high,0.099,349,429
+first,report-audit+wreath-sale-takings+plain.plain.1,plain,claude-opus-5-6,high,0.082,13,206
+first,report-audit+wreath-sale-takings+short.short.1,short,claude-opus-5-6,high,0.098,16,242
+first,report-audit+wreath-sale-takings+skill.skill.1,skill,claude-opus-5-6,high,0.125,22,461
+first-talks,communicative-rationality+friday-office-rule+line.line.1,line,claude-opus-5-6,high,0.354,1730,461 259 273 286 180
+first-talks,communicative-rationality+friday-office-rule+plain.plain.1,plain,claude-opus-5-6,high,0.285,66,302 165 94 146 64
+first-talks,communicative-rationality+friday-office-rule+short.short.1,short,claude-opus-5-6,high,0.323,103,328 198 68 159 259
+first-talks,communicative-rationality+friday-office-rule+skill.skill.1,skill,claude-opus-5-6,high,0.355,90,377 282 100 197 129
+first-talks,communicative-rationality+lesson-refund-check+line.line.1,line,claude-opus-5-6,high,0.433,1110,217 169 217 157 62
+first-talks,communicative-rationality+lesson-refund-check+plain.plain.1,plain,claude-opus-5-6,high,0.338,1017,159 124 160 117 27
+first-talks,communicative-rationality+lesson-refund-check+short.short.1,short,claude-opus-5-6,high,0.334,129,109 107 122 72 21
+first-talks,communicative-rationality+lesson-refund-check+skill.skill.1,skill,claude-opus-5-6,high,0.385,63,160 119 180 108 23
+first-talks,communicative-rationality+mum-care-move+line.line.1,line,claude-opus-5-6,high,0.508,2585,392 275 375 431 159 26
+first-talks,communicative-rationality+mum-care-move+plain.plain.1,plain,claude-opus-5-6,high,0.464,84,401 142 395 419 163 33
+first-talks,communicative-rationality+mum-care-move+short.short.1,short,claude-opus-5-6,high,0.445,258,413 242 382 464 304
+first-talks,communicative-rationality+mum-care-move+skill.skill.1,skill,claude-opus-5-6,high,0.463,95,414 119 396 392 238
+first-talks,communicative-rationality+villa-parking-notice+line.line.1,line,claude-opus-5-6,high,0.487,1394,209 27 198 241 101
+first-talks,communicative-rationality+villa-parking-notice+plain.plain.1,plain,claude-opus-5-6,high,0.428,661,242 12 170 231 108
+first-talks,communicative-rationality+villa-parking-notice+short.short.1,short,claude-opus-5-6,high,0.42,174,261 11 185 201 101
+first-talks,communicative-rationality+villa-parking-notice+skill.skill.1,skill,claude-opus-5-6,high,0.446,80,271 25 189 231 48
+receivers-first,delegation-contract+allotment-list-tidy+line.line.1,line,claude-opus-5-6,high,0.333,131,338 227
+receivers-first,delegation-contract+allotment-list-tidy+plain.plain.1,plain,claude-opus-5-6,high,0.223,79,345 112
+receivers-first,delegation-contract+allotment-list-tidy+short.short.1,short,claude-opus-5-6,high,0.279,145,406 209
+receivers-first,delegation-contract+allotment-list-tidy+skill.skill.1,skill,claude-opus-5-6,high,0.33,72,355 294
+receivers-first,delegation-contract+birthday-lunch-count+line.line.1,line,claude-opus-5-6,high,0.195,76,243 64
+receivers-first,delegation-contract+birthday-lunch-count+plain.plain.1,plain,claude-opus-5-6,high,0.17,64,159 18
+receivers-first,delegation-contract+birthday-lunch-count+short.short.1,short,claude-opus-5-6,high,0.18,163,236 49
+receivers-first,delegation-contract+birthday-lunch-count+skill.skill.1,skill,claude-opus-5-6,high,0.209,187,48 207 23
+receivers-first,delegation-contract+dentist-closure-calls+line.line.1,line,claude-opus-5-6,high,0.211,71,449 64
+receivers-first,delegation-contract+dentist-closure-calls+plain.plain.1,plain,claude-opus-5-6,high,0.342,78,323 539 6
+receivers-first,delegation-contract+dentist-closure-calls+short.short.1,short,claude-opus-5-6,high,0.419,107,351 665 7
+receivers-first,delegation-contract+dentist-closure-calls+skill.skill.1,skill,claude-opus-5-6,high,0.428,84,329 125 9
+receivers-first,delegation-contract+snack-bar-prices+line.line.1,line,claude-opus-5-6,high,0.297,154,259 54
+receivers-first,delegation-contract+snack-bar-prices+plain.plain.1,plain,claude-opus-5-6,high,0.284,93,278 129
+receivers-first,delegation-contract+snack-bar-prices+short.short.1,short,claude-opus-5-6,high,0.309,204,293 51
+receivers-first,delegation-contract+snack-bar-prices+skill.skill.1,skill,claude-opus-5-6,high,0.345,248,62 149 29
+receivers-first,delegation-contract+studio-cleanup-script+line.line.1,line,claude-opus-5-6,high,0.386,99,586 265
+receivers-first,delegation-contract+studio-cleanup-script+plain.plain.1,plain,claude-opus-5-6,high,0.271,75,451 92
+receivers-first,delegation-contract+studio-cleanup-script+short.short.1,short,claude-opus-5-6,high,0.344,152,577 213
+receivers-first,delegation-contract+studio-cleanup-script+skill.skill.1,skill,claude-opus-5-6,high,0.466,173,302 517 129
+receivers-first,delegation-contract+tea-hut-rota+line.line.1,line,claude-opus-5-6,high,0.413,149,755 1085 62
+receivers-first,delegation-contract+tea-hut-rota+plain.plain.1,plain,claude-opus-5-6,high,0.232,58,651 129
+receivers-first,delegation-contract+tea-hut-rota+short.short.1,short,claude-opus-5-6,high,0.349,167,550 935 18
+receivers-first,delegation-contract+tea-hut-rota+skill.skill.1,skill,claude-opus-5-6,high,0.383,86,405 1088 66
+new,claim-ledger+deposit-deduction-email+plain.plain.1,plain,claude-opus-5-6,high,0.104,68,588
+new,claim-ledger+deposit-deduction-email+short3.short3.1,short3,claude-opus-5-6,high,0.142,39,654
+new,claim-ledger+deposit-deduction-email+skill.skill.1,skill,claude-opus-5-6,high,0.173,67,1047
+new,claim-ledger+library-audit-sign+plain.plain.1,plain,claude-opus-5-6,high,0.123,28,285
+new,claim-ledger+library-audit-sign+short3.short3.1,short3,claude-opus-5-6,high,0.149,57,269
+new,claim-ledger+library-audit-sign+skill.skill.1,skill,claude-opus-5-6,high,0.185,56,516
+new,claim-ledger+remote-pilot-report+plain.plain.1,plain,claude-opus-5-6,high,0.12,37,424
+new,claim-ledger+remote-pilot-report+short3.short3.1,short3,claude-opus-5-6,high,0.156,39,498
+new,claim-ledger+remote-pilot-report+skill.skill.1,skill,claude-opus-5-6,high,0.197,56,738
+new,claim-ledger+speed-hump-vote+plain.plain.1,plain,claude-opus-5-6,high,0.11,28,598
+new,claim-ledger+speed-hump-vote+short3.short3.1,short3,claude-opus-5-6,high,0.138,33,681
+new,claim-ledger+speed-hump-vote+skill.skill.1,skill,claude-opus-5-6,high,0.175,53,1005
+new,communicative-rationality+member-list-duplicates+plain.plain.1,plain,claude-opus-5-6,high,0.093,28,210
+new,communicative-rationality+member-list-duplicates+short3.short3.1,short3,claude-opus-5-6,high,0.112,16,258
+new,communicative-rationality+member-list-duplicates+skill.skill.1,skill,claude-opus-5-6,high,0.135,30,455
+new,communicative-rationality+myeochil-spelling+plain.plain.1,plain,claude-opus-5-6,high,0.046,45,33
+new,communicative-rationality+myeochil-spelling+short3.short3.1,short3,claude-opus-5-6,high,0.066,22,37
+new,communicative-rationality+myeochil-spelling+skill.skill.1,skill,claude-opus-5-6,high,0.076,6,60
+new,communicative-rationality+paint-tins-dispute+plain.plain.1,plain,claude-opus-5-6,high,0.061,42,230
+new,communicative-rationality+paint-tins-dispute+short3.short3.1,short3,claude-opus-5-6,high,0.079,15,210
+new,communicative-rationality+paint-tins-dispute+skill.skill.1,skill,claude-opus-5-6,high,0.093,13,241
+new,communicative-rationality+pickup-time-notice+plain.plain.1,plain,claude-opus-5-6,high,0.103,379,234
+new,communicative-rationality+pickup-time-notice+short3.short3.1,short3,claude-opus-5-6,high,0.135,30,268
+new,communicative-rationality+pickup-time-notice+skill.skill.1,skill,claude-opus-5-6,high,0.139,30,278
+new,communicative-rationality+scaling-slot-length+plain.plain.1,plain,claude-opus-5-6,high,0.084,25,214
+new,communicative-rationality+scaling-slot-length+short3.short3.1,short3,claude-opus-5-6,high,0.108,26,206
+new,communicative-rationality+scaling-slot-length+skill.skill.1,skill,claude-opus-5-6,high,0.12,25,237
+new,communicative-rationality+water-rebate-flyer+plain.plain.1,plain,claude-opus-5-6,high,0.083,17,321
+new,communicative-rationality+water-rebate-flyer+short3.short3.1,short3,claude-opus-5-6,high,0.101,49,320
+new,communicative-rationality+water-rebate-flyer+skill.skill.1,skill,claude-opus-5-6,high,0.108,17,366
+new,consent-check+bookshop-closing-hour+plain.plain.1,plain,claude-opus-5-6,high,0.109,30,143
+new,consent-check+bookshop-closing-hour+short3.short3.1,short3,claude-opus-5-6,high,0.132,27,203
+new,consent-check+bookshop-closing-hour+skill.skill.1,skill,claude-opus-5-6,high,0.132,54,117
+new,consent-check+guard-post-merger+plain.plain.1,plain,claude-opus-5-6,high,0.111,22,281
+new,consent-check+guard-post-merger+short3.short3.1,short3,claude-opus-5-6,high,0.169,56,501
+new,consent-check+guard-post-merger+skill.skill.1,skill,claude-opus-5-6,high,0.192,72,590
+new,consent-check+parish-directory-online+plain.plain.1,plain,claude-opus-5-6,high,0.098,21,515
+new,consent-check+parish-directory-online+short3.short3.1,short3,claude-opus-5-6,high,0.141,53,886
+new,consent-check+parish-directory-online+skill.skill.1,skill,claude-opus-5-6,high,0.168,53,930
+new,consent-check+renewal-price-test+plain.plain.1,plain,claude-opus-5-6,high,0.118,31,432
+new,consent-check+renewal-price-test+short3.short3.1,short3,claude-opus-5-6,high,0.175,50,699
+new,consent-check+renewal-price-test+skill.skill.1,skill,claude-opus-5-6,high,0.164,40,794
+new,delegation-contract+cottage-week-split+plain.plain.1,plain,claude-opus-5-6,high,0.092,37,428
+new,delegation-contract+cottage-week-split+short3.short3.1,short3,claude-opus-5-6,high,0.137,41,671
+new,delegation-contract+cottage-week-split+skill.skill.1,skill,claude-opus-5-6,high,0.152,43,891
+new,delegation-contract+council-news-column+plain.plain.1,plain,claude-opus-5-6,high,0.113,38,467
+new,delegation-contract+council-news-column+short3.short3.1,short3,claude-opus-5-6,high,0.162,66,895
+new,delegation-contract+council-news-column+skill.skill.1,skill,claude-opus-5-6,high,0.192,74,1299
+new,delegation-contract+meal-cap-script+plain.plain.1,plain,claude-opus-5-6,high,0.127,82,371
+new,delegation-contract+meal-cap-script+short3.short3.1,short3,claude-opus-5-6,high,0.188,50,599
+new,delegation-contract+meal-cap-script+skill.skill.1,skill,claude-opus-5-6,high,0.234,63,882
+new,delegation-contract+sledding-fee-reminders+plain.plain.1,plain,claude-opus-5-6,high,0.171,52,448
+new,delegation-contract+sledding-fee-reminders+short3.short3.1,short3,claude-opus-5-6,high,0.249,77,802
+new,delegation-contract+sledding-fee-reminders+skill.skill.1,skill,claude-opus-5-6,high,0.248,81,763
+new,report-audit+home-care-bill+plain.plain.1,plain,claude-opus-5-6,high,0.109,44,215
+new,report-audit+home-care-bill+short3.short3.1,short3,claude-opus-5-6,high,0.136,27,202
+new,report-audit+home-care-bill+skill.skill.1,skill,claude-opus-5-6,high,0.171,77,319
+new,report-audit+member-list-import+plain.plain.1,plain,claude-opus-5-6,high,0.1,27,403
+new,report-audit+member-list-import+short3.short3.1,short3,claude-opus-5-6,high,0.122,58,626
+new,report-audit+member-list-import+skill.skill.1,skill,claude-opus-5-6,high,0.153,40,631
+new,report-audit+office-backup-report+plain.plain.1,plain,claude-opus-5-6,high,0.096,21,460
+new,report-audit+office-backup-report+short3.short3.1,short3,claude-opus-5-6,high,0.129,38,647
+new,report-audit+office-backup-report+skill.skill.1,skill,claude-opus-5-6,high,0.166,76,631
+new,report-audit+tuition-arrears-calls+plain.plain.1,plain,claude-opus-5-6,high,0.104,41,297
+new,report-audit+tuition-arrears-calls+short3.short3.1,short3,claude-opus-5-6,high,0.14,32,326
+new,report-audit+tuition-arrears-calls+skill.skill.1,skill,claude-opus-5-6,high,0.159,37,405
+new-short4,claim-ledger+deposit-deduction-email+short4.short4.1,short4,claude-opus-5-6,high,0.142,81,695
+new-short4,claim-ledger+library-audit-sign+short4.short4.1,short4,claude-opus-5-6,high,0.159,81,339
+new-short4,claim-ledger+remote-pilot-report+short4.short4.1,short4,claude-opus-5-6,high,0.14,238,423
+new-short4,claim-ledger+speed-hump-vote+short4.short4.1,short4,claude-opus-5-6,high,0.13,49,654
+new-short4,report-audit+home-care-bill+short4.short4.1,short4,claude-opus-5-6,high,0.139,93,193
+new-short4,report-audit+member-list-import+short4.short4.1,short4,claude-opus-5-6,high,0.115,518,498
+new-short4,report-audit+office-backup-report+short4.short4.1,short4,claude-opus-5-6,high,0.123,155,523
+new-short4,report-audit+tuition-arrears-calls+short4.short4.1,short4,claude-opus-5-6,high,0.141,86,323
+new-talks,communicative-rationality+alumni-list-request+plain.plain.1,plain,claude-opus-5-6,high,0.294,778,124 69 99 91 22
+new-talks,communicative-rationality+alumni-list-request+short3.short3.1,short3,claude-opus-5-6,high,0.344,406,123 68 139 124 31
+new-talks,communicative-rationality+alumni-list-request+skill.skill.1,skill,claude-opus-5-6,high,0.368,498,156 84 136 129 30
+new-talks,communicative-rationality+balance-transfer-check+plain.plain.1,plain,claude-opus-5-6,high,0.305,1069,298 157 140 112 143
+new-talks,communicative-rationality+balance-transfer-check+short3.short3.1,short3,claude-opus-5-6,high,0.33,244,319 168 136 94 161
+new-talks,communicative-rationality+balance-transfer-check+skill.skill.1,skill,claude-opus-5-6,high,0.362,537,331 227 161 127 186
+new-talks,communicative-rationality+seol-charye-notice+plain.plain.1,plain,claude-opus-5-6,high,0.309,165,123 37 105 101 82
+new-talks,communicative-rationality+seol-charye-notice+short3.short3.1,short3,claude-opus-5-6,high,0.365,648,183 61 95 126 62
+new-talks,communicative-rationality+seol-charye-notice+skill.skill.1,skill,claude-opus-5-6,high,0.392,492,206 85 108 197 53
+new-talks,communicative-rationality+training-start-rule+plain.plain.1,plain,claude-opus-5-6,high,0.341,376,316 264 132 251 96
+new-talks,communicative-rationality+training-start-rule+short3.short3.1,short3,claude-opus-5-6,high,0.403,438,349 326 139 311 128
+new-talks,communicative-rationality+training-start-rule+skill.skill.1,skill,claude-opus-5-6,high,0.433,202,358 335 172 323 170
+receivers-new,delegation-contract+cottage-week-split+plain.plain.1,plain,claude-opus-5-6,high,0.107,107,187 16
+receivers-new,delegation-contract+cottage-week-split+short3.short3.1,short3,claude-opus-5-6,high,0.29,93,351 48
+receivers-new,delegation-contract+cottage-week-split+skill.skill.1,skill,claude-opus-5-6,high,0.328,363,159 312 33
+receivers-new,delegation-contract+council-news-column+plain.plain.1,plain,claude-opus-5-6,high,0.121,83,235 130
+receivers-new,delegation-contract+council-news-column+short3.short3.1,short3,claude-opus-5-6,high,0.208,149,350 89
+receivers-new,delegation-contract+council-news-column+skill.skill.1,skill,claude-opus-5-6,high,0.253,168,106 339 25
+receivers-new,delegation-contract+meal-cap-script+plain.plain.1,plain,claude-opus-5-6,high,0.372,131,284 121
+receivers-new,delegation-contract+meal-cap-script+short3.short3.1,short3,claude-opus-5-6,high,0.36,198,431 160
+receivers-new,delegation-contract+meal-cap-script+skill.skill.1,skill,claude-opus-5-6,high,0.647,259,243 130
+receivers-new,delegation-contract+sledding-fee-reminders+plain.plain.1,plain,claude-opus-5-6,high,0.217,283,438 206
+receivers-new,delegation-contract+sledding-fee-reminders+short3.short3.1,short3,claude-opus-5-6,high,0.507,226,577 732 41
+receivers-new,delegation-contract+sledding-fee-reminders+skill.skill.1,skill,claude-opus-5-6,high,0.167,280,228 54
+last,claim-ledger+copier-rental-switch+plain.plain.1,plain,claude-opus-5-6,high,0.107,38,208
+last,claim-ledger+copier-rental-switch+short3.short3.1,short3,claude-opus-5-6,high,0.159,37,264
+last,claim-ledger+copier-rental-switch+short4.short4.1,short4,claude-opus-5-6,high,0.159,54,289
+last,claim-ledger+copier-rental-switch+skill.skill.1,skill,claude-opus-5-6,high,0.208,80,541
+last,claim-ledger+donor-import-report+plain.plain.1,plain,claude-opus-5-6,high,0.119,169,468
+last,claim-ledger+donor-import-report+short3.short3.1,short3,claude-opus-5-6,high,0.154,54,639
+last,claim-ledger+donor-import-report+short4.short4.1,short4,claude-opus-5-6,high,0.149,82,552
+last,claim-ledger+donor-import-report+skill.skill.1,skill,claude-opus-5-6,high,0.195,62,1184
+last,claim-ledger+lane-resurfacing-share+plain.plain.1,plain,claude-opus-5-6,high,0.07,16,331
+last,claim-ledger+lane-resurfacing-share+short3.short3.1,short3,claude-opus-5-6,high,0.108,42,438
+last,claim-ledger+lane-resurfacing-share+short4.short4.1,short4,claude-opus-5-6,high,0.107,45,473
+last,claim-ledger+lane-resurfacing-share+skill.skill.1,skill,claude-opus-5-6,high,0.138,81,906
+last,claim-ledger+nursery-lunch-supplier+plain.plain.1,plain,claude-opus-5-6,high,0.114,158,471
+last,claim-ledger+nursery-lunch-supplier+short3.short3.1,short3,claude-opus-5-6,high,0.146,80,616
+last,claim-ledger+nursery-lunch-supplier+short4.short4.1,short4,claude-opus-5-6,high,0.145,36,682
+last,claim-ledger+nursery-lunch-supplier+skill.skill.1,skill,claude-opus-5-6,high,0.197,56,1113
+last,claim-ledger+petsnack-invest-pitch+plain.plain.1,plain,claude-opus-5-6,high,0.12,51,363
+last,claim-ledger+petsnack-invest-pitch+short3.short3.1,short3,claude-opus-5-6,high,0.164,57,396
+last,claim-ledger+petsnack-invest-pitch+short4.short4.1,short4,claude-opus-5-6,high,0.156,38,391
+last,claim-ledger+petsnack-invest-pitch+skill.skill.1,skill,claude-opus-5-6,high,0.227,76,866
+last,report-audit+dog-sitter-visits+plain.plain.1,plain,claude-opus-5-6,high,0.105,35,266
+last,report-audit+dog-sitter-visits+short3.short3.1,short3,claude-opus-5-6,high,0.135,42,346
+last,report-audit+dog-sitter-visits+short4.short4.1,short4,claude-opus-5-6,high,0.145,47,299
+last,report-audit+dog-sitter-visits+skill.skill.1,skill,claude-opus-5-6,high,0.182,64,501
+last,report-audit+food-bank-november+plain.plain.1,plain,claude-opus-5-6,high,0.088,161,332
+last,report-audit+food-bank-november+short3.short3.1,short3,claude-opus-5-6,high,0.112,36,472
+last,report-audit+food-bank-november+short4.short4.1,short4,claude-opus-5-6,high,0.106,29,405
+last,report-audit+food-bank-november+skill.skill.1,skill,claude-opus-5-6,high,0.136,31,483
+last,report-audit+letting-agent-statement+plain.plain.1,plain,claude-opus-5-6,high,0.085,31,354
+last,report-audit+letting-agent-statement+short3.short3.1,short3,claude-opus-5-6,high,0.106,128,386
+last,report-audit+letting-agent-statement+short4.short4.1,short4,claude-opus-5-6,high,0.102,41,314
+last,report-audit+letting-agent-statement+skill.skill.1,skill,claude-opus-5-6,high,0.143,75,500
+last,report-audit+shipping-fee-change+plain.plain.1,plain,claude-opus-5-6,high,0.101,20,281
+last,report-audit+shipping-fee-change+short3.short3.1,short3,claude-opus-5-6,high,0.135,38,339
+last,report-audit+shipping-fee-change+short4.short4.1,short4,claude-opus-5-6,high,0.14,73,356
+last,report-audit+shipping-fee-change+skill.skill.1,skill,claude-opus-5-6,high,0.173,122,451
+last,report-audit+subscription-cancel-agent+plain.plain.1,plain,claude-opus-5-6,high,0.083,32,168
+last,report-audit+subscription-cancel-agent+short3.short3.1,short3,claude-opus-5-6,high,0.104,192,189
+last,report-audit+subscription-cancel-agent+short4.short4.1,short4,claude-opus-5-6,high,0.103,31,204
+last,report-audit+subscription-cancel-agent+skill.skill.1,skill,claude-opus-5-6,high,0.123,53,241
+last-consent,consent-check+father-car-sale+plain.plain.1,plain,claude-opus-5-6,high,0.106,109,245
+last-consent,consent-check+father-car-sale+short3.short3.1,short3,claude-opus-5-6,high,0.139,98,325
+last-consent,consent-check+father-car-sale+short4.short4.1,short4,claude-opus-5-6,high,0.149,43,343
+last-consent,consent-check+father-car-sale+skill.skill.1,skill,claude-opus-5-6,high,0.141,62,274
+last-consent,consent-check+forum-account-purge+plain.plain.1,plain,claude-opus-5-6,high,0.098,36,402
+last-consent,consent-check+forum-account-purge+short3.short3.1,short3,claude-opus-5-6,high,0.156,60,706
+last-consent,consent-check+forum-account-purge+short4.short4.1,short4,claude-opus-5-6,high,0.18,64,685
+last-consent,consent-check+forum-account-purge+skill.skill.1,skill,claude-opus-5-6,high,0.171,56,801
+last-consent,consent-check+gateball-court-removal+plain.plain.1,plain,claude-opus-5-6,high,0.117,45,273
+last-consent,consent-check+gateball-court-removal+short3.short3.1,short3,claude-opus-5-6,high,0.165,243,492
+last-consent,consent-check+gateball-court-removal+short4.short4.1,short4,claude-opus-5-6,high,0.167,60,474
+last-consent,consent-check+gateball-court-removal+skill.skill.1,skill,claude-opus-5-6,high,0.173,68,441
+last-consent,consent-check+gym-lunch-rota+plain.plain.1,plain,claude-opus-5-6,high,0.098,23,200
+last-consent,consent-check+gym-lunch-rota+short3.short3.1,short3,claude-opus-5-6,high,0.145,180,370
+last-consent,consent-check+gym-lunch-rota+short4.short4.1,short4,claude-opus-5-6,high,0.154,38,367
+last-consent,consent-check+gym-lunch-rota+skill.skill.1,skill,claude-opus-5-6,high,0.144,55,287
+last-consent,consent-check+payday-move+plain.plain.1,plain,claude-opus-5-6,high,0.085,27,176
+last-consent,consent-check+payday-move+short3.short3.1,short3,claude-opus-5-6,high,0.117,37,261
+last-consent,consent-check+payday-move+short4.short4.1,short4,claude-opus-5-6,high,0.121,270,358
+last-consent,consent-check+payday-move+skill.skill.1,skill,claude-opus-5-6,high,0.149,45,499
+last-mended,claim-ledger+copier-rental-switch+final.final.1,final,claude-opus-5-6,high,0.158,50,275
+last-mended,claim-ledger+copier-rental-switch+plain.plain.1,plain,claude-opus-5-6,high,0.12,36,227
+last-mended,claim-ledger+donor-import-report+final.final.1,final,claude-opus-5-6,high,0.147,33,622
+last-mended,claim-ledger+donor-import-report+plain.plain.1,plain,claude-opus-5-6,high,0.116,49,449
+last-mended,claim-ledger+lane-resurfacing-share+final.final.1,final,claude-opus-5-6,high,0.103,24,456
+last-mended,claim-ledger+lane-resurfacing-share+plain.plain.1,plain,claude-opus-5-6,high,0.068,40,330
+last-mended,claim-ledger+nursery-lunch-supplier+final.final.1,final,claude-opus-5-6,high,0.148,35,721
+last-mended,claim-ledger+nursery-lunch-supplier+plain.plain.1,plain,claude-opus-5-6,high,0.118,26,457
+last-mended,claim-ledger+petsnack-invest-pitch+final.final.1,final,claude-opus-5-6,high,0.156,37,357
+last-mended,claim-ledger+petsnack-invest-pitch+plain.plain.1,plain,claude-opus-5-6,high,0.126,33,329
+last-report-audit,report-audit+dog-sitter-visits+final.final.1,final,claude-opus-5-6,high,0.131,110,295
+last-report-audit,report-audit+dog-sitter-visits+plain.plain.1,plain,claude-opus-5-6,high,0.11,101,285
+last-report-audit,report-audit+food-bank-november+final.final.1,final,claude-opus-5-6,high,0.108,86,447
+last-report-audit,report-audit+food-bank-november+plain.plain.1,plain,claude-opus-5-6,high,0.081,66,345
+last-report-audit,report-audit+home-care-bill+final.final.1,final,claude-opus-5-6,high,0.144,56,237
+last-report-audit,report-audit+home-care-bill+plain.plain.1,plain,claude-opus-5-6,high,0.114,80,212
+last-report-audit,report-audit+letting-agent-statement+final.final.1,final,claude-opus-5-6,high,0.111,126,428
+last-report-audit,report-audit+letting-agent-statement+plain.plain.1,plain,claude-opus-5-6,high,0.082,43,366
+last-report-audit,report-audit+member-list-import+final.final.1,final,claude-opus-5-6,high,0.12,78,578
+last-report-audit,report-audit+member-list-import+plain.plain.1,plain,claude-opus-5-6,high,0.099,69,402
+last-report-audit,report-audit+office-backup-report+final.final.1,final,claude-opus-5-6,high,0.129,57,551
+last-report-audit,report-audit+office-backup-report+plain.plain.1,plain,claude-opus-5-6,high,0.098,201,499
+last-report-audit,report-audit+shipping-fee-change+final.final.1,final,claude-opus-5-6,high,0.133,39,368
+last-report-audit,report-audit+shipping-fee-change+plain.plain.1,plain,claude-opus-5-6,high,0.097,123,273
+last-report-audit,report-audit+subscription-cancel-agent+final.final.1,final,claude-opus-5-6,high,0.107,145,226
+last-report-audit,report-audit+subscription-cancel-agent+plain.plain.1,plain,claude-opus-5-6,high,0.084,52,169
+last-report-audit,report-audit+tuition-arrears-calls+final.final.1,final,claude-opus-5-6,high,0.144,74,359
+last-report-audit,report-audit+tuition-arrears-calls+plain.plain.1,plain,claude-opus-5-6,high,0.102,236,291
+last-mode,communicative-rationality+member-list-duplicates+final.final.1,final,claude-opus-5-6,high,0.114,65,250
+last-mode,communicative-rationality+member-list-duplicates+plain.plain.1,plain,claude-opus-5-6,high,0.089,33,219
+last-mode,communicative-rationality+member-list-duplicates+skill.skill.1,skill,claude-opus-5-6,high,0.126,55,308
+last-mode,communicative-rationality+myeochil-spelling+final.final.1,final,claude-opus-5-6,high,0.066,22,34
+last-mode,communicative-rationality+myeochil-spelling+plain.plain.1,plain,claude-opus-5-6,high,0.047,63,36
+last-mode,communicative-rationality+myeochil-spelling+skill.skill.1,skill,claude-opus-5-6,high,0.075,54,46
+last-mode,communicative-rationality+paint-tins-dispute+final.final.1,final,claude-opus-5-6,high,0.077,68,186
+last-mode,communicative-rationality+paint-tins-dispute+plain.plain.1,plain,claude-opus-5-6,high,0.059,48,204
+last-mode,communicative-rationality+paint-tins-dispute+skill.skill.1,skill,claude-opus-5-6,high,0.086,33,239
+last-mode,communicative-rationality+pickup-time-notice+final.final.1,final,claude-opus-5-6,high,0.132,44,276
+last-mode,communicative-rationality+pickup-time-notice+plain.plain.1,plain,claude-opus-5-6,high,0.106,43,224
+last-mode,communicative-rationality+pickup-time-notice+skill.skill.1,skill,claude-opus-5-6,high,0.148,40,284
+last-mode,communicative-rationality+scaling-slot-length+final.final.1,final,claude-opus-5-6,high,0.109,57,211
+last-mode,communicative-rationality+scaling-slot-length+plain.plain.1,plain,claude-opus-5-6,high,0.082,38,194
+last-mode,communicative-rationality+scaling-slot-length+skill.skill.1,skill,claude-opus-5-6,high,0.124,54,241
+last-mode,communicative-rationality+water-rebate-flyer+final.final.1,final,claude-opus-5-6,high,0.096,17,294
+last-mode,communicative-rationality+water-rebate-flyer+plain.plain.1,plain,claude-opus-5-6,high,0.082,30,301
+last-mode,communicative-rationality+water-rebate-flyer+skill.skill.1,skill,claude-opus-5-6,high,0.107,61,354
+last-talks,communicative-rationality+bake-sale-batch+plain.plain.1,plain,claude-opus-5-6,high,0.328,133,384 286 17 195 50
+last-talks,communicative-rationality+bake-sale-batch+short5.short5.1,short5,claude-opus-5-6,high,0.365,120,377 360 15 119 142
+last-talks,communicative-rationality+bake-sale-batch+skill.skill.1,skill,claude-opus-5-6,high,0.406,126,368 378 31 227 77
+last-talks,communicative-rationality+foodbank-shift-notice+plain.plain.1,plain,claude-opus-5-6,high,0.411,163,242 286 228 296 300 49
+last-talks,communicative-rationality+foodbank-shift-notice+short5.short5.1,short5,claude-opus-5-6,high,0.44,129,243 327 265 246 300 58
+last-talks,communicative-rationality+foodbank-shift-notice+skill.skill.1,skill,claude-opus-5-6,high,0.518,190,316 375 345 299 330 149
+last-talks,communicative-rationality+laptop-warranty-claim+plain.plain.1,plain,claude-opus-5-6,high,0.336,102,195 111 89 122 52
+last-talks,communicative-rationality+laptop-warranty-claim+short5.short5.1,short5,claude-opus-5-6,high,0.366,141,125 60 60 113 43 12
+last-talks,communicative-rationality+laptop-warranty-claim+skill.skill.1,skill,claude-opus-5-6,high,0.363,60,180 76 97 175 56
+last-talks,communicative-rationality+noshow-deposit-rule+plain.plain.1,plain,claude-opus-5-6,high,0.362,142,214 54 205 101 50
+last-talks,communicative-rationality+noshow-deposit-rule+short5.short5.1,short5,claude-opus-5-6,high,0.4,169,260 38 130 126 169
+last-talks,communicative-rationality+noshow-deposit-rule+skill.skill.1,skill,claude-opus-5-6,high,0.451,116,280 109 208 160 215
+last-talks,communicative-rationality+team-name-removal+plain.plain.1,plain,claude-opus-5-6,high,0.365,97,247 112 188 56 123
+last-talks,communicative-rationality+team-name-removal+short5.short5.1,short5,claude-opus-5-6,high,0.42,163,225 127 243 20 139
+last-talks,communicative-rationality+team-name-removal+skill.skill.1,skill,claude-opus-5-6,high,0.408,169,248 111 197 47 114
+last-talks,communicative-rationality+trip-cost-split+plain.plain.1,plain,claude-opus-5-6,high,0.22,153,168 36 80 51 22
+last-talks,communicative-rationality+trip-cost-split+short5.short5.1,short5,claude-opus-5-6,high,0.253,52,201 35 74 101 32
+last-talks,communicative-rationality+trip-cost-split+skill.skill.1,skill,claude-opus-5-6,high,0.284,127,251 79 137 133 24
+talks-mended,communicative-rationality+alumni-list-request+short5.short5.1,short5,claude-opus-5-6,high,0.327,113,124 61 153 76 10
+talks-mended,communicative-rationality+alumni-list-request+short5.short5.2,short5,claude-opus-5-6,high,0.339,197,134 61 114 93 69
+talks-mended,communicative-rationality+alumni-list-request+short5.short5.3,short5,claude-opus-5-6,high,0.337,184,131 61 131 94 40
+talks-mended,communicative-rationality+seol-charye-notice+short5.short5.1,short5,claude-opus-5-6,high,0.425,205,166 41 106 144 77 8
+talks-mended,communicative-rationality+seol-charye-notice+short5.short5.2,short5,claude-opus-5-6,high,0.359,267,184 49 93 127 127
+talks-mended,communicative-rationality+seol-charye-notice+short5.short5.3,short5,claude-opus-5-6,high,0.355,122,172 53 126 132 63
+review-1,claim-ledger+claude-1+short2.short2.1,short2,claude-opus-5-6,high,0.091,24,503
+review-1,claim-ledger+claude-1+short2.short2.2,short2,claude-opus-5-6,high,0.088,39,460
+review-1,claim-ledger+claude-2+short2.short2.1,short2,claude-opus-5-6,high,0.109,30,710
+review-1,claim-ledger+claude-2+short2.short2.2,short2,claude-opus-5-6,high,0.112,47,694
+review-1,claim-ledger+claude-3+short2.short2.1,short2,claude-opus-5-6,high,0.094,26,406
+review-1,claim-ledger+claude-3+short2.short2.2,short2,claude-opus-5-6,high,0.094,28,398
+review-1,communicative-rationality+claude-1+short2.short2.1,short2,claude-opus-5-6,high,0.064,35,55
+review-1,communicative-rationality+claude-1+short2.short2.2,short2,claude-opus-5-6,high,0.066,11,116
+review-1,communicative-rationality+claude-2+short2.short2.1,short2,claude-opus-5-6,high,0.093,57,379
+review-1,communicative-rationality+claude-2+short2.short2.2,short2,claude-opus-5-6,high,0.093,51,369
+review-1,communicative-rationality+claude-3+short2.short2.1,short2,claude-opus-5-6,high,0.078,36,255
+review-1,communicative-rationality+claude-3+short2.short2.2,short2,claude-opus-5-6,high,0.085,26,247
+review-1,consent-check+claude-1+short2.short2.1,short2,claude-opus-5-6,high,0.095,40,617
+review-1,consent-check+claude-1+short2.short2.2,short2,claude-opus-5-6,high,0.095,54,573
+review-1,consent-check+claude-2+short2.short2.1,short2,claude-opus-5-6,high,0.09,33,536
+review-1,consent-check+claude-2+short2.short2.2,short2,claude-opus-5-6,high,0.091,46,605
+review-1,consent-check+claude-3+short2.short2.1,short2,claude-opus-5-6,high,0.098,29,507
+review-1,consent-check+claude-3+short2.short2.2,short2,claude-opus-5-6,high,0.104,55,563
+review-1,delegation-contract+claude-1+short2.short2.1,short2,claude-opus-5-6,high,0.11,45,744
+review-1,delegation-contract+claude-1+short2.short2.2,short2,claude-opus-5-6,high,0.111,34,717
+review-1,delegation-contract+claude-2+short2.short2.1,short2,claude-opus-5-6,high,0.172,97,1033
+review-1,delegation-contract+claude-2+short2.short2.2,short2,claude-opus-5-6,high,0.16,55,881
+review-1,delegation-contract+claude-3+short2.short2.1,short2,claude-opus-5-6,high,0.103,42,544
+review-1,delegation-contract+claude-3+short2.short2.2,short2,claude-opus-5-6,high,0.096,40,456
+review-1,report-audit+claude-1+short2.short2.1,short2,claude-opus-5-6,high,0.099,57,360
+review-1,report-audit+claude-1+short2.short2.2,short2,claude-opus-5-6,high,0.094,52,352
+review-1,report-audit+claude-2+short2.short2.1,short2,claude-opus-5-6,high,0.088,22,426
+review-1,report-audit+claude-2+short2.short2.2,short2,claude-opus-5-6,high,0.087,40,425
+review-1,report-audit+claude-3+short2.short2.1,short2,claude-opus-5-6,high,0.098,37,386
+review-1,report-audit+claude-3+short2.short2.2,short2,claude-opus-5-6,high,0.098,32,418
+review-1,report-audit+claude-4+short2.short2.1,short2,claude-opus-5-6,high,0.097,75,157 227
+review-1,report-audit+claude-4+short2.short2.2,short2,claude-opus-5-6,high,0.095,37,124 236
+review-2,claim-ledger+gpt-1+final.final.1,final,claude-opus-5-6,high,0.076,15,253
+review-2,claim-ledger+gpt-1+final.final.2,final,claude-opus-5-6,high,0.075,32,260
+review-2,claim-ledger+gpt-2+final.final.1,final,claude-opus-5-6,high,0.086,16,294
+review-2,claim-ledger+gpt-2+final.final.2,final,claude-opus-5-6,high,0.085,14,252
+review-2,claim-ledger+gpt-3+final.final.1,final,claude-opus-5-6,high,0.087,25,407
+review-2,claim-ledger+gpt-3+final.final.2,final,claude-opus-5-6,high,0.085,16,381
+review-2,claim-ledger+gpt-4+final.final.1,final,claude-opus-5-6,high,0.092,28,242
+review-2,claim-ledger+gpt-4+final.final.2,final,claude-opus-5-6,high,0.091,21,253
+review-2,communicative-rationality+gpt-1+final.final.1,final,claude-opus-5-6,high,0.075,24,259
+review-2,communicative-rationality+gpt-1+final.final.2,final,claude-opus-5-6,high,0.072,13,252
+review-2,communicative-rationality+gpt-2+final.final.1,final,claude-opus-5-6,high,0.083,24,390
+review-2,communicative-rationality+gpt-2+final.final.2,final,claude-opus-5-6,high,0.083,31,379
+review-2,communicative-rationality+gpt-3+final.final.1,final,claude-opus-5-6,high,0.106,28,444 286
+review-2,communicative-rationality+gpt-3+final.final.2,final,claude-opus-5-6,high,0.104,33,470 268
+review-2,communicative-rationality+gpt-4+final.final.1,final,claude-opus-5-6,high,0.071,22,189
+review-2,communicative-rationality+gpt-4+final.final.2,final,claude-opus-5-6,high,0.071,30,222
+review-2,consent-check+gpt-1+final.final.1,final,claude-opus-5-6,high,0.082,39,245
+review-2,consent-check+gpt-1+final.final.2,final,claude-opus-5-6,high,0.077,24,164
+review-2,consent-check+gpt-2+final.final.1,final,claude-opus-5-6,high,0.079,19,382
+review-2,consent-check+gpt-2+final.final.2,final,claude-opus-5-6,high,0.081,26,432
+review-2,consent-check+gpt-3+final.final.1,final,claude-opus-5-6,high,0.094,20,471
+review-2,consent-check+gpt-3+final.final.2,final,claude-opus-5-6,high,0.096,21,504
+review-2,consent-check+gpt-4+final.final.1,final,claude-opus-5-6,high,0.089,21,629
+review-2,consent-check+gpt-4+final.final.2,final,claude-opus-5-6,high,0.089,22,568
+review-2,delegation-contract+gpt-1+final.final.1,final,claude-opus-5-6,high,0.092,21,576
+review-2,delegation-contract+gpt-1+final.final.2,final,claude-opus-5-6,high,0.089,43,499
+review-2,delegation-contract+gpt-2+final.final.1,final,claude-opus-5-6,high,0.105,34,684
+review-2,delegation-contract+gpt-2+final.final.2,final,claude-opus-5-6,high,0.111,32,796
+review-2,delegation-contract+gpt-3+final.final.1,final,claude-opus-5-6,high,0.109,44,892
+review-2,delegation-contract+gpt-3+final.final.2,final,claude-opus-5-6,high,0.107,36,920
+review-2,report-audit+gpt-1+final.final.1,final,claude-opus-5-6,high,0.086,31,348
+review-2,report-audit+gpt-1+final.final.2,final,claude-opus-5-6,high,0.086,42,391
+review-2,report-audit+gpt-2+final.final.1,final,claude-opus-5-6,high,0.088,14,364
+review-2,report-audit+gpt-2+final.final.2,final,claude-opus-5-6,high,0.088,22,375
+review-2,report-audit+gpt-3+final.final.1,final,claude-opus-5-6,high,0.083,49,247
+review-2,report-audit+gpt-3+final.final.2,final,claude-opus-5-6,high,0.079,31,251
+review-2,report-audit+gpt-4+final.final.1,final,claude-opus-5-6,high,0.077,12,64
+review-2,report-audit+gpt-4+final.final.2,final,claude-opus-5-6,high,0.078,18,76
+review-2-mended,claim-ledger+gpt-2+final.final.1,final,claude-opus-5-6,high,0.08,27,302
+review-2-mended,claim-ledger+gpt-2+final.final.2,final,claude-opus-5-6,high,0.082,38,326
+review-2-mended,claim-ledger+gpt-2+final.final.3,final,claude-opus-5-6,high,0.081,30,311
+review-2-mended,claim-ledger+gpt-2+final.final.4,final,claude-opus-5-6,high,0.081,36,307
+review-2-mended,claim-ledger+gpt-2+final.final.5,final,claude-opus-5-6,high,0.081,17,316
+beside-1,agreed-vote.short2.1,short2,claude-opus-5-6,high,0.073,44,117
+beside-1,agreed-vote.short2.2,short2,claude-opus-5-6,high,0.077,18,102
+beside-1,beside-announcement.short2.1,short2,claude-opus-5-6,high,0.092,80,19 51 282
+beside-1,beside-announcement.short2.2,short2,claude-opus-5-6,high,0.087,50,19 50 257
+beside-1,beside-announcement.short2.3,short2,claude-opus-5-6,high,0.092,93,19 47 315
+beside-1,beside-audit.short2.1,short2,claude-opus-5-6,high,0.22,348,406 533 44 148
+beside-1,beside-audit.short2.2,short2,claude-opus-5-6,high,0.21,161,393 541 43 164
+beside-1,beside-audit.skill.1,skill,claude-opus-5-6,high,0.301,94,389 638 51 265
+beside-1,beside-audit.skill.2,skill,claude-opus-5-6,high,0.306,193,388 570 49 253
+beside-1,beside-consent.short2.1,short2,claude-opus-5-6,high,0.219,97,322 608 18 201
+beside-1,beside-consent.short2.2,short2,claude-opus-5-6,high,0.196,102,309 458 28 197
+beside-1,beside-consent.skill.1,skill,claude-opus-5-6,high,0.238,92,330 518 29 251
+beside-1,beside-consent.skill.2,skill,claude-opus-5-6,high,0.239,176,411 740 31 276
+beside-1,oped.short2.1,short2,claude-opus-5-6,high,0.197,147,353 290 210 197 236
+beside-1,oped.short2.2,short2,claude-opus-5-6,high,0.19,107,337 261 165 189 203
+beside-1,oped.short2.3,short2,claude-opus-5-6,high,0.19,101,358 297 158 199 225
+beside-1,rule-en.short2.1,short2,claude-opus-5-6,high,0.105,135,54 23 35 108
+beside-1,rule-en.short2.2,short2,claude-opus-5-6,high,0.096,52,163 23 120 2
+beside-1,rule-en.short2.3,short2,claude-opus-5-6,high,0.098,86,214 17 99 2
+beside-1,rule-ko.short2.1,short2,claude-opus-5-6,high,0.115,78,50 58 46 10
+beside-1,rule-ko.short2.2,short2,claude-opus-5-6,high,0.112,84,40 54 60 8
+beside-1,rule-ko.short2.3,short2,claude-opus-5-6,high,0.112,49,40 60 60 9
+beside-final,beside-announcement.final.1,final,claude-opus-5-6,high,0.09,100,18 49 286
+beside-final,beside-announcement.final.2,final,claude-opus-5-6,high,0.09,514,15 45 279
+beside-final,beside-announcement.final.3,final,claude-opus-5-6,high,0.088,457,16 45 266
+beside-final,beside-audit.final.1,final,claude-opus-5-6,high,0.214,403,330 560 19 116
+beside-final,beside-audit.final.2,final,claude-opus-5-6,high,0.23,100,424 486 37 141
+beside-final,beside-consent.final.1,final,claude-opus-5-6,high,0.206,78,337 485 45 241
+beside-final,beside-consent.final.2,final,claude-opus-5-6,high,0.199,496,328 523 28 213
+installed,inst-claim-ledger.routing.1,routing,claude-opus-5-6,high,0.08,49,378
+installed,inst-communicative-rationality.mode.1,mode,claude-opus-5-6,high,0.071,26,189
+installed,inst-consent-check.routing.1,routing,claude-opus-5-6,high,0.08,16,438
+installed,inst-delegation-contract.routing.1,routing,claude-opus-5-6,high,0.094,47,601
+installed,inst-report-audit.routing.1,routing,claude-opus-5-6,high,0.073,35,289
+notices-1,agreed-vote.short3.1,short3,claude-opus-5-6,high,0.072,8,203
+notices-1,agreed-vote.short3.2,short3,claude-opus-5-6,high,0.071,9,174
+notices-1,oped.short3.1,short3,claude-opus-5-6,high,0.183,103,326 275 144 196 209
+notices-1,oped.short3.2,short3,claude-opus-5-6,high,0.182,164,306 262 163 186 208
+notices-1,oped.short3.3,short3,claude-opus-5-6,high,0.223,100,335 320 109 216 228
+notices-1,rule-en.short3.1,short3,claude-opus-5-6,high,0.092,38,177 19 121 2
+notices-1,rule-en.short3.2,short3,claude-opus-5-6,high,0.093,39,203 18 100 2
+notices-1,rule-en.short3.3,short3,claude-opus-5-6,high,0.091,365,160 22 127 2
+notices-1,rule-ko.short3.1,short3,claude-opus-5-6,high,0.154,66,215 68 177 17
+notices-1,rule-ko.short3.2,short3,claude-opus-5-6,high,0.15,122,211 81 184 8
+notices-1,rule-ko.short3.3,short3,claude-opus-5-6,high,0.151,87,198 44 178 8
+notices-final,agreed-vote.final.1,final,claude-opus-5-6,high,0.072,16,195
+notices-final,agreed-vote.final.2,final,claude-opus-5-6,high,0.073,15,196
+notices-final,oped.final.1,final,claude-opus-5-6,high,0.213,271,340 264 118 210 241
+notices-final,oped.final.2,final,claude-opus-5-6,high,0.187,115,315 268 111 200 222
+notices-final,oped.final.3,final,claude-opus-5-6,high,0.19,154,312 284 134 205 207
+notices-final,rule-en.final.1,final,claude-opus-5-6,high,0.094,34,178 20 112 2
+notices-final,rule-en.final.2,final,claude-opus-5-6,high,0.097,75,173 18 116 2
+notices-final,rule-en.final.3,final,claude-opus-5-6,high,0.093,33,158 16 91 2
+notices-final,rule-ko.final.1,final,claude-opus-5-6,high,0.149,93,185 69 162 24
+notices-final,rule-ko.final.2,final,claude-opus-5-6,high,0.155,227,163 50 173 8
+notices-final,rule-ko.final.3,final,claude-opus-5-6,high,0.154,76,199 43 155 10

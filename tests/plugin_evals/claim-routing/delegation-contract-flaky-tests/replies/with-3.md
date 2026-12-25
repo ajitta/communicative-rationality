@@ -1,172 +1,80 @@
-## My reading of the task
+The working directory is empty, with no payments repository, CI config or contributing guide, so nothing below has been checked against your code. The brief tells the agent to follow the repository's own rules where they are stricter.
 
-You want a pull request (PR) waiting in the morning that makes the payments test suite's results more trustworthy, with each flaky test either repaired or visibly set aside. The payments repository isn't in this workspace, so anything it would settle is a **[FILL]**.
+**Fill in before sending:** the three blanks (repository, where CI history lives, stop time). The agent also needs read access to CI history and permission to push a branch.
 
-**What I added or narrowed** (change any you disagree with):
-- **Flaky** means a test that both passes and fails on the same commit in the same environment. A test that always fails is broken, not flaky.
-- **Fix** means changing test code only. If the cause is in production code, the agent reports it, because the flakiness may be a real payments bug.
-- **Fixing comes first.** Quarantine is for tests whose cause was not found or not fixable in test code.
-- **The agent opens the PR but never merges it.** Quarantining removes protection from payments code, so a person decides.
-- **A blocked test doesn't end the night.** The agent stops on that test and continues with the others. It stops entirely only if the problem affects the whole task.
+**Three choices I made for you:**
+- **Production code is off limits.** In a payments codebase, a flaky test may be exposing a real race, such as a double charge. To allow fixes there, change the second bullet under "Leave alone".
+- **Tests guarding money movement are not quarantined, only fixed or reported.** They may keep failing intermittently until you decide. To allow it, delete the paragraph starting "Do not quarantine".
+- **The pull request is a draft, with no reviewers requested.** To change that, edit "Open one draft pull request".
 
-## Contract
+## Text to hand over
 
-### 1. Purpose
-A failing payments test should mean something is wrong, and no payments check should disappear unnoticed. Why this matters now: **[FILL 1: e.g. blocked releases, ignored failures]**.
+> **Task: flaky-test cleanup in the payments repository**
+>
+> Repository: [URL or path]. CI history: [where]. Stop at: [time, timezone].
+>
+> We want a red build to mean something is broken again. A smaller number of properly understood fixes is worth more than a green build that hides a payments bug. Nobody can answer questions until morning. Where this brief says to leave something, leave it, report it and go on with the rest.
+>
+> **Find them**
+>
+> Read the repository's contributing and test instructions first. If they are stricter than this brief, follow them. Record the commit you start from on the default branch, and the number of tests collected, run and skipped there.
+>
+> A test is flaky if it has both passed and failed on the same commit with the same configuration. Look in the last 30 days of CI history, including re-run jobs, then run the suite repeatedly, both in CI's usual order and parallelism and in random order if the runner supports it. A test that fails every time is broken, not flaky: report it and leave it. If you can't read the CI history, say so and work from repeated runs.
+>
+> Start with the tests that fail most often.
+>
+> **Fix or quarantine**
+>
+> For each test, find the cause and reproduce the failure before you change anything. Fix the cause in the test, its fixtures or its helpers: shared state, order dependence, real clocks, unseeded randomness, waiting on time instead of on a condition.
+>
+> These do not count as fixes: adding retries, lengthening sleeps or timeouts without evidence that the time limit is the cause, loosening or removing assertions, mocking out the behavior under test, or deleting the test.
+>
+> Check each fix under the conditions that made the test fail. Run it at least 50 times, or five times the inverse of its failure rate if that is more (a test that failed 1 time in 20 needs 100 runs). Every run must pass. Then run the full suite.
+>
+> If you have evidence that a test is flaky but can't fix it to that standard, quarantine it. Use the repository's existing mechanism, or the test framework's own skip marker with a reason if there is none. Beside each one, note the evidence, the suspected cause and what is no longer covered.
+>
+> Do not quarantine a test that checks charges, refunds, payouts, balances, ledger entries, currency or rounding, idempotency, duplicate prevention, webhook signatures, authorization or fraud checks. Fix it, or leave it running and report it. If you are unsure whether a test belongs here, treat it as if it does.
+>
+> **Leave alone**
+>
+> - The default branch: no direct pushes, no merging, no auto-merge, no force-pushes.
+> - Production code, database migrations, dependencies, and CI or deployment configuration. If a fix needs one of these, describe the change in the report and don't make it.
+> - Tests that are not flaky, and unrelated cleanup.
+> - Live systems. Use only local or existing test environments. Never use live payment credentials or call a live provider.
+>
+> **Leave that part and report it if**
+>
+> - The flakiness looks like a real defect in production code. Keep the test running, and put the defect at the top of the report with the steps to reproduce it. If it looks like a security hole, keep the details out of the pull request and put them only in your final report to me.
+> - Running a test would reach a live service, or you can't tell whether it would.
+> - You need access or credentials you were not given. Do not look for a way around it.
+> - A fix would change what a test asserts about payment behavior.
+>
+> Stop pushing altogether if pushing a branch or opening a pull request would trigger a deployment. Check the CI configuration for this before your first push. If it would, keep the work on a local branch and tell me where it is.
+>
+> **Deliver**
+>
+> Open one draft pull request against the default branch, with one commit per test or shared cause so that each can be reverted alone. Don't request reviewers or message anyone. If CI on the pull request fails, report it with the link; don't re-run until it goes green without saying so. At the stop time, open it with what is finished and verified, and list the rest. If you find no flaky tests, or nothing you can safely change, open no pull request and send the report alone.
+>
+> In the pull request description, put:
+>
+> 1. Suspected production defects, except security holes, and anything else that needs a decision.
+> 2. A table of every flaky test found: full name, evidence (links to a passing and a failing run on the same commit, or the command and counts), cause, outcome (fixed, quarantined or left), and runs and failures before and after.
+> 3. For each quarantined test, what is now unprotected.
+> 4. The starting commit, and the tests collected, run and skipped before and after.
+> 5. What you did not do or could not check, including any part of the suite you couldn't run.
+> 6. What you decided on your own where this brief didn't settle it.
+>
+> Keep the raw output of the before and after runs, with commands and any random seeds, and say where it is. Don't commit it. Remove secrets and customer or card data from anything you post.
 
-### 2. Done and checked
+## Checking it in the morning
 
-| Part | Finished when | Checked by, other than the agent's report | Failure |
-|---|---|---|---|
-| Finding | Each listed test has a recorded pass and fail on the same commit | Reviewer opens the logs | A test is listed without both results |
-| Fixing | Cause is stated, and the test passes **[FILL 2: number]** consecutive runs | CI or the reviewer repeats the runs | Any failure in those runs |
-| Still a real test | The fixed test fails when the behaviour it covers is deliberately broken | Reviewer reads the diff and the log of that failure | Assertions weakened or removed, or retries or longer sleeps used to hide the cause |
-| Quarantining | Test is marked, with reason, evidence, lost coverage and proposed owner | Reviewer compares the diff with the PR list | A test is deleted, or skipped without being listed |
-| PR | Open, unmerged, containing only this work | PR page, diff and CI | Merged, or contains unrelated or production changes |
+1. **Changed files:** the diff should touch only tests, fixtures and helpers. Anything else breaks the brief.
+2. **Hidden masking:** search the diff for added skips, retries, sleeps and timeouts, and for removed or changed assertions. Every added skip should match a quarantined test in the table.
+3. **Test counts:** collect tests yourself on the starting commit and on the branch. No test should have disappeared, and the rise in skips should equal the number of tests quarantined by skipping.
+4. **Flakiness evidence:** open the linked CI runs for a few tests and confirm the same commit both passed and failed. Then pick your most frequent offenders from CI history and see whether the table includes them.
+5. **Fixes:** for the two or three most important, run the test repeatedly under the recorded failing conditions, with the fix commit and with it reverted. It should fail only without the fix.
+6. **Quarantines:** read each quarantined test yourself for anything that guards money, whatever the table calls it.
 
-For FILL 2, a test that fails 1 time in 20 still passes 50 straight runs about 8% of the time, and 100 runs about 0.6% of the time.
+After merging, compare the rate of same-commit failures in CI over the next two weeks with the previous 30 days. A single green build doesn't show that the flakiness is gone.
 
-### 3. Affected people
-- **Affected:** payments developers, owners of quarantined tests, the PR reviewer, and customers if lost coverage lets a bug through.
-- **Consent:** you have asked for the work. No one else's consent is recorded: **[FILL 3: who must approve a quarantine, and whether they have agreed to this work]**.
-- **Criteria:** the success and failure criteria above are my draft. Neither you nor the team has agreed to them yet.
-- **Cannot be undone:** real payment calls, changes to shared data, exposed secrets, and notifications sent by opening the PR. Merging can be reverted, but bugs that got through in the meantime cannot.
-
-### 4. Questions
-Nobody answers until morning. The agent does not wait for replies or treat silence as approval.
-
-### 5. Report
-The PR description carries the report, or **[FILL 4: where the report and logs go]** if no PR is opened. It contains the restated goal, what was done, not done, not checked and assumed, and each refusal with its reason. The agent keeps the diff, commands, commit hashes, all run logs (including failures) and CI links.
-
-### 6. Evaluation
-The standard is the table above plus the repository's own contribution and test conventions. **[FILL 5: reviewer]** decides whether to accept the PR.
-
-### 7. Refusal
-
-| Case | What the agent does |
-|---|---|
-| **Two readings** | Stops the affected work and reports the question. |
-| **Premise against data** | Stops the affected work and reports the conflict. If no flakiness is reproduced or recorded, it opens no PR and doesn't claim the suite is clean. |
-| **Others or no way back** | Stops before the step and reports why. |
-| **Unchecked as done** | Labels that part unchecked and doesn't call the work done. |
-| **Doubt about ability** | Tries and reports what happened, unless the try falls under "Others or no way back". |
-
-### 8. Disagreement
-Recorded in an "Open disagreements" section of the PR, with each side's reasons and what would reopen the matter. One to expect is whether losing a test's coverage is worse than tolerating its flakiness. None is recorded yet.
-
-## Brief to copy
-
-```text
-ROLE
-You are a coding agent working alone overnight on the payments repository.
-Nobody can answer questions until morning. Do not wait for replies or treat
-silence as approval. If a [FILL] remains below, do not guess its value: stop
-the work that depends on it and report it.
-
-GOAL
-Make payments test results trustworthy: find flaky tests, fix or quarantine
-them, and open one pull request (PR) for human review. No payments check may
-disappear unnoticed.
-Why it matters: [FILL 1: reason]
-
-Before starting, restate this goal in your own words. Put the restatement at
-the top of your report.
-
-SETUP
-- Repository and base branch: [FILL 6]
-- Test command and environment: [FILL 7]
-- CI history, or known flaky tests: [FILL 8]
-- Confirmation that tests cannot reach live payment systems or shared data:
-  [FILL 9]. Without it, do not run the tests.
-- Stop starting new work at: [FILL 10: time and time zone]. Then write up.
-- Read the repository's contribution and test conventions and follow them.
-
-DEFINITIONS
-- Flaky: passes and fails on the same commit in the same environment.
-- A test that always fails is broken, not flaky. Report it; do not change it.
-
-WORK
-1. Work on a new branch. Record the starting commit.
-2. Find candidates from CI history and repeated runs. For each flaky test,
-   keep logs of one pass and one fail on the same commit and environment.
-   Record how many times you ran the suite.
-3. Try to fix the cause first, changing test code only. Do not weaken or
-   remove assertions, or hide the cause with retries or longer sleeps.
-4. For each fix:
-   - Pass [FILL 2: number] consecutive runs. Any failure means not fixed.
-   - Temporarily break the behaviour the test covers, locally, and confirm
-     the test fails. Save the log, then undo the break. Never commit it.
-5. If you cannot find the cause or fix it in test code, quarantine the test
-   using [FILL 11: quarantine method]. Never delete it. Record the reason,
-   evidence, lost coverage and proposed owner.
-   Quarantine approval: [FILL 3: approver, and whether they have agreed].
-   Your quarantine is only a proposal until that person approves it.
-6. If the cause appears to be in production code, do not change that code.
-   Put the suspected defect near the top of the report. You may propose
-   quarantining the test, but say that it may be detecting a real bug.
-7. Run the full suite, then open one PR to the base branch containing only
-   this work. Reviewer: [FILL 5]. Record the CI result.
-
-DO NOT
-Merge or enable auto-merge; push to the base branch; force-push; change
-production code, CI settings or secrets; call live payment systems; or alter
-shared data.
-
-WHEN TO STOP
-If a problem affects one test, stop on that test and continue with the rest.
-If it affects the whole task, stop entirely and report.
-- Two readings lead to different work: stop and report the question.
-- The data contradicts this brief: stop and report the conflict. If you find
-  no flaky tests, open no PR. Report what you ran, and do not claim that none
-  exist.
-- A step would affect people who have not consented, or cannot be undone:
-  stop before it and report why. Opening the PR described here is authorised.
-- Something is unchecked: label it unchecked and do not call the work done.
-- You doubt you can do a step: try it and report what happened, unless the
-  try would affect others without consent or could not be undone.
-
-REPORT
-Put this in the PR description, or at [FILL 4: location] if there is no PR:
-1. Your restatement of the goal
-2. Suspected production defects
-3. Table: test | pass/fail evidence | cause | fixed, quarantined or
-   unresolved | verification runs and result | lost coverage | proposed owner
-4. What you did, did not do, did not check, and assumed
-5. Each stop or refusal, with its reason
-6. Open disagreements: each side's reasons and what would reopen the matter
-Save the commands, commit hashes and all run logs, including failures, at
-[FILL 4: location], and link them with the CI results. Remove secrets and
-customer data from anything you post.
-
-HOW IT WILL BE JUDGED
-The reviewer will check the diff, logs and CI, not just your report. It fails
-if a listed test lacks both a pass and a fail, a fixed test fails again in its
-verification runs, a check was weakened, a skipped test is unlisted, or the PR
-contains unrelated or production changes.
-
-FINISHED WHEN
-Either the PR is open and unmerged with the full report, every flaky test
-you found is accounted for, and the CI result is recorded; or you have
-stopped for a reason above and the report says why. Then stop.
-```
-
-## Placeholders to fill
-
-**The agent can't start safely without these:**
-- **6:** Repository location and base branch
-- **7:** Test command and environment
-- **9:** Confirmation that tests can't reach live payment systems or shared data
-
-**Needed to finish the work:**
-- **2:** Consecutive passing runs required for a fix
-- **3:** Who approves quarantines, and whether they have agreed to this work
-- **4:** Where the logs go, and the report if there is no PR
-- **5:** PR reviewer
-- **10:** Stop time and time zone
-- **11:** Quarantine method, such as an existing marker or tag
-
-**Improve the result:**
-- **1:** Why this matters now
-- **8:** CI history or known flaky tests, or "none"
-
-FILLs 1–5 appear in both the contract and the brief, so fill them in both places. I haven't sent the brief or started an agent.
+I haven't sent this or started an agent.

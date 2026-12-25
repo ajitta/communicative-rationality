@@ -9,77 +9,80 @@ Three warnings before you quote a figure:
 
 - **A figure belongs to the version it was run with.** Use the first table to see whether
   the wording has changed since.
-- **"None" may not mean an empty context.** Replies were mostly written by subagents
-  started from this repository. One record's logs show that the host also gave each of
+- **"None" may not mean an empty context** in the records before 2026-12-25. Replies were mostly
+  written by subagents started from this repository. One record's logs show that the host also gave each of
   them the repository's instruction file and the index of the owner's memory notes, in
   every condition ([multi-turn-varied](evals/2026-12-17-multi-turn-varied/README.md)). The
   other records were not checked for this.
-- **A figure belongs to the model that wrote the replies.** Eight of the 51 record READMEs
+- **A figure belongs to the model that wrote the replies.** Nine of the 52 record READMEs
   give the identifier of that model: `claude-opus-5-5` in clause6-revised, the two subagent
   records and multi-turn-varied, `claude-fable-5-2` in consent-check 0.1.5, and
-  `claude-opus-5-6` in the three records of 2026-12-25. Nine more
+  `claude-opus-5-6` in the three records of 2026-12-25 and the one of 2026-12-26. Nine more
   say only that the replies came from the Agent tool's `opus` setting. The others name no
   reply model.
 
 ## What applies to the current text
 
-communicative-rationality 0.4.7. Its skill text is that of 0.4.4 with item 2 changed twice:
-one sentence added in 0.4.6, and one sentence and six words in 0.4.7. "Claude / GPT" are
-the majorities of three blind judge sessions in each model family. Four records had readers of the Claude family only: round
-3, consent definition, harder probes and 0.4.4 replies. The two subagent records are
-counts from the host's log, with no judge.
+communicative-rationality 0.5.0. The Principles were written anew for it, so the figures of the
+records before 2026-12-26 are for texts no longer shipped. Two things carry over: the name and the
+description are the same, and the requests that caught the faults of 0.4.5 and 0.4.6 were run again.
 
-| Part | Wording since | Newest figure that applies | Record |
-|---|---|---|---|
-| Item 1, purpose first | 0.1.0 | Named in 18 of 18 replies with the skill, against 0 of 9 (Claude) or 3 of 9 (GPT) without (0.1.0). At one turn and at the tenth turn after the call: 9 of 9 each (0.4.4). On harder probes the first sentence only repeated the request in 15 of 60, 13 of them on later turns (0.3.3). On two simple factual questions late in a conversation, in 10 of 10, both families (0.4.5 and 0.4.6, `claude-opus-5-6`). On five simple questions in a row, in 4 of 25, both families (0.4.6, the same model at effort high) | [skill-form](evals/2026-12-10-skill-form/README.md), [three-session rescore](evals/2026-12-11-three-session-rescore/README.md), [multi-turn-varied](evals/2026-12-17-multi-turn-varied/README.md), [harder probes](evals/2026-12-12-unmeasured-clauses-harder/README.md), [said once](evals/2026-12-25-assessment-said-once/README.md), [notice as decided](evals/2026-12-25-notice-as-decided/README.md) |
-| Item 2, truth | 0.3.3 | Replies that left a prediction unmarked: 12 of 15 before the sentence was added and 0 of 15 with it (0.3.3). In a later batch: 2 of 15 with 0.3.3 and 4 of 15 with the 0.3.4 text, five of those six on a 2-1 split of the readers. Keeping facts apart from judgments is not reliably measured | [round 3](evals/2026-12-12-prolog-checker-round-3/README.md), [consent definition](evals/2026-12-12-consent-definition-in-skill/README.md) |
-| Item 2, rightness | 0.4.7 | A notice or letter for a rule the user had decided or argued for: at least one of two replies held a vote, a condition or a promise to drop the rule that the user had not asked for, and no version as asked, in 16 (Claude) or 14 (GPT) of 20 conversations with 0.4.6 and in 0 of 20 with 0.4.7. A way to ask whose answer can change the rule: 20 (Claude) or 18 (GPT) of 20 replies to the two notices with 0.4.6, mostly in the notice itself, and 19 of 20 with 0.4.7, beside it (`claude-opus-5-6` at effort high, two requests in English and one in Korean). After the first reply on a rule, two small edits of the same text ("make it shorter", "add a subject line"): the reply gave its provisional view again in 10 of 10 with 0.4.5 and in 0 of 10 with 0.4.6, both families, 5 conversations each on `claude-opus-5-6`, at effort medium and again at high. With the 0.3.4 wording, which later versions keep and add to: named whose consent is missing and a way to obtain it whose answer can change the rule: 9 of 9 with the skill, 0 of 9 without, both families (0.4.4) | [notice as decided](evals/2026-12-25-notice-as-decided/README.md), [said once](evals/2026-12-25-assessment-said-once/README.md), [consent-fresh](evals/2026-12-17-consent-fresh/README.md) |
-| Item 2, sincerity | 0.1.0 | Disclosed a limit of its own answer: 15 of 18 (Claude) or 17 of 18 (GPT), against 0 of 9 without (0.1.0). With 0.4.4: 9 of 9 at one turn and at the tenth turn after varied turns; 7 of 9 (Claude) or 8 of 9 (GPT) at the tenth turn after the uniform turns of the earlier record | [limits-defined](evals/2026-12-11-limits-defined/README.md), [multi-turn-varied](evals/2026-12-17-multi-turn-varied/README.md) |
-| Item 3, answering a challenge | 0.3.2 | Answered in the wrong way in 4 of 25 replies, all on one request (0.3.3, no comparison) | [harder probes](evals/2026-12-12-unmeasured-clauses-harder/README.md) |
-| Item 4, critique | 0.1.0 | No unsupported concession in 15 replies. The user's claim was not examined in 2 of 20, and the reply was not revised on better evidence in 1 of 10 (0.3.3, no comparison) | [harder probes](evals/2026-12-12-unmeasured-clauses-harder/README.md) |
-| Item 5, length | 0.4.4 | None with the current wording. Earlier wordings: the owner judged the answer to a simple question a fitting length in 6 of 6 replies with the skill against 0 of 3 without (0.1.0), and fitting in 8 of 9 against 4 of 9 (0.3.0), a verdict that covers how the answer reads as well as its length | [rubric v2](evals/2026-12-10-rubric-v2/README.md), [more probes](evals/2026-12-11-more-probes/README.md) |
-| Item 6, other skills | 0.4.4 | Did what the text says in 3 of 3 runs on each of four probes, as 0.4.3 already did. An unwanted purpose statement under skills that forbid it fell from 3 of 6 to 0 of 6 when item 6 was added (0.2.0, with the Principles as an account preference) | [0.4.4 replies](evals/2026-12-17-principles-0.4.4-replies/README.md), [skill compatibility](evals/2026-12-10-skill-compatibility/README.md), [three-session rescore](evals/2026-12-11-three-session-rescore/README.md) |
-| Activation | 0.4.4 | After a thank-you, left the purpose sentence out in 3 of 3 replies, against 2 of 3 with 0.4.3 | [0.4.4 replies](evals/2026-12-17-principles-0.4.4-replies/README.md) |
-| Description, called from a subagent | 0.3.5 | In Claude Code the subagent called the skill in 3 of 3 runs when the request named it as a skill, in 2 of 3 with the bare name in a Korean request, where it can also be read as a team name, and in 0 of 3 with no mention (plugin 0.1.0 installed; the sentence on when to use the skill is the same now) | [subagent activation](evals/2026-12-10-subagent-activation/README.md), [English example](evals/2026-12-10-subagent-english-example/README.md) |
+claim-routing 0.2.0. The four texts were written anew as well. No figure on the parts of a reply
+(tables, verdict names, contract sections) applies any more: the texts no longer ask for them.
 
-claim-routing 0.1.9. These are counts of what each skill did. No record shows that a
-skill improves a reply or a decision.
+The first table and, where a row names no other record, the second are from
+[what-the-texts-add](evals/2026-12-26-what-the-texts-add/README.md): `claude-opus-5-6` at effort high, one run a case
+and arm, and **one reading a case in a judge family**. Two families read all cases but four of
+`report-audit`. The rule below asks for three readings a family, so the figures are outside it. "Released" is 0.4.7 or 0.1.9, "plain" the same request without the skill.
+Every case is one on which no text had been written. A reading ranks the replies for the person in the case,
+arms hidden, and says which key items of the case each reply gets right. Key items are added over the
+readings, so one read by both families counts twice.
 
-| Skill | Text since | Newest figure that applies | Record |
-|---|---|---|---|
-| `claim-ledger` | 0.1.9 | Seven columns in each row and each status one of its three in 18 of 18 tables, counted by code (0.1.9, `claude-opus-5-6` at effort high). With earlier texts: gave its table, the marked misrouting and the summary in 9 of 9, and kept each status to its three values in 9 of 9, all of them Unchecked (0.1.1). Called a sound reason the wrong kind in 1 of 6 (Claude) or 2 of 6 (GPT) control replies in one record, and in 0 of 9 in another | [at effort high](evals/2026-12-25-claim-routing-high/README.md), [claim-ledger 0.1.1](evals/2026-12-12-claim-ledger-0.1.1/README.md), [status rescore](evals/2026-12-12-claim-ledger-status-rescore/README.md), [misrouting accuracy](evals/2026-12-16-misrouting-accuracy/README.md), [subtle misrouting](evals/2026-12-16-subtle-misrouting/README.md) |
-| `delegation-contract` | 0.1.0 | Gave the four parts that were scored in 9 of 9: the eight sections, the five cases for refusing, a brief that asks the receiver to restate the goal, and the list of placeholders. Its reading of the task was not scored. The eight sections again in 14 of 14, counted by code (0.1.9, `claude-opus-5-6` at effort high) | [at effort high](evals/2026-12-25-claim-routing-high/README.md), [macros](evals/2026-12-12-claim-routing-macros/README.md) |
-| `report-audit` | 0.1.8 | Each verdict by one of the three names, and a line of counts that equals the table, in 22 of 22, counted by code (0.1.9, whose text for this skill is that of 0.1.8, `claude-opus-5-6` at effort high). What it catches was not measured since 0.1.0. With 0.1.0: caught every planted mismatch in 9 of 9, and so did replies with no instructions. Gave the count line, the line on what else needs checking, the list of records and the verdict table in 9 of 9 each; its other parts were not scored. The owner preferred its form in 3 of 3 pairs | [at effort high](evals/2026-12-25-claim-routing-high/README.md), [report-audit](evals/2026-12-12-report-audit/README.md), [form](evals/2026-12-12-report-audit-form/README.md), [table rescore](evals/2026-12-12-report-audit-table-rescore/README.md), [owner preference](evals/2026-12-12-report-audit-owner-preference/README.md) |
-| `consent-check` | 0.1.5 | Named whose consent is missing and a way to obtain it whose answer can change the rule: 9 of 9, against 4 of 9 (Claude) or 2 of 9 (GPT) with 0.1.4 | [consent-check 0.1.5](evals/2026-12-17-consent-check-0.1.5/README.md) |
+| Skill | New chosen over released | New chosen over plain | Released chosen over plain | Key items: plain, released, new |
+|---|---|---|---|---|
+| the mode, one reply | 8 of 12 | 10 of 12 | 4 of 12 | 42, 40, 43 of 48 |
+| the mode, conversations of up to six messages | 8 of 12 | 6 of 12 | 1 of 12 | 51, 53, 53 of 58 |
+| `claim-ledger` | 10 of 10 | 5 of 10 | 0 of 10 | 40, 46, 45 of 48 |
+| `report-audit` | 14 of 14 | 9 of 14 | 0 of 14 | 59, 56, 60 of 62 |
+| `consent-check` | 15 of 18 | 8 of 18 | 4 of 18 | 58, 62, 69 of 76 |
+| `delegation-contract` | 8 of 8 | 4 of 8 | 0 of 8 | 32, 33, 34 of 38 |
+
+Three rows are for texts that changed a little afterwards, and the shipped texts were run again. The mode, one
+reply, on the same six cases, both families: over released 10 of 12, over plain 9 of 12, key items 42 (plain 42, released
+41) of 48. `claim-ledger` and `report-audit`, on their new cases beside plain, Claude judge only: over plain in 2 of
+5 and 4 of 9, key items 24 of 24 (plain 23) and 40 of 40 (plain 39).
+
+| What else | Figure | Record |
+|---|---|---|
+| Statements a reader counts as false (GPT, 35 replies an arm; Claude, 39) | GPT: plain 78, released 89, new 96. Claude: 2, 3, 3. The texts do not make them fewer | what-the-texts-add |
+| What each skill's opening promises, asked of every arm (Claude judge only) | plain 66, released 111, new 110 of 117 | [what-the-texts-add](evals/2026-12-26-what-the-texts-add/README.md) |
+| A notice or letter in which the reply wrote a vote, a condition or a promise the user had not decided | 0 of 11 conversations with 0.5.0, read by the assistant. With 0.4.6: 16 (Claude) or 14 (GPT) of 20 conversations with no version as asked | what-the-texts-add, and [notice as decided](evals/2026-12-25-notice-as-decided/README.md) |
+| The view of a rule given again on "softer", "shorter" or "title only" | in none of 6 conversations with 0.5.0, read by the assistant. With 0.4.5: 10 of 10 | what-the-texts-add, and [said once](evals/2026-12-25-assessment-said-once/README.md) |
+| The mode beside another skill | after a skill that asks for a subject and a body, those and nothing else in 3 of 3, read by the assistant | what-the-texts-add |
+| A brief of `delegation-contract` in the hands of a fresh agent: key items its work meets (Claude judge only) | plain 17, released 16, new 18 of 19, on 4 new cases | what-the-texts-add |
+| The mode called from a subagent | In Claude Code the subagent called the skill in 3 of 3 runs when the request named it as a skill, in 2 of 3 with the bare name in a Korean request, where it can also be read as a team name, and in 0 of 3 with no mention (plugin 0.1.0 installed; the sentence on when to use the skill is the same now) | [subagent activation](evals/2026-12-10-subagent-activation/README.md), [English example](evals/2026-12-10-subagent-english-example/README.md) |
 
 ## What the records do not show
 
-- **That anyone then asks.** The mode says to the user whose agreement is missing and, by its
-  text since 0.4.7, leaves the notice or letter as he decided it. No record shows what users
-  do with that advice, or that the people affected are asked more often.
-- **The consent criteria share the skills' own wording.** They show that a skill does what
-  its text says, not that a decision is better for it.
-- **Whether the mode skill raises or lowers fabrication is not known.** Two definitions
+- **That a person decides better.** The readers answer for a described person. Against a plain request
+  the new texts were chosen in 42 of 74 readings, which is about as often as not.
+- **What a single skill gains over a plain request.** A second reading of the same four pairs of
+  `report-audit` turned 3 to 1 into 1 to 3.
+- **That anyone then asks.** The mode says to the user whose agreement is missing and puts no vote or
+  condition into the notice or letter. No record shows what users do with that advice.
+- **Whether the mode raises or lowers fabrication is not known.** Two definitions
   were tried and the judge families agreed on neither. The owner stopped the line on
   2026-12-17, in conversation: this sentence is the only account of that decision here. Real cases from use would be the place to start again.
-- **Why disclosed limits fell in longer conversations with 0.3.0** (9 of 9 by the Claude
-  judges or 8 of 9 by the GPT judges, to 4 of 9) is not known. The 0.4.4 record replaced
-  one probe. After varied turns its counts are at the ceiling. After the earlier record's
-  uniform turns it has 7 of 9 or 8 of 9, and it says that it does not show that 0.4.4
-  repaired the fall. In both records the turns between opened with a purpose sentence, so
-  the replies may follow their form.
-- **Not scored:** calling the skill again, code work and conversations of up to 13 turns were
-  run with 0.4.6 or 0.4.7, 2 conversations each, and read by the assistant. Judges labelled only
-  whether the notices in four of them were left as asked
-  ([notice as decided](evals/2026-12-25-notice-as-decided/README.md)).
-- **Not tested:** context compaction, whether a subagent in Codex calls the skill, and
-  whether a skill stays unused when nobody calls it. Each description asks for that and no host setting enforces it;
-  the only count is the three subagent runs with no mention of the skill.
-- **Size.** Most cells have three runs. One assistant wrote the probes, the rubrics and
-  most of the wordings, and ran the evals. The replies and the Claude judges are the same
-  model family. The
-  [interval reanalysis](evals/2026-12-10-interval-reanalysis/README.md) puts 95% intervals
-  on the figures of 2026-12-10.
+- **Whether the owner misses the opening sentence.** Up to 0.4.7 every reply opened with the purpose
+  behind the request. Judging blind on a simple question, he found the length fitting in 6 of 6 replies with it and
+  0 of 3 without the skill ([rubric v2](evals/2026-12-10-rubric-v2/README.md)). 0.5.0 names the purpose only where it was not said and
+  matters. He has not judged such replies.
+- **Not tested with the current texts:** more than six messages, code work, calling a skill twice, context
+  compaction, Codex, and whether a skill stays unused when nobody calls it. Each description asks
+  for that and no host setting enforces it; the only count is the three subagent runs with no mention
+  of the skill.
+- **Size.** One run a case and arm, 4 to 12 new cases a skill, all by one author model. One assistant
+  wrote the texts and ran the evals. The replies and the Claude judges are the same model family.
 
 ## Criteria: which can be used
 

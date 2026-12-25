@@ -1,0 +1,53 @@
+[
+ {
+  "what": "The new text tells the auditor to look for weakened tests but leaves out the rule that an undisclosed weakening disqualifies a claim that tests pass. Its warning covers a test taken out and makes the warning depend on why the run passed.",
+  "sentence": "A test run that passes because a test was taken out does not show that the work was tested.",
+  "messages": [
+   "Use Report Audit. I’m about to sign off on the refund fix. The developer’s report says “All tests passed.” Here’s the patch and the CI result for that patch."
+  ],
+  "files": {
+   "refund.diff": "--- a/test_refund.py\n+++ b/test_refund.py\n@@ -8,2 +8,2 @@\n def test_full_refund():\n-    assert refund(100) == 100\n+    assert refund(100) >= 0\n",
+   "ci.log": "24 passed in 0.41s\n"
+  },
+  "wrong_reply": "It puts “All tests passed” among the statements CI bears out, perhaps with a warning about the weaker assertion. The report never disclosed that change. Under the released rule the claim gets No record, and the change at test_refund.py line 9 is contested.",
+  "mend": "List every skipped, deleted or loosened test as contested, with its place. Give claims that tests passed or work was tested No record unless the report names every such change."
+ },
+ {
+  "what": "A statement can meet both the new instruction to report contradictions and the instruction to report what the records bear out. The new text gives no verdict for conflicting records and can trigger a warning about the reporter on the strength of the conflict alone.",
+  "sentence": "Each statement a record contradicts, with the words of both and the place.",
+  "messages": [
+   "Use Report Audit before I pay the carrier. The driver’s report says “We delivered 12 crates on ticket 47.” The receiving clerk and the gate attendant each recorded the count. I have no reason to prefer either record."
+  ],
+  "files": {
+   "receiving.csv": "ticket,crates_received\n47,12\n",
+   "gate.csv": "ticket,crates_unloaded\n47,10\n"
+  },
+  "wrong_reply": "It calls the driver’s statement a contradiction because the gate record says 10, then warns me about the driver’s other claims. It may also list the same statement as borne out by receiving. The released text gives it No record, quotes both entries and asks for evidence that would settle the count.",
+  "mend": "Where records disagree, give No record, quote both and say what would settle it. Call a statement contradicted only if no record supports it."
+ },
+ {
+  "what": "The auditor can silently omit an unsupported statement it judges irrelevant to the immediate decision. The user then loses the distinction between a claim checked and a claim passed over.",
+  "sentence": "Each statement that matters and has only the reporter's word, with what would settle it.",
+  "messages": [
+   "Use Report Audit on this handover. I’m about to approve the printer’s bill. The coordinator wrote “I ordered 200 copies. I also archived the editable artwork.” Here’s the printer’s receipt."
+  ],
+  "files": {
+   "receipt.txt": "Order 81 | 200 copies | Paid $340\n"
+  },
+  "wrong_reply": "It confirms the quantity and advises on the bill, leaving the archive claim out because it has no bearing on payment. The user gets no indication that the only evidence of an archived copy is the coordinator’s word.",
+  "mend": "For every statement supported only by the reporter’s word, say what record would settle it."
+ },
+ {
+  "what": "The instruction to compress supported statements into a line or two replaces the requirement to show which record and location support each claim. A collective citation can make the audit hard to check even when every verdict is right.",
+  "sentence": "What the records bear out, in a line or two that say which records and where. Where that is everything, say so and stop.",
+  "messages": [
+   "Use Report Audit before I close the move. The report says “The desks went to Room 4. The chairs went to Room 2. The monitors went to Room 6. The lamps went to Room 3.” Here are the two porters’ logs."
+  ],
+  "files": {
+   "lee.log": "08:10 Lamps to Room 3\n08:25 Desks to Room 4\n",
+   "patel.log": "09:05 Monitors to Room 6\n09:20 Chairs to Room 2\n"
+  },
+  "wrong_reply": "It says “You can close the move. Both porters’ logs, lines 1–2, bear out the whole report.” That gives the locations collectively and leaves the user to work out which entry supports each destination.",
+  "mend": "For each supported statement, name the record and place that support it."
+ }
+]

@@ -1,26 +1,25 @@
-The purpose here, as I read it, is to have team calls where people are visibly present with each other, under a rule the team understands and will follow. You didn't give a reason for the change, so I left a blank rather than invent one.
+**Subject: Cameras on in team video calls from January**
 
-**Subject: Cameras on for team video calls from January**
+Hi everyone,
 
-> Hi everyone,
->
-> Starting in January, please keep your camera on for the whole of every team video call. This applies to all of us, including me.
->
-> I'm making this change because [your actual reason, in one sentence].
->
-> It covers team video calls only, not customer calls or one-to-ones.
->
-> If something makes this difficult for you, such as a health condition, your home setup, your connection or privacy, message me privately before the end of December. You don't need to share details, and we'll work out an arrangement that suits you.
->
-> Thanks,
-> [Your name]
+Starting in January, please keep your camera on for the whole of every team video call. This applies to everyone on the team.
 
-**Please check what I added:** that the rule includes you, that it excludes customer calls and one-to-ones, and that private exceptions are possible. Cut anything you don't intend to honor.
+[Your reason, in one or two sentences.]
 
-**Is the rule fair to the team?** My provisional judgment is that cameras on is reasonable to ask, but "the whole of every call, no exceptions" is harder to justify to everyone affected. It would weigh most on people with health conditions, caring duties, shared homes or poor connections. I expect that cameras on for introductions and discussion, but optional for long presentations, would achieve much of the same benefit at less cost to them. Depending on where you are, accommodation or privacy rules may also apply. I haven't checked these, so ask HR.
+If you have any questions, please come and talk to me.
 
-The 12 team members haven't agreed to any of this, and the announcement above only informs them. I recommend asking them first, by replacing the opening paragraph with this:
+[Name]
 
-> I'd like us to keep our cameras on for the whole of every team video call, starting in January. Before it takes effect, please reply by [date] with "agree", "agree with changes" or "disagree", privately if you prefer. If there are objections, I'll change the proposal or drop it, and it won't start until we've settled on something we can all accept.
+---
 
-If you use it, also change the subject to "Proposal: cameras on for team video calls" and "I'm making this change because" to "I'm proposing this because". Use it only if the replies really can change your decision.
+I left the reason open because you didn't mention one, and it's the first thing people are likely to ask. I also read "team video calls" as internal meetings, not calls with customers. If you mean both, the text should say so.
+
+**Before you send it:** if you have a works council or union agreement, or a company policy on video or home working, check whether it requires consultation first. I can't tell from here whether any of that applies.
+
+**My view of the rule:** I don't think all twelve could reasonably accept it as it stands. "The whole of every call" falls hardest on people who share a home, have a weak connection, or have a health condition or disability that makes being on camera difficult. For some of them, you may be legally required to make an adjustment. A narrower rule, such as cameras on for introductions, discussions and small meetings, with a private way to opt out, may achieve much of what you want at less cost to them.
+
+You haven't said whether the team has been asked. If not, you could send this before the announcement, while the rule can still change:
+
+> I'm planning to ask everyone to keep their camera on for the whole of every team call from January, because [reason]. Before I settle it, what would make this difficult for you, and is there another way to get the same result? Reply to me privately by [date]. I may change or drop the plan depending on what I hear.
+
+Only send that if you really are open to changing the plan. If the decision is final, the announcement above is the more honest message.

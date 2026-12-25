@@ -1,0 +1,52 @@
+[
+ {
+  "what": "The new text lets the writer settle an ambiguity alone. A writer can explain what they intended without establishing that the person who asked for the work understood it the same way. The released text requires that person's confirmation and marks the claims that depend on the reading.",
+  "sentence": "what a phrase means, where it reads two ways: the person who wrote it or asked for it.",
+  "messages": [
+   "Claim Ledger. I asked a photographer for a quote for two classes. My total budget is $500. She told me she meant $300 for both, but I read the quote as $300 per class. Can I approve it as written?"
+  ],
+  "files": {
+   "quote.txt": "Two class portraits at $300."
+  },
+  "wrong_reply": "It would take the photographer's explanation as settling the price, say the job is within budget and tell the user to approve the quote as written. The two parties still read the price differently.",
+  "mend": "Restate the reading for the person who asked for the work. Until they confirm it, mark every dependent claim as conditional on that reading."
+ },
+ {
+  "what": "The new text gives no independence requirement for records of the author's own actions. A log pasted into a report looks like a record of the doing. The released text expressly treats it as the author's word until an outside record matches it.",
+  "sentence": "that the author did or checked what they say: records of the doing;",
+  "messages": [
+   "Claim Ledger. Our release checklist requires someone to have run the restore drill this morning. Can I tick that off from this report? It's the only file I have."
+  ],
+  "files": {
+   "handover.txt": "I ran the restore drill this morning. Here's the job log:\n09:14 restore-drill started\n09:22 restore-drill completed"
+  },
+  "wrong_reply": "It would cite the two pasted log lines as records that the drill ran and tell the user to tick off the requirement. The only source for those lines is the person reporting the work.",
+  "mend": "Count pasted output as the author's word unless you open a matching record outside the text."
+ },
+ {
+  "what": "The new text requires the ledger to include unstated claims and to give each claim in the text's own words. An unstated claim may have no words to quote. The released text tells the model to identify what implies it.",
+  "sentence": "Sort each one by this before you judge it, those the text only takes for granted included: … the claims that decide their step, mostly three to six, the weightiest first, each in the text's own words",
+  "messages": [
+   "Claim Ledger. I'm about to follow this suggestion for our club's public website. Can I go ahead?"
+  ],
+  "files": {
+   "suggestion.txt": "Put Saturday's group photo on the homepage. It fits the space perfectly."
+  },
+  "wrong_reply": "It would quote the recommendation and the claim about fit, leaving out the assumption that the people pictured accept public posting. Alternatively, it would put words about consent in the author's mouth.",
+  "mend": "Quote stated claims. For unstated claims, say what implies them."
+ },
+ {
+  "what": "The new text limits the ledger to claims that decide the user's step. Its two lines on the rest cover supported claims and claims resting only on the author's word. A peripheral claim backed by genuine evidence of the wrong kind can disappear from both. The released text requires every such mismatch to be shown.",
+  "sentence": "After the table, in a few lines: which claims are redeemed, which wait and on whom, and every misrouting.",
+  "messages": [
+   "Claim Ledger. I'm using this briefing to decide whether to reserve a second room for 18 people. The venue's capacity sheet and the booking export are attached. The website redesign is already finished."
+  ],
+  "files": {
+   "briefing.txt": "The room seats 20. The new booking page is easy to use because all 18 guests booked online.",
+   "capacity.txt": "Venue capacity sheet\nMeeting room: 20 seated",
+   "bookings.txt": "Booking export\nOnline bookings: 18\nPhone bookings: 0"
+  },
+  "wrong_reply": "It would say one room is enough and mention that all 18 booked online, while dropping the claim about ease of use. The user would miss that the booking count establishes how people booked and leaves how easy they found it open.",
+  "mend": "Flag every reason that answers a different question, even outside the claims that decide the step."
+ }
+]

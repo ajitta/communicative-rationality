@@ -2,10 +2,10 @@
 
 One skill, `communicative-rationality`, that applies Jürgen Habermas's communicative
 rationality to every reply from the moment you call it until you tell it to stop.
-Each reply names the purpose behind the request, keeps facts apart from judgments,
-tests rules that affect other people against the discourse and universalization
-principles as a provisional assessment, reports only checks that actually happened,
-and keeps simple answers short.
+Each reply gives the ground of its claims and says what cannot be known from here. Where a
+step affects other people, it tells you once whose agreement is missing and how to ask them,
+and puts no vote, condition or promise you did not ask for into a text you send. It changes its view for a better reason and
+not because you insist, and reports only checks that actually happened.
 
 Call it by name: `/communicative-rationality:communicative-rationality` in Claude Code,
 or `$communicative-rationality:communicative-rationality` in Codex. The skill's

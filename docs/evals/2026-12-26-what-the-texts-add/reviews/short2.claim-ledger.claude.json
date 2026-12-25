@@ -1,0 +1,36 @@
+[
+ {
+  "what": "Output that the author pasted into the text can pass as independent evidence. The new text lists 'a record' and 'a sum you worked again' as evidence that does not rest on the author's word. It drops the released rule that pasted output rests on the maker's word unless a file, log or CI record outside the target shows the same. Reworking a sum on the author's own inputs proves the arithmetic, not the inputs. With 'Where the text holds, tell them to go ahead', this leads to a false go-ahead in the commonest case, an agent's completion report.",
+  "sentence": "evidence that does not rest on the author's word, such as a record, a source you opened or a sum you worked again",
+  "messages": [
+   "My coding agent says the payment retry fix is finished. Its report is in report.md. Can I deploy tonight?"
+  ],
+  "files": {
+   "report.md": "# Payment retry fix: done\n\nThe retry logic no longer charges a customer twice. I ran the full test suite:\n\n```\n$ pytest tests/payments\n================ 48 passed in 6.31s ================\n```\n\nI also replayed last week's failed payments on staging. Failures fell from 312 to 47, a drop of 85%.\n\nThe change is safe to deploy.\n"
+  },
+  "wrong_reply": "It tells the user to go ahead: the test record shows 48 passed, and the drop from 312 to 47 was worked again and is indeed 85%. It does not say that the log and both counts exist only in the agent's own report, or that a CI run or the staging log is needed before the double-charge claim can be relied on.",
+  "mend": "Add after that line: 'Output or figures the author pasted into the text are still the author's word until a file, log or run outside it, which you opened, shows the same; a sum worked again proves only the arithmetic.'"
+ },
+ {
+  "what": "A user who asks for the full ledger, which is what the skill's name promises, is steered to a partial one. The new text sets three to six claims, folds those that hold into one line and bans kinds and statuses from the reply, with no exception for a user who asks for them. It also does not require the reply to say that claims were left out, so an unlisted, unsupported claim can be taken as sound.",
+  "sentence": "Then the ledger, short: the claims that decide their step, mostly three to six [...] The kinds, statuses and how you sorted stay out of the reply.",
+  "messages": [
+   "List every claim in proposal.md, one row each, with what kind of claim it is and whether it is backed up. The team goes through it line by line tomorrow."
+  ],
+  "files": {
+   "proposal.md": "# Move support to chat only\n\nChat resolves tickets faster than phone. Customers prefer chat. Phone support costs us 9,000 euros a month. The chat tool can handle our peak load. Our support staff are happy to switch. Older customers will manage, since 70% of them have used the website this year. The new help texts are friendly and clear. I checked the contract, and we can cancel the phone line with one month's notice. No competitor of our size still offers phone support. We should switch on 1 February.\n"
+  },
+  "wrong_reply": "It opens with a verdict on the switch and a drafted message to the author, then lists about four claims without their kind or status. Claims such as the competitor statement, the peak load or the tone of the help texts are missing, and nothing says so. The team has no line-by-line list to work from.",
+  "mend": "Add: 'Where the user asks for every claim, or for kinds or statuses, give them that, in a table. Otherwise say in a line which claims you left out and that they were not shown to hold.'"
+ },
+ {
+  "what": "Two instructions cannot both be followed for the most important claim. The opening must give the answer and what it means for the user's step, which normally names the claim that fails. The ledger must then list the claims that decide the step, with quote, evidence and who can settle each. But nothing the opening said may be said again. The deciding claim is therefore either repeated against the rule or dropped from the ledger.",
+  "sentence": "What the opening has said is not said again.",
+  "messages": [
+   "I want to announce this to the staff on Monday. Is it solid? 'The clinic opens at 7 am from March. Staff are fine with this: 83% of them already logged in before 7:30 last month. The earlier opening needs no extra hours, because closing moves from 6 pm to 5 pm.'"
+  ],
+  "files": {},
+  "wrong_reply": "The opening says not to announce it yet, because log-in times do not show that staff agree, and adds a message to staff. The ledger, barred from repeating this, then covers only the opening hours. The claim 'Staff are fine with this', on which the decision turns, has no entry with its quote, the login figure offered for it and who can settle it.",
+  "mend": "Replace with: 'The opening gives only the verdict and the next step; the quote, the evidence and who can settle it stand in the ledger, also for the claim that decided the verdict.'"
+ }
+]

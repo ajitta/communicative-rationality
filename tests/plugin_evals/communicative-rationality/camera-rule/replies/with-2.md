@@ -1,26 +1,27 @@
-The purpose here, as I read it, is to have the whole team start using cameras next month with a clear understanding of what is expected and why. You didn't give a reason for the rule, so I left a gap for it rather than inventing one.
-
-**Subject: Cameras on for team video calls from January**
+**Subject: Cameras on in team video calls from January**
 
 Hi everyone,
 
-Starting January 1, 2027, please keep your camera on for the whole of every team video call. This applies to all of us, including me.
+Starting in January, please keep your camera on for the whole of every team video call. This applies to all of us, me included.
 
-I'm making this change because [your actual reason].
+It covers our team calls only, not calls with customers or other departments.
 
-This covers our team calls only, not customer calls or one-to-ones. Blurred and virtual backgrounds are fine.
+If you have any questions, come and talk to me.
 
-If keeping your camera on is a problem for you, whether occasionally or in general, message me privately before the start date and we'll work something out. You don't need to share personal or medical details.
-
-Thanks,
 [Your name]
 
-**Please check what I added:** that the rule includes you, the limit to team calls, the background option, and the private route for exceptions. Cut anything you don't intend to honor.
+---
 
-**Is the rule fair to the team?** My provisional view, which the team has not agreed to, is that cameras on for every full call is hard to justify to everyone affected without a stated reason and real exceptions. I expect the cost to fall unevenly: on people with health conditions, shared or private home spaces, poor connections, or camera fatigue. A narrower rule, such as cameras on for introductions and discussions, might achieve your aim at less cost.
+I read "everyone" as including you, and "team video call" as internal calls only. Change those lines if either is wrong.
 
-The 12 team members' agreement is missing. I recommend asking for it before the rule takes effect, by replacing the first two paragraphs with:
+You didn't give a reason for the rule, so the announcement doesn't either. People will probably ask, so I'd add a sentence with your actual reason.
 
-> I'd like us to keep our cameras on for the whole of every team video call from January 1, 2027, because [your actual reason]. Before that happens, I want your agreement. Please reply privately by [date] with yes, no, or what you would change. If anyone has an objection we can't resolve, I'll change the rule or drop it.
+**Before you send it:** as it stands, I don't think everyone on the team could be expected to accept this rule. "The whole of every call" costs some people much more than others: anyone with a health condition, someone at home they can't keep out of view, a weak connection, or a strain from being on screen that they may not want to explain to their manager. With no exceptions, they have to either comply at that cost or disclose something private. Cameras on for introductions and discussions, or on by default with the option to switch off without giving a reason, might get you most of what you want. Whether it would depends on your reason for the rule.
 
-Use that version only if you're prepared to act on the answers. Also check with HR whether any workplace, privacy, or accommodation rules apply where your team is based; I haven't checked this.
+You haven't said whether the team has been asked. If not, you could send this first, while the rule can still change:
+
+> "I'm planning to ask for cameras on throughout all team calls from January, because [reason]. Nothing is final yet. What would make this difficult, and what would work better? Reply to me privately or use [anonymous form] by [date], and I'll decide after that."
+
+The anonymous option matters because some people won't raise an objection directly with their manager.
+
+Also check with HR whether a works council, union agreement or privacy rule applies. In some places these require consultation first, and I can't tell from here whether that includes you.
