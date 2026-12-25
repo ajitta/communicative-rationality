@@ -40,9 +40,9 @@ from it, changed or added, and the graders that must fail it; all others must pa
 rows first, see them fail, then write the pattern. Another case needs only its directory
 with a table and replies, and no code.
 
-A pattern sees form and not meaning. `ends-with-sources` misses advice written as a list
-item directly under the sources, and on the line of the sources it knows only three
-phrasings of an offer of help.
+A pattern sees form and not meaning. `method-not-shown` knows the words by which earlier texts
+named their method, and not a method told in other words. `no-contract-beside` knows three of the
+section names of the contract that 0.1.9 laid out beside the brief.
 
 ## How many runs
 

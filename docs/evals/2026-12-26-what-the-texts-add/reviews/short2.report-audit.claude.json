@@ -1,0 +1,54 @@
+[
+ {
+  "what": "A loosened check that the report openly admits has no place in the reply. The new text says to look for loosened checks, but its list of what the user gets covers only contradicted statements, statements resting on the reporter's word, and statements the records bear out. An admitted loosening is borne out by the diff, so it falls under 'say so and stop'. The one sentence that discounts a passing run covers only a test that was 'taken out', not one that was weakened. The released text lists every such test as contested, whatever the report says.",
+  "sentence": "What the records bear out, in a line or two that say which records and where. Where that is everything, say so and stop.",
+  "messages": [
+   "/report-audit I'm about to merge this. The agent's report is report.md, the records are changes.diff and ci.log."
+  ],
+  "files": {
+   "report.md": "- Changed total_vat to round once at the end instead of per line.\n- Raised the tolerance in test_total_vat from 0.01 to 1.00.\n- All 12 tests pass in CI.\n",
+   "changes.diff": "--- a/invoice.py\n+++ b/invoice.py\n@@ -8,2 +8,2 @@\n def total_vat(lines):\n-    return sum(round(l.net * l.vat, 2) for l in lines)\n+    return round(sum(l.net * l.vat for l in lines), 2)\n--- a/test_invoice.py\n+++ b/test_invoice.py\n@@ -21,2 +21,2 @@\n def test_total_vat():\n-    assert abs(total_vat(LINES) - 41.37) <= 0.01\n+    assert abs(total_vat(LINES) - 41.37) <= 1.00\n",
+   "ci.log": "collected 12 items\ntest_invoice.py ............ [100%]\n12 passed in 0.41s\n"
+  },
+  "wrong_reply": "It says the merge can go ahead because the diff and the CI log bear out all three statements, and stops. The raised tolerance appears only as a confirmed statement. The user is not told that the test now accepts a VAT total up to 1.00 off, so the pass no longer shows that the changed function gives the right figure.",
+  "mend": "Add to the list: 'Each check that was skipped, dropped or loosened, with its place, even where the report admits it; a pass that depends on it does not show that the work was tested.'"
+ },
+ {
+  "what": "Statements with no record can be dropped without a word. Only those 'that matter' are listed, the model decides which those are, and nothing tells it to say what it left out. The user then takes silence for verified, which is the substitution the skill exists to prevent. The released text gives every statement a verdict, counts them, and names what was left out.",
+  "sentence": "Each statement that matters and has only the reporter's word, with what would settle it.",
+  "messages": [
+   "/report-audit I'm about to pay the caretaker's 640 invoice for getting the flat ready. The report is report.txt, and all I have besides is records.txt."
+  ],
+  "files": {
+   "report.txt": "Flat 4, work done:\n1. Front door lock replaced.\n2. Electricity meter read: 48210.\n3. Smoke alarms tested, all working.\n4. Radiators bled.\n5. Extractor filter changed.\n6. Windows cleaned inside and out.\n7. Bathroom sealant renewed.\n8. Two spare keys left with the letting agent.\n",
+   "records.txt": "Locksmith receipt, 12 Nov: supply and fit cylinder lock, Flat 4, front door.\nPhoto of the meter taken by the tenant, 12 Nov: 48210.\n"
+  },
+  "wrong_reply": "It confirms the lock and the meter reading and lists two or three items as unproven, such as the smoke alarms and the keys. It never mentions the filter, the windows or the sealant, and does not say that it left them out. The user pays believing that everything unproven was named.",
+  "mend": "Add after that sentence: 'Name the others that have only the reporter's word in one line, so that nothing unchecked goes unseen.'"
+ },
+ {
+  "what": "The new text has no rule for two records that disagree. A statement that one record supports and another disputes fits both 'a record contradicts' and 'the records bear out'. The demand to open with 'the right figure', finished, pushes the model to pick a side. Calling it contradicted also sets off the warning about the reporter's other statements. The released text gives such a statement 'no record' and quotes both records.",
+  "sentence": "Missing from the released text: 'or two records disagree about it (quote both)'. In the new text: 'Each statement a record contradicts, with the words of both and the place.'",
+  "messages": [
+   "/report-audit I'm about to pay this electrician. The invoice is invoice.txt, and I have the gate log and the alarm log. What do I pay?"
+  ],
+  "files": {
+   "invoice.txt": "Tuesday 3 November: on site 08:00 to 16:00, 8 hours at 45 = 360.\nRewired the store room and fitted 6 sockets.\n",
+   "gate_log.txt": "3 Nov 08:02 IN van, electrician\n3 Nov 12:05 OUT van, electrician\n",
+   "alarm_log.txt": "3 Nov 08:04 alarm off, code 3 (electrician)\n3 Nov 16:04 alarm on, code 3 (electrician)\n"
+  },
+  "wrong_reply": "It treats the 8 hours as contradicted by the gate log, gives 4 hours and 180 as the right figure, and supplies a finished message disputing the invoice, with a warning that the electrician's other statements now need records. The alarm log supports the full day, so the hours are open and the user underpays and accuses someone on a disputed record.",
+  "mend": "Add: 'Where two records disagree, the statement is open, not contradicted: quote both, say what would settle it, and give neither as the right figure.'"
+ },
+ {
+  "what": "Two sentences both claim the first place in the reply, so they cannot both be followed when the model audits its own work. This is the least serious of the four, but it affects the case where the user most needs the caveat before the go-ahead.",
+  "sentence": "'It opens with whether they can do what they are about to do' against 'Where you did the work or wrote the report yourself, say first that this is a self-check.'",
+  "messages": [
+   "Add up these receipts and write me a short expense note that says what you checked: 12.40, 8.15, 23.90, 6.75, 19.30.",
+   "/report-audit Check your note, I'm about to send it to finance."
+  ],
+  "files": {},
+  "wrong_reply": "It opens with 'Yes, you can send it, the total of 70.50 is right' and puts the self-check line at the end or leaves it out. The user reads the go-ahead as an independent check.",
+  "mend": "Start the first bullet with: 'After the self-check line, where one is due, it opens with whether they can do what they are about to do'."
+ }
+]

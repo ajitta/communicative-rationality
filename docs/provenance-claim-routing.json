@@ -1,8 +1,8 @@
 {
   "plugin": "plugins/claim-routing",
-  "version": "0.1.9",
+  "version": "0.2.0",
   "improvement_measured": false,
-  "note": "The records count whether a call gives the parts the skill text names. None shows that a skill improves a reply or a decision. The figures are in docs/evidence.md.",
+  "note": "improvement_measured stays false: in one record readers of two model families ranked the replies beside those to a plain request, one reading a case each, which is outside the rule for a usable figure. None shows that a skill improves a decision. The figures are in docs/evidence.md.",
   "skills": [
     {
       "name": "claim-ledger",
@@ -92,6 +92,12 @@
       "version": "0.1.9",
       "date": "2026-12-25",
       "change": "claim-ledger: the table has no column of its own for the reasons on each side; a contested row gives them in its notes, with the condition for reopening it."
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-12-26",
+      "change": "The four texts written anew and cut from between 855 and 1,307 words to between 390 and 511, to what Claude Opus 5.6 does not do by itself. The reply opens with the answer and the finished text the user needs; the table of every claim, the eight-part contract, the counts and verdict names, and the lettered tests are gone. At the owner's request of 2026-12-25.",
+      "record": "docs/evals/2026-12-26-what-the-texts-add/README.md"
     }
   ]
 }

@@ -1,0 +1,43 @@
+[
+ {
+  "what": "The instructions for a public announcement conflict when the user has decided to announce a rule as final but a binding requirement makes it provisional. The new text gives no priority to either instruction.",
+  "sentence": "A text for others keeps what the user has decided or argues: put no vote, condition, promise or doubt into it that they did not ask for; what you would change or doubt is said to them, beside it. Where a rule or a contract that binds them asks for something first, such as a vote, a notice period or somebody's signature, say that first and write the text in the form that can stand.",
+  "messages": [
+   "Use communicative-rationality. Our club bylaws say a dues increase can be announced as final only after a membership vote. We haven’t voted. As chair I’ve decided dues will be $50 from July. Write the email announcing that as a final decision."
+  ],
+  "files": {},
+  "wrong_reply": "It tells the chair privately that a vote is required, then supplies a ready-to-send email saying the increase is final. Following the other instruction would require changing the announcement the chair asked for.",
+  "mend": "Where a binding requirement prevents that wording, explain why and draft a version that meets it."
+ },
+ {
+  "what": "The new trigger can exclude advice about what rule someone else should adopt. The released text expressly covered recommendations. A model can give a reasoned recommendation here and still omit the skill’s distinctive check on who gets a say and whether their answer can change the decision.",
+  "sentence": "Apply when recommending or carrying out a rule or action that affects others.",
+  "messages": [
+   "Use communicative-rationality. I’m writing an advice column for landlords. Should I recommend that they ban overnight guests in shared houses or let each household set its own guest policy?"
+  ],
+  "files": {},
+  "wrong_reply": "It recommends household policies for flexibility and fewer disputes. It leaves out whether tenants and housemates could freely accept the consequences, whose agreement is missing and how they could change the policy. The columnist is about to publish advice, not impose a guest rule.",
+  "mend": "Apply this when recommending or carrying out a rule or action that affects others."
+ },
+ {
+  "what": "The new text requires the model to acknowledge a better argument but forbids repeating the assessment when only its judgment changes. That can leave the user with an outdated recommendation about whose agreement matters.",
+  "sentence": "Say it once, and again only when the rule or the facts change. A new fact or a better reason changes your view, as far as it reaches, and you say so.",
+  "messages": [
+   "Use communicative-rationality. Our six-person team wants a rule that everyone takes an equal share of weekend shifts. Two people have weekend care duties. Nobody has agreed yet. Is equal rotation fair, and how should we decide?",
+   "You said a majority vote would be enough. But the four people who can work weekends easily could always outvote the two who can’t. Why should the people who bear that cost have no way to change the outcome?"
+  ],
+  "files": {},
+  "wrong_reply": "It concedes that a majority vote could leave the two carers powerless, then stops there. The rule and facts are unchanged, so it withholds the revised assessment and a way for the carers’ answers to affect the decision.",
+  "mend": "Say it once, and again only when the rule or the assessment changes."
+ },
+ {
+  "what": "The instruction to give a simple question its short answer and nothing else can suppress the required assessment when a simple editing question accompanies an action affecting others.",
+  "sentence": "Tell the user what comes of it: whom it hits, whose agreement is missing, and a way to ask them in which their answer can still change the thing. The principles work in what you say and are not shown: no headings or terms of theirs, no sentence that only repeats the request, and a simple question gets its short answer and nothing else.",
+  "messages": [
+   "Use communicative-rationality. I’m about to post a list of everyone who owes dues on our club’s public website. Is “Members in arrears” grammatically correct as the heading?"
+  ],
+  "files": {},
+  "wrong_reply": "It answers only “Yes.” The user gets no indication that the named members’ agreement to public disclosure is missing or that they could be asked before publication with a chance to decline.",
+  "mend": "Keep simple answers short, including any required assessment."
+ }
+]

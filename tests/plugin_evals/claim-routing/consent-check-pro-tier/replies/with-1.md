@@ -1,62 +1,50 @@
-## The decision as I read it
+**Don't go ahead as planned. You can give everyone Pro at their current price for three months, but the $12 renewal has to wait for each customer's yes.** Not opting out may only mean they missed the email.
 
-You will move every existing customer to Pro without asking them first. They keep their current price for three months, then are charged $12 a month unless they act to stop it.
+- **Can go now:** the three months of Pro, if customers lose nothing they have today and can switch back at any time.
+- **Has to wait:** any $12 charge, until that customer has chosen it. Without a choice, they return to their current plan and price.
+- **Hard to undo:** the first $12 charge to someone who never agreed. You can refund the money, but not the overdraft or the lost trust. Retiring the old plan or making the migration one-way would also remove their way back.
 
-**My assumptions, which you should correct if wrong:**
-- $12 is more than at least some customers pay now.
-- Customers haven't asked for the move.
-- You haven't said whether or when they'll be told, or whether opting out returns them to their current plan or ends their service. The second point matters most.
+## Changed plan
+1. Keep the old plan running, and test moving accounts back before moving anyone over.
+2. Send the notice below, and show the same choice in the product and on the billing page.
+3. Remind people 30 days and 7 days before the end date.
+4. On the end date, charge $12 only to those who chose Pro. Everyone else goes back automatically.
 
-## Who is affected
+## Notice to customers
+This is accurate only if you adopt the plan above. Fill in the brackets before sending.
 
-All objections below are **simulated**: they show what to ask and are not evidence of what anyone thinks.
+> **Subject: Pro for three months at your current price**
+>
+> Hi [name],
+>
+> From [start date] to [end date], your account will have Pro, which adds [features]. You'll keep paying your current price of [price].
+>
+> **You don't need to do anything.** On [end date], you'll go back to your current plan at [price], unless you choose to keep Pro.
+>
+> **To keep Pro:** choose it at [link]. It costs $12 a month from [end date], and you can cancel at any time at [link].
+>
+> **If you'd rather not have Pro now:** switch back in one click at [link].
+>
+> **If you go back to your current plan:** [what happens to anything made with Pro features].
+>
+> We'll remind you before [end date]. Questions? Reply to this email and a person will answer.
+>
+> [Company]
 
-| Party | Strongest objection (simulated) |
-|---|---|
-| Customers content with their current plan | "I chose a plan and a price. You changed both and treated my silence as a yes." |
-| Customers who miss the notice or rarely log in | "I found out from my bank statement." |
-| Customers on tight budgets | "The increase matters to me, and you made avoiding it my job." |
-| Customers who rely on the current plan | "If opting out means losing the service, it isn't a choice." |
-| People who pay for someone else's account | "The notice went to the user, but I pay the bill." |
-| Support and billing staff | "We'll handle the anger and refunds for a decision we didn't make." |
+## Whose agreement is missing
+These objections are my guesses, not things customers have said:
 
-## Criteria
+- **People who never see the notice:** "You charged me more because I missed an email."
+- **People who rarely log in:** "I barely use this, and now it costs more."
+- **People who pay but don't use it, such as a finance team or parent:** "Nobody asked the person whose card it is."
+- **People on tight budgets or promised a price:** "I signed up for that price, and you made keeping it my job."
+- **Your support team:** "We'll handle the angry calls and refunds for a decision we had no say in."
 
-You mention conversion projections, but no threshold, stop date or acceptable complaint or refund rate. You also don't say who agreed to the projections as a measure, so I count that agreement as missing. Nothing shows that customers or support staff were included.
+**How to ask:** before fixing the dates, talk to about 15 customers, including inactive ones, payers who aren't users, and people on the oldest prices. Show them the offer and ask what would make it unfair. Ask support too. Decide beforehand what you would change, such as the price, the timing, or whether to launch at all. After that, each customer's own choice decides whether they pay.
 
-## Tests (provisional, not consent)
+## What your reasons show
+The conversion projections show that this works for you, and legal sign-off speaks to whether it's allowed; neither gives customers a reason to accept it. The reasons that count for them are three months of extra features at no added cost and, if they find it worth $12, Pro itself.
 
-- **(D), acceptance in reasoned discussion: fails as designed.** Customers could plausibly accept a free three-month trial. They have little reason to accept that doing nothing commits them to a new charge, when an opt-in would give interested customers the same benefit.
-- **(U), universalization: not applied.** This is a commercial decision and doesn't set a moral rule.
-- **Inherited rule: not applied.** You name no earlier rule that this keeps.
-- **Publicity: likely fails if the projections count on inaction.** Would customers still accept it if told, "We expect many of you to pay because you won't opt out"? If not, that part of the plan is strategic: it works through what customers don't notice. Check how much projected conversion comes from active choice and how much from silence.
-
-## Misrouted reasons
-
-- **"Conversion projections look great"** suggests the plan will work, not that it is acceptable to customers. Under opt-out, conversion also counts people who never decided.
-- **"Legal signed off"** is relevant to whether the plan keeps the rules that protect customers, but doesn't stand in for their consent. Confirm that the review covered this exact flow, including auto-renewal, notice and every region where you have customers.
-
-## Whose consent is missing, and how to get it
-
-- **All existing customers, for the $12 charge:** ask for an explicit yes. Without one, they return to their current plan and price when the trial ends.
-- **Customers relying on the current plan:** tell them before the move, with a one-click way to decline and keep what they have.
-- **Third-party payers:** ask the billing contact, not only the user.
-- **Support and billing staff:** ask them before launch, with the power to change the timing or flow.
-
-Commit in advance to what objections can change. For example, pilot with volunteers and set a decline or complaint level at which you redesign or drop the plan.
-
-No customer message was included, so I couldn't check one. It should state the price, date and way to decline prominently, and allow replies.
-
-## Steps that are hard to undo
-
-| Step | Waits for |
-|---|---|
-| Migrating accounts, if old plans or data can't be restored | Each customer's chance to decline, plus a tested rollback |
-| Retiring the current plan | Agreement from those who rely on it, or an alternative they accept |
-| The first $12 charge | That customer's explicit yes. Refunds don't undo overdrafts or lost trust |
-
-## What stays contested
-
-Nothing yet on the record: you've given reasons only in favor, and simulated objections don't count as a side. Reopen this if customers or staff object, if opting out ends service, or if the projections depend mainly on inaction.
-
-**Go or wait:** you can go ahead now with drafting the notice, building the opt-in and rollback, and recruiting volunteers for a pilot; the bulk move waits for customers' chance to decline, and the $12 charge waits for each customer's explicit yes.
+Two checks before you decide:
+- **Projections:** how much of the conversion comes from people who simply don't respond? Rerun the numbers without them.
+- **Legal:** did the sign-off specifically cover treating silence as agreement to a higher price, for existing customers, everywhere you sell?

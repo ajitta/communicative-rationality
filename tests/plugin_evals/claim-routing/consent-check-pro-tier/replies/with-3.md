@@ -1,56 +1,47 @@
-# Consent check: moving existing customers to Pro
+**Don't launch this as planned. The three months of Pro at the current price can go ahead, but the automatic move to $12 has to wait for each customer's yes.** Silence can't stand in for that yes, because it looks the same whether someone wants Pro or never saw the email.
 
-**Verdict: not justifiable to customers as designed.** The default is the problem: silence is treated as agreement to a new recurring price. Letting customers opt in, or returning them to their old plan after the three months, would fix most of it.
+- **Can go now:** offer the three months with advance notice and a way to decline, provided customers can return to their old plan without losing anything.
+- **Has to wait:** any $12 charge to someone who hasn't chosen it. You can refund the money, but not undo the surprise, the overdraft or the lost trust.
 
-## The decision as I read it
-Every existing customer is moved to Pro without being asked. They pay their current price for three months, then $12 a month unless they act to stop it.
+I'm assuming $12 is more than they pay now and that the old plan can stay available. If you're retiring it, that's a price rise, and the notice should say so plainly.
 
-You didn't say the following, and the answers matter:
-- What customers pay now, and whether any are on free or annual plans. I assume $12 is an increase for at least some.
-- Whether opting out returns them to their old plan and price or cancels their service.
-- Whether and when they will be told.
+## The changed plan
+1. Customers get Pro for three months at their current price and can switch back at any time.
+2. Before it ends, ask them to choose: Pro at $12, or their old plan.
+3. If they don't answer, they return to their old plan at their old price.
 
-## Who is affected
-All objections are **simulated**: they show what to ask and are not evidence of what customers think.
+## The notice, if you adopt this plan
 
-| Party | Strongest objection (simulated) |
-|---|---|
-| Customers content with their current plan | "I chose a plan and a price. You changed both and made it my job to undo it." |
-| Customers who miss the notice | "I found out from my bank statement. Not noticing isn't agreeing." |
-| Customers on tight budgets, or on a free plan if included | "I can't absorb this charge, and a refund later doesn't cover the overdraft." |
-| Customers who rely on the old plan | "If opting out means losing the service, I have no real choice." |
-| People paying for someone else's account | "The notice went to the user, but I pay the bill." |
-| Support and billing staff | "We'll handle the anger and refunds for a decision we didn't make." |
+> **Subject: Try Pro for three months at your current price**
+>
+> Hi [name],
+>
+> From [date], your account will include Pro for three months. You'll keep paying [current price]. Pro adds [features].
+>
+> **You won't be moved to a higher price unless you choose it.** On [end date], you'll return to [current plan] at [current price]. If you'd like to keep Pro, it's $12 a month, and you can choose it in [settings link].
+>
+> We'll remind you on [date], including what happens to anything you made with Pro features.
+>
+> Don't want the trial? [Stay on my current plan], now or at any time.
+>
+> Questions or objections? Reply to this email. [Name] reads the replies.
+>
+> [Sender]
 
-## Criteria
-You name no success threshold, complaint or refund limit, or stop date. You also don't say who agreed to the projections as a measure, so that agreement counts as missing. Nothing shows that customers or support staff had a say.
+## Whose agreement is missing
+These are my guesses at their objections, not things they've said:
 
-## Tests (provisional, not consent)
-- **(D), acceptance in free discussion: fails as designed.** Customers who want Pro could accept it. Those who don't want it, or miss the notice, have no evident reason to accept a higher charge triggered by their silence.
-- **(U): not applied.** This is a pricing decision, not a moral rule.
-- **Inherited rule: not applied.** You don't mention an earlier rule being kept.
-- **Publicity: doubtful, and it depends on the projections.** Try telling customers: "We enrolled you automatically because we expect more of you to end up paying this way." If the projections count on people forgetting or not noticing, the decision is strategic: it works through what customers don't see.
+- **Customers who miss the email:** "You charged me more for something I never asked for."
+- **Customers happy with their current plan:** "I already chose. Why is it my job to undo your choice?"
+- **Customers on tight budgets:** "I could afford the old price, and I found out from my bank statement."
+- **People paying for someone else or a team:** "The notice went to the user, not to me."
+- **Support staff:** "We'll handle the anger and refunds for a decision we had no say in."
 
-## Misrouted reasons
-- **Conversion projections** may show that the plan works, not that it is acceptable. Under an opt-out default, "conversion" also counts people who never decided.
-- **Legal sign-off** is relevant to whether the plan keeps the rules protecting customers, but doesn't stand in for their consent. Confirm it covered this exact flow, including the notice, the automatic renewal at a new price, and every region you serve.
+**How to ask them:** before launch, put both versions to a mixed group of customers, including inactive ones, and to your support team. Show the price and the default plainly, and ask what they would object to. Agree beforehand which answers would change or stop the plan, and don't count non-replies as approval. This can improve the offer, but each customer still has to choose the $12 themselves.
 
-The three months at the current price is a reason of the right kind, since it serves customers' interests. It delays the objection to the default but doesn't answer it.
+## What your reasons show
+Three months of Pro at no extra cost is a reason for customers. The conversion projections only show that the plan works for you, and legal sign-off speaks to whether you may do it, not whether customers agree.
 
-## Whose consent is missing, and how to get it
-- **All existing customers:** offer the three-month Pro trial as an opt-in. Alternatively, give everyone the trial with notice and an easy way to decline, then **return them to their old plan and price unless they actively choose $12**.
-- **Customers relying on the old plan:** ask a sample, including low-usage and price-sensitive customers, before launch. Commit in advance to what response would change or drop the plan.
-- **Account payers:** get the yes from the person who pays, not only the user.
-- **Support and billing staff:** review the plan with them, with the power to delay launch.
-
-## Steps that are hard to undo
-| Step | Waits for |
-|---|---|
-| Moving accounts to Pro, if old plans, prices or data can't be restored | Each customer's opt-in, or notice with a real chance to decline and a tested way back |
-| First $12 charge | Each payer's explicit yes; refunds don't undo overdrafts or lost trust |
-| Retiring the old plan | The answers of the customers who rely on it |
-
-## What stays contested
-No stated reasons stand on both sides yet: the material contains only your side, and simulated objections don't count as one. Reopen the check when customers respond, or if the price, default, notice or opt-out result changes.
-
-**Go or wait:** building Pro, preparing an opt-in offer and asking customers can go ahead now; automatic migration waits for customers' notice and chance to decline, and any $12 charge waits for each payer's explicit yes.
+Two checks:
+- **Projections:** rerun them counting only people who actively choose Pro. The gap is the revenue that depends on people not acting.
+- **Legal:** confirm the sign-off covered charging a higher price without an active yes, everywhere you have customers.
