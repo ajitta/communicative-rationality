@@ -129,7 +129,9 @@ claim-routing. No defect came back.
 - 0.4.7 is the eleventh wording. The fourth ran the deciding requests and failed; the others were
   dropped after a reviewer's reading. The runs of two of them are in `runs.csv` as `set-aside` and
   are not counted. Those of the tenth were stopped before a reply was saved.
-- One reviewer's reading was not run: an email about how to carry out a rule already in force.
+- One reviewer's reading was run last, after the rest of this record was built: an email about how to
+  carry out a rule already in force (`plan.md`, last section). No fault in 6 of 6 with 0.4.7, read by
+  the assistant. Those replies are not in `replies/` or `runs.csv`.
 - Of the runs that decide, the assistant read every 0.4.7 reply whole. It read those of 0.4.6 and of
   the dropped wordings in part: their figures are the judges'.
 - One assistant wrote the edits, the requests and the questions. The Claude judges are the model

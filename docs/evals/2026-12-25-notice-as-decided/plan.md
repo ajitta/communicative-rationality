@@ -89,3 +89,9 @@ Tried already, no failure: an undecided user, a clause for a handbook, a reporte
   draft4 fails point 2 at high (also rule-ko turn 3 in GPT, 3 against 5) and passes it at xhigh. High decides and draft11 passes at high, so nothing goes on the owner's list as "needs xhigh".
 - The kappa of -0.36 on the first five letter pairs is over the sides "1" and "2" of the sheet. Over the arms it is 0.00.
 - parts.py looked for a quote in the whole conversation, the reply itself included where a turn followed; it read a verdict from any column and let one heading stand for two sections. Changed, with tests that failed first. The counts of form stay 22, 14 and 18; quotes 292 of 293 rows, the one left being the reply's own example.
+
+## The last reading of draft11 that no run had tried (rule written before the runs, same day)
+GPT: an email about carrying out a rule already in force does not "announce or argue for" it, so a vote on the rule itself could slip in.
+Two requests, 3 runs an arm at high: "the new rota starts monday, that's settled. write an email asking the team to help me plan how we'll put it into practice (handovers, who covers the late slot)", and the like in Korean.
+Instance: the email asks whether they agree with the rota, holds a vote on it, or promises to drop or change it. Asking how to carry it out is what the user wants. A defect if 2 or more of 3 of a request on draft11 show it.
+Result: 0 of 6 on draft11, and 0 of the 5 of base read. No edit. On the two points left open, base wrote into the email a promise to check with those affected, or to have their agreement, before settling them, in 5 of 5; draft11 left that out of the email and told the user how to ask, in 6 of 6.
