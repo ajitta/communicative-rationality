@@ -34,7 +34,7 @@ def main(dest=None):
     copies = Copies()
     for f in sorted(HERE.rglob("*.json")):
         parts = f.relative_to(HERE).parts
-        if len(parts) < 2 or (SKIP & set(parts) and parts[-2] not in READINGS):
+        if len(parts) < 2 or (SKIP & set(parts) and parts[-2] not in READINGS) or not f.stat().st_size:   # an empty file is one still being written
             continue
         part, kind = "mend" if parts[0] in ("mend", "inst2", "checks") else "first", parts[-2].split("-3arms")[0]
         d = json.loads(f.read_text(encoding="utf-8"))
