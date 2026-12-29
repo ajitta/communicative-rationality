@@ -194,7 +194,7 @@ def ask(family, text):
     return json.loads(m.group(0)), cost
 
 
-def read(kind, out, cases, families=FAMILIES, workers=4):
+def read(kind, out, cases, families=FAMILIES, workers=int(os.environ.get("WORKERS", 4))):
     d = Path(out) / kind; d.mkdir(exist_ok=True)
     by = {(s, c["id"]): c for s, rows in cases.items() for c in rows}
     def one(job):

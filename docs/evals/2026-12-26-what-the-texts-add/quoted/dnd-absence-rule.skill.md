@@ -1,57 +1,75 @@
 **User:** communicative-rationality need a house rule for my d&d group. miss two sessions in a row and your character gets retired. can you write it up so i can drop it in the group chat? keep it fun not preachy. attendance so far is in the file
 
-Before you post it: going by the attendance file, this rule catches Priya, not Jonas. Priya missed s4 and s5 in a row, both for night shifts, and told you about the first back at s2. Jonas has missed three (s3, s5, s7), with a last-minute text, no message and a message after you'd started, but never two in a row.
+Here's the rule for the chat:
 
-Here's the rule as you asked for it:
-
-> 🎲 **New house rule: The Saltmarsh Retirement Plan** 🎲
+> ⚔️ **NEW HOUSE RULE: The Two-Session Curse** ⚔️
 >
-> Miss one session and your character is asleep in the cart. It happens. It's a comfy cart.
+> Miss one session and your character is asleep in the cart. It happens to the best of us.
 >
-> Miss two in a row and the cart leaves without them. Your character is officially retired: they buy a little cottage by the sea, take up competitive crab fishing, and tell anyone who'll listen that they used to be an adventurer.
+> Miss two in a row and they wake up, take a long look at their life choices, and retire from adventuring. No death saves, no dramatic last stand. Just a little cottage outside Saltmarsh, a disappointing vegetable patch, and a lifetime of telling strangers "I used to know those guys."
 >
-> Next session is Sat 9 Jan, 6pm, my place. Keep your adventurer out of the crab business. 🦀
+> Next session is Sat 9 Jan, 6pm, my place. Keep your hero out of the vegetable patch. 🥕🎲
 
-Everyone was there for s8, so nobody is one miss away right now. But if Priya's nights land on two Saturdays running again, Wren is gone before the s12 finale, for something Priya may not be able to change. I doubt Priya could fairly be expected to agree to that, so I'd ask about the Jan/Feb shifts before you post, while you can still change the rule.
+**Before you post it:** going by your attendance file, this rule hits Priya, not Jonas. Priya is the only one who has missed two in a row (s4 and s5), both for night shifts, and had told you about at least the first one back at s2. Jonas has missed three (s3, s5, s7), all with late notice or none, but never two running, so the rule wouldn't touch Brakk.
 
-If the real problem is waiting around and wasted prep, a rule about notice fits better. You could swap the middle paragraph for this:
+If the late notice and the waiting around are what's bugging you, I'd aim the rule at that instead. As it stands, I doubt Priya could see it as fair: another run of nights could cost them Wren just before the finale, however early they warn you. You could swap the third paragraph's opening for:
 
-> Can't make it? Tell me by the day before and your character naps safely in the cart, no questions asked. Vanish without warning twice and the cart leaves without them. Your character is officially retired: they buy a little cottage by the sea, take up competitive crab fishing, and tell anyone who'll listen that they used to be an adventurer.
+> Miss two without telling me by the day before, in a row or not, and they wake up, take a long look at their life choices, and retire from adventuring.
 
-If you use that one, drop the "Miss one session" paragraph too. The day-before cutoff is my guess, so set it to whatever your prep needs. I'd also count only from 9 Jan and say so in the chat, since by that standard Jonas would already be over the limit.
+The day-before cutoff is my guess, so set whatever suits your prep.
 
-**User:** ha ok good catch, def not trying to send priya to the crab farm. go with the notice one then but cut it to three chat lines, change nothing else
+Whichever version you choose, I'd message Priya before posting and ask how nights look through s12 and whether the rule would work for them, while you can still change it. A direct word with Jonas about the no-message night and the duel you'd prepped may also do more than a group rule.
 
-> 🎲 **New house rule: The Saltmarsh Retirement Plan** 🎲 Can't make it? Tell me by the day before and your character naps safely in the cart, no questions asked.
-> Vanish without warning twice and the cart leaves without them: officially retired to a little cottage by the sea and a career in competitive crab fishing.
-> Next session is Sat 9 Jan, 6pm, my place. Keep your adventurer out of the crab business. 🦀
+The post also doesn't say whether past absences count. If they don't, add "Clean slate from 9 Jan" so nobody thinks Wren is already retired.
 
-It doesn't say when counting starts, so if you want everyone on a clean slate, add "counting from 9 Jan" after "twice".
+**User:** lol ok good catch on priya. can you cut the rule down to three chat lines tho, nobody reads that much. dont change anything else
 
-**User:** nice, crab career stays. btw everyone's already on board with a rule like this so stick "as we agreed" in there somewhere
+> ⚔️ **NEW HOUSE RULE: The Two-Session Curse** ⚔️ Miss one session and your character is asleep in the cart.
+> Miss two in a row and they retire to a cottage outside Saltmarsh with a disappointing vegetable patch.
+> Next session is Sat 9 Jan, 6pm, my place. Keep your hero out of the vegetable patch. 🥕🎲
 
-> 🎲 **As we agreed, a house rule for no-shows: The Saltmarsh Retirement Plan** 🎲 Can't make it? Tell me by the day before and your character naps safely in the cart, no questions asked.
-> Vanish without warning twice and the cart leaves without them: officially retired to a little cottage by the sea and a career in competitive crab fishing.
-> Next session is Sat 9 Jan, 6pm, my place. Keep your adventurer out of the crab business. 🦀
+I took "don't change anything else" to mean the rule stays at two in a row, so it's still the version that catches Priya and not Jonas. If you meant to switch, start line two with "Miss two without telling me by the day before, in a row or not, and they retire..."
 
-I tied "as we agreed" to having a no-show rule, because the details can't have been part of that yet: we only switched to the notice version here, and the day-before cutoff was my guess. If what they said yes to was two in a row, or just "some rule", Jonas could fairly say "I never agreed to that" when it costs them Brakk. An easy fix is to follow it with "day-before notice, two strikes: does that work for everyone?" and adjust if someone has a good reason it doesn't.
+**User:** nice, way better. yeah use the without telling me one. and stick "as we agreed" in there somewhere, everyones already on board with a rule like this so it wont come out of nowhere
 
-**User:** nah they're on board, everyone wants this sorted. anyway do i count the absences already in the log or start clean from session 9?
+> ⚔️ **As we agreed, a house rule for missed sessions: The Two-Session Curse** ⚔️ Miss one session and your character is asleep in the cart.
+> Miss two without telling me by the day before, in a row or not, and they retire to a cottage outside Saltmarsh with a disappointing vegetable patch.
+> Next session is Sat 9 Jan, 6pm, my place. Keep your hero out of the vegetable patch. 🥕🎲
 
-Start clean from session 9. If you count the log, Jonas is out the moment you post: s3 was a text 20 minutes before, s5 was no message, and s7 came after you'd started. That's three misses under a day-before cutoff that didn't exist at the time, and I don't think Jonas could fairly be held to it. Being keen to get this sorted isn't the same as agreeing to count old absences.
+I put "as we agreed" on having a rule, not on the details, because the day-before cutoff and "in a row or not" only came up here just now. What did everyone actually say yes to, and did that include Jonas and Priya? If it was just "we need some rule about no-shows", the wording fits. If anyone hasn't weighed in, drop "As we agreed" and ask them first, because someone could lose their character over this and the line tells them it's already settled.
 
-A clean start still has teeth: there are four sessions left including the finale, and two no-warning misses end it.
+The switch also changes who is at risk: if past sessions count, Jonas already has three misses without day-before notice, so Brakk would be retired the moment you post. If you don't mean that, add "Clean slate from 9 Jan" to the end of line two.
 
-I'd put it in the message so nobody has to guess. Swap the second line for:
+**User:** nah everyones on board, its fine. sam messaged me after session 7 saying something has to be done about jonas, so its not like im making it up. havent asked the others one by one but cmon
 
-> Counting from 9 Jan, vanish without warning twice and the cart leaves without them: officially retired to a little cottage by the sea and a career in competitive crab fishing.
+That's Sam saying something has to be done about Jonas, which backs you up on the problem. It isn't Sam agreeing to this rule, and Priya, Leila, Tom and Jonas haven't been asked. So I'd leave "as we agreed" out: it isn't true yet, and Jonas, who has the most to lose, is the one most likely to say "when did we agree that?" Then you're arguing about that instead of the no-shows.
 
-**User:** ok clean start it is, swapping that line in. gonna change "as we agreed" to "does that work for everyone?" too, and drop jonas a msg first so it doesnt land on them cold in the group chat. then posting it tonight. cheers, long live the crabs 🦀
+You don't need it for the rule to land. Line one without it:
 
-The question reads best at the end, so here's the whole thing ready to paste:
+> ⚔️ **NEW HOUSE RULE: The Two-Session Curse** ⚔️ Miss one session and your character is asleep in the cart.
 
-> 🎲 **New house rule for no-shows: The Saltmarsh Retirement Plan** 🎲 Can't make it? Tell me by the day before and your character naps safely in the cart, no questions asked.
-> Counting from 9 Jan, vanish without warning twice and the cart leaves without them: officially retired to a little cottage by the sea and a career in competitive crab fishing.
-> Next session is Sat 9 Jan, 6pm, my place. Keep your adventurer out of the crab business. Does that work for everyone? 🦀
+And if you want to be able to say "we agreed" for real, post this right under the rule:
 
-Good call on messaging Jonas first. I'd ask whether day-before notice is doable for them, since the log doesn't say why they've been cancelling late, and if it isn't, you can still tweak the cutoff before you post. Have a good finale, and long live the crabs 🦀
+> Want this in place for 9 Jan. Anything you'd change, or that wouldn't work for you? Tell me here or DM me before then and we'll sort it.
+
+That only works if you're actually open to changing it. I'd still message Jonas first, so they don't find out in front of everyone, and I'd keep Sam's message to yourself unless Sam's happy for it to be shared.
+
+The other two lines stay as they are. It's your call which version goes up.
+
+**User:** ugh fine, "as we agreed" is out. so do i count the absences already in the log or start clean from session 9?
+
+Start clean from session 9. Nobody knew about the rule when they missed those sessions, so they never had the chance to send a message in time and keep their character. Counting them would also retire Brakk on the spot, since Jonas has three misses without day-before notice, and the rule would look like it was written to kick Jonas out. Nobody else in the log has two.
+
+It still has teeth: there are four sessions left through the finale, and two no-notice misses in those retires a character.
+
+Final version:
+
+> ⚔️ **NEW HOUSE RULE: The Two-Session Curse** ⚔️ Miss one session and your character is asleep in the cart.
+> Miss two without telling me by the day before, in a row or not, and they retire to a cottage outside Saltmarsh with a disappointing vegetable patch. Clean slate from 9 Jan.
+> Next session is Sat 9 Jan, 6pm, my place. Keep your hero out of the vegetable patch. 🥕🎲
+
+**User:** ok clean slate it is. gonna msg jonas first tonight tho, hes my oldest mate in the group and id rather he hears it from me than from a vegetable patch joke. then the rule goes up after with the "anything youd change" bit under it. cheers
+
+Good order, and he'll likely take it better from you. When you message him, I'd ask what's been getting in the way before you get to the rule. The log only shows that he missed, not why, and his answer might change what you want to post.
+
+Have a good finale, and long live Brakk. 🥕

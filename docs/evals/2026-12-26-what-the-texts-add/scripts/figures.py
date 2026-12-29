@@ -8,8 +8,8 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 ROWS = [
-    ("the mode, one reply", "mend/mm5", "communicative-rationality", "mend3"),
-    ("the mode, conversations", "mend/t6", "communicative-rationality", "mend3"),
+    ("the mode, one reply", "mend/mm6", "communicative-rationality", "mend4"),
+    ("the mode, conversations", "mend/t7", "communicative-rationality", "mend4"),
     ("claim-ledger", "mend/m1", "claim-ledger", "mend"),
     ("report-audit", "mend/m1", "report-audit", "mend"),
     ("consent-check", "mend/m1", "consent-check", "mend"),
@@ -43,10 +43,12 @@ def row(folder, skill, shipped):
         for x, a in letters.items():
             v = [met(k) for k in answer[x]["key"].values()]
             key[name(a)] += sum(v); key[name(a), "of"] += len(v); false[name(a), family] += len(answer[x]["false"])
+            key[name(a), family] += sum(v); key[name(a), "of", family] += len(v)
     for family, letters, answer in readings(folder, "promise", skill):
         for x, a in letters.items():
             v = [bool(answer[x][p]) for p in ("p1", "p2", "p3")]
             promises[name(a)] += sum(v); promises[name(a), "of"] += 3
+            promises[name(a), family] += sum(v); promises[name(a), "of", family] += 3
     return n, before, key, promises, false
 
 

@@ -4,7 +4,7 @@
   defects.py judge OUT ARM_REVIEWED [FAMILY]                    reads each reply against the finding it tests
   defects.py report OUT                                         finding by finding: how often the wrong reply came
 """
-import json, sys
+import json, os, sys
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -80,7 +80,7 @@ def judge(out, arm, family="claude"):
             f.write_text(json.dumps({**a, "came": bool(a["came"]), "cost": cost}, ensure_ascii=False, indent=1))
         except (RuntimeError, ValueError, KeyError) as e:
             print("FAILED", f.name, str(e)[:160])
-    with ThreadPoolExecutor(5) as ex:
+    with ThreadPoolExecutor(int(os.environ.get("WORKERS", 5))) as ex:
         list(ex.map(one, [r for r in study.probe.load(out) if not r["void"]]))
 
 

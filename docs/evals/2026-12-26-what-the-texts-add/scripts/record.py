@@ -5,7 +5,7 @@ DEST/replies/<batch>.jsonl   one line a run: id, arm, dollars, seconds, the mess
 DEST/verdicts/<batch>.jsonl  one line a reading: kind, case, judge family, letters, answer
 DEST/runs.csv                every run
 """
-import csv, json, sys
+import csv, hashlib, json, sys
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -32,6 +32,7 @@ BATCHES = {
     "beside-1": ("obeside", [], None),
     "beside-final": ("obeside5", [], None),
     "installed": ("inst", [], None),
+    "installed-shipped": ("inst2", [], None),
     "notices-1": ("onotice3", [], None),
     "notices-final": ("onotice5", [], None),
     # the texts mended after the check of pull request 48 (arm "mend", shipped)
@@ -53,6 +54,14 @@ BATCHES = {
     "shipped-talks": ("mend/t6", ["mend/talks6/communicative-rationality.json"], "mend/t6"),
     "hearsay-1": ("mend/h1", [], "mend/h1"),
     "hearsay-2": ("mend/h2", [], "mend/h2"),
+    # the mode's sentence on what a rule or a contract asks for first: mend4 beside mend3
+    "decided-1": ("mend/k1", ["mend/decided/communicative-rationality.json"], "mend/k1"),
+    "decided-2": ("mend/k2", [], "mend/k2"),
+    "after-another-skill-2": ("mend/after2", ["mend/after2.suite.json"], None),
+    "after-another-skill-3": ("mend/after4", [], None),
+    "mode-4": ("mend/mm6", [], "mend/mm6"),
+    "talks-4": ("mend/t7", [], "mend/t7"),
+    "notices-4": ("mend/notice4", [], None),
     "notices-second": ("mend/notice2", [], None),
     "notices-shipped": ("mend/notice3", [], None),
     "mended-development-1": ("mend/dev", [], None),
@@ -70,13 +79,20 @@ BATCHES = {
     "orders-in-the-text": ("mend/orders", ["mend/orders.suite.json"], None),
     "after-another-skill": ("mend/after", ["mend/after.suite.json"], None),
     "beside-mended": ("mend/beside", [], None),
-    "review-shipped": ("mend/review/od", [], "mend/review/od"),
+    "review-mend3": ("mend/review/od", [], "mend/review/od"),
+    "review-shipped": ("mend/review4/od", [], "mend/review4/od"),
     "notices-mended": ("mend/notice", [], None),
 }
 
 
-# folders in which copies of another batch's runs lie beside new ones for the reader: only these arms were run there
-RUN_THERE = {"c2s4": {"short4"}, "mend/mm2": {"mend2"}, "mend/mt2": {"mend2"}, "mend/mm5": {"drop", "mend3"}}
+class Copies:
+    """In some folders copies of an earlier batch's runs lie beside new ones for the reader. A run counts once, where it was made."""
+    def __init__(self):
+        self.seen = set()
+
+    def again(self, path):
+        h = hashlib.sha256(path.read_bytes()).hexdigest()
+        return h in self.seen or self.seen.add(h) or False
 
 
 def load(path):
@@ -86,6 +102,11 @@ def load(path):
 def used(run):
     """What a run looked up on the web, in order: [tool, query or address]."""
     return [[name, given] for turn in run["turns"] for name, given in turn["tools"] if name in ("WebSearch", "WebFetch")]
+
+
+def opened(run):
+    """How often a run opened a file of the person."""
+    return sum(name == "Read" for turn in run["turns"] for name, _ in turn["tools"])
 
 
 def cases_of(path):
@@ -100,17 +121,17 @@ def lines(path, rows):
 
 
 def main(dest):
-    table = []
+    table, copies = [], Copies()
     for batch, (runs, cases, readings, *suffix) in BATCHES.items():
         if runs and not (HERE / runs).is_dir():
             print("no", runs); continue
         rows = []
         for f in sorted((HERE / runs).glob("*.json")) if runs else []:
             r = load(f)
-            if r["arm"] not in RUN_THERE.get(runs, {r["arm"]}):
+            if copies.again(f):
                 continue
             rows.append({"id": r["id"], "arm": r["arm"], "void": r["void"], "cost": round(r["cost"], 3), "seconds": r["seconds"],
-                         "messages": r["prompts"], "replies": r["replies"], **({"tools": tools} if (tools := used(r)) else {}), **({"files_after": r["files_after"]} if r["files_after"] else {})})
+                         "messages": r["prompts"], "replies": r["replies"], "files_opened": opened(r), **({"tools": tools} if (tools := used(r)) else {}), **({"files_after": r["files_after"]} if r["files_after"] else {})})
             table.append([batch, r["id"], r["arm"], r["model"], r["effort"], round(r["cost"], 3), r["seconds"], " ".join(str(len(x.split())) for x in r["replies"])])
         if runs:
             lines(dest / "replies" / f"{batch}.jsonl", rows)
@@ -126,6 +147,8 @@ def main(dest):
                     read.append({"kind": kind, "case": case, "family": family, **({"letters": d["letters"], "answer": d["answer"]} if "letters" in d else {k: d[k] for k in ("came", "quote", "why")})})
             lines(dest / "verdicts" / f"{batch}.jsonl", read)
         print(batch, len(rows), "runs")
+    studies = {name: load(HERE / path) for name, path in (("first", "study.json"), ("mend", "mend/study.json"), ("lookup", "mend/look/study.json"))}
+    (dest / "study.json").write_text(json.dumps(studies, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     with (dest / "runs.csv").open("w", newline="", encoding="utf-8") as out:
         w = csv.writer(out, lineterminator="\n"); w.writerow("batch id arm model effort cost_usd seconds words_by_turn".split()); w.writerows(table)
 
