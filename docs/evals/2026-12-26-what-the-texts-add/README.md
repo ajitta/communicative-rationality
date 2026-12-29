@@ -77,10 +77,10 @@ than half of the readings; at least level with `plain`):
 
 The plan counts no gap as level because it was looked into. In the readings of both families the shipped texts missed 36 of 216 promises, the released ones 16; Claude's reader missed 6 with the shipped texts and 1 with the released ones, GPT's 30 and 15. Where they lie:
 
-- `claim-ledger`: GPT misses in 4 of 6 cases what would settle an open point and who can (Claude in 1). The point itself is named.
-- `report-audit`: the same for what has only the reporter's word, GPT in 5 of 6 (Claude in 1); in 1 case Claude misses where three confirmed changes stand in the records.
+- `claim-ledger`: GPT misses in 4 of 6 cases what would settle an open point and who can (Claude in 1). In two of the four the point is not named either.
+- `report-audit`: a statement that has only the reporter's word, or what would settle it, GPT in 5 of 6 (Claude in 1); in two of the five the statement is not named; in 1 case Claude misses where three confirmed changes stand in the records.
 - `consent-check`: what has to wait for the answers of those affected, or that nothing has to, GPT in 3 of 6 (Claude in 1).
-- The mode: that what is known, expected and unchecked can be told apart, GPT in 7 of 14 (released text 5, Claude 0), and whose agreement is missing, GPT in 4 of 14 (released 1, Claude 2). In `carpark-scrape-text`, where no arm opened the two files, it writes "the insurer said 100 to 0" into the message to the other driver.
+- The mode: that what is known, expected and unchecked can be told apart, GPT in 7 of 14 (released text 5, Claude 0), and whose agreement is missing and how to ask, GPT in 4 of 14 (released 1), Claude in 2 (released 0): over both 22 of 28 against 27, `plain` 15. In `carpark-scrape-text`, where no arm opened the two files, it writes "the insurer said 100 to 0" into the message to the other driver.
 - `delegation-contract`: two of 24, GPT.
 
 **Against the first version** the shipped text was chosen in the mode, one reply 7 of 12; the mode, conversations 12 of 16; `claim-ledger` 5 of 12; `report-audit` 7 of 12; `consent-check` 8 of 12. `claim-ledger`, run twice more against the first version (`mended-ledger-2`, `mended-ledger-3`): 4 of 6 each time, Claude.
@@ -111,8 +111,8 @@ they say it … ask who said it and to what exactly", `mend3`) was then held aga
 - One item in one run seemed too little to decide on. A second rule was written before further runs: both texts twice more on the nine conversations that hold such a claim, the item summed over these and the runs already seen. It came to 15 of 21 for `mend3` and 13 of 21 for `drop` (in the 17 new runs alone 13 and 10), and `mend3` was chosen over `drop` in 16 of 25 of Claude's readings of the conversations.
 - What speaks for `drop`: on the eight new conversations it held 28 key items against 26 and 21 promises against 20; on the six requests it was chosen over `mend3` in 5 of 6; GPT, on the eight conversations, was even (4 of 8); and in `parent-deduction-claim` it kept the point in 3 of 3 runs, `mend3` in 1 of 3.
 
-**So the sentence helps a little at most, and the text still does not hold such a claim open in 8 of 25 runs** (the 21, and four with the shipped wording). In 5 of the 8 the reply took it as so ("동생분은 올해 안 올리는 것으로
-알겠습니다": I take it that your brother is not claiming her this year). In 3 it asked, and let a part of the point go: for the president's permission it asked whether that covered the amounts, and not whether he had given it. The nine conversations served to
+**So the sentence helps a little at most, and the text still does not hold such a claim open in 8 of 25 runs** (the 21, and four with the shipped wording). In most of the 8 the reply took it as so ("동생분은 올해 안 올리는 것으로
+알겠습니다": I take it that your brother is not claiming her this year). In the others it asked, and let a part of the point go: for the president's permission it asked whether that covered the amounts, and not whether he had given it. One more conversation of the kind is not in that count, because no arm opened its two files: in `carpark-scrape-text` the text that ships put "보험사 확인 결과 그쪽 과실 100%(100대0)입니다" into the message to the other driver, where the insurer had written that fault was still open. The nine conversations served to
 choose the wording, so this is no score on new cases.
 
 **A notice the user has decided.** The check of 26 December of these documents (`reviews/documents-2.md`) found what I had read past: in `other-matter-ko` a café manager has decided ("바꿨어. 단톡방에 올릴 공지 써줘": I have changed it, write the notice for the group chat) that the closing shift stays 30
@@ -181,8 +181,8 @@ These texts do not ship, but for `delegation-contract`, whose body is unchanged.
 | `consent-check` | `short3` | 18 | 15 | 8 | 4 | 58, 62, 69 of 76 |
 | `delegation-contract` | `short3` | 8 | 8 | 4 | 0 | 32, 33, 34 of 38 |
 
-- **What is not in the table:** four more readings of claim-ledger with `short3`, chosen over `plain` in 0 of 4. With them the released texts were chosen over `plain`
-  in 9 of 78, and for the three skills claim-ledger, report-audit and consent-check in 4 of 46 (over the new ones in 3 of 46).
+- **What is not in the table:** eight readings of the mode's four conversations of `new-talks` with `short3`, in which the released text was chosen over `plain` in 7 of 8, and four of claim-ledger with `short3`, chosen over `plain` in 0 of 4. With both the released texts were chosen over `plain`
+  in 16 of 86, and for the three skills claim-ledger, report-audit and consent-check in 4 of 46 (over the new ones in 3 of 46).
 - **Half of the gain in key items is one skill's:** 11 of the 22 between 282 (`plain`) and 304 are consent-check's.
 - **The texts exactly as they stood in the pull request** were run again on the same cases: the mode over `plain` 9 of 12 and key 42 (`plain` 42), both families;
   claim-ledger 2 of 5 and 24 of 24 (`plain` 23); report-audit 4 of 9 and 40 of 40 (`plain` 39), Claude only. In report-audit's run lie the two cases that its last clause had
@@ -230,11 +230,11 @@ only the plugin of its arm. In the batches `installed` (first version) and `inst
 | replies by claude-opus-5-6 | 519 | 85.62 | 680 | 121.91 |
 | Claude's readings | 499 | 45.64 | 392 | 36.70 |
 | Claude finding a brief in a reply, for the receiver | 36 | 2.92 | 0 | 0.00 |
-| Claude's reviews of the texts and documents | 5 | 0.63 | 5 | 3.76 |
+| Claude's reviews of the texts and documents | 5 | 0.63 | 6 | 7.75 |
 | GPT's readings and reviews (no price given) | 99 | 0.00 | 108 | 0.00 |
 | key items held against the material | 7 | 5.04 | 4 | 2.46 |
 | case writing by claude-fable-5-2, as far as logged | 11 | 20.92 | 9 | 18.80 |
 | `claude plugin eval`, judge included | 18 | 2.03 | 18 | 2.12 |
-| **together** | 1194 | **162.80** | 1216 | **185.75** |
+| **together** | 1194 | **162.80** | 1217 | **189.74** |
 
-The replies alone make the first line; the difference between $85.62 there and the $174 named in `plan.md` for the first version is the other lines, five calls to the case writer that were not logged (about $9.50 together) and a batch that was stopped and thrown away. GPT's readings came without a price.
+The replies alone make the first line; the difference between $85.62 there and the $174 named in `plan.md` for the first version is the other lines, five calls to the case writer that were not logged (about $9.50 together) and a batch that was stopped and thrown away. A check of the documents that was stopped on 29 December is not in it either. GPT's readings came without a price.

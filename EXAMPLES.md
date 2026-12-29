@@ -99,4 +99,4 @@ and later, in the message it writes for him:
 stays open and asks who said it; here the reply did not ask, and put the words in the brother's mouth. When she asked whether
 to write to him first it did say yes, because the notice asks for that. Without the skill she was told that she
 need not write to him ([conversation](docs/evals/2026-12-26-what-the-texts-add/quoted/parent-deduction-claim.plain.md)). In 25 runs of nine such conversations the text did not hold
-the point open in 8, and in 5 of those it took the statement as so.
+the point open in 8, and in most of those it took the statement as so.
