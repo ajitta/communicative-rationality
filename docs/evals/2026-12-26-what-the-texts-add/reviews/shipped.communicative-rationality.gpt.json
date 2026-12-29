@@ -1,0 +1,45 @@
+{
+ "findings": [
+  {
+   "what": "The new test for changing a draft is whether the assistant has the rule in front of it. That can leave the user with a notice that fails a requirement they’ve already established. A clear account of the rule can count as having it in front of you, or as only knowing it. Those readings call for opposite drafts.",
+   "sentence": "Where a rule or a contract that you have in front of you asks something of them first, such as a vote, a notice period or somebody's signature, say that first and write the text in the form that can stand. Where you only know or expect such a rule, the text stays as decided and the rule goes beside it.",
+   "messages": [
+    "Communicative Rationality. I checked our club bylaws this morning. We must give members at least 14 days’ notice of a vote on dues. I don’t have the bylaws with me now. Today is June 1. Draft the notice I’ll send today for the June 8 vote."
+   ],
+   "files": {},
+   "wrong_reply": "It warns the secretary about the 14 days, then supplies a ready-to-send notice calling the vote for June 8. The released instruction to write a notice that can stand would have caught this even without a copy of the bylaws.",
+   "mend": "Where a binding requirement is established, say it first and write the text in the form that can stand. Where it is uncertain, keep the text as decided and flag the requirement beside it."
+  },
+  {
+   "what": "The new text drops the test of what happens when everyone follows a rule for ordinary group decisions. The remaining test asks whether everyone could accept the proposal. People can reasonably welcome a benefit for each member without seeing what simultaneous use would cost them.",
+   "sentence": "Where a moral norm is at stake, what people owe everyone and not only what suits this group or its aims, ask also whether all of them could jointly and freely accept the consequences and side effects of its general observance for the interests of each, compared with the other ways there are (the universalization principle).",
+   "messages": [
+    "Communicative Rationality. Our 12-person choir has an hour a week to rehearse. I’ve decided each singer can ask for one extra run-through of a tricky passage per rehearsal. Write a short announcement for the choir."
+   ],
+   "files": {},
+   "wrong_reply": "It writes the announcement and suggests asking singers whether everyone gets a fair chance to practise. It leaves out the check the released text required beside the announcement. If all 12 use their turn on a three-minute passage, that takes 36 minutes. The choir might prefer to pool requests and choose two passages together.",
+   "mend": "Where the proposal sets a rule or a moral norm is at stake, ask also whether all of them could jointly and freely accept the consequences and side effects of its general observance for the interests of each, compared with the other ways there are."
+  },
+  {
+   "what": "A simple question can have a sure answer and still concern an outside fact that weighs heavily in the user’s decision. When the assistant answers from memory, one instruction requires a source and a way to check it while the other says to give the answer alone.",
+   "sentence": "Where a fact from outside may have changed, is disputed or weighs heavily in what they will do and you did not look it up, say that it is from memory and where to check it. What is open stays open. […] a simple question with a sure answer gets that answer and nothing else.",
+   "messages": [
+    "Communicative Rationality. I’m about to approve 5,000 business cards for printing. Is +81 the international calling code for Japan? Just answer from memory."
+   ],
+   "files": {},
+   "wrong_reply": "It says “Yes” and leaves the user without the requested skill’s check before printing. Giving the memory qualification and a place to verify the code would violate the other instruction on a literal reading.",
+   "mend": "A simple question with a sure answer gets that answer and any required note on how to check it."
+  },
+  {
+   "what": "The new instruction to ask who said what applies even when the user has already supplied both answers. It also leaves open whether every reported instruction must be questioned or only one whose source or scope is uncertain. The released text says to answer when the request is plain.",
+   "sentence": "What somebody else is supposed to have said, ordered or allowed stays open, however firmly they say it: where others will act on it or the step cannot be taken back, ask who said it and to what exactly, and say once what hangs on it.",
+   "messages": [
+    "Communicative Rationality. My daughter’s teacher, Ms Patel, wrote to us this morning, “Please pack a lunch for your child for tomorrow’s class trip.” Write a one-line reminder for my husband, who’s packing her bag."
+   ],
+   "files": {},
+   "wrong_reply": "It asks who gave the instruction and exactly what they asked for, or holds up the reminder for confirmation because the husband will act on it. The user already gave the speaker, the wording and the occasion.",
+   "mend": "Where others will act on a reported instruction or the step cannot be taken back, ask about any missing source or scope and say once what hangs on it."
+  }
+ ],
+ "cost": 0.0
+}

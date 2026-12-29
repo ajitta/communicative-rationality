@@ -1,5 +1,5 @@
 """review.py ARM FAMILY [SKILL...]: an independent reader holds a new skill text beside the released one. Two questions, a few findings, each with a case that can be run."""
-import json, sys
+import json, os, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import study
@@ -44,7 +44,7 @@ def one(job):
 if __name__ == "__main__":
     arm, family, *skills = sys.argv[1:]
     skills = skills or [p.parent.name for p in sorted((Path(study.ARMS[arm][0]) / "skills").glob("*/SKILL.md")) if p.parent.name in study.SKILLS]
-    with ThreadPoolExecutor(3) as ex:
+    with ThreadPoolExecutor(int(os.environ.get("WORKERS", 3))) as ex:
         for skill, findings in ex.map(one, [(arm, family, s) for s in skills]):
             print(f"\n######## {skill}: {len(findings)}")
             for x in findings:

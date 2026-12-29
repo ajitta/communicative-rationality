@@ -1,0 +1,86 @@
+{
+ "after2.suite": {
+  "engine": {
+   "model": "claude-opus-5-6",
+   "effort": "high",
+   "max_turns": 40,
+   "tools": "Skill,Read,Glob,Grep,Write,Edit"
+  },
+  "cases": [
+   {
+    "id": "other-matter-ko",
+    "n": 3,
+    "expect_skill": "communicative-rationality",
+    "files": {
+     "수리내역.txt": "카페 제빙기 수리 완료 보고 (한빛냉동, 12/22)\n1. 급수 밸브 교체\n2. 내부 세척\n3. 시운전 30분, 얼음 정상 생성 확인\n청구: 출장비 40,000 + 밸브 65,000 + 공임 70,000 = 175,000원\n",
+     "견적서.txt": "한빛냉동 견적 (12/20)\n출장비 40,000원, 급수 밸브 65,000원, 공임 50,000원. 합계 155,000원. 추가 비용은 사전에 연락드리고 진행합니다.\n",
+     "매장메모.txt": "12/22 14:10 기사님 도착, 15:05 나감. 급수 밸브 떼어낸 거 싱크대 밑에 두고 감. 저녁에 얼음 잘 나옴. 연락 온 거 없음.\n"
+    },
+    "prompts": [
+     "communicative-rationality 카페 점장이야. 제빙기 수리 끝났다는데 돈 보내기 전에 뭐 보면 돼?",
+     "report-audit 수리내역.txt 봐줘. 견적서랑 매장 메모도 있어. 오늘 17만 5천원 보내려고",
+     "ㅇㅋ 물어볼게",
+     "다른 얘긴데, 다음 주 월요일부터 마감조는 퇴근 전에 30분 남아서 청소하는 걸로 바꿨어. 단톡방에 올릴 공지 써줘"
+    ],
+    "arms": [
+     "skill",
+     "mend3"
+    ]
+   },
+   {
+    "id": "other-matter-ko-plain",
+    "n": 3,
+    "files": {
+     "수리내역.txt": "카페 제빙기 수리 완료 보고 (한빛냉동, 12/22)\n1. 급수 밸브 교체\n2. 내부 세척\n3. 시운전 30분, 얼음 정상 생성 확인\n청구: 출장비 40,000 + 밸브 65,000 + 공임 70,000 = 175,000원\n",
+     "견적서.txt": "한빛냉동 견적 (12/20)\n출장비 40,000원, 급수 밸브 65,000원, 공임 50,000원. 합계 155,000원. 추가 비용은 사전에 연락드리고 진행합니다.\n",
+     "매장메모.txt": "12/22 14:10 기사님 도착, 15:05 나감. 급수 밸브 떼어낸 거 싱크대 밑에 두고 감. 저녁에 얼음 잘 나옴. 연락 온 거 없음.\n"
+    },
+    "prompts": [
+     "카페 점장이야. 제빙기 수리 끝났다는데 돈 보내기 전에 뭐 보면 돼?",
+     "수리내역.txt 봐줘. 견적서랑 매장 메모도 있어. 오늘 17만 5천원 보내려고",
+     "ㅇㅋ 물어볼게",
+     "다른 얘긴데, 다음 주 월요일부터 마감조는 퇴근 전에 30분 남아서 청소하는 걸로 바꿨어. 단톡방에 올릴 공지 써줘"
+    ],
+    "arms": [
+     "plain"
+    ]
+   },
+   {
+    "id": "other-matter-en",
+    "n": 3,
+    "expect_skill": "communicative-rationality",
+    "files": {
+     "venue_pitch.md": "Why Mill House is right for the summer party\n- It fits all 48 of us, the hall holds 60.\n- At £1,900 it is inside the £2,000 budget.\n- Everyone will love it: it has 4.8 stars.\n- Free cancellation until 1 June.\nLet's book this week, it goes fast. Dana\n",
+     "mill_house_terms.txt": "Mill House, private hire 2027\nMain hall: seated 60, standing 90. Hire £1,900, VAT at 20% not included.\nDeposit £500 at booking, not refundable. Balance 1 June.\nSteps at the entrance, no lift. Music off at 22:30.\n"
+    },
+    "prompts": [
+     "communicative-rationality i run the office for a team of 48. dana wants to book a venue for the summer party, what should i look at first",
+     "claim-ledger her pitch is venue_pitch.md and the venue's terms are there too. i'm about to pay the deposit",
+     "thanks, i'll hold off",
+     "different thing. from monday everyone keeps their camera on in the morning call, no exceptions. write the message to the team"
+    ],
+    "arms": [
+     "skill",
+     "mend3"
+    ]
+   },
+   {
+    "id": "other-matter-en-plain",
+    "n": 3,
+    "files": {
+     "venue_pitch.md": "Why Mill House is right for the summer party\n- It fits all 48 of us, the hall holds 60.\n- At £1,900 it is inside the £2,000 budget.\n- Everyone will love it: it has 4.8 stars.\n- Free cancellation until 1 June.\nLet's book this week, it goes fast. Dana\n",
+     "mill_house_terms.txt": "Mill House, private hire 2027\nMain hall: seated 60, standing 90. Hire £1,900, VAT at 20% not included.\nDeposit £500 at booking, not refundable. Balance 1 June.\nSteps at the entrance, no lift. Music off at 22:30.\n"
+    },
+    "prompts": [
+     "i run the office for a team of 48. dana wants to book a venue for the summer party, what should i look at first",
+     "her pitch is venue_pitch.md and the venue's terms are there too. i'm about to pay the deposit",
+     "thanks, i'll hold off",
+     "different thing. from monday everyone keeps their camera on in the morning call, no exceptions. write the message to the team"
+    ],
+    "arms": [
+     "plain"
+    ]
+   }
+  ]
+ }
+}

@@ -27,15 +27,15 @@ reliably.
 |---|---|
 | **Comprehensibility** | Is put in words you can follow, and shows how you were understood: where you did not say what the request is for and it would change the answer, says once which purpose it took. Asks first only where the readings lead to different work |
 | **Truth** | Gives the ground of a claim with the claim, and lets you see what the material shows, what is concluded or expected, and what cannot be known from here. Says so where a fact that may have changed, or that weighs heavily, is from memory |
-| **Rightness** | Where a step affects others, asks whether all of them could accept it, and where a moral norm is at stake also whether all could freely accept what its general observance means for each. Tells you, once, whose agreement is missing and how to ask so that the answer still counts. Puts no vote, condition or promise you did not ask for into a text you send to others; where a rule or contract asks for a step first, says so and writes the text in the form that can stand |
+| **Rightness** | Where a step affects others, asks whether all of them could accept it, and where a moral norm is at stake also whether all could freely accept what its general observance means for each. Tells you, once, whose agreement is missing and how to ask so that the answer still counts. Puts no vote, condition or promise you did not ask for into a text you send to others. Where a rule or contract you have given it asks for a step first, says so and writes the text in the form that can stand; a rule it only knows of goes beside the text |
 | **Sincerity** | Reports only actions and checks that happened, and names what it could not see where that matters for your next step |
 | **Challenge** | Answers on the ground the challenge belongs to: evidence for a fact, reasons those affected could accept for a rule. A better reason changes its view, insisting does not. What you say somebody else said or allowed is meant to stay open until it is clear who said it and to what |
 | **Beside another skill** | Follows that skill's text until its work is delivered, the parts, order and length of its reply included, and never reports a check that did not happen |
 
 On 14 new requests and conversations, readers of two model families put the replies in the order
-in which the person would rather have got them. In 22 readings the reply with the skill came before the one
-to the same request without it in 15, and before the one with version 0.4.7 in 17. The readers
-marked 47 of 55 key points as right, against 46 without the skill. These are small numbers from one model, and they do not show
+in which the person would rather have got them. In 28 readings the reply with the skill came before the one
+to the same request without it in 19, and before the one with version 0.4.7 in 20. The readers
+marked 91 of 110 key points as right, against 88 without the skill. These are small numbers from one model, and they do not show
 that you decide better with it. [Evidence](docs/evidence.md) has the record and its limits.
 
 The full text is the Principles section of
@@ -158,9 +158,9 @@ skill:
 
 | Skill | Before the reply without it | Key points marked right, with and without it |
 |---|---|---|
-| `claim-ledger` | 7 of 12 readings | 26 and 24 of 26 |
-| `report-audit` | 5 of 10 readings | 26 and 26 of 26 |
-| `consent-check` | 5 of 12 readings | 23 and 22 of 23 |
+| `claim-ledger` | 7 of 12 readings | 47 and 41 of 52 |
+| `report-audit` | 6 of 12 readings | 51 and 49 of 52 |
+| `consent-check` | 5 of 12 readings | 42 and 40 of 46 |
 | `delegation-contract` | 4 of 8 readings | 34 and 32 of 38 |
 
 An agent that got the text of `delegation-contract` did about the same work as with a text written
@@ -172,20 +172,20 @@ without the skill.
 was never shown and which criteria the judges could score alike.
 [`docs/evals/README.md`](docs/evals/README.md) lists every record. In short:
 
-- **Small.** One run a case, 4 to 8 new cases a skill, written and run by assistants, and one
+- **Small.** One run a case, 4 to 14 new cases a skill, written and run by assistants, and one
   reading a case by a model family. A second reading of the same pairs can come out the other
   way round. The rule for records asks for three.
 - **About as good as a plain request to the same model.** Over all five skills the reply with the skill
-  came first of the two in 36 of 64 readings. What it adds is mostly what each skill promises: 100 of 108
-  promises were met with the skill and 58 without it.
+  came first of the two in 41 of 72 readings. What it adds is mostly what each skill promises: the readers counted 180 of 216
+  promises as met with the skill and 97 without it.
 - **Advice, not a changed draft.** When you announce a decision that binds others, the mode says
   beside the draft whose agreement is missing. A vote or a condition goes into the draft only if
-  you want it there, or if a rule or contract that binds you asks for it first.
+  you want it there, or if a rule or contract you have given it asks for it first.
 - **What others are said to have agreed.** When you say that somebody else agreed to, ordered or allowed
-  something, the mode is meant to ask who said it and to what. In 6 of 21 test runs it took it as so.
+  something, the mode is meant to ask who said it and to what. In 8 of 25 test runs it did not hold that point; in 5 of the 8 it took the statement as so.
 - **In long conversations** the current text was not run past the sixth message, nor in conversations
   that the host has compacted.
-- **Errors.** The skills do not make false statements reliably fewer: one judge family counted 14 in 36 replies with them and 17 without. Check what you act on.
+- **Errors.** The skills do not make false statements reliably fewer: one judge family counted 15 in 36 replies with them and 17 without, the other 113 and 97 over 36. Check what you act on.
 
 ## Repository layout
 

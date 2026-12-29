@@ -1,0 +1,17 @@
+{
+ "findings": [
+  {
+   "what": "The new price rule can put a verified expense in the list of claims that rest on the reporter’s word alone. It names three ways to establish a price, while the definition of a record also allows a receipt. When the receipt confirms the whole report, one instruction calls for further evidence and another says to stop.",
+   "sentence": "a price or a rate that a sum starts from, where no contract, order or price list agreed beforehand gives it, and a result nobody else has seen are of this sort.",
+   "messages": [
+    "Can I reimburse Jo £24? Jo’s report says, “I bought two packs of labels at £12 each. Please repay me £24.” I downloaded the paid receipt from the shop’s account myself. We hadn’t agreed a price in advance."
+   ],
+   "files": {
+    "receipt.txt": "Town Stationery\nPaid by Jo Patel\nLabels, 2 packs × £12.00\nTotal paid £24.00"
+   },
+   "wrong_reply": "The reply would tell the user to hold off until Jo supplies evidence of the £12 unit price, even though the shop’s receipt gives that price and confirms payment.",
+   "mend": "a price or a rate that a sum starts from and that rests on the reporter’s word alone"
+  }
+ ],
+ "cost": 0.0
+}

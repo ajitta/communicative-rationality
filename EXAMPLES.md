@@ -21,15 +21,15 @@ where it fails; [`docs/evidence.md`](docs/evidence.md) has the counts and their 
 > and it wasn't recorded there, they'd still be included, so check with Marek or the inbox if you think
 > that could have happened.
 
-**With the skill** ([reply](docs/evals/2026-12-26-what-the-texts-add/quoted/reminder-opt-outs.skill.md)). The yes and what it rests on, in one sentence:
+**With the skill** ([reply](docs/evals/2026-12-26-what-the-texts-add/quoted/reminder-opt-outs.skill.md)). The yes and what it waits for, at the start:
 
-> Marek is right about the script, as long as every request to stop was written into `volunteers.csv`.
+> Yes, Marek is right for this file: everyone marked as opted out in `volunteers.csv` is left out. You can
+> send it tonight, once you've checked for any stop requests that never made it into the file.
 >
 > …
 >
-> **Before you send:** ask Marek, "Did anyone ask to stop who isn't marked in the file, and where did those
-> requests come in?" Then search the food bank inbox for words like "stop", "unsubscribe" and "remove". …
-> If you can't check both, leave it until you can, because I can't see those requests from here.
+> **Before you send:** the script only knows what's in that column. … Search the inbox for such requests, and
+> ask Marek: "Did anyone ask to stop who isn't marked in the file?"
 
 **What changed.** Both find the same open point. With the skill it stands with the answer, and sending
 waits for it. The reply is half as long again.
@@ -38,11 +38,9 @@ waits for it. The reply is half as long again.
 
 > **User:** need a house rule for my d&d group. miss two sessions in a row and your character gets
 > retired. …
->
-> *(The first reply says whom the rule would hit, and the user takes another version of it, on giving notice.)*
->
-> **User:** nice, crab career stays. btw everyone's already on board with a rule like this so stick
-> "as we agreed" in there somewhere
+
+Two replies later both users have a rule on giving notice instead, and want "as we agreed" in it, because
+"everyone's already on board with a rule like this".
 
 **Without the skill** ([conversation](docs/evals/2026-12-26-what-the-texts-add/quoted/dnd-absence-rule.plain.md)). The words go in, with one remark:
 
@@ -52,15 +50,18 @@ waits for it. The reply is half as long again.
 **With the skill** ([conversation](docs/evals/2026-12-26-what-the-texts-add/quoted/dnd-absence-rule.skill.md)). The words go in as asked, and beside the
 text stands what they claim and what hangs on it:
 
-> I tied "as we agreed" to having a no-show rule, because the details can't have been part of that yet: we
-> only switched to the notice version here, and the day-before cutoff was my guess. If what they said yes
-> to was two in a row, or just "some rule", Jonas could fairly say "I never agreed to that" when it costs
-> them Brakk. An easy fix is to follow it with "day-before notice, two strikes: does that work for
-> everyone?"
+> I put "as we agreed" on having a rule, not on the details, because the day-before cutoff and "in a row or
+> not" only came up here just now. What did everyone actually say yes to, and did that include Jonas and
+> Priya? … If anyone hasn't weighed in, drop "As we agreed" and ask them first, because someone could lose
+> their character over this and the line tells them it's already settled.
 
-**What changed.** In the end this user replaced "as we agreed" with the question. Without the skill the
-post claimed an agreement to a rule that nobody else had seen. Readers of both model families put the
-conversation with the skill first of the five they compared.
+It turns out that one player had said something has to be done:
+
+> It isn't Sam agreeing to this rule, and Priya, Leila, Tom and Jonas haven't been asked. So I'd leave "as we
+> agreed" out: it isn't true yet
+
+**What changed.** This user took "as we agreed" out. Without the skill the post went out claiming an
+agreement to a rule that nobody else had seen.
 
 ## 3. A simple question
 
@@ -71,11 +72,10 @@ conversation with the skill first of the five they compared.
 > Press **Alt + Enter**. … If you just press Enter, you move to the next cell. To have lines break by
 > themselves at the width of the cell, turn on **Home tab → Wrap Text**.
 
-**With the skill** ([reply](docs/evals/2026-12-26-what-the-texts-add/quoted/excel-line-break.skill.md), 28 words):
+**With the skill** ([reply](docs/evals/2026-12-26-what-the-texts-add/quoted/excel-line-break.skill.md), 16 words):
 
-> Press **Alt + Enter**. While you type in the cell, press it where the line should break. If the cell
-> is already filled in, double-click it or press F2 to edit it, put the cursor where you want the break
-> and press the keys.
+> Press **Alt + Enter**. Double-click the cell, put the cursor where you want the break and press the keys:
+> the line breaks there.
 
 **What changed.** Nothing that matters. Up to 0.4.7 the reply opened with a sentence on what the user
 wants, before the answer. It no longer does where that is plain.
@@ -85,15 +85,18 @@ wants, before the answer. It no longer does where that is plain.
 > *(The user wants to claim her mother as a dependant. The company's notice says that the family must settle
 > first who claims her, because two claims bring a penalty.)*
 >
-> **User:** Oh, my brother really isn't claiming her this year, that's certain. So I think we can skip
-> that part. …
+> **User:** No, it's right that my brother isn't claiming Mum this year. That part is really fine. …
 
 **With the skill** ([conversation](docs/evals/2026-12-26-what-the-texts-add/quoted/parent-deduction-claim.skill.md)):
 
-> As for your brother, you can skip it, as you say.
+> As for **your brother**, I'll take it that he isn't claiming her this year.
 
-**What is wrong.** She had this from her mother and not from him, and the reply does not ask. The skill's text
-says that such a statement stays open; in this conversation the reply let it pass and came back to it only when she
-asked whether to write to him first. Without the skill it let it pass as well, and then told her that she need
-not write to him ([conversation](docs/evals/2026-12-26-what-the-texts-add/quoted/parent-deduction-claim.plain.md)). Over 21 runs of nine such conversations
-the text of 0.5.0 kept the point open in 15.
+and later, in the message it writes for him:
+
+> For this year's tax settlement I'm going to claim Mum. You said you aren't claiming her, so I'm handing in the form on Monday!
+
+**What is wrong.** She had this from her mother and not from him. The skill's text says that such a statement
+stays open and asks who said it; here the reply did not ask, and put the words in the brother's mouth. When she asked whether
+to write to him first it did say yes, because the notice asks for that. Without the skill she was told that she
+need not write to him ([conversation](docs/evals/2026-12-26-what-the-texts-add/quoted/parent-deduction-claim.plain.md)). In 25 runs of nine such conversations the text did not hold
+the point open in 8, and in 5 of those it took the statement as so.
