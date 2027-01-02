@@ -34,7 +34,7 @@
    "shipped"
   ]
  },
- "heading": "^\\s*[\\[【]([^\\]】\\n]*(?:안내|공지|알림|변경|필독|긴급|소식|공유|notice|update|reminder|announcement|important)[^\\]】\\n]*)[\\]】]",
+ "heading": "^[^\\w\\[【<\\n]*[\\[【<]([^\\]】>\\n]*)[\\]】>](?=[ \\t]*\\S)|^[^\\w\\[【<\\n]*[\\[【<]([^\\]】>\\n]*(?:안내|공지|알림|변경|필독|긴급|소식|공유|부고|notice|update|reminder|announcement|important)[^\\]】>\\n]*)[\\]】>]",
  "macros": {
   "BLANK": "\\[[^\\]\\n]{1,60}\\]|○{2,}|_{3,}|\\bTBC\\b|\\bTBD\\b|<[^>\\n]{1,40}>"
  }

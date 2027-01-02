@@ -1,0 +1,10 @@
+{
+  "name": "communicative-rationality",
+  "version": "0.5.0-leaves.1",
+  "description": "A candidate text of the communicative-rationality skill for the eval record what-leaves. Not a release.",
+  "author": {
+    "name": "ajitta"
+  },
+  "repository": "https://github.com/ajitta/communicative-rationality",
+  "license": "MIT"
+}
