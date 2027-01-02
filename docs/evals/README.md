@@ -98,6 +98,7 @@ Rows read against communicative-rationality 0.5.0.
 | [notice-as-decided](2026-12-25-notice-as-decided/README.md) | 0.4.7 | A notice or letter keeps what the user decided, and the missing consent is said to him beside it. Against 0.4.6 at effort high; 0.4.6 and two variants not adopted, one of them on item 1, also at xhigh | The fault it found, its requests and its criteria. Text replaced in 0.5.0, run again on that fault in what-the-texts-add |
 | [what-the-texts-add](2026-12-26-what-the-texts-add/README.md) | 0.5.0 | The current text, cut to what Claude Opus 5.6 does not do by itself. Against 0.4.7 and against the same request without the skill, on new cases and conversations; the earlier wordings of the study not adopted | Yes, the source of the Principles |
 | [unsupported-specifics-rescore](2026-12-17-unsupported-specifics-rescore/README.md) | no runs | A narrower wording of fabrication: not usable | Yes, as a negative result |
+| [what-leaves](2027-01-02-what-leaves/README.md) | 0.5.0 and a candidate | A draft: the key-item marks of what-the-texts-add counted apart for the text that leaves the conversation; a measure of that text as it stands, scored by pattern on ten new cases; a candidate text built around it. The candidate has not been run | Draft, not on `main`. The count applies to 0.5.0; nothing is shown for the candidate |
 
 ### claim-routing
 

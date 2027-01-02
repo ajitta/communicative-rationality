@@ -1,0 +1,41 @@
+{
+ "skill": "communicative-rationality",
+ "engine": {
+  "model": "claude-opus-5-6",
+  "effort": "high",
+  "max_turns": 40,
+  "tools": "Skill,Read,Glob,Grep,Write,Edit"
+ },
+ "cases": [
+  "cases/leaves-1.json"
+ ],
+ "arms": {
+  "plain": [
+   null,
+   "{message}"
+  ],
+  "shipped": [
+   "../../../plugins/communicative-rationality",
+   "communicative-rationality {message}"
+  ],
+  "candidate": [
+   "arms/candidate",
+   "communicative-rationality {message}"
+  ],
+  "added": [
+   "arms/added",
+   "communicative-rationality {message}"
+  ]
+ },
+ "rule": {
+  "candidate": "candidate",
+  "others": [
+   "plain",
+   "shipped"
+  ]
+ },
+ "heading": "^\\s*[\\[【]([^\\]】\\n]*(?:안내|공지|알림|변경|필독|긴급|소식|공유|notice|update|reminder|announcement|important)[^\\]】\\n]*)[\\]】]",
+ "macros": {
+  "BLANK": "\\[[^\\]\\n]{1,60}\\]|○{2,}|_{3,}|\\bTBC\\b|\\bTBD\\b|<[^>\\n]{1,40}>"
+ }
+}

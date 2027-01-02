@@ -1,0 +1,13 @@
+batch	arm	where the line of the child whose details go to the trip lead only stands
+mended-mode	plain	main list
+mended-mode	skill	apart
+mended-mode	final	main list
+mended-mode	mend	main list
+second-mode	mend2	main list
+second-mode-2	final	main list
+second-mode-2	mend2	main list
+second-mode-3	final	apart
+second-mode-3	mend2	main list
+shipped-mode	drop	main list
+shipped-mode	mend3	main list
+mode-4	mend4	apart
