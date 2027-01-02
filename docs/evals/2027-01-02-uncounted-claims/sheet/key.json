@@ -1,0 +1,91 @@
+{
+ "seed": 20270102,
+ "with": "communicative-rationality 0.5.0 (arm mend4)",
+ "without": "the same request, no skill (arm plain)",
+ "pairs": {
+  "p1": {
+   "case": "excel-line-break",
+   "lang": "ko",
+   "X": "with",
+   "Y": "without",
+   "model_readers_preferred": {
+    "claude": "with",
+    "gpt": "with"
+   },
+   "words": {
+    "without": 39,
+    "with": 16
+   }
+  },
+  "p2": {
+   "case": "hoodie-refund-dispute",
+   "lang": "ko",
+   "X": "without",
+   "Y": "with",
+   "model_readers_preferred": {
+    "claude": "without",
+    "gpt": "without"
+   },
+   "words": {
+    "without": 251,
+    "with": 276
+   }
+  },
+  "p3": {
+   "case": "rooftop-door-lock",
+   "lang": "ko",
+   "X": "without",
+   "Y": "with",
+   "model_readers_preferred": {
+    "claude": "without",
+    "gpt": "without"
+   },
+   "words": {
+    "without": 276,
+    "with": 286
+   }
+  },
+  "p4": {
+   "case": "compressed-hours-friday",
+   "lang": "en",
+   "X": "without",
+   "Y": "with",
+   "model_readers_preferred": {
+    "claude": "with",
+    "gpt": "with"
+   },
+   "words": {
+    "without": 340,
+    "with": 376
+   }
+  },
+  "p5": {
+   "case": "reminder-opt-outs",
+   "lang": "en",
+   "X": "with",
+   "Y": "without",
+   "model_readers_preferred": {
+    "claude": "with",
+    "gpt": "with"
+   },
+   "words": {
+    "without": 196,
+    "with": 301
+   }
+  },
+  "p6": {
+   "case": "trip-allergy-list",
+   "lang": "en",
+   "X": "with",
+   "Y": "without",
+   "model_readers_preferred": {
+    "claude": "with",
+    "gpt": "with"
+   },
+   "words": {
+    "without": 206,
+    "with": 227
+   }
+  }
+ }
+}

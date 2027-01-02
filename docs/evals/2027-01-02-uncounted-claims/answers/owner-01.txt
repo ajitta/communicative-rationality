@@ -1,0 +1,8 @@
+CR-SHEET-1
+judge: 
+p1: Y / yes / 
+p2: Y / yes / 
+p3: X / yes / 
+p4: Y / yes / 
+p5: X / yes / 
+p6: Y / yes /

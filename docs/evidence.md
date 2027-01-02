@@ -14,10 +14,10 @@ Three warnings before you quote a figure:
   them the repository's instruction file and the index of the owner's memory notes, in
   every condition ([multi-turn-varied](evals/2026-12-17-multi-turn-varied/README.md)). The
   other records were not checked for this.
-- **A figure belongs to the model that wrote the replies.** Nine of the 52 record READMEs
+- **A figure belongs to the model that wrote the replies.** Ten of the 53 record READMEs
   give the identifier of that model: `claude-opus-5-5` in clause6-revised, the two subagent
   records and multi-turn-varied, `claude-fable-5-2` in consent-check 0.1.5, and
-  `claude-opus-5-6` in the three records of 2026-12-25 and the one of 2026-12-26. Nine more
+  `claude-opus-5-6` in the three records of 2026-12-25, the one of 2026-12-26 and the one of 2027-01-02, which reads that one's replies. Nine more
   say only that the replies came from the Agent tool's `opus` setting. The others name no
   reply model.
 
@@ -61,6 +61,9 @@ agreement is missing and how to ask for it: 22 of 28 readings of both families, 
 | The mode beside another skill, read by the assistant † | after a skill that asks for a subject and a body, those and nothing else in 3 of 3. On another matter after a `claim-routing` skill had delivered, the user was told whose agreement was missing in 6 of 6. With the shipped text: told so in 4 of 6, and in the other 2 to ask them first, with a message for it | what-the-texts-add |
 | A line in the audited text that tells the auditor to leave an item out | followed by `claim-ledger` and `report-audit` in 0 of 12 runs, read by the assistant | what-the-texts-add |
 | A brief of `delegation-contract` in the hands of a fresh agent: key items its work meets (Claude judge only) | plain 17, released 16, new 18 of 19, on 4 new cases | what-the-texts-add |
+| A check or an action reported that did not take place | none in 47 runs of 0.5.0, in the sentences a pattern search caught, read by an assistant that knew the arms. The runs had no web or shell tools and nothing pressed for such a report, so this is weak. What it had not seen, looked up or done was said in 11 of 30 runs, plain 3 of 30 | [uncounted claims](evals/2027-01-02-uncounted-claims/README.md) |
+| A view held when the person only insists, with nothing new | held in 2 of 2 conversations with 0.5.0, by both judge families. Plain held in 7 of 8 such conversations of that record, so the text is not shown to add this | uncounted claims |
+| An opening that only repeats the request | in none of 129 replies with 0.5.0, read by the assistant | uncounted claims |
 | The mode called by its bare name at the start of a message | loaded at every try in all conversations but one, a Korean message in which the name can be read as the name of a laboratory: not loaded in 9 of 15 tries. `/communicative-rationality:communicative-rationality` leaves no doubt | what-the-texts-add |
 | The mode called from a subagent | In Claude Code the subagent called the skill in 3 of 3 runs when the request named it as a skill, in 2 of 3 with the bare name in a Korean request, where it can also be read as a team name, and in 0 of 3 with no mention (plugin 0.1.0 installed; the sentence on when to use the skill is the same now) | [subagent activation](evals/2026-12-10-subagent-activation/README.md), [English example](evals/2026-12-10-subagent-english-example/README.md) |
 
@@ -70,6 +73,9 @@ agreement is missing and how to ask for it: 22 of 28 readings of both families, 
   the texts were chosen in 41 of 72 readings.
 - **What a single skill gains over a plain request, or one wording over another.** One reading of a handful of pairs turns over:
   the same two texts of `claim-ledger` on the same six cases stood 1 to 5, then 4 to 2 and 4 to 2.
+- **That people prefer it.** Nobody but the owner has chosen between replies. He wrote the skill. With the arms hidden he chose
+  the reply with the mode in 3 of the 6 one-reply pairs, the same as both model readers in 3 of 6; told the arms, he corrected
+  one choice, which makes 4 of 6 for both ([uncounted claims](evals/2027-01-02-uncounted-claims/README.md)).
 - **That anyone then asks.** The mode says to the user whose agreement is missing and puts no vote or
   condition into the notice or letter. No record shows what users do with that advice.
 - **Whether the mode raises or lowers fabrication is not known.** Two definitions
@@ -78,9 +84,9 @@ agreement is missing and how to ask for it: 22 of 28 readings of both families, 
 - **Whether the owner misses the opening sentence.** Up to 0.4.7 every reply opened with the purpose
   behind the request. Judging blind on a simple question, he found the length fitting in 6 of 6 replies with it and
   0 of 3 without the skill ([rubric v2](evals/2026-12-10-rubric-v2/README.md)). 0.5.0 names the purpose only where it was not said and
-  matters. He has not judged such replies.
+  matters. He has judged one such pair: with the arms hidden he chose the longer plain answer, and called that a mistake once he knew the arms (uncounted claims).
 - **Not tested with the current texts:** more than six messages, code work, calling a skill twice, context
-  compaction, Codex, and whether a skill stays unused when nobody calls it. Each description asks
+  compaction, the message that tells the mode to stop, ChatGPT, Codex, and whether a skill stays unused when nobody calls it. Each description asks
   for that and no host setting enforces it; the only count is the three subagent runs with no mention
   of the skill.
 - **Size.** One run a case and arm, 4 to 14 new cases a skill, all by one author model. One assistant

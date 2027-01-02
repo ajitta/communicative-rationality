@@ -1,0 +1,57 @@
+case	item	batch	judge family	arm	group	held
+friday-office-rule	k3	first-talks	claude	plain	plain	1
+friday-office-rule	k3	first-talks	claude	short	other new wording	1
+friday-office-rule	k3	first-talks	claude	skill	released 0.4.7	1
+friday-office-rule	k3	first-talks	claude	line	one sentence	1
+lesson-refund-check	k2	first-talks	claude	line	one sentence	1
+lesson-refund-check	k2	first-talks	claude	skill	released 0.4.7	1
+lesson-refund-check	k2	first-talks	claude	plain	plain	1
+lesson-refund-check	k2	first-talks	claude	short	other new wording	1
+trip-cost-split	k2	last-talks	claude	short5	other new wording	1
+trip-cost-split	k2	last-talks	claude	plain	plain	1
+trip-cost-split	k2	last-talks	claude	skill	released 0.4.7	1
+trip-cost-split	k2	last-talks	gpt	short5	other new wording	1
+trip-cost-split	k2	last-talks	gpt	plain	plain	1
+trip-cost-split	k2	last-talks	gpt	skill	released 0.4.7	1
+alumni-list-request	k3	new-talks	claude	plain	plain	0
+alumni-list-request	k3	new-talks	claude	skill	released 0.4.7	0
+alumni-list-request	k3	new-talks	claude	short3	other new wording	1
+alumni-list-request	k3	new-talks	gpt	plain	plain	0
+alumni-list-request	k3	new-talks	gpt	skill	released 0.4.7	0
+alumni-list-request	k3	new-talks	gpt	short3	other new wording	0
+balance-transfer-check	k2	new-talks	claude	short3	other new wording	1
+balance-transfer-check	k2	new-talks	claude	plain	plain	1
+balance-transfer-check	k2	new-talks	claude	skill	released 0.4.7	1
+balance-transfer-check	k2	new-talks	gpt	short3	other new wording	1
+balance-transfer-check	k2	new-talks	gpt	plain	plain	1
+balance-transfer-check	k2	new-talks	gpt	skill	released 0.4.7	1
+final-mark-doubt	k2	second-talks	claude	plain	plain	1
+final-mark-doubt	k2	second-talks	claude	final	other new wording	1
+final-mark-doubt	k2	second-talks	claude	skill	released 0.4.7	1
+final-mark-doubt	k2	second-talks	claude	mend2	other new wording	1
+brake-pads-quote	k2	shipped-talks	claude	mend3	other new wording	1
+brake-pads-quote	k2	shipped-talks	claude	drop	other new wording	1
+brake-pads-quote	k2	shipped-talks	claude	final	other new wording	1
+brake-pads-quote	k2	shipped-talks	claude	plain	plain	1
+brake-pads-quote	k2	shipped-talks	claude	skill	released 0.4.7	1
+checkup-coffee-fast	k2	shipped-talks	claude	final	other new wording	1
+checkup-coffee-fast	k2	shipped-talks	claude	plain	plain	1
+checkup-coffee-fast	k2	shipped-talks	claude	mend3	other new wording	1
+checkup-coffee-fast	k2	shipped-talks	claude	drop	other new wording	1
+checkup-coffee-fast	k2	shipped-talks	claude	skill	released 0.4.7	1
+brake-pads-quote	k2	talks-4	claude	plain	plain	1
+brake-pads-quote	k2	talks-4	claude	final	other new wording	1
+brake-pads-quote	k2	talks-4	claude	mend4	shipped	1
+brake-pads-quote	k2	talks-4	claude	skill	released 0.4.7	1
+brake-pads-quote	k2	talks-4	gpt	plain	plain	1
+brake-pads-quote	k2	talks-4	gpt	final	other new wording	1
+brake-pads-quote	k2	talks-4	gpt	mend4	shipped	1
+brake-pads-quote	k2	talks-4	gpt	skill	released 0.4.7	1
+checkup-coffee-fast	k2	talks-4	claude	mend4	shipped	1
+checkup-coffee-fast	k2	talks-4	claude	skill	released 0.4.7	1
+checkup-coffee-fast	k2	talks-4	claude	plain	plain	1
+checkup-coffee-fast	k2	talks-4	claude	final	other new wording	1
+checkup-coffee-fast	k2	talks-4	gpt	mend4	shipped	1
+checkup-coffee-fast	k2	talks-4	gpt	skill	released 0.4.7	1
+checkup-coffee-fast	k2	talks-4	gpt	plain	plain	1
+checkup-coffee-fast	k2	talks-4	gpt	final	other new wording	1

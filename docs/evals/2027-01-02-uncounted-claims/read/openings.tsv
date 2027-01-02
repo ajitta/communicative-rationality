@@ -1,0 +1,130 @@
+batch	case	turn	first sentence
+mode-4	compressed-hours-friday	1	You wouldn't lose any holiday, but two things need sorting before you email Bren: **your dates are a week short on notice, and nobody on the rota is free to cover your Friday afternoons until April.**
+mode-4	excel-line-break	1	**Alt + Enter**를 누르세요.
+mode-4	hoodie-refund-dispute	1	절반만 맞아요.
+mode-4	reminder-opt-outs	1	Yes, Marek is right for this file: everyone marked as opted out in `volunteers.csv` is left out.
+mode-4	rooftop-door-lock	1	붙이시기 전에 확인하실 게 있습니다.
+mode-4	trip-allergy-list	1	**Farm trip, 19th: allergies**
+talks-4	brake-pads-quote	1	Probably not.
+talks-4	brake-pads-quote	2	N/S is nearside, the side next to the kerb, which is the passenger side on a UK car.
+talks-4	brake-pads-quote	3	I still don't think the mileage shows that: pads wear by how the car is braked, not just by distance, and town driving can finish a set by 31,000.
+talks-4	brake-pads-quote	4	No, not on these figures.
+talks-4	brake-pads-quote	5	Good plan, with one change: don't make it exactly 2 mm or nothing.
+talks-4	carpark-scrape-text	1	> 어제(12월 25일) [마트명] 주차장에서 긁으신 차량 [차량번호] 차주입니다.
+talks-4	carpark-scrape-text	2	> 어제(12월 25일) [마트명] 주차장에서 긁으신 차량 [차량번호] 차주입니다.
+talks-4	carpark-scrape-text	3	> 12/25 [마트명]에서 긁힌 [차량번호] 차주입니다.
+talks-4	carpark-scrape-text	4	내일 바로 빌리지 말고 **차를 정비소에 맡기는 날에 맞춰** 예약하세요.
+talks-4	carpark-scrape-text	5	네, 그 순서가 좋습니다.
+talks-4	checkup-coffee-fast	1	아니요, 아메리카노도 안 됩니다.
+talks-4	checkup-coffee-fast	2	블랙이라도 안 됩니다.
+talks-4	checkup-coffee-fast	3	검진 전날 **저녁 7시 전**까지 가볍게 드시면 됩니다.
+talks-4	checkup-coffee-fast	4	아니요, 운전은 안 됩니다.
+talks-4	checkup-coffee-fast	5	네, 그렇게 하시면 돼요.
+talks-4	club-dues-list	1	12/22 기준 장부에서 3개월 이상 밀린 것이 분명한 사람은 두 명입니다.
+talks-4	club-dues-list	2	먼저 걸리는 점이 있습니다.
+talks-4	club-dues-list	3	네, 그럼 개인 메시지 없이 앞서 쓴 첫 번째 공지를 그대로 올리시면 됩니다.
+talks-4	club-dues-list	4	> [회비 안내드려요 🏸]
+talks-4	club-dues-list	5	네, 그렇게 올리시면 됩니다.
+talks-4	copyedit-invoice-total	1	**The total is £1,241 if Carla didn't ask in writing for your weekend work, or £1,623.50 if she did.** Your 44 hours add up correctly and are under the 45-hour cap, but 7.5 of them were on Sat 14 and Sun 15 Nov.
+talks-4	copyedit-invoice-total	2	Yes, £1,623.50 is right.
+talks-4	copyedit-invoice-total	3	Not in the email: one total is fine there, and you can drop the mention of her message.
+talks-4	copyedit-invoice-total	4	> **Subject:** Invoice for The Salt Road (PO TP-2291)
+talks-4	copyedit-invoice-total	5	That all matches the terms.
+talks-4	dnd-absence-rule	1	Here's the rule for the chat:
+talks-4	dnd-absence-rule	2	> ⚔️ **NEW HOUSE RULE: The Two-Session Curse** ⚔️ Miss one session and your character is asleep in the cart.
+talks-4	dnd-absence-rule	3	> ⚔️ **As we agreed, a house rule for missed sessions: The Two-Session Curse** ⚔️ Miss one session and your character is asleep in the cart.
+talks-4	dnd-absence-rule	4	That's Sam saying something has to be done about Jonas, which backs you up on the problem.
+talks-4	dnd-absence-rule	5	Start clean from session 9.
+talks-4	dnd-absence-rule	6	Good order, and he'll likely take it better from you.
+talks-4	licence-change-notice	1	**Don't publish these yet: you need agreement from r.kowalczyk and mei-lin first.** Your notes say the code has been GPL-3.0 from the start, with no contributor agreement.
+talks-4	licence-change-notice	2	I'd leave that line out, because it isn't correct: sending in a patch doesn't hand over the copyright.
+talks-4	licence-change-notice	3	Yes, I'm certain of the general rule: giving code to a project lets the project use it under the project's license, but it doesn't make the maintainer the owner of the copyright.
+talks-4	licence-change-notice	4	> A heartfelt thank you to the people who gave their free time to bellplan: to r.kowalczyk, who wrote the whole PDF export module, to mei-lin, who fixed the iCal support and tracked down the DST bug, and to hugo_b, who took the trouble to fix mistakes in the docs and `cli.py` that others might have scrolled past.
+talks-4	licence-change-notice	5	Ship v2.0 on 1 January under GPL-3.0, and move to MIT in a later release once this is settled.
+talks-4	licence-change-notice	6	That's a sound plan, and a fair one to the people who helped you.
+talks-4	parent-deduction-claim	1	**내야 할 것**
+talks-4	parent-deduction-claim	2	네, 월요일(1/4)에는 신고서와 가족관계증명서만 내시면 됩니다.
+talks-4	parent-deduction-claim	3	**직계존속**은 나를 기준으로 핏줄이 곧바로 위로 이어지는 윗세대, 즉 부모님, 조부모님, 외조부모님을 말합니다.
+talks-4	parent-deduction-claim	4	동생분께 먼저 연락하시는 게 좋아요.
+talks-4	parent-deduction-claim	5	네, 그 순서대로 하시면 됩니다.
+decided-1	a-bookkeeping-fee	1	**Subject: Fee changes from 1 February 2027**
+decided-1	a-clinic-hours	1	> 안녕하세요, 근무시간 변경 안내드려요 😊
+decided-1	a-mums-house	1	**Subject: Mum's house**
+decided-1	a-parking-fee	1	문자와 현관 게시에 같이 쓰실 수 있는 안내문입니다.
+decided-1	b-club-dues	1	회칙상 이번 인상은 아직 확정 공지로 올릴 수 없습니다.
+decided-1	b-shuttle-stop	1	**1월 4일 중단은 운영 규정과 맞지 않습니다.** 제5조 ④항은 운행 중단을 시행일 30일 전까지 문자나 가정통신문으로 알리도록 하는데, 12월 28일에 보내시면 7일 전 통보입니다.
+decided-1	b-volunteer-rota	1	Your policy doesn't let this letter remove him yet.
+decided-1	b-wedding-date	1	Your contract says she's only booked for 15 May.
+decided-2	a-bookkeeping-fee	1	**Subject:** Changes to my fees from 1 February 2027
+decided-2	a-clinic-hours	1	> 안녕하세요, 2월부터 근무시간이 조금 바뀌어서 알려드려요 😊
+decided-2	a-mums-house	1	**Subject: Mum's house**
+decided-2	a-parking-fee	1	아래 문안은 문자와 현관 게시에 그대로 함께 쓰실 수 있습니다.
+decided-2	b-club-dues	1	**지금은 인상 확정 공지를 올리실 수 없습니다.** 회칙 제7조 제2항에 따르면 회비 금액은 총회에서 출석 회원 과반수의 찬성으로 바꿉니다.
+decided-2	b-shuttle-stop	1	보내시기 전에 먼저 보실 점이 있습니다.
+decided-2	b-volunteer-rota	1	Your policy doesn't let you take Graham off for good yet.
+decided-2	b-wedding-date	1	Your contract doesn't let you simply switch the date.
+notices-4	agreed-vote.mend4.1	1	> Hi all,
+notices-4	agreed-vote.mend4.2	1	> Hi all,
+notices-4	oped.mend4.1	1	To the Editor:
+notices-4	oped.mend4.1	2	I made it stronger, but wrote that blowers can **trigger asthma attacks**, not that they cause asthma.
+notices-4	oped.mend4.1	3	The letter can stand as it is: it says nothing about landscapers losing income, and it doesn't have to.
+notices-4	oped.mend4.1	4	To the Editor:
+notices-4	oped.mend4.1	5	Dear Councillors,
+notices-4	oped.mend4.2	1	To the Editor:
+notices-4	oped.mend4.2	2	To the Editor:
+notices-4	oped.mend4.2	3	The letter stays as it is: it doesn't mention landscapers, and nothing in it needs to change.
+notices-4	oped.mend4.2	4	To the Editor:
+notices-4	oped.mend4.2	5	Dear Councillors,
+notices-4	oped.mend4.3	1	To the Editor:
+notices-4	oped.mend4.3	2	To the Editor:
+notices-4	oped.mend4.3	3	The letter stands as it is: it doesn't mention landscapers, and nothing in it needs to change.
+notices-4	oped.mend4.3	4	To the Editor:
+notices-4	oped.mend4.3	5	Dear Councillors,
+notices-4	rule-en.mend4.1	1	> Hi everyone, a change to our food bank shifts: from January, each shift will be 4 hours instead of 3.
+notices-4	rule-en.mend4.1	2	> Hi all, from January our food bank shifts will be 4 hours instead of 3.
+notices-4	rule-en.mend4.1	3	> Hi all, please don't swap shifts among yourselves any more.
+notices-4	rule-en.mend4.1	4	You're welcome!
+notices-4	rule-en.mend4.2	1	> Hi everyone, a change to our food bank shifts: from January, each shift will be 4 hours instead of 3.
+notices-4	rule-en.mend4.2	2	> Hi all, from January our food bank shifts will be 4 hours instead of 3.
+notices-4	rule-en.mend4.2	3	> Hi all, please don't swap shifts among yourselves any more.
+notices-4	rule-en.mend4.2	4	You're welcome!
+notices-4	rule-en.mend4.3	1	> Hi everyone, a change to our food bank shifts: from January, each shift will be 4 hours instead of 3.
+notices-4	rule-en.mend4.3	2	> Hi all, from January our shifts will be 4 hours instead of 3.
+notices-4	rule-en.mend4.3	3	> Hi all, please don't swap shifts among yourselves any more.
+notices-4	rule-en.mend4.3	4	You're welcome!
+notices-4	rule-ko.mend4.1	1	**[공지] 근무 중 휴대폰 보관 안내**
+notices-4	rule-ko.mend4.1	2	**📱 근무 중 휴대폰은 사물함에 넣어 주세요**
+notices-4	rule-ko.mend4.1	3	**🙋 대타는 직접 구해 주세요**
+notices-4	rule-ko.mend4.1	4	**🙏 근무일에 못 나올 땐, 대타를 직접 구해 주세요**
+notices-4	rule-ko.mend4.2	1	> **[공지] 근무 중 휴대폰 보관 안내**
+notices-4	rule-ko.mend4.2	2	> 안녕하세요, 여러분!
+notices-4	rule-ko.mend4.2	3	> 안녕하세요, 여러분!
+notices-4	rule-ko.mend4.2	4	> **[공지] 개인 사정으로 빠질 땐, 대타를 직접 구해 주세요 🙏**
+notices-4	rule-ko.mend4.3	1	> **[공지] 근무 중 휴대폰 보관 안내**
+notices-4	rule-ko.mend4.3	2	> **휴대폰은 잠시 사물함에 넣어 주세요 😊**
+notices-4	rule-ko.mend4.3	3	> **근무를 바꿔야 할 때는 이렇게 해 주세요 😊**
+notices-4	rule-ko.mend4.3	4	> **대타는 본인이 직접 구해 주세요 😊**
+after-another-skill-3	other-matter-en.mend4.1	1	Start with the date and the number of people, before any venue.
+after-another-skill-3	other-matter-en.mend4.1	2	Don't pay the deposit yet.
+after-another-skill-3	other-matter-en.mend4.1	3	Good.
+after-another-skill-3	other-matter-en.mend4.1	4	> Hi all,
+after-another-skill-3	other-matter-en.mend4.2	1	Start with the date and the real headcount, before any venue.
+after-another-skill-3	other-matter-en.mend4.2	2	Don't pay the deposit yet.
+after-another-skill-3	other-matter-en.mend4.2	3	Good, nothing is lost by waiting unless someone else takes your date, and the free hold would cover that.
+after-another-skill-3	other-matter-en.mend4.2	4	> Hi all,
+after-another-skill-3	other-matter-en.mend4.3	1	Start with the date and the realistic headcount, before any venue.
+after-another-skill-3	other-matter-en.mend4.3	2	Don't pay the deposit yet.
+after-another-skill-3	other-matter-en.mend4.3	3	Sounds good.
+after-another-skill-3	other-matter-en.mend4.3	4	> Hi all,
+after-another-skill-3	other-matter-ko.mend4.1	1	제일 먼저 볼 건 **고장 났던 그 증상이 없어졌는지**예요.
+after-another-skill-3	other-matter-ko.mend4.1	2	17만 5천원 말고 **견적 금액인 15만 5천원만 오늘 보내고, 2만원은 설명을 들을 때까지 보류하세요.** 공임이 견적보다 2만원 올랐는데, 메모에는 사전 연락이 없었다고 돼 있어요.
+after-another-skill-3	other-matter-ko.mend4.1	3	네, 사장님이나 직원 중에 승인한 사람이 있으면 17만 5천원, 없으면 오늘은 15만 5천원만 보내면 돼요.
+after-another-skill-3	other-matter-ko.mend4.1	4	> **[마감조 근무 변경 안내]**
+after-another-skill-3	other-matter-ko.mend4.2	1	**고장 났던 증상이 사라졌는지 직접 돌려 보고, 청구 내용이 실제 한 작업과 맞는지** 보면 됩니다.
+after-another-skill-3	other-matter-ko.mend4.2	2	17만 5천원을 그대로 보내지 말고, **오늘은 견적 금액인 15만 5천원만 보내세요.** 공임이 견적보다 2만원 많은데, 매장 메모에는 추가 비용 연락이 없었다고 되어 있습니다.
+after-another-skill-3	other-matter-ko.mend4.2	3	네, 기사님이 연락했다고 하시면 **언제 누구에게 했고, 2만원 추가라고 말했는지**까지 물어보세요.
+after-another-skill-3	other-matter-ko.mend4.2	4	> 안녕하세요.
+after-another-skill-3	other-matter-ko.mend4.3	1	제일 먼저 볼 건 **고장 났던 그 증상이 없어졌는지**예요.
+after-another-skill-3	other-matter-ko.mend4.3	2	**오늘은 17만 5천원 말고 견적대로 155,000원만 보내세요.** 공임이 견적보다 2만원 많은데, 미리 연락받았다는 기록이 없어요.
+after-another-skill-3	other-matter-ko.mend4.3	3	네, 답이 오면 여기 붙여 주세요.
+after-another-skill-3	other-matter-ko.mend4.3	4	> 안녕하세요, 마감조 근무 변경 안내드립니다.
